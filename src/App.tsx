@@ -22,6 +22,7 @@ import Listening from "./screens/Listening";
 import Speaking from "./screens/Speaking";
 import Calendar from "./screens/Calendar";
 import Memorize from "./screens/Memorize";
+import ExamWords from "./screens/ExamWords";
 
 const TITLES: Record<Screen, string> = {
   onboarding: "ברוכים הבאים",
@@ -40,6 +41,7 @@ const TITLES: Record<Screen, string> = {
   calendar: "לוח שנה",
   missions: "חמש ביום",
   memorize: "שינון",
+  exam: "מילים למבחן",
 };
 
 // The app's top-level areas — deliberately *not* a copy of the hub's tiles.
@@ -133,6 +135,8 @@ export default function App() {
         return <Calendar />;
       case "memorize":
         return <Memorize />;
+      case "exam":
+        return <ExamWords />;
       default:
         return <Dashboard go={go} />;
     }

@@ -24,6 +24,7 @@ const DASHBOARD_SECTIONS: { title: string; tiles: TileSpec[] }[] = [
     tiles: [
       { screen: "vocabulary", emoji: "🃏", title: "אוצר מילים", sub: "מילות היום" },
       { screen: "saved", emoji: "⭐", title: "מילים שמורות", sub: "הרשימה שלי" },
+      { screen: "exam", emoji: "📝", title: "מילים למבחן", sub: "הוסף מילים משלך" },
       { screen: "review", emoji: "🔁", title: "חזרה יומית", sub: "זיכרון מרווח" },
     ],
   },

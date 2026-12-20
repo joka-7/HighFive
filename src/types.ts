@@ -124,6 +124,8 @@ export interface SavedWord {
   level: Level;
   isMastered: boolean;
   savedAt: number;
+  /** Typed in by the learner for an upcoming exam (ExamWords screen); absent on ordinary saved words. */
+  isExam?: boolean;
   // --- Spaced-repetition (Leitner) fields. Optional so words saved before this
   // feature still load; they are backfilled on first review. ---
   srsLevel?: number; // 0..INTERVALS.length-1 box
@@ -234,4 +236,5 @@ export type Screen =
   | "speaking"
   | "calendar"
   | "missions"
-  | "memorize";
+  | "memorize"
+  | "exam";
