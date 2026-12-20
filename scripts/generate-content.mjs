@@ -50,6 +50,7 @@ import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
 import { A2_ORDER } from "./content/a2-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
+import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
 import { alignToWeeks } from "./content-align.mjs";
 import { shuffleOptions } from "./content-questions.mjs";
@@ -659,6 +660,7 @@ function curriculum(levelIdx) {
 }
 
 // Levels taught in a hand-made word order (the others follow bank order).
+const WRITTEN_GRAMMAR = { A1: A1_GRAMMAR, A2: A2_GRAMMAR };
 const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER };
 
 // --- Build everything for one level ------------------------------------------
@@ -699,7 +701,7 @@ function buildLevel(level, levelIdx) {
   }
   // The written A1 syllabus takes the first course days; later days keep the
   // generated rotation until their weeks are written.
-  if (level === "A1") A1_GRAMMAR.forEach((l, d) => (lessons[d] = l));
+  (WRITTEN_GRAMMAR[level] ?? []).forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
   // rotating 2026 skill question (second meaning, word family, confusing pair)

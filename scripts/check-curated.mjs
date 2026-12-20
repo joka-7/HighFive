@@ -40,12 +40,12 @@ async function main() {
     const tol = content.CURATED_TOLERANCE[level];
     let bad = 0;
     if (rest.includes("--lessons")) {
-      const { A1_GRAMMAR } = await import("./content/a1-grammar.mjs");
-      const quarters = [1, 2, 3, 4].flatMap((n) => JSON.parse(readFileSync(join(OFFLINE, `a1.q${n}.json`), "utf8")).lessons);
-      const written = quarters.slice(0, A1_GRAMMAR.length);
+      const syllabus = level === "A2" ? (await import("./content/a2-grammar.mjs")).A2_GRAMMAR : (await import("./content/a1-grammar.mjs")).A1_GRAMMAR;
+      const quarters = [1, 2, 3, 4].flatMap((n) => JSON.parse(readFileSync(join(OFFLINE, `${level.toLowerCase()}.q${n}.json`), "utf8")).lessons);
+      const written = quarters.slice(0, syllabus.length);
       const over = overTolerance(written, content.lessonTexts ?? vocab.lessonTexts, allowed, 0, vocab.unknownWordsIn);
-      for (const r of over) console.log(`A1 lesson #${r.index} ${written[r.index].title}: ${r.unknown.join(", ")}`);
-      console.log(`A1 lessons: ${written.length - over.length}/${written.length} shown in order`);
+      for (const r of over) console.log(`${level} lesson #${r.index} ${written[r.index].title}: ${r.unknown.join(", ")}`);
+      console.log(`${level} lessons: ${written.length - over.length}/${written.length} shown in order`);
       process.exitCode = over.length ? 1 : 0;
       return;
     }
