@@ -534,7 +534,7 @@ Whether the app shows an item is checked with
 258. In our garden there is an old brown chair. My grandfather sits on it in the afternoon.
 259. I do not sleep well tonight. My mother says, think about sheep.
 
-## A2 — readings (162)
+## A2 — readings (199)
 
 0. A Day at the Market
 1. Learning to Swim
@@ -698,8 +698,45 @@ Whether the app shows an item is checked with
 159. Snow on the Mountain
 160. A Storm at Night
 161. The Rainbow
+162. A Dry Summer
+163. Recycling Day
+164. The Street Festival
+165. The Fire Truck Visit
+166. Helping at the Animal Shelter
+167. The Big Run
+168. New Year's Eve
+169. The Last Day of School
+170. Waiting for the Results
+171. A Surprise Visit
+172. The Old Photo Album
+173. A Quiet Library
+174. My Little Cousin
+175. Wrong Size
+176. The School Garden
+177. A Pen Friend
+178. Missing the Bus
+179. Learning to Ride a Horse
+180. My Grandfather's Watch
+181. A Bad Haircut
+182. Learning to Make Pancakes
+183. The School Show
+184. A Long Phone Call
+185. A Walk with Grandpa
+186. A Missing Sock
+187. The Open Window
+188. Making a Birthday Card
+189. A Day Without Phones
+190. The Shopping List
+191. A Walk to School
+192. The New Neighbours
+193. A Present for Dad
+194. The Lost Kitten
+195. Cleaning My Room
+196. Helping Grandma with Her Phone
+197. A Rainy Walk Home
+198. Hot Chocolate on a Cold Day
 
-## A2 — listenings (158, first two sentences)
+## A2 — listenings (199, first two sentences)
 
 0. Hello, this is the dentist's office. Your appointment is on Tuesday at half past three.
 1. Attention passengers. The train to Haifa will leave from platform two, not platform four.
@@ -859,3 +896,44 @@ Whether the app shows an item is checked with
 155. Hello, this is the water company. Tomorrow morning there will be no water in your street from eight until noon.
 156. Hi, it is Rami. I am sorry about yesterday.
 157. Welcome to our cooking show. Today we will make a tomato salad.
+158. Hello, this is the book shop. The book you ordered has arrived.
+159. Hi, it is Gal. I am at the beach, and the water is wonderful.
+160. Welcome to the city tour bus. Please sit down and put on your seat belts.
+161. Hello, this is the vegetable shop. The tomatoes you wanted are finished, but we have very good red peppers.
+162. Hi, it is Mom. I just talked to the teacher about your marks.
+163. Good evening, ladies and gentlemen. The concert will start in ten minutes.
+164. Hello, this is Danny from number four. My water is running into the kitchen, and I think something in the wall is broken.
+165. Hi, it is Noga. I am so excited.
+166. This is a message from the city. Next week we are going to clean the beach.
+167. Hi, this is Tamir. I am calling because I found your phone on the bus yesterday.
+168. Welcome to the art class. Today we will draw a bowl of fruit.
+169. Hello, this is the train company. Because of a problem on the line, all trains to the north will leave from platform eight today.
+170. Hi, it is Yoni. I just got home from the dentist, and my mouth feels strange.
+171. Good morning, everyone. Today in our shop, all the vegetables are half price until noon.
+172. Hi, it is your cousin Lior. We are all at Grandma's house, and we are making a big surprise for her birthday.
+173. Hello, passengers. This is a short message from the driver.
+174. Hi, this is Ofer from the football club. Next year we are starting a new team for boys and girls aged eight and nine.
+175. Hello, this is the museum. The picture you asked about was painted a long time ago by a famous man.
+176. Hi, it is Dana. I have a problem.
+177. Welcome to the museum shop. All books are half price today.
+178. Hi, it is Maya. My train stopped between two stations, and we have not moved for twenty minutes.
+179. Hello, this is the dentist. I want to remind you about your appointment on Wednesday at nine.
+180. Hi, it is Sharon. I want to invite you to my house on Friday night.
+181. Attention, please. A small boy with a red jacket is looking for his mother.
+182. Hi, this is Dad. I am at the gas station, and I cannot find my wallet.
+183. Good afternoon. This is the hospital.
+184. Welcome to the bike path. Please keep to the right and ring your bell when you want to pass.
+185. Hi, it is Rotem. I am sorry, but I cannot come to your party on Saturday.
+186. Good morning. This is the school office.
+187. Hi, it is Maor. I just finished the book you lent me, and I loved it.
+188. Hello, this is the bus station. A small black bag was found on the number nine bus this morning.
+189. Good evening. Welcome to our small hotel.
+190. Hi, it is Shir. I made a big mistake.
+191. Welcome to the hospital garden. This is a quiet place for patients and families.
+192. Hi, it is Ido. I had a hard day at school today.
+193. Hello, this is the swimming teacher. Next week there is a test for the yellow group.
+194. Good morning, and thank you for calling the cinema. Today we have three films.
+195. Hi, it is Mom. I am at the market, and I found some beautiful fish.
+196. Hello, welcome to the office for lost things. Please tell me what you lost, where you lost it and when.
+197. Hi, class, this is your teacher with a short message. Tomorrow we have the English test.
+198. Hello, this is the sports center. The football field is closed today because of the rain.
