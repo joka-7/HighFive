@@ -53,6 +53,14 @@ the A1 cards (a misspelt answer option counts, and so does an apostrophe used as
 Hebrew quotation mark) would be skipped and the order would break;
 `node scripts/check-curated.mjs A1 --lessons` fails on any such lesson.
 
+**A2 grammar syllabus.** The A2 daily lesson is written the same way, in
+`A2_GRAMMAR` in `scripts/content/a2-grammar.mjs`: 40 weekly foci in `A2_GRAMMAR_WEEKS`
+(200 lessons, covering the whole 199-day A2 course), using only A1/A2 card words and
+starter words. From A2 up, the starter words include the past forms of irregular verbs
+(`IRREGULAR_FORMS` in `src/data/starter-words.ts`), which the stemmer can't trace to
+their base forms. `node scripts/check-curated.mjs A2 --lessons` fails on any lesson the
+app would skip.
+
 <!-- BEGIN GENERATED: npm run content:audit -->
 ## Summary
 
@@ -61,7 +69,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 991 | 1.8× | 7 | 981 | 365 / 365 | 86 / 86 | 86 / 86 | 40 / 42 |
+| A2 | 991 | 1.8× | 207 | 981 | 365 / 365 | 86 / 86 | 86 / 86 | 40 / 42 |
 | B1 | 420 | 4.3× | 6 | 427 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 268 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 257 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -146,7 +154,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | speaking | 1518 | 0 | none |
 | A2 | word example | 991 | 0 | none |
 | A2 | daily quiz | 1834 | 0 | none |
-| A2 | grammar question | 890 | 0 | none |
+| A2 | grammar question | 1038 | 0 | none |
 | A2 | reading | 451 | 0 | none |
 | A2 | listening | 451 | 0 | none |
 | A2 | speaking | 1002 | 0 | none |
