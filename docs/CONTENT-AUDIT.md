@@ -54,8 +54,8 @@ Hebrew quotation mark) would be skipped and the order would break;
 `node scripts/check-curated.mjs A1 --lessons` fails on any such lesson.
 
 **A2 grammar syllabus.** The A2 daily lesson is written the same way, in
-`A2_GRAMMAR` in `scripts/content/a2-grammar.mjs`: 40 weekly foci in `A2_GRAMMAR_WEEKS`
-(200 lessons, covering the whole 199-day A2 course), using only A1/A2 card words and
+`A2_GRAMMAR` in `scripts/content/a2-grammar.mjs`: 43 weekly foci in `A2_GRAMMAR_WEEKS`
+(215 lessons, covering the whole 215-day A2 course), using only A1/A2 card words and
 starter words. The weeks follow the A2 items of the CEFR-J Grammar Profile and the usual
 A2 syllabus. From A2 up, the starter words include the past forms of irregular verbs
 (`IRREGULAR_FORMS` in `src/data/starter-words.ts`), which the stemmer can't trace to
@@ -80,7 +80,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 991 | 1.8× | 207 | 1811 | 365 / 365 | 200 / 200 | 200 / 200 | 40 / 42 |
+| A2 | 1075 | 1.7× | 222 | 1815 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 420 | 4.3× | 6 | 1253 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -95,7 +95,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | Level | Same level | One level off | 2+ harder | 2+ easier | In neither list |
 |---|---|---|---|---|---|
 | A1 | 805 | 46 | 0 | 0 | 24 |
-| A2 | 744 | 227 | 0 | 0 | 20 |
+| A2 | 828 | 227 | 0 | 0 | 20 |
 | B1 | 181 | 190 | 0 | 21 | 28 |
 | B2 | 103 | 83 | 0 | 8 | 70 |
 | C1 | 34 | 80 | 0 | 8 | 136 |
@@ -145,7 +145,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | Level | Passages | Words per sentence | Above level | In neither list |
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
-| A2 | 400 | 10 | 1.2% | 1.6% |
+| A2 | 430 | 10 | 1.2% | 1.7% |
 | B1 | 73 | 11.2 | 1.9% | 1.9% |
 | B2 | 61 | 15.1 | 0.8% | 3.8% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
@@ -163,17 +163,17 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | reading | 625 | 0 | none |
 | A1 | listening | 625 | 0 | none |
 | A1 | speaking | 1518 | 0 | none |
-| A2 | word example | 991 | 0 | none |
+| A2 | word example | 1075 | 0 | none |
 | A2 | daily quiz | 1834 | 0 | none |
-| A2 | grammar question | 1039 | 0 | none |
-| A2 | reading | 565 | 0 | none |
-| A2 | listening | 565 | 0 | none |
-| A2 | speaking | 1762 | 0 | none |
+| A2 | grammar question | 1048 | 0 | none |
+| A2 | reading | 580 | 0 | none |
+| A2 | listening | 580 | 0 | none |
+| A2 | speaking | 1872 | 0 | none |
 | B1 | word example | 420 | 0 | none |
 | B1 | daily quiz | 1835 | 2 | explodes (1), exploding (1), explosive (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |
 | B1 | reading | 402 | 9 | calmly (1), concrete (1), decades (1), enforce (1), expectation (1), faith (1), fame (1), fluency (1) |
-| B1 | listening | 401 | 16 | reminder (3), client (2), donate (1), estate (1), expired (1), inspect (1), landing (1), laptop (1) |
+| B1 | listening | 401 | 15 | reminder (3), client (2), donate (1), estate (1), expired (1), inspect (1), laptop (1), lower (1) |
 | B1 | speaking | 462 | 0 | none |
 | B2 | word example | 264 | 0 | none |
 | B2 | daily quiz | 1832 | 0 | none |

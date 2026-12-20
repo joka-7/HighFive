@@ -534,7 +534,7 @@ Whether the app shows an item is checked with
 258. In our garden there is an old brown chair. My grandfather sits on it in the afternoon.
 259. I do not sleep well tonight. My mother says, think about sheep.
 
-## A2 — readings (200)
+## A2 — readings (215)
 
 0. A Day at the Market
 1. Learning to Swim
@@ -736,8 +736,23 @@ Whether the app shows an item is checked with
 197. A Rainy Night at the Campsite
 198. Missing My Best Friend
 199. Spring Flowers
+200. A New Seat in Class
+201. Painting My Room
+202. An Old Pair of Shoes
+203. A Boat Trip from Jaffa
+204. My First Tennis Lesson
+205. The Big Puzzle
+206. The English Spelling Test
+207. Grandma Moves In
+208. The Old Town Clock
+209. A Train Ride to Haifa
+210. Drinking More Water
+211. My Coin Collection
+212. A Letter from a Pen Pal
+213. My Brother Joins the Army
+214. The Post Office Line
 
-## A2 — listenings (200, first two sentences)
+## A2 — listenings (215, first two sentences)
 
 0. Hello, this is the dentist's office. Your appointment is on Tuesday at half past three.
 1. Attention passengers. The train to Haifa will leave from platform two, not platform four.
@@ -749,7 +764,7 @@ Whether the app shows an item is checked with
 7. Attention, please. The supermarket will close in fifteen minutes.
 8. Good evening. The film starts at eight, but the doors open at half past seven.
 9. Hello, this is the garage. Your car is ready.
-10. Attention, please. The 9:15 train to Tel Aviv is delayed by twenty minutes.
+10. Attention, please. The 9:15 train to Tel Aviv is twenty minutes late.
 11. Hi, this is the library. The book you reserved is now available.
 12. Welcome to the ferry to the island. The trip takes about forty minutes.
 13. Hi, this is the pharmacy. Your medicine is ready.
@@ -763,7 +778,7 @@ Whether the app shows an item is checked with
 21. Good afternoon. Because of the storm, today's outdoor concert has been moved inside to the main hall.
 22. Good evening. Please remember that the swimming pool closes early tomorrow, at four o'clock, for cleaning.
 23. Hi, it's Dana. I'm running about twenty minutes late because of traffic.
-24. Attention passengers: the flight to Rome is now boarding at gate twelve. Please have your passport and boarding pass ready.
+24. Attention passengers: the flight to Rome is now boarding at gate twelve. Please have your passport and ticket ready.
 25. Thank you for calling the dentist. We are closed now.
 26. Welcome to the gym. New members get a free class this week.
 27. Good afternoon. Because of road work, bus number five will not stop at Main Street today.
@@ -939,3 +954,18 @@ Whether the app shows an item is checked with
 197. Hi sweetie, it's Grandma. I'm so happy you're coming on Friday.
 198. Do you feel nervous before a test? Here is a simple idea.
 199. Hi, it's Grandma. Thank you for helping me choose my new phone.
+200. Good morning, students. This is your principal.
+201. Hi, it's Mom. I'm still at work, and I'll be home late tonight, at about eight.
+202. Thank you for calling City Bank. Our office on Main Street is open from Sunday to Thursday, from half past eight to two o'clock.
+203. Good afternoon, everyone. We have just landed in Rome.
+204. And now, our health tip for today. Many people sit for many hours every day, at a desk, in a car or in front of the TV.
+205. Hello, and welcome to Sky Time on our radio. Tonight is a good night to look up.
+206. Hi, it's Noa from class. Sorry to call so late.
+207. I share a room with my older sister, and it isn't always easy. She likes to listen to music when she does her homework, but I need a quiet room.
+208. Good morning, passengers. This is bus number four to the train station.
+209. Here is our travel tip for this week. Are you going on a long flight?
+210. All right, team, sit down for a minute. We lost today, three to one, but I am not angry.
+211. Every Saturday morning my dad and I go to the park with a small book about birds. We sit quietly near the lake and wait.
+212. Okay, class, it's raining hard, so today we are not going outside for the break. You can stay in the classroom and play quiet games, read or draw.
+213. My brother Ben and I were born on the same day. We look the same, and even our teachers sometimes call us by the wrong name.
+214. Hi, this is Tony's Pizza. We got your order for two large pizzas, one with cheese and one with vegetables.
