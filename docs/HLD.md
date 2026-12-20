@@ -272,9 +272,10 @@ All five operations of a course day are written, not generated:
 | Speaking | `scripts/content/a1-speaking.mjs` | round N practises grammar lesson N |
 | Reading, listening | `scripts/content/passages*.mjs` | reordered by `content-align.mjs` so each week follows its words |
 
-A2 follows the same course model for grammar: `scripts/content/a2-grammar.mjs` holds 40 weekly
-foci, one lesson per course day (200 lessons for the 199-day course). A2's words, readings,
-listenings and speaking are still the generated and curated pools.
+A2 follows the same course model for grammar and speaking: `scripts/content/a2-grammar.mjs`
+holds 40 weekly foci, one lesson per course day (200 lessons for the 199-day course), and
+`scripts/content/a2-speaking.mjs` one speaking round per lesson. A2's words, readings and
+listenings are still the generated and curated pools.
 
 `scripts/check-curated.mjs` and `scripts/check-curated.test.mjs` check that the app's vocabulary
 gate shows every one of them. Past day 175 the generated rotation takes over.

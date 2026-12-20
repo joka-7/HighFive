@@ -51,6 +51,7 @@ import { A1_ORDER } from "./content/a1-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
 import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
+import { A2_SPEAKING } from "./content/a2-speaking.mjs";
 import { alignToWeeks } from "./content-align.mjs";
 import { shuffleOptions } from "./content-questions.mjs";
 import { MORE_READINGS, MORE_LISTENINGS } from "./content/passages-extra.mjs";
@@ -828,9 +829,9 @@ function main() {
       readingPool = alignToWeeks(readingPool, (r) => `${r.title} ${r.text}`, weekWords, 5);
       listeningPool = alignToWeeks(listeningPool, (l) => l.transcript, weekWords, 5);
     }
-    // A1 has one written round per course day (index = course day), so it replaces the
-    // sentence-chunked pool.
-    const speakingPool = level === "A1" ? A1_SPEAKING : curatedSpeaking(level);
+    // A1 and A2 have one written round per course day (index = course day), so it
+    // replaces the sentence-chunked pool.
+    const speakingPool = { A1: A1_SPEAKING, A2: A2_SPEAKING }[level] ?? curatedSpeaking(level);
     readingPool.forEach((r, d) => {
       if (!r.text || !r.textHe) throw new Error(`${level} curated reading ${d}: missing text`);
       if (!Array.isArray(r.glossary) || r.glossary.length === 0) {
