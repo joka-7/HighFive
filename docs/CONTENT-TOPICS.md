@@ -534,7 +534,7 @@ Whether the app shows an item is checked with
 258. In our garden there is an old brown chair. My grandfather sits on it in the afternoon.
 259. I do not sleep well tonight. My mother says, think about sheep.
 
-## A2 — readings (86)
+## A2 — readings (124)
 
 0. A Day at the Market
 1. Learning to Swim
@@ -622,8 +622,46 @@ Whether the app shows an item is checked with
 83. Saving Money
 84. The Fire Drill
 85. Alone on the Bus
+86. The Lost Umbrella
+87. A New Sofa
+88. Painting My Room
+89. The Spare Key
+90. The Leaking Tap
+91. A Lazy Sunday
+92. The School Bus Driver
+93. The Lost Pencil Case
+94. A Hard Question
+95. The Reading Club
+96. A Class Trip to the Museum
+97. Learning English with Songs
+98. Breakfast for Mom
+99. The Ice Cream Truck
+100. Fresh Bread
+101. The Burnt Toast
+102. A Lemonade Stand
+103. Soup for a Cold
+104. The Cafe on the Corner
+105. A Broken Arm
+106. The Toothache
+107. Morning Exercise
+108. Drinking More Water
+109. A Weekend in Eilat
+110. The Bus Station
+111. A Hotel Room
+112. Buying Train Tickets
+113. The Taxi Ride
+114. A Trip to the Desert
+115. The Hill Train
+116. A Boat Ride
+117. A Walk in the Forest
+118. Sunrise at the Beach
+119. My Part-Time Job
+120. A Delivery Driver
+121. A Visit to the Bank
+122. A Bargain at the Market
+123. The Yard Sale
 
-## A2 — listenings (86, first two sentences)
+## A2 — listenings (118, first two sentences)
 
 0. Hello, this is the dentist's office. Your appointment is on Tuesday at half past three.
 1. Attention passengers. The train to Haifa will leave from platform two, not platform four.
@@ -711,3 +749,35 @@ Whether the app shows an item is checked with
 83. Last summer I worked in my uncle's ice cream shop. I got up at six every morning and washed the floors before we opened.
 84. Good evening, this is the local news. A young boy from our town saw a wallet with a lot of money on the street yesterday.
 85. Hello, I am calling about the lesson tomorrow. I am sorry, but I can't come because I am ill.
+86. Hello, this is Doctor Levi's office. Your dog is ready to go home.
+87. Good morning, class. Today we are going to the park for our science lesson.
+88. Hi, it is Yael. I am at the supermarket, and I need your help.
+89. Welcome to the museum of art. The tour starts in five minutes at the front desk.
+90. Hello, this is the bus company. We found a black bag on bus number twenty.
+91. Hi, it is your grandfather. I am sorry, but I cannot come to dinner tonight.
+92. Good evening, and welcome to the town hall. Tonight we talk about the new park.
+93. This is a message for the parents of class six. Because of the strike, the school buses will not run on Monday.
+94. Hi, this is the electric company. Tomorrow morning we will turn off the power in your street for two hours.
+95. Hello, welcome to the cake shop. Today we have fresh rolls, chocolate cake and apple cake.
+96. Hi, it is Eli. I am on my way to the party, but I took the wrong road.
+97. Today's weather report: it will be cold in the morning, about five degrees, with some fog. By noon the sun will come out, and it will be around eighteen.
+98. Hello, this is the pizza shop. I am sorry, but your order is going to be late.
+99. Hi, it is Tamar. I wanted to say thank you for the present.
+100. Good afternoon, this is the phone shop. The new phone you ordered is ready.
+101. Welcome to the farm. Please do not feed the animals, because they have special food.
+102. Hi, it is Ben. I forgot my homework at home, and the teacher is angry.
+103. Hello, this is the city library. We are starting a free English club for teenagers.
+104. Good morning, this is the doctor's office. Your test results are ready, and everything looks fine.
+105. Hi, everyone, this is Coach Ron. We have a football game on Saturday against the school from the next town.
+106. This is the radio. Here is the traffic report.
+107. Hi, it is Noa. I am at the hospital, but do not worry.
+108. Hello, welcome to the hotel. Your room number is two hundred and four, on the second floor.
+109. Hi, it is Omer. I am sorry, but I cannot come to football practice today.
+110. Excuse me, passengers. The train is stopping at the next station for five minutes.
+111. Hi, it is Dana. I have good news.
+112. Hello, this is the movie theater. Tonight's film is sold out, but there are still tickets for the ten o'clock show tomorrow.
+113. Hi, class, this is your teacher. I am ill today, so a different teacher will come.
+114. Hello, I would like to book a table for six people on Saturday at seven. We have two small children, so we need two high chairs.
+115. This is a short message for everyone at the beach. Today the sea is dangerous because the waves are high.
+116. Hi, it is me. I am in the car, and we will be home in half an hour.
+117. Welcome to the computer class. Today we will learn how to write a short email.
