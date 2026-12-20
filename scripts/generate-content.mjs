@@ -336,12 +336,55 @@ function wordTranslation(opt, today, bank) {
   return hit ? hit.translation : opt;
 }
 
+/** "What does X mean?" — the options are Hebrew translations of other bank words, of the same part of speech when possible. */
+function buildMeaningMcq(rng, w, bank) {
+  const candidates = bank.filter((b) => b.word !== w.word && b.translation && b.translation !== w.translation);
+  const samePos = candidates.filter((b) => b.partOfSpeech === w.partOfSpeech);
+  const others = shuffle(rng, samePos.length >= 3 ? samePos : candidates);
+  const distractors = [...new Set(others.map((b) => b.translation))].slice(0, 3);
+  const englishOf = new Map([[w.translation, w.word], ...others.map((b) => [b.translation, b.word])]);
+  return mcq(rng, `What does "${w.word}" mean?`, w.translation, distractors, `"${w.word}" = ${w.translation}. ${w.definition}.`, [], {
+    questionHe: `מה הפירוש של "${w.word}"?`,
+    optionHe: (opt) => englishOf.get(opt) ?? opt,
+  });
+}
+
+/** "Which word means <Hebrew>?" — the options are English words of the same part of speech when possible. */
+function buildReverseMcq(rng, w, today, bank, distractorPool) {
+  const samePos = distractorPool.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
+  const pool = samePos.length >= 3 ? samePos : distractorPool;
+  const distractors = shuffle(rng, pool).filter((d) => wordTranslation(d, today, bank) !== w.translation);
+  return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors.slice(0, 6), `"${w.word}" = ${w.translation}. ${w.definition}.`, [], {
+    questionHe: `איזו מילה פירושה "${w.translation}"?`,
+    optionHe: (opt) => wordTranslation(opt, today, bank),
+  });
+}
+
+// Each word gets one of three kinds of question, rotating with each time the
+// word comes back, so a word met two or three times a year is asked about in a
+// different way each time: a gap in a real sentence, its Hebrew meaning, or the
+// English word for a Hebrew meaning.
+const QUIZ_KINDS = ["gap", "meaning", "reverse"];
+
 function buildProgressiveQuiz(day, vocabulary, bank, level, rng) {
   const today = vocabulary[day].words;
   const distractorPool = bank.map((w) => w.word).filter((w) => !today.some((t) => t.word === w));
   const usedQuestions = new Set();
   const questions = today.map((w, i) => {
-    const q = uniqueExampleMcq(rng, w, today, bank, distractorPool, null, level, i, usedQuestions);
+    const seenBefore = vocabulary.slice(0, day).filter((v) => v.words.some((x) => x.word === w.word)).length;
+    const position = bank.findIndex((b) => b.word === w.word);
+    const kind = QUIZ_KINDS[(Math.max(position, i) + seenBefore) % QUIZ_KINDS.length];
+    const other =
+      kind === "meaning"
+        ? buildMeaningMcq(rng, w, bank)
+        : kind === "reverse"
+          ? buildReverseMcq(rng, w, today, bank, distractorPool)
+          : null;
+    // Two of today's words can share a translation; the second then gets a gap question.
+    const q =
+      other && !usedQuestions.has(other.question)
+        ? other
+        : uniqueExampleMcq(rng, w, today, bank, distractorPool, null, level, i, usedQuestions);
     usedQuestions.add(q.question);
     return q;
   });
