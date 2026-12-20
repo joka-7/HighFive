@@ -48,6 +48,7 @@ import { blankWordInText, wordFormInText } from "./content-text.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
+import { A2_ORDER } from "./content/a2-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
 import { alignToWeeks } from "./content-align.mjs";
@@ -657,10 +658,14 @@ function curriculum(levelIdx) {
   return [...byLevel[levelIdx], ...base];
 }
 
+// Levels taught in a hand-made word order (the others follow bank order).
+const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER };
+
 // --- Build everything for one level ------------------------------------------
 function buildLevel(level, levelIdx) {
   const bankWords = [...WORD_BANKS[level], ...merge(WORD_ROUNDS, level)];
-  const allWords = level === "A1" ? applyCurriculumOrder(bankWords, A1_ORDER, level) : bankWords;
+  const order = CURRICULUM_ORDERS[level];
+  const allWords = order ? applyCurriculumOrder(bankWords, order, level) : bankWords;
   const ctx = {
     verbs: VERBS.filter((v) => v.lvl <= levelIdx),
     adjs: ADJECTIVES.filter((a) => a.lvl <= levelIdx),

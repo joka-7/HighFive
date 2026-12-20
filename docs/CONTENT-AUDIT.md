@@ -44,6 +44,13 @@ clothes, … five words a day, 25 a week), not in bank order. The generator
 missing from that file, listed twice, or not in the bank, so adding an A1 word
 means adding it to a theme there too.
 
+**A2 word order.** The A2 cards are taught in the themed order of `scripts/content/a2-order.mjs`
+(everyday verbs and describing words, then time, feelings, the home, food, the body, school, people,
+travel, nature, hobbies, technology, connecting words and phrases), five words a day. It is applied
+by the same `applyCurriculumOrder` as A1 and fails the same way when a bank word is missing, listed
+twice or not in the bank, so adding an A2 word means adding it to a theme there too. The weeks cut
+the list every 25 words, so a theme can start or end part-way through a week.
+
 **A1 grammar syllabus.** The A1 daily lesson is written, not generated, for the
 course days covered by `A1_GRAMMAR` in `scripts/content/a1-grammar.mjs`: one lesson
 per learning day, five a week, following the 35 weekly foci in `A1_GRAMMAR_WEEKS`.
@@ -61,7 +68,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 991 | 1.8× | 7 | 981 | 365 / 365 | 199 / 199 | 199 / 199 | 40 / 42 |
+| A2 | 991 | 1.8× | 7 | 985 | 365 / 365 | 199 / 199 | 199 / 199 | 40 / 42 |
 | B1 | 420 | 4.3× | 6 | 427 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 268 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 257 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -92,7 +99,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** none
-- **In neither list:** allergy, chore, by accident, on purpose, supposed to, willing to, break down, can't stand, carry on, carry out, deal with, depend on, fill in, get rid of, in charge of, look after, look forward to, make a difference, play a trick on, quite a while
+- **In neither list:** allergy, chore, by accident, on purpose, supposed to, willing to, break down, look after, look forward to, make a difference, in charge of, carry on, carry out, deal with, depend on, fill in, get rid of, quite a while, can't stand, play a trick on
 
 ### B1
 
@@ -149,7 +156,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A2 | grammar question | 890 | 0 | none |
 | A2 | reading | 564 | 0 | none |
 | A2 | listening | 564 | 0 | none |
-| A2 | speaking | 1002 | 0 | none |
+| A2 | speaking | 1005 | 0 | none |
 | B1 | word example | 420 | 0 | none |
 | B1 | daily quiz | 1835 | 2 | explodes (1), exploding (1), explosive (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |
