@@ -9,7 +9,7 @@
 // that is not a real word would make the app skip the lesson).
 //
 // Each lesson: a Hebrew explanation with English examples, then 3 questions.
-// Weeks 1-7 are written so far; later days keep the generated rotation.
+// Weeks 1-14 are written so far; later days keep the generated rotation.
 
 import { gap, lesson, pick } from "./a1-grammar.mjs";
 
@@ -384,6 +384,335 @@ export const A2_GRAMMAR = [
       gap("I ___ eaten lunch.", ["haven't", "hasn't", "didn't", "wasn't"], 0, "עם I בשלילה של ההווה השלם: haven't."),
       gap("Has he called? No, he ___.", ["hasn't", "haven't", "didn't", "wasn't"], 0, "עם he: hasn't."),
       gap("Have they come? Yes, they ___.", ["have", "has", "did", "were"], 0, "התשובה הקצרה חוזרת על have: Yes, they have."),
+    ],
+  ),
+
+  // --- Week 8: already, yet, just -------------------------------------------
+  lesson(
+    "Already (כבר)",
+    "already פירושו כבר, ומשתמשים בו בהווה שלם כשהדבר קרה קודם ממה שחשבו. הוא בא בין have או has לבין הצורה השלישית: I have already eaten. She has already gone.",
+    [
+      gap("I have ___ eaten lunch.", ["already", "yet", "ever", "ago"], 0, "already פירושו כבר: I have already eaten."),
+      gap("She has already ___ home.", ["gone", "go", "went", "going"], 0, "אחרי has already בא past participle: gone."),
+      gap("We have ___ seen that film.", ["already", "yesterday", "ago", "last"], 0, "already בא אחרי have: We have already seen."),
+    ],
+  ),
+  lesson(
+    "Yet in questions and no (עדיין)",
+    "yet בא בסוף המשפט. בשאלה פירושו כבר: Have you eaten yet? בשלילה פירושו עדיין לא: I haven't eaten yet.",
+    [
+      gap("Have you done your homework ___?", ["yet", "already", "ago", "last"], 0, "בשאלה yet בא בסוף: Have you done it yet?"),
+      gap("I haven't eaten ___.", ["yet", "already", "ever", "ago"], 0, "בשלילה yet פירושו עדיין לא."),
+      gap("He hasn't called us ___.", ["yet", "already", "just", "ago"], 0, "בשלילה yet בא בסוף המשפט."),
+    ],
+  ),
+  lesson(
+    "Just (הרגע)",
+    "just בהווה שלם פירושו הרגע, לפני זמן קצר. הוא בא בין have או has לבין הצורה השלישית: I have just eaten. They have just come home.",
+    [
+      gap("I have ___ eaten, so I am not hungry.", ["just", "yet", "ever", "ago"], 0, "just פירושו הרגע: I have just eaten."),
+      gap("They have just ___ home.", ["come", "came", "comes", "coming"], 0, "אחרי have just בא past participle: come."),
+      gap("She has just ___ the door.", ["opened", "open", "opens", "opening"], 0, "אחרי has just בא past participle: opened."),
+    ],
+  ),
+  lesson(
+    "Already, yet or just? (כבר, עדיין, הרגע)",
+    "already באמצע המשפט ופירושו כבר. yet בסוף שאלה או שלילה. just באמצע ופירושו הרגע. שלוש המילים מתאימות להווה שלם.",
+    [
+      pick("Which sentence is right?", "איזה משפט נכון?", ["I have already eaten.", "I have eaten already yet.", "I have yet eaten.", "I already have yet."], 0, "already בא בין have להצורה השלישית."),
+      pick("Which sentence means I did not do it before now?", "איזה משפט אומר שעדיין לא עשיתי?", ["I haven't done it yet.", "I have just done it.", "I have already done it.", "I did it yesterday."], 0, "I haven't done it yet פירושו שעדיין לא עשיתי."),
+      gap("The film has ___ started. Come in now!", ["just", "yet", "ever", "ago"], 0, "הסרט התחיל הרגע, לכן just."),
+    ],
+  ),
+  lesson(
+    "Review: already, yet, just (חזרה)",
+    "חזרה: already (כבר), yet (עדיין, בשאלות ובשלילה) ו-just (הרגע). בכולן משתמשים בהווה שלם: have או has וצורה שלישית.",
+    [
+      gap("Have you called your mother ___?", ["yet", "already", "just", "ever"], 0, "בשאלה בסוף המשפט: yet."),
+      gap("I have ___ made the cake. Do you want some?", ["just", "yet", "ever", "ago"], 0, "העוגה מוכנה הרגע, לכן just."),
+      gap("She has ___ read this book twice.", ["already", "yet", "ago", "last"], 0, "כבר קראה פעמיים: already."),
+    ],
+  ),
+
+  // --- Week 9: for and since ------------------------------------------------
+  lesson(
+    "For: how long (במשך)",
+    "for אומר כמה זמן, ובא לפני פרק זמן: for two years, for three days, for an hour. I have lived here for two years.",
+    [
+      gap("I have lived here ___ two years.", ["for", "since", "ago", "yet"], 0, "for בא לפני פרק זמן: for two years."),
+      gap("She has worked here ___ five days.", ["for", "since", "ago", "just"], 0, "five days הוא פרק זמן, לכן for."),
+      gap("We have been friends ___ a long time.", ["for", "since", "ago", "yet"], 0, "a long time הוא פרק זמן, לכן for."),
+    ],
+  ),
+  lesson(
+    "Since: from when (מאז)",
+    "since אומר מאיזה רגע, ובא לפני נקודת זמן: since Monday, since 2020, since I was young. I have lived here since 2020.",
+    [
+      gap("I have lived here ___ 2020.", ["since", "for", "ago", "yet"], 0, "2020 היא נקודת זמן, לכן since."),
+      gap("She has been sick ___ Monday.", ["since", "for", "ago", "just"], 0, "Monday היא נקודת זמן, לכן since."),
+      gap("We have been friends ___ we were young.", ["since", "for", "ago", "yet"], 0, "since יכול לבוא לפני משפט: since we were."),
+    ],
+  ),
+  lesson(
+    "For or since? (for או since)",
+    "אחרי for בא פרק זמן (two weeks), ואחרי since בא רגע (last week). שואלים How long have you…? ועונים עם for או since.",
+    [
+      gap("How long have you worked here? ___ three years.", ["For", "Since", "Ago", "Yet"], 0, "three years הוא פרק זמן, לכן for."),
+      gap("How long has he lived here? ___ last year.", ["Since", "For", "Ago", "Yet"], 0, "last year היא נקודת זמן, לכן since."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["I have been here for an hour.", "I have been here since an hour.", "I have been here for yesterday.", "I have been here since two hours."], 0, "an hour הוא פרק זמן, לכן for."),
+    ],
+  ),
+  lesson(
+    "How long…? (כמה זמן)",
+    "How long have you…? שואלת על פרק זמן עד עכשיו. עונים עם for או since: How long have you had this phone? For a year. Since my birthday.",
+    [
+      gap("How ___ have you lived here?", ["long", "many", "much", "old"], 0, "שואלים על זמן: How long?"),
+      gap("How long ___ she worked here?", ["has", "have", "did", "is"], 0, "עם she בהווה שלם: has."),
+      gap("How long have you had this bag? ___ my birthday.", ["Since", "For", "Ago", "Yet"], 0, "my birthday היא נקודת זמן, לכן since."),
+    ],
+  ),
+  lesson(
+    "Review: for and since (חזרה)",
+    "חזרה: for עם פרק זמן (for a week) ו-since עם נקודת התחלה (since Tuesday). שניהם אחרי הווה שלם.",
+    [
+      gap("I have been tired ___ this morning.", ["since", "for", "ago", "yet"], 0, "this morning היא נקודת זמן, לכן since."),
+      gap("They have lived here ___ ten years.", ["for", "since", "ago", "yet"], 0, "ten years הוא פרק זמן, לכן for."),
+      gap("He has played football ___ he was six.", ["since", "for", "ago", "yet"], 0, "since he was six פירושו מגיל שש."),
+    ],
+  ),
+
+  // --- Week 10: perfect or past? --------------------------------------------
+  lesson(
+    "Past with a time (עבר עם זמן)",
+    "כשאומרים מתי משהו קרה (yesterday, last week, two days ago), משתמשים בעבר פשוט ולא בהווה שלם: I saw him yesterday. אין I have seen him yesterday.",
+    [
+      gap("I ___ him yesterday.", ["saw", "have seen", "see", "has seen"], 0, "עם yesterday משתמשים בעבר פשוט: saw."),
+      gap("We ___ to the sea last summer.", ["went", "have gone", "go", "have been"], 0, "last summer הוא זמן מסוים, לכן went."),
+      gap("She called me two days ___.", ["ago", "yet", "already", "since"], 0, "two days ago הוא זמן מסוים בעבר."),
+    ],
+  ),
+  lesson(
+    "Perfect with no time (הווה שלם בלי זמן)",
+    "כשלא אומרים מתי, או כשהדבר חשוב עכשיו, משתמשים בהווה שלם: I have seen that film. I have lost my keys. מעניין שזה קרה ולא מתי.",
+    [
+      gap("I ___ that film. It is very good.", ["have seen", "saw", "see", "was seeing"], 0, "לא אומרים מתי, לכן הווה שלם."),
+      gap("I ___ my keys. Can you help me?", ["have lost", "lost yesterday", "lose", "was losing"], 0, "הבעיה קיימת עכשיו, לכן הווה שלם."),
+      gap("She has ___ to the sea, so she knows it.", ["been", "went", "go", "going"], 0, "חוויה בלי זמן: has been."),
+    ],
+  ),
+  lesson(
+    "Which tense? (איזה זמן)",
+    "אם יש זמן מסוים (yesterday, last year, in 2020) צריך עבר פשוט. אם יש ever, never, already, yet או just צריך הווה שלם.",
+    [
+      pick("Which sentence is right?", "איזה משפט נכון?", ["I saw her last week.", "I have seen her last week.", "I has seen her last week.", "I see her last week."], 0, "last week הוא זמן מסוים, לכן saw."),
+      pick("Which question is right?", "איזו שאלה נכונה?", ["Have you ever been there?", "Did you ever been there?", "Do you ever been there?", "Were you ever been there?"], 0, "עם ever משתמשים בהווה שלם."),
+      gap("I ___ my homework yet.", ["haven't done", "didn't do yesterday", "don't do", "wasn't doing"], 0, "עם yet משתמשים בהווה שלם: haven't done."),
+    ],
+  ),
+  lesson(
+    "Questions: Did or Have? (שאלות)",
+    "שואלים Did you…? כשהזמן ידוע: Did you see it yesterday? שואלים Have you…? כשלא מדברים על זמן: Have you seen it?",
+    [
+      gap("___ you see the film last night?", ["Did", "Have", "Do", "Has"], 0, "last night הוא זמן מסוים, לכן Did."),
+      gap("___ you ever seen a lion?", ["Have", "Did", "Do", "Were"], 0, "עם ever שואלים Have you ever."),
+      gap("When ___ you buy that bag?", ["did", "have", "do", "has"], 0, "שאלה עם when דורשת עבר פשוט: did."),
+    ],
+  ),
+  lesson(
+    "Review: perfect or past? (חזרה)",
+    "חזרה: זמן מסוים → עבר פשוט (I went there in 2020). בלי זמן או עם ever, never, already, yet, just → הווה שלם (I have been there).",
+    [
+      gap("I ___ there in 2020.", ["went", "have gone", "go", "have been"], 0, "2020 הוא זמן מסוים, לכן went."),
+      gap("I have ___ been to that place.", ["never", "yesterday", "ago", "last"], 0, "never הולך עם הווה שלם."),
+      gap("She ___ her bag on the bus yesterday.", ["lost", "has lost", "loses", "have lost"], 0, "yesterday דורש עבר פשוט: lost."),
+    ],
+  ),
+
+  // --- Week 11: will --------------------------------------------------------
+  lesson(
+    "Will: the future (עתיד)",
+    "will + פועל בצורה הבסיסית מדבר על העתיד, ולכל הגופים אותה צורה: I will go. She will come. They will help. הקיצור הוא 'll: I'll go.",
+    [
+      gap("Tomorrow I ___ go to school.", ["will", "was", "did", "have"], 0, "tomorrow הוא עתיד, לכן will."),
+      gap("She will ___ us tomorrow.", ["call", "called", "calls", "calling"], 0, "אחרי will הפועל בצורה הבסיסית: call."),
+      gap("They ___ come to the party.", ["will", "did", "were", "has"], 0, "עתיד: they will come."),
+    ],
+  ),
+  lesson(
+    "Won't (לא אעשה)",
+    "השלילה של will היא will not, ובקיצור won't: I won't go. It won't rain. אחרי won't הפועל בצורה הבסיסית.",
+    [
+      gap("I ___ go out tomorrow. I am tired.", ["won't", "didn't", "don't", "wasn't"], 0, "שלילה בעתיד: won't."),
+      gap("It won't ___ tomorrow.", ["rain", "rained", "rains", "raining"], 0, "אחרי won't הפועל בצורה הבסיסית: rain."),
+      gap("He ___ help us because he is busy.", ["won't", "didn't", "isn't", "hasn't"], 0, "שלילה בעתיד: won't help."),
+    ],
+  ),
+  lesson(
+    "Will you…? (שאלות)",
+    "בשאלה will בא לפני הנושא: Will you come? Will it rain? תשובות קצרות: Yes, I will. No, I won't. עם מילת שאלה: What will you do?",
+    [
+      gap("___ you come to my house tomorrow?", ["Will", "Did", "Have", "Were"], 0, "שאלה בעתיד: Will you come?"),
+      gap("Will it rain? Yes, it ___.", ["will", "does", "did", "is"], 0, "התשובה הקצרה חוזרת על will."),
+      gap("What ___ you do tomorrow?", ["will", "did", "have", "are"], 0, "שאלת עתיד: What will you do?"),
+    ],
+  ),
+  lesson(
+    "Will for decisions and promises (החלטות והבטחות)",
+    "will משמש להחלטה ברגע הדיבור (It is cold. I'll close the window.), להבטחה (I'll help you) ולניחוש (It will be a nice day).",
+    [
+      gap("It is hot. I ___ open the window.", ["will", "did", "have", "was"], 0, "החלטה ברגע הדיבור: I will open."),
+      gap("Don't worry. I ___ help you.", ["will", "did", "was", "have"], 0, "הבטחה: I will help you."),
+      gap("I think it ___ be a nice day tomorrow.", ["will", "did", "has", "was"], 0, "ניחוש לגבי העתיד: it will be."),
+    ],
+  ),
+  lesson(
+    "Review: will (חזרה)",
+    "חזרה: will + פועל בסיס לעתיד, won't לשלילה ו-Will you…? לשאלה. מילות זמן לעתיד: tomorrow, next week, in two days.",
+    [
+      gap("Next week we ___ visit my uncle.", ["will", "did", "were", "have"], 0, "next week הוא עתיד, לכן will."),
+      gap("I ___ forget your birthday. I promise.", ["won't", "didn't", "don't", "haven't"], 0, "הבטחה בשלילה: I won't forget."),
+      gap("Will you be at home tomorrow? No, I ___.", ["won't", "didn't", "don't", "wasn't"], 0, "התשובה הקצרה השלילית: No, I won't."),
+    ],
+  ),
+
+  // --- Week 12: talking about the future ------------------------------------
+  lesson(
+    "Going to: plans (תוכניות)",
+    "am, is או are + going to + פועל בסיס מדבר על תוכנית שכבר החלטנו עליה: I am going to visit my uncle. She is going to cook tonight.",
+    [
+      gap("I am ___ to visit my uncle this weekend.", ["going", "go", "went", "will"], 0, "תוכנית: I am going to visit."),
+      gap("She is going to ___ dinner tonight.", ["cook", "cooked", "cooks", "cooking"], 0, "אחרי going to הפועל בצורה הבסיסית: cook."),
+      gap("They ___ going to travel next month.", ["are", "is", "am", "was"], 0, "עם they: are going to."),
+    ],
+  ),
+  lesson(
+    "Going to: signs (סימנים)",
+    "משתמשים ב-going to גם כשרואים סימן שמשהו עומד לקרות: Look at the sky! It is going to rain. Be careful! You are going to fall.",
+    [
+      gap("Look at the sky! It is ___ to rain.", ["going", "go", "went", "will"], 0, "יש סימן עכשיו, לכן going to."),
+      gap("Be careful! You are going to ___.", ["fall", "falls", "falling", "to fall"], 0, "אחרי going to הפועל בצורה הבסיסית: fall."),
+      gap("The bus is ___ to leave. Run!", ["going", "go", "went", "will"], 0, "משהו עומד לקרות: going to."),
+    ],
+  ),
+  lesson(
+    "Present continuous for fixed plans (הווה ממושך לעתיד)",
+    "הווה ממושך מתאים גם לתוכנית קבועה עם זמן ומקום: I am meeting my friend at six. We are going to the sea on Monday.",
+    [
+      gap("I ___ my friend at six tonight.", ["am meeting", "meet", "meets", "will meeting"], 0, "תוכנית קבועה: am meeting."),
+      gap("We ___ to the sea on Friday.", ["are going", "goes", "went", "going"], 0, "תוכנית קבועה: are going."),
+      gap("She is ___ the doctor tomorrow.", ["seeing", "see", "saw", "sees"], 0, "אחרי is בא הפועל עם ing: seeing."),
+    ],
+  ),
+  lesson(
+    "Will or going to? (will או going to)",
+    "going to לתוכנית שכבר קיימת, ו-will להחלטה חדשה ברגע הדיבור או לניחוש. I'm going to buy a bag (תכננתי). I forgot my book. I'll go and get it.",
+    [
+      gap("I have a plan. I am ___ to start a new job.", ["going", "will", "go", "went"], 0, "תוכנית שקיימת: going to."),
+      gap("The phone is ringing. I ___ answer it.", ["will", "am going", "did", "have"], 0, "החלטה ברגע הדיבור: will."),
+      pick("Which is a plan?", "איזה משפט הוא תוכנית?", ["I am going to buy a car.", "I will buy a car, maybe.", "I bought a car.", "I buy a car."], 0, "תוכנית ברורה: going to."),
+    ],
+  ),
+  lesson(
+    "Review: the future (חזרה)",
+    "חזרה: will להחלטות והבטחות, going to לתוכניות ולסימנים, והווה ממושך לתוכניות קבועות.",
+    [
+      gap("Look at those clouds! It ___ rain.", ["is going to", "was going to", "did", "has"], 0, "סימן עכשיו: is going to rain."),
+      gap("I ___ help you with that. Give it to me.", ["will", "am going", "did", "have"], 0, "הצעה ברגע הדיבור: will."),
+      gap("We ___ our friends on Sunday.", ["are meeting", "meet", "meets", "was meeting"], 0, "תוכנית קבועה: are meeting."),
+    ],
+  ),
+
+  // --- Week 13: can, could --------------------------------------------------
+  lesson(
+    "Can: ability (יכולת)",
+    "can + פועל בסיס אומר שיכול או יודע: I can swim. She can cook. השלילה can't. לכל הגופים אותה צורה, ואין s: he can, not he cans.",
+    [
+      gap("I ___ swim very well.", ["can", "cans", "am", "do"], 0, "can + פועל בסיס: I can swim."),
+      gap("She can ___ the piano.", ["play", "plays", "played", "playing"], 0, "אחרי can הפועל בצורה הבסיסית: play."),
+      gap("He ___ drive. He is only ten.", ["can't", "can", "isn't", "didn't"], 0, "בן עשר לא יכול לנהוג: can't."),
+    ],
+  ),
+  lesson(
+    "Could: ability in the past (יכולתי)",
+    "could הוא העבר של can: When I was five, I could swim. שלילה: couldn't. אחרי could הפועל בצורה הבסיסית.",
+    [
+      gap("When I was a child, I ___ run fast.", ["could", "can", "am", "did"], 0, "ילדות היא עבר, לכן could."),
+      gap("She couldn't ___ the door. It was closed.", ["open", "opened", "opens", "opening"], 0, "אחרי couldn't הפועל בצורה הבסיסית: open."),
+      gap("Yesterday I ___ come. I was sick.", ["couldn't", "can't", "can", "wasn't"], 0, "אתמול בעבר: couldn't."),
+    ],
+  ),
+  lesson(
+    "Can you…? Could you…? (בקשות)",
+    "אפשר לבקש עם Can you…? או עם Could you…?, שהוא מנומס יותר: Can you help me? Could you open the window, please?",
+    [
+      gap("___ you open the window, please?", ["Could", "Did", "Were", "Have"], 0, "בקשה מנומסת: Could you."),
+      gap("___ you help me with my bag?", ["Can", "Did", "Does", "Are"], 0, "בקשה: Can you help me?"),
+      pick("Which is the most polite?", "איזה משפט הוא המנומס ביותר?", ["Could you help me, please?", "Help me.", "You help me now.", "Can you help?"], 0, "Could you…, please? הוא המנומס ביותר."),
+    ],
+  ),
+  lesson(
+    "Can I…? (בקשת רשות)",
+    "שואלים רשות עם Can I…? או Could I…?: Can I sit here? Could I use your phone? עונים Yes, of course או Sorry, you can't.",
+    [
+      gap("___ I sit here, please?", ["Can", "Did", "Do", "Are"], 0, "בקשת רשות: Can I sit here?"),
+      gap("Could I ___ your phone?", ["use", "used", "uses", "using"], 0, "אחרי Could I הפועל בצורה הבסיסית: use."),
+      gap("Can I go out? No, you ___.", ["can't", "didn't", "don't", "aren't"], 0, "תשובה שלילית קצרה: you can't."),
+    ],
+  ),
+  lesson(
+    "Review: can and could (חזרה)",
+    "חזרה: can ליכולת בהווה, could ליכולת בעבר ולבקשות מנומסות, ו-can't ו-couldn't בשלילה. אחרי כולם הפועל בצורה הבסיסית.",
+    [
+      gap("My sister ___ speak three languages.", ["can", "cans", "does", "is"], 0, "יכולת בהווה: can speak."),
+      gap("I ___ find my keys last night.", ["couldn't", "can't", "can", "don't"], 0, "last night הוא עבר: couldn't."),
+      gap("___ you tell me the way, please?", ["Could", "Did", "Have", "Were"], 0, "בקשה מנומסת: Could you."),
+    ],
+  ),
+
+  // --- Week 14: must, have to -----------------------------------------------
+  lesson(
+    "Must (חייב)",
+    "must + פועל בסיס אומר שחייבים, לפי דעת הדובר: I must study tonight. You must be careful. אין s ואין to אחרי must.",
+    [
+      gap("I ___ study tonight. I have a test.", ["must", "musts", "am", "did"], 0, "חובה: I must study."),
+      gap("You must ___ careful on the road.", ["be", "is", "are", "been"], 0, "אחרי must הפועל בצורה הבסיסית: be."),
+      gap("She must ___ to bed early.", ["go", "goes", "went", "to go"], 0, "אחרי must בא פועל בסיס בלי to: go."),
+    ],
+  ),
+  lesson(
+    "Have to (צריך)",
+    "have to אומר שיש חובה מבחוץ, כמו חוק או כלל: I have to wear a uniform. עם he, she, it אומרים has to: She has to work on Sunday.",
+    [
+      gap("I ___ to wear a uniform at school.", ["have", "has", "must", "am"], 0, "חובה מבחוץ עם I: have to."),
+      gap("She ___ to work on Sunday.", ["has", "have", "must", "is"], 0, "עם she: has to."),
+      gap("They have to ___ early.", ["get up", "gets up", "got up", "getting up"], 0, "אחרי have to הפועל בצורה הבסיסית: get up."),
+    ],
+  ),
+  lesson(
+    "Don't have to or mustn't? (אין חובה או אסור)",
+    "don't have to אומר שאין חובה (אפשר, אבל לא חייבים): You don't have to come. mustn't אומר שאסור: You mustn't run here.",
+    [
+      gap("It is Sunday. I ___ have to work.", ["don't", "mustn't", "can't", "won't"], 0, "אין חובה: don't have to."),
+      gap("You ___ run in the hospital. It is not allowed.", ["mustn't", "don't have to", "aren't", "haven't"], 0, "אסור: mustn't."),
+      pick("Which means 'It is not allowed'?", "איזה משפט אומר שאסור?", ["You mustn't park here.", "You don't have to park here.", "You can park here.", "You will park here."], 0, "mustn't פירושו אסור."),
+    ],
+  ),
+  lesson(
+    "Did you have to…? (שאלות ועבר)",
+    "בעבר אומרים had to: Yesterday I had to wait. שאלה: Did you have to wait? שלילה: I didn't have to wait. אין עבר של must.",
+    [
+      gap("Yesterday I ___ to wait for the bus.", ["had", "have", "must", "has"], 0, "העבר של have to הוא had to."),
+      gap("___ you have to work last Sunday?", ["Did", "Do", "Have", "Were"], 0, "שאלה בעבר: Did you have to."),
+      gap("We didn't have to ___ early.", ["get up", "got up", "gets up", "getting up"], 0, "אחרי didn't have to הפועל בצורה הבסיסית."),
+    ],
+  ),
+  lesson(
+    "Review: must and have to (חזרה)",
+    "חזרה: must ו-have to לחובה, mustn't לאיסור, don't have to כשאין חובה, ו-had to בעבר.",
+    [
+      gap("Students ___ to do homework every day.", ["have", "has", "must to", "are"], 0, "עם students רבים: have to."),
+      gap("You ___ touch that. It is hot!", ["mustn't", "don't have to", "aren't", "haven't"], 0, "אסור: mustn't."),
+      gap("Last night he ___ to stay at home.", ["had", "have", "has", "must"], 0, "last night הוא עבר: had to."),
     ],
   ),
 ];

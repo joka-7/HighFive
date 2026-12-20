@@ -42,7 +42,7 @@ const CORE_STARTER = [
   // verb forms and endings the A2 grammar lessons teach
   "bought", "found", "told", "wrote", "ran", "sat", "drank", "rang", "thought",
   "slept", "spoke", "seen", "gone", "done", "eaten", "written", "taken", "given",
-  "haven't", "hasn't", "ed", "ing", "ied", "e", "y",
+  "haven't", "hasn't", "couldn't", "mustn't", "ed", "ing", "ied", "e", "y",
 ];
 
 // High-frequency English that no CEFR word bank teaches, because it isn't
