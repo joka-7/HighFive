@@ -7,7 +7,9 @@
 // checks it), so each lesson can be shown in order.
 //
 // Each lesson: a Hebrew explanation with English examples, then 3 questions.
-// 40 weeks are written: 200 lessons, covering the whole 199-day A2 course.
+// 40 weeks are written: 200 lessons, covering the whole 199-day A2 course. The
+// topics follow the A2 items of the CEFR-J Grammar Profile and the usual A2
+// syllabus (Cambridge, English Profile).
 
 const gap = (sentence, options, correctIndex, explanation) => ({
   question: sentence,
@@ -30,7 +32,7 @@ const lesson = (title, explanation, questions) => ({ title, explanation, questio
 /** The 40 weekly foci, in teaching order. */
 export const A2_GRAMMAR_WEEKS = [
   { week: 1, title: "Past simple: irregular verbs", titleHe: "עבר פשוט: פעלים חריגים" },
-  { week: 2, title: "Past simple: more irregular verbs, questions and no", titleHe: "עבר פשוט: עוד פעלים חריגים, שאלות ושלילה" },
+  { week: 2, title: "Past simple: more irregular verbs, questions and negatives", titleHe: "עבר פשוט: עוד פעלים חריגים, שאלות ושלילה" },
   { week: 3, title: "Past continuous", titleHe: "עבר ממושך" },
   { week: 4, title: "Past simple or past continuous", titleHe: "עבר פשוט או עבר ממושך" },
   { week: 5, title: "Used to", titleHe: "הרגלים בעבר: used to" },
@@ -42,37 +44,37 @@ export const A2_GRAMMAR_WEEKS = [
   { week: 11, title: "Present perfect or past simple", titleHe: "הווה מושלם או עבר פשוט" },
   { week: 12, title: "For and since; How long", titleHe: "for ו-since; כמה זמן" },
   { week: 13, title: "Comparing: as … as", titleHe: "השוואה: as … as" },
-  { week: 14, title: "Too and enough; superlatives review", titleHe: "יותר מדי ומספיק; חזרה על הכי" },
-  { week: 15, title: "Adverbs of manner", titleHe: "תוארי פועל: איך עושים" },
-  { week: 16, title: "Quantity: a lot of, a few, a little", titleHe: "כמות: הרבה, כמה, קצת" },
-  { week: 17, title: "Something, anyone, nowhere", titleHe: "משהו, מישהו, בשום מקום" },
-  { week: 18, title: "Have to / don't have to", titleHe: "חייב / לא חייב" },
-  { week: 19, title: "Must / must not", titleHe: "חובה ואיסור" },
-  { week: 20, title: "Should / should not", titleHe: "עצות: כדאי / לא כדאי" },
+  { week: 14, title: "Adverbs of manner", titleHe: "תוארי פועל: איך עושים" },
+  { week: 15, title: "Quantity: a lot of, a few, a little", titleHe: "כמות: הרבה, כמה, קצת" },
+  { week: 16, title: "Something, anyone, nowhere", titleHe: "משהו, מישהו, בשום מקום" },
+  { week: 17, title: "Have to / don't have to", titleHe: "חייב / לא חייב" },
+  { week: 18, title: "Another, ones, need to, that", titleHe: "another, ones, need to ו-that" },
+  { week: 19, title: "Must / mustn't", titleHe: "חובה ואיסור" },
+  { week: 20, title: "Should / shouldn't", titleHe: "עצות: כדאי / לא כדאי" },
   { week: 21, title: "Might and may", titleHe: "אולי: might ו-may" },
   { week: 22, title: "Could and be able to", titleHe: "could ו-be able to" },
   { week: 23, title: "Verb + -ing", titleHe: "פועל + ing" },
   { week: 24, title: "Verb + to", titleHe: "פועל + to" },
-  { week: 25, title: "To + verb for purpose", titleHe: "to לציון מטרה" },
-  { week: 26, title: "First conditional", titleHe: "תנאי ראשון" },
-  { week: 27, title: "Zero conditional", titleHe: "תנאי אפס" },
-  { week: 28, title: "Time clauses", titleHe: "משפטי זמן" },
-  { week: 29, title: "Relative clauses", titleHe: "משפטי זיקה" },
-  { week: 30, title: "Pronouns: mine, whose, myself", titleHe: "כינויי שייכות וכינויים חוזרים" },
-  { week: 31, title: "Prepositions of movement", titleHe: "מילות יחס של תנועה" },
-  { week: 32, title: "Phrasal verbs", titleHe: "פעלים עם מילית" },
-  { week: 33, title: "Passive: present simple", titleHe: "סביל בהווה" },
-  { week: 34, title: "Passive: past simple", titleHe: "סביל בעבר" },
-  { week: 35, title: "Subject and indirect questions", titleHe: "שאלות נושא ושאלות עקיפות" },
-  { week: 36, title: "Linking words", titleHe: "מילות קישור" },
-  { week: 37, title: "-ed or -ing adjectives; so and such", titleHe: "תארים ב-ed וב-ing; so ו-such" },
-  { week: 38, title: "Say and tell; reported speech", titleHe: "say ו-tell; דיבור עקיף" },
-  { week: 39, title: "Tenses review", titleHe: "חזרה על הזמנים" },
+  { week: 25, title: "Let, make, look", titleHe: "let, make ו-look: דפוסי פועל" },
+  { week: 26, title: "To + verb for purpose", titleHe: "to לציון מטרה" },
+  { week: 27, title: "First conditional", titleHe: "תנאי ראשון" },
+  { week: 28, title: "Zero conditional", titleHe: "תנאי אפס" },
+  { week: 29, title: "Time clauses", titleHe: "משפטי זמן" },
+  { week: 30, title: "Relative clauses", titleHe: "משפטי זיקה" },
+  { week: 31, title: "Pronouns: mine, whose, myself", titleHe: "כינויי שייכות וכינויים חוזרים" },
+  { week: 32, title: "Prepositions of movement", titleHe: "מילות יחס של תנועה" },
+  { week: 33, title: "Phrasal verbs", titleHe: "פעלים עם מילית" },
+  { week: 34, title: "Passive: present simple", titleHe: "סביל בהווה" },
+  { week: 35, title: "Passive: past simple", titleHe: "סביל בעבר" },
+  { week: 36, title: "Subject and indirect questions", titleHe: "שאלות נושא ושאלות עקיפות" },
+  { week: 37, title: "Linking words", titleHe: "מילות קישור" },
+  { week: 38, title: "-ed or -ing adjectives; so and such", titleHe: "תארים ב-ed וב-ing; so ו-such" },
+  { week: 39, title: "Say and tell; reported speech", titleHe: "say ו-tell; דיבור עקיף" },
   { week: 40, title: "Everything together", titleHe: "חזרה כללית" },
 ];
 
 export const A2_GRAMMAR = [
-  // --- Week 1: Past simple: irregular verbs --------------------------------
+  // --- Week 1: Past simple: irregular verbs ----------------------------------
   lesson(
     "Went, came, saw (עבר חריג)",
     "יש פעלים שלא מקבלים בעבר את הסיומת הרגילה (כמו played), אלא משנים את הצורה שלהם. צריך פשוט לזכור אותם: go → went, come → came, see → saw. טעות נפוצה היא להוסיף להם את הסיומת הרגילה: לא goed אלא went. Yesterday I went to the park.",
@@ -102,10 +104,10 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Played or went? (רגיל או חריג)",
-    "פועל רגיל מקבל סיומת: play → played. כללי כתיב: study → studied (האות האחרונה משתנה), stop → stopped (מכפילים את האות האחרונה), like → liked (מוסיפים רק אות אחת). פועל חריג משנה צורה: go → went, eat → ate.",
+    "פועל רגיל מקבל סיומת: play → played. כללי כתיב: study → studied (האות האחרונה הופכת ל-i), stop → stopped (מכפילים את האות האחרונה), like → liked (מוסיפים רק d). פועל חריג משנה צורה: go → went, eat → ate.",
     [
-      gap("study → ___", ["studyed", "studies", "studied", "study"], 2, "האות האחרונה משתנה: studied."),
-      gap("stop → ___", ["stoped", "stopped", "stops", "stopping"], 1, "במילה קצרה מכפילים את האות האחרונה: stopped."),
+      gap("Last night I ___ for my test. (study)", ["studyed", "studies", "studied", "study"], 2, "האות האחרונה הופכת ל-i: Last night I studied for my test."),
+      gap("Yesterday the bus ___ near my house. (stop)", ["stoped", "stopped", "stops", "stopping"], 1, "במילה קצרה מכפילים את האות האחרונה: Yesterday the bus stopped near my house."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["Last summer we visit my grandmother and ate a lot.", "Last summer we visited my grandmother and eated a lot.", "Last summer we visitted my grandmother and ate a lot.", "Last summer we visited my grandmother and ate a lot."], 3, "visit הוא רגיל ו-eat חריג: Last summer we visited my grandmother and ate a lot."),
     ],
   ),
@@ -114,12 +116,12 @@ export const A2_GRAMMAR = [
     "כשמספרים מה קרה, כל הפעלים בסיפור בעבר, גם הרגילים וגם החריגים: On Saturday I got up early, I had breakfast and I went to the beach. טעות נפוצה היא לעבור באמצע להווה.",
     [
       gap("On Saturday I got up early and ___ breakfast.", ["have", "had", "haved", "has"], 1, "העבר של have הוא had: I got up early and had breakfast."),
-      gap("Then I ___ to the beach with my family.", ["went", "go", "goes", "goed"], 0, "בסיפור בעבר: Then I went to the beach with my family."),
+      gap("Then I ___ to the beach with my family. It was a hot day.", ["went", "go", "goes", "goed"], 0, "בסיפור בעבר: Then I went to the beach with my family."),
       gap("We swam in the sea and ___ home at six.", ["come", "comes", "came", "coming"], 2, "העבר של come הוא came: We swam in the sea and came home at six."),
     ],
   ),
 
-  // --- Week 2: Past simple: more irregular verbs, questions and no ----------
+  // --- Week 2: Past simple: more irregular verbs, questions and negatives ----
   lesson(
     "Bought, thought, found (קניתי, חשבתי, מצאתי)",
     "עוד פעלים חריגים: buy → bought, think → thought, find → found. שימו לב: bought (קניתי) ו-brought (הבאתי) דומים, אבל הם פעלים שונים. Yesterday I bought a new jacket.",
@@ -144,7 +146,7 @@ export const A2_GRAMMAR = [
     [
       gap("Did you ___ a present for Mom?", ["bought", "buy", "buys", "buyed"], 1, "אחרי did הפועל בבסיס: Did you buy a present for Mom?"),
       pick("Which question is right?", "איזו שאלה נכונה?", ["Did she found her phone?", "Does she found her phone?", "Did she find her phone?", "Did she finds her phone?"], 2, "did + צורת בסיס: Did she find her phone?"),
-      gap("Where ___ you go last summer?", ["do", "did", "were", "went"], 1, "שאלה בעבר עם פועל רגיל: Where did you go last summer?"),
+      gap("Where ___ you go last summer?", ["do", "did", "were", "went"], 1, "שאלה בעבר עם פועל שאינו be: Where did you go last summer?"),
     ],
   ),
   lesson(
@@ -166,14 +168,14 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 3: Past continuous --------------------------------------------
+  // --- Week 3: Past continuous -----------------------------------------------
   lesson(
     "I was reading (עבר ממושך)",
     "עבר ממושך מתאר פעולה שהייתה באמצע ברגע מסוים בעבר. בונים אותו עם was או were ופועל בצורה של reading: At eight o'clock I was reading. בעברית אומרים פשוט “קראתי”, ולכן קל לשכוח את was או were.",
     [
       gap("At eight o'clock last night I ___ reading a book.", ["were", "was", "am", "did"], 1, "עם I בעבר ממושך: At eight o'clock last night I was reading a book."),
       gap("At that time my parents ___ watching TV.", ["was", "did", "were", "are"], 2, "my parents זה רבים: At that time my parents were watching TV."),
-      gap("Yesterday at five we were ___ football.", ["playing", "play", "played", "plays"], 0, "אחרי were בא פועל בצורה של playing: Yesterday at five we were playing football."),
+      gap("Yesterday at five we were ___ soccer.", ["playing", "play", "played", "plays"], 0, "אחרי were בא פועל בצורה של playing: Yesterday at five we were playing soccer."),
     ],
   ),
   lesson(
@@ -196,11 +198,11 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Writing, swimming (כתיב)",
-    "כללי כתיב לצורה של playing: אם הפועל נגמר באות שלא שומעים, מורידים אותה: write → writing, make → making. אם המילה קצרה ונגמרת בתנועה ועיצור, מכפילים את האות האחרונה: swim → swimming, run → running. ברוב הפעלים פשוט מוסיפים: study → studying.",
+    "כללי כתיב לצורה של playing: אם הפועל נגמר באות שקטה, שלא שומעים אותה (כמו בסוף write), מורידים אותה: write → writing, make → making. אם המילה קצרה ונגמרת בתנועה ועיצור, מכפילים את האות האחרונה: swim → swimming, run → running. ברוב הפעלים פשוט מוסיפים: study → studying.",
     [
-      gap("Look! She is ___ a letter. (write)", ["writeing", "writes", "writing", "wrote"], 2, "מורידים את האות האחרונה: She is writing a letter."),
+      gap("Look! She is ___ a letter. (write)", ["writeing", "writes", "writing", "wrote"], 2, "מורידים את האות השקטה בסוף: She is writing a letter."),
       gap("The kids are ___ in the sea. (swim)", ["swiming", "swimming", "swims", "swam"], 1, "מכפילים את האות האחרונה: The kids are swimming in the sea."),
-      gap("At seven he was ___ a cake. (make)", ["making", "makeing", "made", "makes"], 0, "מורידים את האות האחרונה: At seven he was making a cake."),
+      gap("At seven he was ___ a cake. (make)", ["making", "makeing", "made", "makes"], 0, "מורידים את האות השקטה בסוף: At seven he was making a cake."),
     ],
   ),
   lesson(
@@ -213,12 +215,12 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 4: Past simple or past continuous -------------------------------
+  // --- Week 4: Past simple or past continuous --------------------------------
   lesson(
     "When the phone rang (פעולה שקוטעת)",
-    "פעולה ארוכה בעבר ממושך, ופעולה קצרה שקטעה אותה בעבר פשוט: I was having a shower when the phone rang. אחרי when בא בדרך כלל העבר הפשוט, הדבר הקצר שקרה פתאום.",
+    "פעולה ארוכה בעבר ממושך, ופעולה קצרה שקטעה אותה בעבר פשוט: I was taking a shower when the phone rang. אחרי when בא בדרך כלל העבר הפשוט, הדבר הקצר שקרה פתאום.",
     [
-      gap("I was having a shower when the phone ___.", ["ringed", "rang", "rings", "ring"], 1, "הפעולה הקצרה בעבר פשוט: I was having a shower when the phone rang."),
+      gap("I was taking a shower when the phone ___.", ["ringed", "rang", "rings", "ring"], 1, "הפעולה הקצרה בעבר פשוט: I was taking a shower when the phone rang."),
       gap("She ___ dinner when I arrived.", ["cooks", "cooking", "is cooking", "was cooking"], 3, "הפעולה הארוכה בעבר ממושך: She was cooking dinner when I arrived."),
       gap("We were walking home when it ___ to rain.", ["starting", "starts", "started", "was start"], 2, "הפעולה הקצרה בעבר פשוט: We were walking home when it started to rain."),
     ],
@@ -267,7 +269,7 @@ export const A2_GRAMMAR = [
     [
       gap("When I was a child, I used to ___ with toy cars.", ["played", "play", "playing", "plays"], 1, "אחרי used to בא בסיס: I used to play with toy cars."),
       gap("My grandfather ___ to work on a farm.", ["use", "using", "uses", "used"], 3, "בחיוב כותבים used: My grandfather used to work on a farm."),
-      gap("We used to ___ in a small flat, but now we have a house.", ["live", "lived", "living", "lives"], 0, "אחרי used to בא בסיס: We used to live in a small flat."),
+      gap("We used to ___ in a small apartment, but now we have a house.", ["live", "lived", "living", "lives"], 0, "אחרי used to בא בסיס: We used to live in a small apartment."),
     ],
   ),
   lesson(
@@ -354,7 +356,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 7: Will or going to -----------------------------------------------
+  // --- Week 7: Will or going to ----------------------------------------------
   lesson(
     "Plans: going to (תוכניות שכבר החלטנו)",
     "going to מתאר תוכנית שכבר החלטנו עליה לפני רגע הדיבור: I decided last week. I am going to visit my aunt. בונים: am / is / are + going to + בסיס. אל תשכחו את to: לא I am going visit.",
@@ -401,12 +403,12 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 8: Present continuous for the future ------------------------------
+  // --- Week 8: Present continuous for the future -----------------------------
   lesson(
     "I'm meeting my friend on Friday (סידור קבוע)",
-    "הווה ממושך יכול לדבר גם על העתיד, כשיש סידור קבוע עם זמן, ולפעמים עם אנשים אחרים: I'm meeting my friend at the cinema on Friday. גם בעברית אומרים “אני נפגש איתו מחר”. מילת הזמן מראה שזה עתיד.",
+    "הווה ממושך יכול לדבר גם על העתיד, כשיש סידור קבוע עם זמן, ולפעמים עם אנשים אחרים: I'm meeting my friend at the movies on Friday. גם בעברית אומרים “אני נפגש איתו מחר”. מילת הזמן מראה שזה עתיד.",
     [
-      gap("I ___ my friend at the cinema on Friday.", ["meeting", "am meeting", "meet am", "am meet"], 1, "סידור קבוע, am ופועל בצורה של meeting: I am meeting my friend at the cinema on Friday."),
+      gap("I ___ my friend at the movies on Friday.", ["meeting", "am meeting", "meet am", "am meet"], 1, "סידור קבוע, am ופועל בצורה של meeting: I am meeting my friend at the movies on Friday."),
       gap("We are ___ to the beach tomorrow morning.", ["go", "goes", "going", "went"], 2, "אחרי are בא going: We are going to the beach tomorrow morning."),
       gap("My parents ___ dinner with us on Sunday.", ["is having", "having", "has having", "are having"], 3, "my parents זה רבים: My parents are having dinner with us on Sunday."),
     ],
@@ -426,16 +428,16 @@ export const A2_GRAMMAR = [
     [
       gap("What ___ you doing this weekend?", ["do", "are", "did", "will"], 1, "שאלה על תוכניות: What are you doing this weekend?"),
       gap("___ your brother coming to the party on Saturday?", ["Is", "Are", "Does", "Do"], 0, "your brother הוא יחיד: Is your brother coming to the party on Saturday?"),
-      gap("Are you visiting your grandparents next week? Yes, we ___.", ["do", "will", "are", "visit"], 2, "עונים עם אותו פועל: Yes, we are."),
+      gap("Are you visiting your grandparents next week? Yes, we ___.", ["do", "were", "are", "visit"], 2, "עונים עם אותו פועל: Yes, we are."),
     ],
   ),
   lesson(
     "Arrangement or wish? (סידור או רצון)",
-    "הווה ממושך מתאים לסידור עם זמן ומקום: We are meeting at seven tonight. going to מתאים גם לרצון או לתוכנית בלי זמן קבוע: One day I'm going to live by the sea. לא אומרים I'm being a doctor, אלא I'm going to be a doctor.",
+    "הווה ממושך מתאים לסידור עם זמן ומקום: We are meeting at seven tonight. going to מתאים גם לכוונה או לתוכנית בלי זמן קבוע: One day I'm going to live by the sea. לא אומרים I'm being a doctor, אלא I'm going to be a doctor.",
     [
-      gap("When I grow up, I'm going ___ be a doctor.", ["for", "to", "at", "on"], 1, "רצון לעתיד: I'm going to be a doctor."),
-      pick("Which sentence is right?", "איזה משפט נכון?", ["One day I'm live by the sea.", "One day I going to live by the sea.", "One day I'm go to live by the sea.", "One day I'm going to live by the sea."], 3, "רצון בלי זמן קבוע: One day I'm going to live by the sea."),
-      gap("We ___ meeting at the cinema at seven tonight.", ["is", "am", "are", "be"], 2, "סידור קבוע עם we: We are meeting at the cinema at seven tonight."),
+      gap("When I grow up, I'm going ___ be a doctor.", ["for", "to", "at", "on"], 1, "כוונה לעתיד: I'm going to be a doctor."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["One day I'm live by the sea.", "One day I going to live by the sea.", "One day I'm go to live by the sea.", "One day I'm going to live by the sea."], 3, "כוונה בלי זמן קבוע: One day I'm going to live by the sea."),
+      gap("We ___ meeting at the movies at seven tonight.", ["is", "am", "are", "be"], 2, "סידור קבוע עם we: We are meeting at the movies at seven tonight."),
     ],
   ),
   lesson(
@@ -448,19 +450,19 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 9: Present perfect: experience --------------------------------------
+  // --- Week 9: Present perfect: experience -----------------------------------
   lesson(
     "I have seen (have וצורה שלישית)",
     "הווה מושלם בנוי מ-have או has ואחריו הצורה השלישית של הפועל: I have seen this film. משתמשים בו לניסיון בחיים, בלי לומר מתי. בעברית אין זמן כזה ואומרים “ראיתי”, ולכן קל לשכוח את have.",
     [
       gap("I ___ seen this film before.", ["has", "have", "am", "did"], 1, "עם I אומרים have: I have seen this film before."),
       gap("She ___ visited many countries.", ["have", "is", "has", "did"], 2, "עם she אומרים has: She has visited many countries."),
-      gap("We have ___ this song many times.", ["hear", "hearing", "hears", "heard"], 3, "אחרי have בא heard: We have heard this song many times."),
+      gap("We have ___ this song many times.", ["hear", "hearing", "hears", "heard"], 3, "הצורה השלישית של hear היא heard: We have heard this song many times."),
     ],
   ),
   lesson(
     "Ever and never (אי פעם ואף פעם)",
-    "ever (אי פעם) בא בשאלות: Have you ever been on a plane? never (אף פעם) כבר שלילי, ולכן לא מוסיפים עוד not: I have never been on a plane. טעות נפוצה, כמו בעברית: I have not never.",
+    "ever (אי פעם) בא בעיקר בשאלות: Have you ever been on a plane? never (אף פעם) כבר שלילי, ולכן לא מוסיפים עוד not: I have never been on a plane. טעות נפוצה, כמו בעברית: I have not never.",
     [
       gap("Have you ___ been on a plane?", ["ever", "ago", "yet", "last"], 0, "בשאלה על ניסיון: Have you ever been on a plane?"),
       gap("I have ___ been to a big concert. Not one time in my life!", ["ever", "never", "yet", "ago"], 1, "never אומר אף פעם: I have never been to a big concert."),
@@ -469,11 +471,11 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Have you ever...? (שאלות על ניסיון)",
-    "שואלים עם Have או Has לפני הנושא: Have you ever ridden a horse? Has she ever been to the sea? עונים בקצרה: Yes, I have. No, he has not.",
+    "שואלים עם Have או Has לפני הנושא: Have you ever ridden a horse? Has she ever been to the sea? עונים בקצרה: Yes, I have. No, he hasn't (הקיצור של has not).",
     [
       gap("___ you ever ridden a horse?", ["Has", "Did", "Have", "Are"], 2, "עם you שואלים עם have: Have you ever ridden a horse?"),
-      gap("Has he ever been to the sea? No, he ___.", ["has not", "have not", "did not", "is not"], 0, "עונים עם אותו פועל: No, he has not."),
-      gap("Have they ever ___ a cake?", ["make", "made", "making", "makes"], 1, "אחרי have בא made: Have they ever made a cake?"),
+      gap("Has he ever been to the sea? No, he ___.", ["hasn't", "haven't", "didn't", "isn't"], 0, "עונים עם אותו פועל, has, בשלילה: No, he hasn't."),
+      gap("Have they ever ___ a cake?", ["make", "made", "making", "makes"], 1, "הצורה השלישית של make היא made: Have they ever made a cake?"),
     ],
   ),
   lesson(
@@ -487,7 +489,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "He has, they have (has או have)",
-    "has עם he, she, it ועם שם ביחיד. have עם I, you, we, they ועם רבים. בדיבור מקצרים: he's been, they've been. טעות נפוצה: He have seen.",
+    "has עם he, she, it ועם שם ביחיד. have עם I, you, we, they ועם רבים. בדיבור מקצרים: he's been, they've been, ובשלילה he hasn't, they haven't. טעות נפוצה: He have seen.",
     [
       gap("My brother ___ never been on a plane.", ["have", "has", "is", "did"], 1, "my brother הוא יחיד: My brother has never been on a plane."),
       gap("My parents ___ met many interesting people.", ["has", "is", "have", "was"], 2, "my parents זה רבים: My parents have met many interesting people."),
@@ -495,7 +497,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 10: Present perfect: just, already, yet ------------------------------
+  // --- Week 10: Present perfect: just, already, yet --------------------------
   lesson(
     "I've just eaten (just: הרגע)",
     "just אומר שמשהו קרה הרגע, לפני זמן קצר מאוד. הוא בא בין have לבין הצורה השלישית: I have just eaten. She has just come home.",
@@ -516,18 +518,18 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Not yet / ...yet? (עדיין לא / כבר?)",
-    "yet בא בסוף המשפט, רק בשאלות ובשלילה. בשאלה הוא אומר “כבר?”: Have you finished yet? בשלילה הוא אומר “עדיין לא”: I have not finished yet.",
+    "yet בא בסוף המשפט, בדרך כלל בשאלות ובשלילה. בשאלה הוא אומר “כבר?”: Have you finished yet? בשלילה הוא אומר “עדיין לא”: I haven't finished yet.",
     [
       gap("Have you finished your homework ___?", ["yet", "just", "ever", "ago"], 0, "בשאלה בסוף המשפט: Have you finished your homework yet?"),
-      gap("I have not read that book ___.", ["already", "yet", "just", "ago"], 1, "בשלילה, עדיין לא: I have not read that book yet."),
-      gap("Has the film started yet? No, it ___.", ["did not", "is not", "has not", "does not"], 2, "עונים עם אותו פועל: No, it has not."),
+      gap("I haven't read that book ___.", ["already", "yet", "just", "ago"], 1, "בשלילה, עדיין לא: I haven't read that book yet."),
+      gap("Has the film started yet? No, it ___.", ["didn't", "isn't", "hasn't", "doesn't"], 2, "עונים עם אותו פועל, has, בשלילה: No, it hasn't."),
     ],
   ),
   lesson(
     "Where do they go? (המקום במשפט)",
-    "just ו-already באים באמצע, בין have לבין הצורה השלישית: I have just eaten. I have already eaten. yet בא בסוף המשפט: I have not eaten yet.",
+    "just ו-already באים באמצע, בין have לבין הצורה השלישית: I have just eaten. I have already eaten. yet בא בסוף המשפט: I haven't eaten yet.",
     [
-      pick("Which sentence is right?", "איזה משפט נכון?", ["I have yet finished.", "I have finished yet.", "I have not finished yet.", "I not have finished yet."], 2, "yet בסוף משפט שלילי: I have not finished yet."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["I have yet finished.", "I have finished yet.", "I haven't finished yet.", "I not have finished yet."], 2, "yet בסוף משפט שלילי: I haven't finished yet."),
       pick("Choose the right sentence.", "בחרו את המשפט הנכון.", ["We have just eaten.", "We have eaten just.", "Just we have eaten.", "We have just eat."], 0, "just בין have לצורה השלישית: We have just eaten."),
       gap("He has ___ cleaned his room, so he can go out now.", ["yet", "ever", "already", "ago"], 2, "כבר, באמצע המשפט: He has already cleaned his room."),
     ],
@@ -537,26 +539,26 @@ export const A2_GRAMMAR = [
     "חזרה: just = הרגע, already = כבר, yet = כבר? או עדיין לא (בסוף שאלה או שלילה). בחרו לפי המשמעות ולפי המקום במשפט.",
     [
       gap("Is the soup ready? — Yes, I've ___ made it. It's still very hot.", ["just", "yet", "ever", "ago"], 0, "הרגע: Yes, I've just made it."),
-      gap("I can't go out. I have not done my homework ___.", ["already", "just", "yet", "ever"], 2, "עדיין לא: I have not done my homework yet."),
+      gap("I can't go out. I haven't done my homework ___.", ["already", "just", "yet", "ever"], 2, "עדיין לא: I haven't done my homework yet."),
       gap("You don't need to tell me the end of the story. I've ___ read it.", ["yet", "ever", "ago", "already"], 3, "כבר קראתי: I've already read it."),
     ],
   ),
 
-  // --- Week 11: Present perfect or past simple ------------------------------
+  // --- Week 11: Present perfect or past simple -------------------------------
   lesson(
     "Yesterday or no time? (זמן גמור או בלי זמן)",
-    "כשאומרים מתי בדיוק זה קרה (yesterday, last year, two days ago), משתמשים בעבר פשוט: I saw that film last week. כשלא אומרים מתי, ורק חשוב שזה קרה, משתמשים ב-have/has + צורה שלישית: I have seen that film. טעות נפוצה: I have seen him yesterday. עם yesterday או ago אומרים רק I saw him yesterday.",
+    "כשאומרים מתי בדיוק זה קרה (yesterday, last year, two days ago), משתמשים בעבר פשוט: I saw that movie last week. כשלא אומרים מתי, ורק חשוב שזה קרה, משתמשים ב-have/has + צורה שלישית: I have seen that movie. טעות נפוצה: I have seen him yesterday. עם yesterday או ago אומרים רק I saw him yesterday.",
     [
-      gap("I ___ that film last week.", ["have seen", "saw", "see", "have saw"], 1, "עם last week משתמשים בעבר פשוט: I saw that film last week."),
+      gap("I ___ that movie last week.", ["have seen", "saw", "see", "have saw"], 1, "עם last week משתמשים בעבר פשוט: I saw that movie last week."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["I have visited the museum yesterday.", "I has visited the museum yesterday.", "I visit the museum yesterday.", "I visited the museum yesterday."], 3, "עם yesterday אומרים: I visited the museum yesterday."),
       gap("She ___ to the zoo two years ago.", ["has gone", "has been", "went", "goes"], 2, "עם ago משתמשים בעבר פשוט: She went to the zoo two years ago."),
     ],
   ),
   lesson(
     "Have you ever…? When did…? (שאלות)",
-    "שואלים על ניסיון בחיים עם Have you ever…? בלי זמן: Have you ever ridden a horse? כשרוצים לדעת מתי, עוברים לעבר פשוט עם did: When did you ride it? אחרי did בא הפועל בצורה הבסיסית, לא בצורה השלישית.",
+    "שואלים על ניסיון בחיים עם Have you ever…? בלי זמן: Have you ever climbed a mountain? כשרוצים לדעת מתי, עוברים לעבר פשוט עם did: When did you climb it? אחרי did בא הפועל בצורה הבסיסית, לא בצורה השלישית.",
     [
-      gap("___ you ever ridden a horse?", ["Did", "Have", "Do", "Were"], 1, "על ניסיון בלי זמן שואלים: Have you ever ridden a horse?"),
+      gap("___ you ever climbed a mountain?", ["Did", "Have", "Do", "Were"], 1, "על ניסיון בלי זמן שואלים: Have you ever climbed a mountain?"),
       gap("I have been to that beach many times. — When ___ you last go there?", ["have", "has", "are", "did"], 3, "שאלה על זמן בעבר: When did you last go there?"),
       gap("Have you ever been to a concert? — Yes, I ___ to one last month.", ["went", "have gone", "have been", "go"], 0, "עם last month עונים בעבר פשוט: Yes, I went to one last month."),
     ],
@@ -572,18 +574,18 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "News, then details (חדשות ואז פרטים)",
-    "כשמספרים חדשות, מתחילים לרוב ב-have/has: I have broken my phone! כשמוסיפים פרטים (מתי, איפה, איך), עוברים לעבר פשוט: I dropped it an hour ago. כך עובדים גם בחדשות ברדיו ובטלוויזיה.",
+    "כשמספרים חדשות, מתחילים לרוב ב-have/has: I have broken my phone! כשמוסיפים פרטים (מתי, איפה, איך), עוברים לעבר פשוט: I dropped it an hour ago. כך בנויות גם הידיעות בחדשות ברדיו ובטלוויזיה.",
     [
       gap("I have broken my phone! I ___ it on the floor an hour ago.", ["have dropped", "dropped", "drop", "drops"], 1, "הפרט עם an hour ago בעבר פשוט: I dropped it on the floor an hour ago."),
       gap("My sister has won a medal. She ___ it at school yesterday.", ["has won", "have won", "wins", "won"], 3, "הפרט עם yesterday בעבר פשוט: She won it at school yesterday."),
-      gap("We have moved to a new flat. We ___ there in May.", ["moved", "have moved", "move", "has moved"], 0, "הפרט עם in May בעבר פשוט: We moved there in May."),
+      gap("We have moved to a new apartment. We ___ there in May.", ["moved", "have moved", "move", "has moved"], 0, "הפרט עם in May בעבר פשוט: We moved there in May."),
     ],
   ),
   lesson(
     "Perfect or past? (תרגול מעורב)",
-    "שאלו את עצמכם: האם המשפט אומר מתי? אם כן (last night, an hour ago, in 2020), זה עבר פשוט: We ate pizza last night. אם לא, ומדברים על ניסיון או על תוצאה עכשיו, זה have/has + צורה שלישית: She has never flown in a plane.",
+    "שאלו את עצמכם: האם המשפט אומר מתי? אם כן (last night, an hour ago, in 2020), זה עבר פשוט: We ate pizza last night. אם לא, ומדברים על ניסיון או על תוצאה עכשיו, זה have/has + צורה שלישית: She has never flown on a plane.",
     [
-      gap("She has never ___ in a plane.", ["flew", "fly", "flown", "flying"], 2, "אחרי has never באה הצורה השלישית: She has never flown in a plane."),
+      gap("She has never ___ on a plane.", ["flew", "fly", "flown", "flying"], 2, "אחרי has never באה הצורה השלישית: She has never flown on a plane."),
       gap("We ___ pizza last night.", ["have eaten", "ate", "eat", "has eaten"], 1, "עם last night משתמשים בעבר פשוט: We ate pizza last night."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["I have finished my homework an hour ago.", "I has finished my homework an hour ago.", "I finish my homework an hour ago.", "I finished my homework an hour ago."], 3, "עם an hour ago אומרים: I finished my homework an hour ago."),
     ],
@@ -612,7 +614,7 @@ export const A2_GRAMMAR = [
     "How long have you…? (כמה זמן)",
     "שואלים כמה זמן משהו נמשך עד עכשיו עם How long + have/has + צורה שלישית: How long have you lived here? How long has she been a teacher? טעות נפוצה של דוברי עברית: How long do you live here? (זה לא נכון).",
     [
-      gap("How long ___ you lived in this flat?", ["do", "are", "have", "did"], 2, "השאלה בנויה עם have: How long have you lived in this flat?"),
+      gap("How long ___ you lived in this apartment?", ["do", "are", "have", "did"], 2, "השאלה בנויה עם have: How long have you lived in this apartment?"),
       gap("How long has she ___ a teacher?", ["is", "been", "was", "be"], 1, "אחרי has באה הצורה השלישית: How long has she been a teacher?"),
       pick("Which question is right?", "איזו שאלה נכונה?", ["How long have you known her?", "How long do you know her?", "How long you have known her?", "How long have you know her?"], 0, "השאלה הנכונה: How long have you known her?"),
     ],
@@ -632,7 +634,7 @@ export const A2_GRAMMAR = [
     [
       gap("It has rained ___ Sunday.", ["for", "ago", "since", "during"], 2, "Sunday היא נקודת התחלה: It has rained since Sunday."),
       gap("I have had this bike ___ six months.", ["since", "ago", "in", "for"], 3, "six months הוא משך זמן: I have had this bike for six months."),
-      gap("She has studied the piano ___ last year.", ["since", "for", "ago", "from"], 0, "last year היא נקודת התחלה: She has studied the piano since last year."),
+      gap("She has had piano lessons ___ last year.", ["since", "for", "ago", "from"], 0, "last year היא נקודת התחלה: She has had piano lessons since last year."),
     ],
   ),
 
@@ -650,9 +652,9 @@ export const A2_GRAMMAR = [
     "Not as … as (פחות מ-)",
     "not as … as אומר שהדבר הראשון פחות: The bus is not as fast as the train = the train is faster. זו דרך נוחה ומנומסת להשוות: This exam was not as difficult as the last one.",
     [
-      gap("The train is faster. The bus is not as ___ as the train.", ["faster", "fast", "fastest", "more fast"], 1, "אחרי as בא שם התואר הרגיל: The bus is not as fast as the train."),
+      gap("The train is faster. The bus isn't as ___ as the train.", ["faster", "fast", "fastest", "more fast"], 1, "אחרי as בא שם התואר הרגיל: The bus isn't as fast as the train."),
       gap("My phone is cheaper than yours. My phone is not as ___ as yours.", ["cheap", "cheaper", "expensive", "more expensive"], 2, "הטלפון שלי זול יותר, כלומר: My phone is not as expensive as yours."),
-      gap("This exam was not ___ difficult as the last one.", ["more", "than", "very", "as"], 3, "הצורה היא not as … as: This exam was not as difficult as the last one."),
+      gap("This exam wasn't ___ difficult as the last one.", ["more", "than", "very", "as"], 3, "הצורה היא not as … as: This exam wasn't as difficult as the last one."),
     ],
   ),
   lesson(
@@ -666,7 +668,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Similar to, look like (דומה ל-)",
-    "כשדברים דומים אבל לא זהים, אומרים similar to: Your bike is similar to my bike. על אנשים אומרים גם look like: She looks like her mother. טעות נפוצה: similar with או looks as.",
+    "כשדברים דומים אבל לא זהים, אומרים similar to: Your bike is similar to my bike. כשמדברים על מראה, אומרים look like: She looks like her mother. טעות נפוצה: similar with או looks as.",
     [
       gap("Your bike is similar ___ my bike.", ["as", "from", "to", "than"], 2, "אחרי similar בא to: Your bike is similar to my bike."),
       gap("She looks ___ her mother.", ["as", "like", "same", "similar"], 1, "דומה במראה: She looks like her mother."),
@@ -677,66 +679,19 @@ export const A2_GRAMMAR = [
     "-er, more, as … as (חזרה על השוואה)",
     "יש כמה דרכים להשוות: מילה קצרה מקבלת סיומת ו-than: hot → hotter than. מילה ארוכה מקבלת more ו-than: more interesting than. שוויון הוא as … as, ואז שם התואר נשאר רגיל: as old as.",
     [
-      gap("This film is ___ than the book.", ["interestinger", "more interesting", "as interesting", "most interesting"], 1, "מילה ארוכה מקבלת more: This film is more interesting than the book."),
+      gap("This movie is ___ than the book.", ["interestinger", "more interesting", "as interesting", "most interesting"], 1, "מילה ארוכה מקבלת more: This movie is more interesting than the book."),
       gap("Today is ___ than yesterday.", ["hot", "more hot", "as hot", "hotter"], 3, "מילה קצרה מקבלת סיומת: Today is hotter than yesterday."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["My sister is not as older as me.", "My sister is not as old as me.", "My sister is not old as me.", "My sister is not as old than me."], 1, "הצורה הנכונה: My sister is not as old as me."),
     ],
   ),
 
-  // --- Week 14: Too and enough; superlatives review ---------------------------
-  lesson(
-    "Too + adjective (יותר מדי)",
-    "too לפני שם תואר אומר “יותר מדי”, כלומר יש בעיה: This coffee is too hot to drink. These shoes are too small. שימו לב: very הוא רק “מאוד” ואין בו בעיה, ולכן אומרים too hot to drink ולא very hot to drink.",
-    [
-      gap("This coffee is ___ hot to drink.", ["very", "enough", "too", "much"], 2, "יש בעיה, אי אפשר לשתות: This coffee is too hot to drink."),
-      gap("These shoes are too ___. I need a bigger size.", ["big", "large", "smaller", "small"], 3, "צריך מידה גדולה יותר, לכן: These shoes are too small."),
-      pick("Which sentence is right?", "איזה משפט נכון?", ["He is too much tired.", "He is enough tired.", "He is tired too much.", "He is too tired."], 3, "too בא לפני שם התואר: He is too tired."),
-    ],
-  ),
-  lesson(
-    "Adjective + enough (מספיק)",
-    "enough בא אחרי שם התואר: old enough, big enough, warm enough. בעברית אומרים “מספיק גדול”, ולכן טעות נפוצה היא enough old. She is old enough to drive.",
-    [
-      gap("She is not ___ to drive.", ["enough old", "old enough", "older enough", "enough older"], 1, "enough בא אחרי שם התואר: She is not old enough to drive."),
-      gap("The water is warm ___. Let's swim.", ["very", "much", "so", "enough"], 3, "enough בא אחרי שם התואר: The water is warm enough."),
-      gap("Is this bag big ___ for all my books?", ["enough", "too", "as", "so"], 0, "שואלים אם יש מספיק מקום: Is this bag big enough for all my books?"),
-    ],
-  ),
-  lesson(
-    "Not … enough; enough + noun (לא מספיק)",
-    "not + שם תואר + enough אומר שחסר משהו: I'm not tall enough. לפני שם עצם enough בא לפני המילה: We don't have enough money. כלומר: tall enough, אבל enough money.",
-    [
-      gap("I can't reach the top shelf. I'm not tall ___.", ["too", "very", "enough", "so"], 2, "חסר גובה: I'm not tall enough."),
-      gap("We don't have ___ money for the tickets.", ["enough", "too", "very", "as"], 0, "לפני שם עצם: We don't have enough money for the tickets."),
-      gap("The room is ___ big enough for twenty people.", ["too", "very", "as", "not"], 3, "החדר קטן מדי, לכן: The room is not big enough for twenty people."),
-    ],
-  ),
-  lesson(
-    "The most / the least (הכי / הכי פחות)",
-    "the most + שם תואר ארוך אומר “הכי”: the most expensive. the least אומר “הכי פחות”: the least expensive = הכי זול. במילה קצרה משתמשים ב-the וסיומת: tall → the tallest. טעות נפוצה: the most tall.",
-    [
-      gap("It costs only five dollars. It is the ___ expensive bag in the shop.", ["most", "more", "least", "less"], 2, "הכי זול, כלומר: It is the least expensive bag in the shop."),
-      gap("Math is the ___ difficult subject for me. I find it very hard.", ["most", "least", "less", "more"], 0, "הכי קשה: Math is the most difficult subject for me."),
-      gap("She is the ___ student in the class.", ["most tall", "taller", "tallest", "more tall"], 2, "מילה קצרה מקבלת סיומת: She is the tallest student in the class."),
-    ],
-  ),
-  lesson(
-    "The best in / of (הכי טוב ב-/מתוך)",
-    "אחרי “הכי” שמים in לפני מקום או קבוצה: the tallest building in the city. שמים of לפני מספר או רשימה: the youngest of the three sisters. ואל תשכחו את the: the best day of my life.",
-    [
-      gap("It is the tallest building ___ the city.", ["than", "in", "from", "at"], 1, "לפני מקום באה in: It is the tallest building in the city."),
-      gap("She is the youngest ___ the three sisters.", ["in", "than", "at", "of"], 3, "לפני מספר באה of: She is the youngest of the three sisters."),
-      gap("This is the ___ day of my life!", ["good", "better", "best", "most good"], 2, "הכי טוב הוא the best: This is the best day of my life!"),
-    ],
-  ),
-
-  // --- Week 15: Adverbs of manner -------------------------------------------
+  // --- Week 14: Adverbs of manner --------------------------------------------
   lesson(
     "Quickly, slowly (איך עושים)",
-    "תואר פועל אומר איך עושים משהו. בדרך כלל מוסיפים סיומת לשם התואר: slow → slowly, quick → quickly. He drives slowly. טעות נפוצה: He drives slow, כי בעברית אומרים “נוהג לאט”.",
+    "תואר פועל אומר איך עושים משהו. בדרך כלל מוסיפים סיומת לשם התואר: slow → slowly, quick → quickly, sad → sadly. He drives slowly. טעות נפוצה: She sings beautiful, כי בעברית אומרים “שרה יפה”. הנכון: She sings beautifully.",
     [
-      gap("Please speak ___. I can't understand you.", ["slow", "the slowest", "slowly", "more slow"], 2, "איך לדבר? Please speak slowly."),
-      gap("She ran ___ to the bus stop.", ["quickly", "quick", "more quick", "quickest"], 0, "איך היא רצה? She ran quickly to the bus stop."),
+      gap("Please carry the glasses ___.", ["careful", "care", "carefully", "more careful"], 2, "איך לשאת את הכוסות? Please carry the glasses carefully."),
+      gap("She said goodbye ___ and left.", ["sadly", "sad", "sadder", "saddest"], 0, "איך היא נפרדה? She said goodbye sadly and left."),
       gap("Close the door ___. The baby is sleeping.", ["quiet", "most quiet", "quiets", "quietly"], 3, "איך לסגור? Close the door quietly."),
     ],
   ),
@@ -751,7 +706,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Good → well (טוב)",
-    "good הוא שם תואר ובא עם שם עצם: She is a good singer. well הוא תואר פועל ואומר איך עושים: She sings well. טעות נפוצה מאוד: She sings good.",
+    "good הוא שם תואר ומתאר שם עצם: She is a good singer. The food is good. well הוא תואר פועל ואומר איך עושים: She sings well. טעות נפוצה מאוד: She sings good.",
     [
       gap("She sings very ___.", ["good", "nice", "well", "goodly"], 2, "איך היא שרה? She sings very well."),
       gap("He is a ___ driver.", ["good", "well", "slowly", "carefully"], 0, "לפני שם עצם בא שם תואר: He is a good driver."),
@@ -769,27 +724,27 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Where does the adverb go? (מיקום)",
-    "תואר הפועל בא אחרי הפועל, ואם יש מושא, אחרי המושא: She speaks the language well. He drove the car carefully. לא שמים אותו בין הפועל למושא: She speaks well the language היא טעות.",
+    "בדרך כלל תואר הפועל בא אחרי הפועל, ואם יש מושא, אחרי המושא: She plays the piano well. He drove the car carefully. לא שמים אותו בין הפועל למושא: She plays well the piano היא טעות.",
     [
-      pick("Which sentence is right?", "איזה משפט נכון?", ["She speaks well the language.", "She well speaks the language.", "She speaks the language good.", "She speaks the language well."], 3, "תואר הפועל בא אחרי המושא: She speaks the language well."),
-      pick("Choose the right sentence.", "בחרו את המשפט הנכון.", ["He drove the car carefully.", "He drove carefully the car.", "He carefully the car drove.", "He drove the car careful."], 0, "תואר הפועל בא בסוף: He drove the car carefully."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["She plays well the piano.", "She well plays the piano.", "She plays the piano good.", "She plays the piano well."], 3, "תואר הפועל בא אחרי המושא: She plays the piano well."),
+      pick("Choose the right sentence.", "בחרו את המשפט הנכון.", ["He drove the car carefully.", "He drove carefully the car.", "He carefully the car drove.", "He drove the car careful."], 0, "תואר הפועל בא אחרי המושא: He drove the car carefully."),
       gap("They played ___ and won the game.", ["good", "well", "goodly", "nice"], 1, "איך הם שיחקו? They played well."),
     ],
   ),
 
-  // --- Week 16: Quantity: a lot of, a few, a little ---------------------------
+  // --- Week 15: Quantity: a lot of, a few, a little --------------------------
   lesson(
     "A lot of / lots of (הרבה)",
-    "a lot of ו-lots of אומרים “הרבה”, גם עם דברים שסופרים וגם עם דברים שלא סופרים: a lot of friends, a lot of water. משתמשים בהם בעיקר במשפטים חיוביים. אל תשכחו את of: a lot of people.",
+    "a lot of ו-lots of אומרים “הרבה”, גם עם דברים שסופרים וגם עם דברים שלא סופרים: a lot of friends, a lot of water. lots of אומר אותו דבר והוא קצת יותר יומיומי. אל תשכחו את of: a lot of people.",
     [
-      gap("She has ___ friends at school.", ["much", "a lot of", "a little", "a lot"], 1, "הרבה חברים: She has a lot of friends at school."),
+      gap("My brother has ___ friends at his new school.", ["much", "a lot of", "a little", "a lot"], 1, "הרבה חברים: My brother has a lot of friends at his new school."),
       gap("We drink ___ water in summer.", ["many", "a few", "lot of", "a lot of"], 3, "a lot of עובד גם עם water: We drink a lot of water in summer."),
       gap("There are ___ of people in the park.", ["lots", "much", "many", "a few"], 0, "lots of אומר הרבה: There are lots of people in the park."),
     ],
   ),
   lesson(
     "A few + things you count (כמה)",
-    "a few אומר “כמה, מספר קטן”, ובא עם דברים שסופרים ברבים: a few apples, a few minutes. Wait a few minutes, please.",
+    "a few אומר “כמה, מספר קטן”, ובא עם דברים שסופרים ברבים: a few apples, a few minutes. Wait a few minutes, please. טעות נפוצה: a little apples.",
     [
       gap("I have ___ questions for you.", ["a little", "much", "a few", "a lot"], 2, "questions אפשר לספור: I have a few questions for you."),
       gap("Wait ___ minutes, please.", ["a little", "much", "few of", "a few"], 3, "minutes אפשר לספור: Wait a few minutes, please."),
@@ -801,8 +756,8 @@ export const A2_GRAMMAR = [
     "a little אומר “קצת”, ובא עם דברים שלא סופרים: a little milk, a little time, a little money. טעות נפוצה: a few milk. I have a little time.",
     [
       gap("Can I have ___ milk in my tea?", ["a few", "many", "a little", "few"], 2, "milk לא סופרים: Can I have a little milk in my tea?"),
-      gap("We have ___ time before the film starts.", ["a little", "a few", "many", "a lot"], 0, "time לא סופרים: We have a little time before the film starts."),
-      gap("Put ___ salt in the soup.", ["a few", "many", "a little", "few"], 2, "salt לא סופרים: Put a little salt in the soup."),
+      gap("We have ___ time before the movie starts.", ["a little", "a few", "many", "a lot"], 0, "time לא סופרים: We have a little time before the movie starts."),
+      gap("Put ___ salt in the soup.", ["a few", "many", "few", "a little"], 3, "salt לא סופרים: Put a little salt in the soup."),
     ],
   ),
   lesson(
@@ -824,14 +779,14 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 17: Something, anyone, nowhere ------------------------------------
+  // --- Week 16: Something, anyone, nowhere -----------------------------------
   lesson(
     "Something, someone, somewhere (משהו, מישהו)",
     "במשפט חיובי משתמשים ב-some: something (משהו), someone או somebody (מישהו), somewhere (איפשהו). I want to eat something sweet. I can hear someone at the door.",
     [
       gap("I can hear ___ at the door. Who is it?", ["something", "somewhere", "someone", "anything"], 2, "מדובר באדם: I can hear someone at the door."),
       gap("I want to eat ___ sweet.", ["something", "somewhere", "someone", "anywhere"], 0, "מדובר בדבר: I want to eat something sweet."),
-      gap("I lost my keys. They are ___ in the house.", ["something", "anywhere", "someone", "somewhere"], 3, "מדובר במקום: They are somewhere in the house."),
+      gap("I can't find my keys, but they are ___ in the house.", ["something", "anywhere", "someone", "somewhere"], 3, "מדובר במקום: They are somewhere in the house."),
     ],
   ),
   lesson(
@@ -854,7 +809,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Everything, everyone (הכל, כולם)",
-    "everything (הכל), everyone או everybody (כולם), everywhere (בכל מקום). למרות שהמשמעות היא “הרבה”, הפועל בא ביחיד: Everyone is here. Everyone likes music. טעות נפוצה: Everyone are here.",
+    "everything (הכל), everyone או everybody (כולם), everywhere (בכל מקום). למרות שהמשמעות היא “כולם”, הפועל בא ביחיד: Everyone is here. Everyone likes music. טעות נפוצה: Everyone are here.",
     [
       gap("Everyone ___ happy today.", ["are", "is", "be", "am"], 1, "אחרי everyone הפועל ביחיד: Everyone is happy today."),
       gap("I love this shop. ___ is cheap here.", ["Everyone", "Anything", "Anyone", "Everything"], 3, "מדובר בדברים: Everything is cheap here."),
@@ -865,13 +820,13 @@ export const A2_GRAMMAR = [
     "Some-, any-, no- (תרגול מעורב)",
     "שאלו שתי שאלות: אדם, דבר או מקום? (one/body, thing, where). חיובי, שלילה עם not, או שלילה בלי not? חיובי: something. עם not: anything. בלי not: nothing. בשאלה משתמשים בדרך כלל ב-any: Is there anything to eat?",
     [
-      gap("I'm hungry. Is there ___ to eat?", ["nothing", "anything", "anyone", "anywhere"], 1, "שאלה על דבר: Is there anything to eat?"),
+      gap("I'm hungry. Is there ___ to eat?", ["nothing", "anything", "anyone", "nobody"], 1, "שאלה על דבר: Is there anything to eat?"),
       gap("I called many times, but ___ answered the phone.", ["anybody", "everybody", "somebody", "nobody"], 3, "אף אחד לא ענה: Nobody answered the phone."),
       gap("Let's go ___ quiet. It's too noisy here.", ["somewhere", "anything", "anyone", "something"], 0, "משפט חיובי על מקום: Let's go somewhere quiet."),
     ],
   ),
 
-  // --- Week 18: Have to / don't have to -------------------------------------
+  // --- Week 17: Have to / don't have to --------------------------------------
   lesson(
     "Have to (חייב)",
     "have to + פועל בצורה הבסיסית אומר שמשהו הכרחי, בדרך כלל בגלל חוק או מישהו אחר: I have to wear a uniform at school. אחרי have to לא משנים את הפועל: We have to be there at eight.",
@@ -892,7 +847,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Don't have to (לא חייב)",
-    "don't have to אומר שזה לא הכרחי, אבל מותר אם רוצים: The museum is free, so you don't have to pay. זה לא אומר “אסור”! דוברי עברית מתבלבלים כי “לא צריך” נשמע כמו איסור. עם he/she אומרים doesn't have to.",
+    "don't have to אומר שזה לא הכרחי, אבל מותר אם רוצים: The museum is free, so you don't have to pay. זה לא אומר “אסור”! את “אסור” אומרים עם mustn't, ונלמד אותו בשבוע הבא. עם he/she אומרים doesn't have to.",
     [
       gap("There is no school today, so I ___ get up early.", ["don't have to", "doesn't have to", "have to", "has to"], 0, "זה לא הכרחי: I don't have to get up early."),
       gap("The museum is free. You ___ pay.", ["have to", "has to", "don't have to", "doesn't have"], 2, "זה לא הכרחי: You don't have to pay."),
@@ -918,7 +873,78 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 19: Must / must not --------------------------------------------
+  // --- Week 18: Another, ones, need to, that ---------------------------------
+  lesson(
+    "Another or other? (עוד אחד או אחרים)",
+    "another אומר “עוד אחד” או “אחד אחר”, ובא לפני שם עצם ביחיד: Can I have another cookie? Let's go to another shop. עם רבים אומרים other: other kids, other books. טעות נפוצה: another kids, או an other כשתי מילים.",
+    [
+      gap("This cookie is great. Can I have ___ one?", ["other", "another", "an other", "others"], 1, "ביחיד, עוד אחד: Can I have another one?"),
+      gap("My son likes to play with the ___ kids in the park.", ["another", "others", "other", "an other"], 2, "לפני רבים בא other: the other kids."),
+      gap("This shop is closed. Let's go to ___ shop.", ["another", "other", "others", "the another"], 0, "חנות אחרת, ביחיד: Let's go to another shop."),
+    ],
+  ),
+  lesson(
+    "The red one, the blue ones (one ו-ones)",
+    "כדי לא לחזור על אותו שם עצם אומרים one ביחיד ו-ones ברבים: I don't like the green shirt. I like the red one. These shoes are expensive. The blue ones are cheaper. טעות נפוצה: ones על דבר אחד, או one על כמה דברים.",
+    [
+      gap("I don't want the big bag. I want the small ___.", ["ones", "it", "one", "this"], 2, "תיק אחד, ביחיד: I want the small one."),
+      gap("These shoes are too expensive. The black ___ are cheaper.", ["one", "it", "them", "ones"], 3, "נעליים, ברבים: The black ones are cheaper."),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["I like the red shirt, but I don't like the green one.", "I like the red shirt, but I don't like the green ones.", "I like the red shirt, but I don't like the green it.", "I like the red shirt, but I don't like the one green."],
+        0,
+        "חולצה אחת, ביחיד: I don't like the green one.",
+      ),
+    ],
+  ),
+  lesson(
+    "Need to / don't need to (צריך / לא צריך)",
+    "need to אומר “צריך”: I need to finish my homework. don't need to אומר “אין צורך”, בדיוק כמו don't have to: You don't need to bring food. We have a lot. עם he או she אומרים needs to ו-doesn't need to. טעות נפוצה: He need to, או You don't need bring.",
+    [
+      gap("You ___ bring food. We have a lot.", ["need to", "don't need to", "needs to", "doesn't need"], 1, "אין צורך: You don't need to bring food."),
+      gap("My brother ___ to study tonight. He has an exam tomorrow.", ["need", "needing", "is need", "needs"], 3, "בגוף שלישי needs: My brother needs to study tonight."),
+      gap("It's Saturday, so she doesn't need ___ up early.", ["to get", "get", "getting", "gets"], 0, "אחרי doesn't need בא to: She doesn't need to get up early."),
+    ],
+  ),
+  lesson(
+    "I think that… / I think… (אני חושב ש…)",
+    "אחרי I think, I know ו-I hope אפשר לשים that ואחריו משפט שלם: I think that he is right. אפשר גם להשמיט את that: I think he is right. שני המשפטים נכונים, ובדיבור בדרך כלל משמיטים. טעות נפוצה: לשכוח את הפועל, כמו I think he right.",
+    [
+      gap("I hope ___ you feel better soon.", ["what", "which", "that", "if"], 2, "אחרי I hope אפשר לשים that: I hope that you feel better soon."),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["I think he right.", "I think he is right.", "I think is he right.", "I think that right he is."],
+        1,
+        "אחרי I think בא משפט שלם עם פועל: I think he is right.",
+      ),
+      pick(
+        "“I know that you are busy.” Which word can we leave out?",
+        "“I know that you are busy.” איזו מילה אפשר להשמיט?",
+        ["know", "you", "busy", "that"],
+        3,
+        "אפשר להשמיט את that: I know you are busy.",
+      ),
+    ],
+  ),
+  lesson(
+    "As it was late (as במובן כי)",
+    "as בתחילת משפט אומר “מכיוון ש…”, כמו because: As it was late, we went home. אחרי החלק עם as באים פסיק והתוצאה. טעות נפוצה של דוברי עברית: להוסיף so, כמו As it was late, so we went home. באנגלית לא שמים גם as וגם so.",
+    [
+      gap("___ it was raining, we stayed at home.", ["So", "As", "But", "Or"], 1, "as בהתחלה במובן כי: As it was raining, we stayed at home."),
+      gap("As it was late, ___ went home.", ["so we", "and we", "we", "but we"], 2, "בלי so אחרי as: As it was late, we went home."),
+      pick(
+        "“As I was tired, I went to bed early.” What does “as” mean here?",
+        "“As I was tired, I went to bed early.” מה המשמעות של as כאן?",
+        ["because", "but", "before", "like"],
+        0,
+        "as כאן אומר because: Because I was tired, I went to bed early.",
+      ),
+    ],
+  ),
+
+  // --- Week 19: Must / mustn't ---------------------------------------------------
   lesson(
     "Must (חובה)",
     "must אומר חובה חזקה, או משהו שהדובר מרגיש שהוא חייב: You must be quiet in the library. אחרי must בא הפועל הבסיסי בלי to, ו-must לא משתנה: She must go. טעויות נפוצות: must to go, she musts.",
@@ -930,11 +956,11 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Must not (אסור)",
-    "must not אומר “אסור”: You must not run here. Kids must not swim without a parent. גם כאן אין to אחרי must not. טעות נפוצה: You don't must, כי עם must לא משתמשים ב-do.",
+    "must not, ובקיצור mustn't, אומר “אסור”: You mustn't run here. Kids mustn't swim without a parent. גם כאן אין to אחרי mustn't. טעות נפוצה: You don't must, כי עם must לא משתמשים ב-do.",
     [
       gap("You must ___ touch the animals at the zoo.", ["no", "don't", "not", "doesn't"], 2, "אסור: You must not touch the animals at the zoo."),
-      gap("Kids must not ___ in the pool without a parent.", ["swim", "to swim", "swims", "swimming"], 0, "אחרי must not בא הפועל הבסיסי: Kids must not swim in the pool without a parent."),
-      pick("Which sentence is right?", "איזה משפט נכון?", ["You must not to eat in class.", "You don't must eat in class.", "You must not eat in class.", "You must not eating in class."], 2, "הצורה הנכונה: You must not eat in class."),
+      gap("Kids mustn't ___ in the pool without a parent.", ["swim", "to swim", "swims", "swimming"], 0, "אחרי mustn't בא הפועל הבסיסי: Kids mustn't swim in the pool without a parent."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["You mustn't to eat in class.", "You don't must eat in class.", "You mustn't eat in class.", "You mustn't eating in class."], 2, "הצורה הנכונה: You mustn't eat in class."),
     ],
   ),
   lesson(
@@ -948,24 +974,24 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Must not or don't have to? (אסור או לא חייב)",
-    "must not = אסור: You must not use your phone during the exam. don't have to = לא הכרחי, אפשר לבחור: You don't have to bring food. יש הרבה אוכל. זו טעות חשובה, כי המשמעות שונה לגמרי.",
+    "mustn't = אסור: You mustn't use your phone during the exam. don't have to = לא הכרחי, אפשר לבחור: You don't have to bring food, but you can. אל תתבלבלו ביניהם, כי המשמעות שונה לגמרי.",
     [
-      gap("You ___ bring food. There is a lot of food at the party.", ["don't have to", "must not", "must", "has to"], 0, "לא הכרחי להביא: You don't have to bring food."),
-      gap("You ___ use your phone during the exam. It's a rule.", ["don't have to", "has to", "doesn't have to", "must not"], 3, "זה חוק, כלומר אסור: You must not use your phone during the exam."),
-      gap("It's Saturday, and the shop is closed. My mother ___ go to work today.", ["must not", "has to", "doesn't have to", "don't have to"], 2, "לא הכרחי לה לעבוד: My mother doesn't have to go to work today."),
+      gap("You ___ bring food, but you can if you want.", ["don't have to", "mustn't", "must", "has to"], 0, "לא הכרחי להביא, אבל מותר: You don't have to bring food."),
+      gap("You ___ use your phone during the exam. It's a rule.", ["don't have to", "has to", "doesn't have to", "mustn't"], 3, "זה כלל, כלומר אסור: You mustn't use your phone during the exam."),
+      gap("My mother works in a shop. Today is Saturday and the shop is closed, so she ___ go to work.", ["mustn't", "has to", "doesn't have to", "don't have to"], 2, "היא לא צריכה לעבוד היום: she doesn't have to go to work."),
     ],
   ),
   lesson(
     "Signs and rules (שלטים וחוקים)",
-    "שלטים וחוקים משתמשים הרבה ב-must ו-must not. NO FOOD אומר You must not eat here. STOP אומר You must stop here. PLEASE BE QUIET אומר You must be quiet.",
+    "את המשמעות של שלטים וחוקים אומרים הרבה עם must ו-mustn't. NO FOOD אומר You mustn't eat here. STOP אומר You must stop here. PLEASE BE QUIET אומר You must be quiet.",
     [
-      gap("A sign says: NO FOOD. This means: You ___ eat here.", ["must", "have to", "must not", "can"], 2, "השלט אוסר: You must not eat here."),
-      gap("A sign says: STOP. This means: You ___ stop here.", ["must not", "must", "don't have to", "can't"], 1, "השלט מחייב: You must stop here."),
+      gap("A sign says: NO FOOD. This means: You ___ eat here.", ["must", "have to", "mustn't", "can"], 2, "השלט אוסר: You mustn't eat here."),
+      gap("A sign says: STOP. This means: You ___ stop here.", ["mustn't", "must", "don't have to", "can't"], 1, "השלט מחייב: You must stop here."),
       gap("A sign says: PLEASE BE QUIET. This means: You must ___ quiet.", ["not be", "to be", "are", "be"], 3, "אחרי must בא הפועל הבסיסי: You must be quiet."),
     ],
   ),
 
-  // --- Week 20: Should / should not ----------------------------------------
+  // --- Week 20: Should / shouldn't -----------------------------------------------
   lesson(
     "Should (כדאי)",
     "should נותן עצה, כלומר “כדאי”: You look tired. You should go to bed. אחרי should בא הפועל הבסיסי בלי to, ו-should לא משתנה: He should study more. טעות נפוצה: should to.",
@@ -977,16 +1003,16 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Should not (לא כדאי)",
-    "should not אומר “לא כדאי”: You should not watch TV all day. It's very cold. You should not go out without a coat. not בא אחרי should, ולא משתמשים ב-don't.",
+    "should not, ובקיצור shouldn't, אומר “לא כדאי”: You shouldn't watch TV all day. It's very cold. You shouldn't go out without a coat. not בא אחרי should, ולא משתמשים ב-don't.",
     [
       gap("You should ___ watch TV all day.", ["not", "no", "don't", "doesn't"], 0, "שלילה עם should: You should not watch TV all day."),
-      gap("It's very cold. You ___ go out without a coat.", ["should", "not should", "should not", "should to"], 2, "עצה לא לעשות: You should not go out without a coat."),
-      pick("Which sentence is right?", "איזה משפט נכון?", ["You don't should eat so late.", "You should not eat so late.", "You not should eat so late.", "You should not to eat so late."], 1, "הצורה הנכונה: You should not eat so late."),
+      gap("It's very cold. You ___ go out without a coat.", ["should", "not should", "shouldn't", "should to"], 2, "עצה לא לעשות: You shouldn't go out without a coat."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["You don't should eat so late.", "You shouldn't eat so late.", "You not should eat so late.", "You shouldn't to eat so late."], 1, "הצורה הנכונה: You shouldn't eat so late."),
     ],
   ),
   lesson(
     "What should I do? (בקשת עצה)",
-    "כשמבקשים עצה, should בא לפני הנושא: Should I take an umbrella? What should I do? עונים בקצרה: Yes, you should. No, you should not. טעות נפוצה: What I should do?",
+    "כשמבקשים עצה, should בא לפני הנושא: Should I take an umbrella? What should I do? עונים בקצרה: Yes, you should. No, you shouldn't. טעות נפוצה: What I should do?",
     [
       gap("I have a headache. What ___ I do?", ["do should", "am", "should", "shoulds"], 2, "בקשת עצה: What should I do?"),
       gap("___ I take an umbrella? — Yes, you should.", ["Do", "Am", "Does", "Should"], 3, "התשובה עם should, לכן: Should I take an umbrella?"),
@@ -997,22 +1023,22 @@ export const A2_GRAMMAR = [
     "Should or must? (עצה או חובה)",
     "should הוא עצה, רעיון טוב: You should try this soup. must הוא חובה או חוק: You must show your passport at the airport. אם זה חוק או כלל, משתמשים ב-must. אם זו רק המלצה, משתמשים ב-should.",
     [
-      pick("Which sentence is a suggestion (a good idea)?", "איזה משפט נותן עצה (רעיון טוב)?", ["You must show your passport at the airport.", "You should try this soup. It's delicious.", "You must not touch the paintings in the museum.", "Students must be at school at eight."], 1, "עצה היא עם should: You should try this soup."),
+      pick("Which sentence is a suggestion (a good idea)?", "איזה משפט נותן עצה (רעיון טוב)?", ["You must show your passport at the airport.", "You should try this soup. It's delicious.", "You mustn't touch the paintings in the museum.", "Students must be at school at eight."], 1, "עצה היא עם should: You should try this soup."),
       pick("Which sentence is a rule?", "איזה משפט הוא חוק או כלל?", ["You should go to bed early.", "You should read this book.", "I think you should rest.", "Students must wear a uniform at this school."], 3, "כלל הוא עם must: Students must wear a uniform at this school."),
       gap("You ___ try the new cafe. The cakes are really good!", ["must not", "should not", "should", "don't have to"], 2, "עצה טובה: You should try the new cafe."),
     ],
   ),
   lesson(
     "I think you should… (חזרה על שבועות 18–20)",
-    "דרך מנומסת לתת עצה: I think you should ask your teacher. כשהעצה היא לא לעשות, אומרים בדרך כלל I don't think you should go. ולסיכום: have to ו-must לחובה, must not לאיסור, don't have to כשזה לא הכרחי, ו-should לעצה.",
+    "דרך מנומסת לתת עצה: I think you should ask your teacher. כשהעצה היא לא לעשות, אומרים בדרך כלל I don't think you should go. ולסיכום: have to ו-must לחובה, mustn't לאיסור, don't have to כשזה לא הכרחי, ו-should לעצה.",
     [
       gap("I ___ think you should go out now. It's too late.", ["don't", "not", "no", "doesn't"], 0, "עצה לא לעשות: I don't think you should go out now."),
-      gap("Your room is already clean, so you ___ clean it today.", ["must", "must not", "don't have to", "should"], 2, "לא הכרחי לנקות: you don't have to clean it today."),
-      gap("In this hospital, visitors ___ be quiet. It's a rule.", ["don't have to", "should not", "must not", "must"], 3, "זה כלל: visitors must be quiet."),
+      gap("Your room is already clean, so you ___ clean it today.", ["must", "mustn't", "don't have to", "should"], 2, "לא הכרחי לנקות: you don't have to clean it today."),
+      gap("In this hospital, visitors ___ be quiet. It's a rule.", ["don't have to", "shouldn't", "mustn't", "must"], 3, "זה כלל: visitors must be quiet."),
     ],
   ),
 
-  // --- Week 21: might and may ------------------------------------------------
+  // --- Week 21: Might and may ------------------------------------------------
   lesson(
     "It might rain (אולי יקרה)",
     "might אומר “אולי”: משהו אפשרי, אבל לא בטוח. אחרי might בא פועל בצורה הבסיסית, בלי to ובלי s: It might rain later. She might come to the party. טעות נפוצה: She might comes. הנכון: She might come.",
@@ -1083,7 +1109,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 22: could and be able to -------------------------------------------
+  // --- Week 22: Could and be able to -----------------------------------------
   lesson(
     "Could swim (יכולתי, בעבר)",
     "could הוא העבר של can: יכולת שהייתה פעם. When I was five, I could swim. My grandfather could speak three languages. אחרי could בא פועל בסיס: could swim, ולא could swam.",
@@ -1095,11 +1121,11 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Could not (לא יכולתי)",
-    "השלילה של could היא could not: I could not find my keys. We could not go out because it was raining. בדיבור מקצרים את שתי המילים למילה אחת. אחרי could not בא פועל בסיס, לא בעבר: could not find, ולא could not found.",
+    "השלילה של could היא could not, ובדיבור כמעט תמיד מקצרים ל-couldn't: I couldn't find my keys. We couldn't go out because it was raining. אחרי couldn't בא פועל בסיס, לא בעבר: couldn't find, ולא couldn't found.",
     [
-      gap("I looked everywhere, but I ___ find my keys.", ["can't", "don't", "could not", "wasn't"], 2, "זה קרה בעבר: I could not find my keys."),
-      gap("It was very noisy, so she could not ___ the teacher.", ["hear", "heard", "hears", "to hear"], 0, "אחרי could not בא פועל בסיס: She could not hear the teacher."),
-      gap("We ___ go to the park yesterday because it was raining.", ["can't", "won't", "don't", "could not"], 3, "yesterday מראה עבר: We could not go to the park yesterday."),
+      gap("I looked everywhere, but I ___ find my keys.", ["didn't can", "don't", "couldn't", "wasn't"], 2, "זה קרה בעבר: I couldn't find my keys."),
+      gap("It was very noisy, so she couldn't ___ the teacher.", ["hear", "heard", "hears", "to hear"], 0, "אחרי couldn't בא פועל בסיס: She couldn't hear the teacher."),
+      gap("We ___ go to the park yesterday because it was raining.", ["can't", "won't", "don't", "couldn't"], 3, "yesterday מראה עבר: We couldn't go to the park yesterday."),
     ],
   ),
   lesson(
@@ -1109,7 +1135,7 @@ export const A2_GRAMMAR = [
       gap("___ you open the window, please?", ["Are", "Could", "Must", "Have"], 1, "בקשה מנומסת: Could you open the window, please?"),
       gap("Could you ___ me with my homework?", ["helping", "helped", "to help", "help"], 3, "אחרי Could you בא פועל בסיס: Could you help me with my homework?"),
       pick(
-        "Which question is the most polite?",
+        "Which request is the most polite?",
         "איזו בקשה הכי מנומסת?",
         ["Give me the salt.", "You give me the salt?", "Could you give me the salt, please?", "Give me the salt now."],
         2,
@@ -1126,9 +1152,9 @@ export const A2_GRAMMAR = [
       pick(
         "Which sentence is a suggestion?",
         "איזה משפט הוא הצעה?",
-        ["We could watch a film tonight.", "We watched a film last night.", "We are watching a film.", "We watch films every week."],
+        ["We could watch a movie tonight.", "We watched a movie last night.", "We are watching a movie.", "We watch movies every week."],
         0,
-        "הצעה עם could: We could watch a film tonight.",
+        "הצעה עם could: We could watch a movie tonight.",
       ),
     ],
   ),
@@ -1148,13 +1174,13 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 23: verb + -ing ------------------------------------------------------
+  // --- Week 23: Verb + -ing --------------------------------------------------
   lesson(
     "I enjoy reading (נהנה לקרוא)",
-    "אחרי enjoy, like, love ו-hate אפשר לשים פועל עם הסיומת אינג׳: I enjoy reading. She loves dancing. He hates waiting. אחרי enjoy חובה הסיומת הזאת: I enjoy to read — לא נכון.",
+    "אחרי enjoy, like, love ו-hate אפשר לשים פועל עם הסיומת אינג׳: I enjoy reading. She loves dancing. He hates waiting. אחרי enjoy חובה הסיומת הזאת: I enjoy to read — לא נכון. (אחרי like, love ו-hate אפשר גם to: I like to read.)",
     [
-      gap("I enjoy ___ books in bed.", ["read", "to read", "reading", "reads"], 2, "אחרי enjoy בא -ing: I enjoy reading books in bed."),
-      gap("My brother hates ___ for the bus.", ["wait", "waiting", "waits", "waited"], 1, "אחרי hates בא -ing: My brother hates waiting for the bus."),
+      gap("I enjoy ___ books on the beach.", ["read", "to read", "reading", "reads"], 2, "אחרי enjoy בא -ing: I enjoy reading books on the beach."),
+      gap("My brother hates ___ for the bus.", ["wait", "waiting", "waits", "waited"], 1, "אחרי hate אפשר לשים -ing: My brother hates waiting for the bus."),
       pick(
         "Which sentence is right?",
         "איזה משפט נכון?",
@@ -1186,7 +1212,7 @@ export const A2_GRAMMAR = [
     "Go shopping (הולכים לקניות)",
     "לפעילויות רבות אומרים go ואחריו פועל עם הסיומת אינג׳: go shopping, go swimming, go fishing, go skiing. We went shopping yesterday. בלי to ובלי the: לא go to shopping.",
     [
-      gap("On Saturday we ___ shopping.", ["go to", "go", "go the", "going to"], 1, "אחרי go בלי to: On Saturday we go shopping."),
+      gap("Every Saturday we ___ shopping.", ["go to", "go", "go the", "going to"], 1, "אחרי go בלי to: Every Saturday we go shopping."),
       gap("Last summer my father went ___ in the lake.", ["fish", "fishes", "fishing", "fished"], 2, "אחרי went בא fishing: My father went fishing in the lake."),
       pick(
         "Which sentence is right?",
@@ -1199,15 +1225,15 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Writing, running, swimming (כתיב אינג׳)",
-    "כללי כתיב כשמוסיפים אינג׳: פועל שנגמר באות שקטה, כמו write או make, מאבד אותה: write → writing, make → making. פועל קצר עם תנועה אחת ועיצור אחד בסוף מכפיל את העיצור: swim → swimming, run → running, stop → stopping.",
+    "כללי כתיב כשמוסיפים אינג׳: פועל שנגמר באות שקטה בסוף, כמו write או make, מאבד אותה: write → writing, make → making. פועל קצר עם תנועה אחת ועיצור אחד בסוף מכפיל את העיצור: swim → swimming, run → running, stop → stopping.",
     [
-      gap("I am ___ a letter to my aunt.", ["writeing", "writing", "write", "writes"], 1, "האות השקטה נופלת: I am writing a letter."),
+      gap("I am ___ a letter to my aunt.", ["writeing", "writing", "write", "writes"], 1, "האות השקטה בסוף נופלת: I am writing a letter."),
       gap("The kids are ___ in the park.", ["runing", "run", "running", "runs"], 2, "מכפילים את העיצור: The kids are running in the park."),
       gap("Look! My dog is ___ in the lake.", ["swiming", "swim", "swims", "swimming"], 3, "מכפילים את העיצור: My dog is swimming in the lake."),
     ],
   ),
 
-  // --- Week 24: verb + to ----------------------------------------------------------
+  // --- Week 24: Verb + to ----------------------------------------------------
   lesson(
     "Want to, need to (רוצה ל…, צריך ל…)",
     "אחרי want ו-need בא to + פועל בסיס: I want to learn the piano. You need to sleep more. טעות נפוצה של דוברי עברית: I want learn, בלי to. באנגלית חובה to.",
@@ -1229,14 +1255,14 @@ export const A2_GRAMMAR = [
     [
       gap("It was raining, so we decided ___ at home.", ["stay", "to stay", "staying", "stayed"], 1, "אחרי decided בא to: We decided to stay at home."),
       gap("I hope ___ you soon.", ["see", "seeing", "seen", "to see"], 3, "אחרי hope בא to: I hope to see you soon."),
-      gap("They are planning ___ abroad next summer.", ["to travel", "travel", "travels", "travelled"], 0, "אחרי planning בא to: They are planning to travel abroad."),
+      gap("They are planning ___ abroad next summer.", ["to travel", "travel", "travels", "traveled"], 0, "אחרי planning בא to: They are planning to travel abroad."),
     ],
   ),
   lesson(
     "Would like to (הייתי רוצה ל…)",
-    "would like to היא דרך מנומסת לומר want to: I would like to order a pizza. Would you like to come with us? אחרי would like בא to + פועל.",
+    "would like to היא דרך מנומסת לומר want to: I would like to order a pizza. Would you like to come with us? בדיבור מקצרים: I'd like to. אחרי would like בא to + פועל.",
     [
-      gap("I would like ___ a pizza, please.", ["to order", "order", "ordering", "ordered"], 0, "אחרי would like בא to: I would like to order a pizza."),
+      gap("I'd like ___ a pizza, please.", ["to order", "order", "ordering", "ordered"], 0, "I'd like הוא I would like, ואחריו to: I'd like to order a pizza."),
       gap("___ you like to come with us?", ["Are", "Would", "Is", "Have"], 1, "שאלה מנומסת: Would you like to come with us?"),
       pick(
         "Which sentence is right?",
@@ -1258,7 +1284,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Learn to, try to (לומד ל…, מנסה ל…)",
-    "אחרי learn ו-try בא to + פועל: I'm learning to drive. She tried to open the door, but it was locked. learn to אומר ללמוד לעשות משהו, ו-try to אומר לנסות לעשות משהו.",
+    "אחרי learn בא to + פועל, וגם אחרי try בדרך כלל בא to: I'm learning to drive. She tried to open the door, but it was locked. learn to אומר ללמוד לעשות משהו, ו-try to אומר לנסות לעשות משהו.",
     [
       gap("My sister is learning ___.", ["to drive", "drive", "drives", "drove"], 0, "אחרי learning בא to: My sister is learning to drive."),
       gap("I tried ___ the door, but it was locked.", ["open", "opened", "to open", "opens"], 2, "אחרי tried בא to: I tried to open the door."),
@@ -1272,7 +1298,78 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 25: to + verb for purpose -----------------------------------------------
+  // --- Week 25: Let, make, look ----------------------------------------------
+  lesson(
+    "Let me help (let: מרשה ל…)",
+    "let אומר “מרשה ל…”. אחרי let + אדם בא פועל בסיס בלי to: Let me help. My mom lets me stay up late. טעות נפוצה של דוברי עברית: let me to help. עם he או she אומרים lets, ובשלילה doesn't let.",
+    [
+      gap("My mom lets me ___ up late on Fridays.", ["to stay", "staying", "stay", "stays"], 2, "אחרי lets me בא פועל בסיס בלי to: My mom lets me stay up late on Fridays."),
+      gap("Let me ___ you with your bag.", ["help", "to help", "helping", "helps"], 0, "אחרי let me בא פועל בסיס: Let me help you with your bag."),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["My dad doesn't let me to play outside at night.", "My dad doesn't lets me play outside at night.", "My dad doesn't let me playing outside at night.", "My dad doesn't let me play outside at night."],
+        3,
+        "doesn't let + אדם + פועל בסיס: My dad doesn't let me play outside at night.",
+      ),
+    ],
+  ),
+  lesson(
+    "The film made me cry (make: גורם ל…)",
+    "make + אדם + פועל אומר “גורם למישהו לעשות משהו” או “מכריח אותו”: The film made me cry. She made us wait. גם כאן בא פועל בסיס בלי to. טעות נפוצה: made me to cry או made me crying.",
+    [
+      gap("The sad film made me ___.", ["to cry", "cry", "crying", "cried"], 1, "אחרי made me בא פועל בסיס: The sad film made me cry."),
+      gap("That joke always makes my dad ___.", ["laughing", "to laugh", "laughs", "laugh"], 3, "אחרי makes my dad בא פועל בסיס: That joke always makes my dad laugh."),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["She made us waiting for an hour.", "She made us wait for an hour.", "She made us to wait for an hour.", "She make us waited for an hour."],
+        1,
+        "made + אדם + פועל בסיס: She made us wait for an hour.",
+      ),
+    ],
+  ),
+  lesson(
+    "You look tired (look, sound, taste + תואר)",
+    "אחרי look, feel, seem, sound ו-taste בא שם תואר ולא תואר פועל כמו sadly: You look tired. That sounds great. This soup tastes good. הפעלים האלה מתארים איך משהו נראה, נשמע או טעים, ולא איך עושים פעולה. טעות נפוצה: looks sadly או tastes nicely.",
+    [
+      gap("This soup tastes ___.", ["slowly", "good", "well", "kindly"], 1, "אחרי tastes בא שם תואר: This soup tastes good."),
+      gap("You look ___. Did you sleep badly?", ["tiredly", "to tired", "tired", "is tired"], 2, "אחרי look בא שם תואר: You look tired."),
+      gap("A trip to the beach? That sounds ___!", ["great", "greatly", "slowly", "happily"], 0, "אחרי sounds בא שם תואר: That sounds great!"),
+    ],
+  ),
+  lesson(
+    "It made her happy (make + תואר)",
+    "make + מישהו או משהו + שם תואר אומר “גרם לו להיות…”: The news made her happy. Loud music makes me tired. שם התואר מתאר את המצב החדש. טעות נפוצה: made her happily או made her to be happy.",
+    [
+      gap("The good news made my grandma very ___.", ["happily", "to happy", "happiness", "happy"], 3, "אחרי made + אדם בא שם תואר: The good news made my grandma very happy."),
+      gap("Loud music makes me ___.", ["tired", "tiredly", "to tired", "is tired"], 0, "אחרי makes me בא שם תואר: Loud music makes me tired."),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["The sun made hot the room.", "The sun made the room to hot.", "The sun made the room hot.", "The sun made the room hotly."],
+        2,
+        "make + דבר + שם תואר: The sun made the room hot.",
+      ),
+    ],
+  ),
+  lesson(
+    "It's easy to make (It's + תואר + to)",
+    "כדי לומר משהו על פעולה אומרים It's + שם תואר + to + פועל: It's easy to make. It's important to sleep well. בעברית אומרים “קל להכין” בלי “זה”, אבל באנגלית חייבים It's בהתחלה. טעות נפוצה: Is easy to make.",
+    [
+      gap("___ important to sleep well.", ["Is", "It", "It's", "Are"], 2, "צריך It's בהתחלה: It's important to sleep well."),
+      gap("This cake is great, and it's easy ___.", ["make", "to make", "made", "makes"], 1, "אחרי it's easy בא to + פועל: It's easy to make."),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["Is dangerous to swim here at night.", "It's dangerous swim here at night.", "It dangerous to swim here at night.", "It's dangerous to swim here at night."],
+        3,
+        "It's + שם תואר + to + פועל: It's dangerous to swim here at night.",
+      ),
+    ],
+  ),
+
+  // --- Week 26: To + verb for purpose ----------------------------------------
   lesson(
     "To buy milk (בשביל מה?)",
     "כדי לומר למה עשינו משהו, משתמשים ב-to + פועל: I went to the shop to buy milk. She called me to say hello. בעברית אומרים “כדי לקנות”, ובאנגלית מספיק to: לא for buy ולא for to buy.",
@@ -1311,7 +1408,7 @@ export const A2_GRAMMAR = [
     "in order to אומר אותו דבר כמו to, רק בצורה קצת יותר רשמית: I got up early in order to catch the bus. אחרי in order to בא פועל בסיס. בדיבור רגיל מספיק to.",
     [
       gap("I got up early in order ___ catch the bus.", ["for", "to", "of", "that"], 1, "in order to + פועל: I got up early in order to catch the bus."),
-      gap("She studied hard in order to ___ well in the exam.", ["does", "doing", "do", "did"], 2, "אחרי in order to בא פועל בסיס: in order to do well in the exam."),
+      gap("She studied hard in order to ___ well on the test.", ["does", "doing", "do", "did"], 2, "אחרי in order to בא פועל בסיס: in order to do well on the test."),
       pick(
         "Which sentence means the same as: I went out to get some fresh air.",
         "איזה משפט אומר אותו דבר כמו: I went out to get some fresh air.",
@@ -1337,13 +1434,13 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 26: first conditional ----------------------------------------------------
+  // --- Week 27: First conditional --------------------------------------------
   lesson(
     "If it rains, we will stay (תנאי אפשרי)",
     "תנאי ראשון מדבר על משהו שאפשרי בעתיד: If it rains, we will stay at home. בחלק של if משתמשים בהווה פשוט, ובחלק השני ב-will. טעות נפוצה של דוברי עברית: If it will rain. אחרי if לא שמים will.",
     [
       gap("If it ___ tomorrow, we will stay at home.", ["will rain", "rains", "rained", "raining"], 1, "אחרי if בא הווה פשוט: If it rains tomorrow, we will stay at home."),
-      gap("If you study hard, you ___ do well in the exam.", ["will", "are", "did", "have"], 0, "בחלק השני בא will: You will do well in the exam."),
+      gap("If you study hard, you ___ do well on the test.", ["will", "are", "did", "have"], 0, "בחלק השני בא will: You will do well on the test."),
       pick(
         "Which sentence is right?",
         "איזה משפט נכון?",
@@ -1364,7 +1461,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "I'll call you if… (if באמצע המשפט)",
-    "אפשר להתחיל בחלק של will ולשים את if באמצע: I will call you if I have time. כש-if בא ראשון שמים פסיק: If I have time, I will call you. כש-if בא שני אין פסיק. הזמנים לא משתנים.",
+    "אפשר להתחיל בחלק של will ולשים את if באמצע: I will call you if I have time. כש-if בא ראשון שמים פסיק: If I have time, I will call you. כש-if בא שני בדרך כלל אין פסיק. הזמנים לא משתנים.",
     [
       gap("I will call you if I ___ time.", ["have", "will have", "had", "having"], 0, "אחרי if בא הווה פשוט: I will call you if I have time."),
       gap("Mom ___ be angry if you come home late tonight.", ["is", "does", "did", "will"], 3, "בחלק הראשי בא will: Mom will be angry if you come home late tonight."),
@@ -1402,14 +1499,14 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 27: zero conditional --------------------------------------------------------
+  // --- Week 28: Zero conditional ---------------------------------------------
   lesson(
     "If you heat ice, it melts (עובדות)",
     "תנאי אפס מדבר על דברים שתמיד נכונים, כמו עובדות במדע: If you heat ice, it melts. If you mix blue and yellow, you get green. בשני החלקים משתמשים בהווה פשוט.",
     [
       gap("If you heat ice, it ___.", ["melted", "will melts", "melts", "melting"], 2, "עובדה: הווה פשוט בשני החלקים: If you heat ice, it melts."),
       gap("If you mix blue and yellow, you ___ green.", ["get", "got", "getting", "gets"], 0, "עם you בהווה: If you mix blue and yellow, you get green."),
-      gap("Water boils if you ___ it to 100 degrees.", ["heats", "heated", "heating", "heat"], 3, "אחרי if בהווה עם you: if you heat it to 100 degrees."),
+      gap("Plants don't grow if you ___ give them water.", ["doesn't", "didn't", "not", "don't"], 3, "עובדה, הווה פשוט עם you: Plants don't grow if you don't give them water."),
     ],
   ),
   lesson(
@@ -1461,7 +1558,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 28: time clauses ------------------------------------------------------------
+  // --- Week 29: Time clauses -------------------------------------------------
   lesson(
     "When I get home (when בעתיד)",
     "כשמדברים על העתיד, אחרי when משתמשים בהווה פשוט ולא ב-will: When I get home, I will call you. When she arrives, we will eat. בעברית אומרים “כשאגיע”, אבל באנגלית: when I arrive, ולא when I will arrive.",
@@ -1483,7 +1580,7 @@ export const A2_GRAMMAR = [
     [
       gap("I will wash my hands before I ___.", ["will eat", "ate", "eat", "eating"], 2, "אחרי before בא הווה פשוט: before I eat."),
       gap("After we ___ the test, we will go out.", ["finish", "will finish", "finished", "finishing"], 0, "אחרי after בא הווה פשוט: After we finish the test, we will go out."),
-      gap("She will close the window ___ she goes out.", ["after", "before", "since", "ago"], 1, "קודם סוגרים ואז יוצאים: She will close the window before she goes out."),
+      gap("She will put on her coat ___ she goes out.", ["after", "before", "since", "ago"], 1, "קודם לובשים מעיל ואז יוצאים: She will put on her coat before she goes out."),
     ],
   ),
   lesson(
@@ -1526,7 +1623,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 29: relative clauses ------------------------------------------------------------
+  // --- Week 30: Relative clauses ---------------------------------------------
   lesson(
     "The man who lives here (who לאנשים)",
     "who מחבר בין אדם למידע עליו, כמו “ש…” בעברית: The man who lives next door is a doctor. I have a friend who speaks three languages. משתמשים ב-who לאנשים.",
@@ -1603,7 +1700,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 30: pronouns: mine, whose, myself ---------------------------------------------------
+  // --- Week 31: Pronouns: mine, whose, myself --------------------------------
   lesson(
     "Mine and yours (שלי, שלך)",
     "mine (שלי) ו-yours (שלך) באים במקום שם העצם, ואין אחריהם שם עצם: This bag is mine. Is this pen yours? לא אומרים This is mine bag. כשיש שם עצם אומרים my bag.",
@@ -1653,16 +1750,16 @@ export const A2_GRAMMAR = [
       gap("My sister and I always help ___.", ["each other", "us", "ours", "we"], 0, "כל אחת עוזרת לשנייה: My sister and I always help each other."),
       gap("Those two friends call ___ every day.", ["themselves", "each other", "theirs", "they"], 1, "כל אחד מתקשר לשני: Those two friends call each other every day."),
       pick(
-        "Which sentence is right?",
-        "איזה משפט נכון?",
-        ["Is this book your or mine?", "Is this book yours or my?", "Is this book you or me?", "Is this book yours or mine?"],
+        "I write to my cousin, and my cousin writes to me. Which sentence says this?",
+        "אני כותב לבן הדוד שלי, והוא כותב לי. איזה משפט אומר את זה?",
+        ["We write to ourselves.", "We write to us.", "We write each other to.", "We write to each other."],
         3,
-        "בלי שם עצם אחרי: Is this book yours or mine?",
+        "כל אחד כותב לשני: We write to each other.",
       ),
     ],
   ),
 
-  // --- Week 31: Prepositions of movement --------------------------------------
+  // --- Week 32: Prepositions of movement -------------------------------------
   lesson(
     "Into / out of (לתוך, מתוך)",
     "into מראה תנועה אל תוך מקום: She walked into the room. out of מראה תנועה החוצה: He came out of the house. טעות נפוצה היא לשכוח את of: אומרים He got out of the car ולא He got out the car.",
@@ -1698,7 +1795,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "To / towards / past (אל, לכיוון, על פני)",
-    "to היא אל המקום, ומגיעים אליו: I got to the station. towards היא לכיוון, אבל לא בטוח שמגיעים: The dog ran towards me. past היא עוברים ליד משהו וממשיכים בלי לעצור: The bus went past my house.",
+    "to היא אל המקום, ומגיעים אליו: I got to the station. towards היא לכיוון, אבל לא בטוח שמגיעים: The dog ran towards me. past היא לעבור ליד משהו ולהמשיך בלי לעצור: The bus went past my house.",
     [
       gap("I got ___ the station at eight o'clock and took the train.", ["to", "towards", "past", "along"], 0, "הגעתי אל התחנה: I got to the station."),
       gap("The dog saw me and ran ___ me, but it stopped before it got to me.", ["past", "towards", "into", "to"], 1, "רץ לכיווני ולא הגיע: The dog ran towards me."),
@@ -1711,23 +1808,23 @@ export const A2_GRAMMAR = [
     [
       gap("The horse jumped ___ the wall.", ["under", "over", "through", "around"], 1, "קופצים מעל הקיר: The horse jumped over the wall."),
       gap("The kids ran ___ the tree in a circle.", ["around", "over", "under", "across"], 0, "במעגל זה מסביב: The kids ran around the tree."),
-      gap("The ball went ___ the bed, so I can't see it.", ["over", "across", "under", "up"], 2, "הכדור מתחת למיטה ולכן לא רואים אותו: The ball went under the bed."),
+      gap("The ball went ___ the bed, and now it's on the floor in the dark below it.", ["over", "across", "under", "up"], 2, "הכדור נמצא מתחת למיטה: The ball went under the bed."),
     ],
   ),
 
-  // --- Week 32: Phrasal verbs -------------------------------------------------
+  // --- Week 33: Phrasal verbs ------------------------------------------------
   lesson(
     "Wake up / get up (להתעורר, לקום)",
     "יש פעלים שבאים עם מילה קטנה כמו up או off, והמילה הזאת משנה את המשמעות. wake up היא להתעורר ולפקוח עיניים, get up היא לקום מהמיטה: I wake up at seven, but I get up at a quarter past seven. בעבר: woke up, got up.",
     [
       gap("I ___ up at seven, but I stay in bed for ten more minutes.", ["wake", "get", "stand", "go"], 0, "מתעוררים ונשארים במיטה: I wake up at seven."),
-      gap("After ten minutes in bed, I ___ up and go to the bathroom.", ["wake", "get", "look", "put"], 1, "קמים מהמיטה: I get up and go to the bathroom."),
+      gap("I'm awake, but I stay in bed for ten minutes. Then I ___ up and go to the bathroom.", ["wake", "get", "look", "put"], 1, "קמים מהמיטה: I get up and go to the bathroom."),
       gap("Yesterday she ___ up very late, at eleven o'clock.", ["woke", "waked", "wake", "waking"], 0, "העבר של wake הוא woke: she woke up very late."),
     ],
   ),
   lesson(
     "Put on / take off (ללבוש, להוריד)",
-    "put on היא ללבוש או לשים על הגוף: Put on your coat. take off היא להוריד: Take off your shoes. אפשר גם Put your coat on. עם it או them המילה חייבת להיות באמצע: Take it off, ולא Take off it.",
+    "put on היא ללבוש או לשים על הגוף: Put on your coat. take off היא להוריד: Take off your shoes. אפשר גם Put your coat on. עם it או them המילה on או off חייבת לבוא באמצע: Take it off, ולא Take off it.",
     [
       gap("It's cold outside. ___ on your coat.", ["Put", "Take", "Turn", "Get"], 0, "לובשים מעיל: Put on your coat."),
       gap("Please take ___ your shoes before you come in.", ["on", "up", "off", "out"], 2, "מורידים נעליים: take off your shoes."),
@@ -1745,8 +1842,8 @@ export const A2_GRAMMAR = [
     "turn on היא להדליק אור, מחשב או טלוויזיה: Turn on the light. turn off היא לכבות: Turn off the TV. גם כאן עם it או them: Turn it on, Turn them off.",
     [
       gap("It's dark in here. Can you turn ___ the light?", ["off", "on", "up", "out"], 1, "בחושך מדליקים: turn on the light."),
-      gap("Please turn ___ your phone in the cinema.", ["on", "in", "over", "off"], 3, "בקולנוע מכבים את הטלפון: turn off your phone."),
-      gap("I'm not watching the TV. Please turn it ___.", ["off", "on", "in", "up"], 0, "לא צופים, אז מכבים: Please turn it off."),
+      gap("Please turn ___ your phone in class.", ["on", "in", "over", "off"], 3, "בשיעור מכבים את הטלפון: turn off your phone."),
+      gap("I'm not watching TV. Please turn it ___.", ["off", "on", "in", "up"], 0, "לא צופים, אז מכבים: Please turn it off."),
     ],
   ),
   lesson(
@@ -1755,7 +1852,7 @@ export const A2_GRAMMAR = [
     [
       gap("I can't find my keys. I'm looking ___ them.", ["after", "at", "for", "up"], 2, "מחפשים: I'm looking for them."),
       gap("My grandmother ___ after the baby when my parents are at work.", ["looks", "sees", "watches", "finds"], 0, "שומרים על התינוק: My grandmother looks after the baby."),
-      gap("Can you look ___ my dog and give it food while I'm on holiday?", ["for", "after", "at", "into"], 1, "לטפל בכלב: look after my dog."),
+      gap("Can you look ___ my dog and give it food while I'm away?", ["for", "after", "at", "into"], 1, "לטפל בכלב: look after my dog."),
     ],
   ),
   lesson(
@@ -1768,7 +1865,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 33: Passive: present simple ---------------------------------------
+  // --- Week 34: Passive: present simple --------------------------------------
   lesson(
     "Is made / are made (סביל בהווה)",
     "בסביל חשוב מה קורה לדבר, ולא מי עשה. בונים אותו כך: is או are + צורה שלישית של הפועל: Cheese is made from milk. These cars are made in big factories. is ליחיד ו-are לרבים.",
@@ -1791,7 +1888,7 @@ export const A2_GRAMMAR = [
     "By + who did it (על ידי)",
     "כשרוצים לומר מי עשה את הפעולה בסביל, מוסיפים by, כמו ״על ידי״ בעברית: This game is played by many people. The food is cooked by my father every Friday. אם לא חשוב מי עשה, משמיטים את by.",
     [
-      gap("The food is cooked ___ my father every Friday.", ["from", "of", "by", "with"], 2, "מי שעושה בא אחרי by: cooked by my father."),
+      gap("The food is cooked ___ my father every Friday.", ["from", "of", "by", "at"], 2, "מי שעושה בא אחרי by: cooked by my father."),
       gap("This game is played ___ many people.", ["by", "from", "of", "at"], 0, "על ידי אנשים רבים: played by many people."),
       gap("The emails ___ answered by the teacher every day.", ["is", "be", "are", "was"], 2, "emails ברבים ובהווה: The emails are answered by the teacher."),
     ],
@@ -1802,7 +1899,7 @@ export const A2_GRAMMAR = [
     [
       gap("___ this bag made of paper?", ["Does", "Is", "Are", "Do"], 1, "bag ביחיד: Is this bag made of paper?"),
       gap("Where ___ these shoes made?", ["is", "do", "are", "does"], 2, "shoes ברבים: Where are these shoes made?"),
-      gap("Rice ___ grown in cold countries.", ["isn't", "aren't", "doesn't", "don't"], 0, "rice ביחיד ובסביל: Rice isn't grown in cold countries."),
+      gap("Rice ___ grown in very cold countries.", ["isn't", "aren't", "doesn't", "don't"], 0, "rice ביחיד ובסביל: Rice isn't grown in very cold countries."),
     ],
   ),
   lesson(
@@ -1821,7 +1918,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 34: Passive: past simple ------------------------------------------
+  // --- Week 35: Passive: past simple -----------------------------------------
   lesson(
     "Was / were + past participle (סביל בעבר)",
     "סביל בעבר בונים עם was ליחיד או were לרבים + צורה שלישית: The window was broken yesterday. The cakes were eaten. בדיוק כמו בהווה, רק is ו-are הופכים ל-was ו-were.",
@@ -1837,7 +1934,7 @@ export const A2_GRAMMAR = [
     [
       gap("This bridge was ___ a hundred years ago.", ["build", "built", "builded", "building"], 1, "הצורה השלישית של build היא built: This bridge was built."),
       gap("The letter was ___ with a black pen.", ["write", "wrote", "written", "writing"], 2, "הצורה השלישית של write היא written: The letter was written with a black pen."),
-      gap("These photos were ___ on our holiday.", ["taken", "took", "take", "taking"], 0, "הצורה השלישית של take היא taken: These photos were taken."),
+      gap("These photos were ___ on our trip.", ["taken", "took", "take", "taking"], 0, "הצורה השלישית של take היא taken: These photos were taken."),
     ],
   ),
   lesson(
@@ -1874,7 +1971,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 35: Subject and indirect questions ---------------------------------
+  // --- Week 36: Subject and indirect questions -------------------------------
   lesson(
     "Who called? (שאלה על הנושא)",
     "כשמילת השאלה היא הנושא, כלומר שואלים מי עשה, לא משתמשים ב-do או did. הפועל בא כמו במשפט רגיל: Who called you? Who ate my cake? טעות נפוצה: Who did ate my cake?",
@@ -1939,7 +2036,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 36: Linking words ---------------------------------------------------
+  // --- Week 37: Linking words ------------------------------------------------
   lesson(
     "Although (למרות ש)",
     "although היא ״למרות ש״ ומחברת שני רעיונות מנוגדים: Although it was cold, we went to the beach. טעות נפוצה של דוברי עברית היא להוסיף גם but: לא אומרים Although it was cold, but we went.",
@@ -1969,7 +2066,7 @@ export const A2_GRAMMAR = [
     "כדי לספר סדר של פעולות משתמשים ב-first (קודם), then או after that (אחר כך), ו-finally (לבסוף): First, I wash my face. Then I eat breakfast. After that, I go to school. Finally, I come home.",
     [
       gap("___, I wake up. Then I wash my face.", ["Finally", "First", "After that", "Then"], 1, "הפעולה הראשונה: First, I wake up."),
-      gap("First, mix the eggs and milk. ___ that, put them in the oven.", ["After", "Then", "Finally", "First"], 0, "אחרי זה: After that, put them in the oven."),
+      gap("First, mix the eggs and milk. ___ that, add the sugar.", ["After", "Then", "Finally", "First"], 0, "אחרי זה: After that, add the sugar."),
       gap("We walked all day, and ___ we got to the hotel at nine.", ["first", "finally", "before", "after"], 1, "בסוף הדרך: and finally we got to the hotel."),
     ],
   ),
@@ -1984,7 +2081,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "So or because? (לכן או כי: חזרה)",
-    "because מציגה סיבה (כי): I stayed home because I was ill. so מציגה תוצאה (לכן): I was ill, so I stayed home. טעות נפוצה היא להשתמש בשתיהן יחד: לא אומרים Because I was ill, so I stayed home.",
+    "because מציגה סיבה (כי): I stayed home because I was sick. so מציגה תוצאה (לכן): I was sick, so I stayed home. טעות נפוצה היא להשתמש בשתיהן יחד: לא אומרים Because I was sick, so I stayed home.",
     [
       gap("I was hungry, ___ I made a sandwich.", ["because", "so", "although", "however"], 1, "תוצאה: I was hungry, so I made a sandwich."),
       gap("We took a taxi ___ it was late.", ["so", "however", "because", "then"], 2, "סיבה: We took a taxi because it was late."),
@@ -1998,7 +2095,7 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 37: -ed or -ing adjectives; so and such ------------------------------
+  // --- Week 38: -ed or -ing adjectives; so and such --------------------------
   lesson(
     "Bored or boring? (משועמם או משעמם)",
     "תואר כמו bored מתאר איך אדם מרגיש: I am bored (אני משועמם). תואר כמו boring מתאר את הדבר שגורם להרגשה: The film is boring (הסרט משעמם). טעות נפוצה: I am boring פירושו ״אני משעמם את אחרים״!",
@@ -2013,7 +2110,7 @@ export const A2_GRAMMAR = [
     "interested מתאר אדם שמתעניין, ואחריה באה in: I'm interested in history. interesting מתאר דבר מעניין: History is interesting. אותו דבר עם excited (נרגש) ו-exciting (מרגש).",
     [
       gap("I'm very ___ in animals.", ["interesting", "interested", "interest", "interests"], 1, "אדם שמתעניין: I'm very interested in animals."),
-      gap("The football match was really ___. We shouted all the time!", ["exciting", "excited", "excitings", "excitingly"], 0, "המשחק גורם להתרגשות: The match was really exciting."),
+      gap("The football game was really ___. We shouted all the time!", ["exciting", "excited", "excitings", "excitingly"], 0, "המשחק גורם להתרגשות: The game was really exciting."),
       gap("She is interested ___ music.", ["on", "at", "in", "for"], 2, "אחרי interested באה in: She is interested in music."),
     ],
   ),
@@ -2028,7 +2125,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "So + adjective (כל כך)",
-    "so היא ״כל כך״ ובאה לפני תואר בלבד, בלי שם עצם: It's so hot today! The film was so funny. אפשר להוסיף that ואחריה התוצאה: I was so tired that I slept for twelve hours.",
+    "so היא ״כל כך״ ובאה לפני תואר שאין אחריו שם עצם: It's so hot today! The film was so funny. אפשר להוסיף that ואחריה התוצאה: I was so tired that I slept for twelve hours.",
     [
       gap("It's ___ hot today!", ["such", "so", "such a", "too much"], 1, "לפני תואר לבד: It's so hot today!"),
       gap("She was so happy ___ she cried.", ["that", "because", "so", "than"], 0, "so + תואר + that + תוצאה: She was so happy that she cried."),
@@ -2037,7 +2134,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Such a + adjective + noun (כזה)",
-    "such a או such an באות לפני תואר + שם עצם ביחיד: It's such a nice day! She is such a good friend. ברבים או בלי ספירה אין a: They are such good friends. השוו: so nice, אבל such a nice day.",
+    "such a או such an באות לפני תואר + שם עצם ביחיד: It's such a nice day! She is such a good friend. ברבים, או עם שם עצם שלא סופרים, אין a: They are such good friends. השוו: so nice, אבל such a nice day.",
     [
       gap("It's ___ beautiful day!", ["so", "such", "such a", "so a"], 2, "לפני תואר ושם עצם ביחיד: It's such a beautiful day!"),
       gap("They are ___ kind people.", ["so", "such a", "so a", "such"], 3, "ברבים בלי a: They are such kind people."),
@@ -2051,12 +2148,12 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 38: Say and tell; reported speech ---------------------------------
+  // --- Week 39: Say and tell; reported speech --------------------------------
   lesson(
     "Say or tell? (אמר או סיפר)",
-    "אחרי tell בא האדם ששומע: She told me the news. אחרי say לא בא אדם ישירות: She said hello. אם רוצים להזכיר אדם עם say, מוסיפים to: She said to me. טעות נפוצה של דוברי עברית: She said me.",
+    "אחרי tell בא בדרך כלל האדם ששומע: She told me the news. אחרי say לא בא אדם ישירות: She said hello. אם רוצים להזכיר אדם עם say, מוסיפים to: She said to me. טעות נפוצה של דוברי עברית: She said me.",
     [
-      gap("She ___ me a funny story.", ["said", "told", "say", "says"], 1, "אחרי האדם בא tell: She told me a funny story."),
+      gap("She ___ me a funny story.", ["said", "told", "say", "says"], 1, "כשהאדם ששומע בא מיד אחרי הפועל, משתמשים ב-tell: She told me a funny story."),
       gap("He ___ goodbye and left.", ["told", "tell", "said", "tells"], 2, "בלי אדם אחרי הפועל: He said goodbye."),
       pick(
         "Which sentence is correct?",
@@ -2069,7 +2166,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "He said that… (הוא אמר ש)",
-    "כדי לספר מה מישהו אמר משתמשים ב-said ואחריו המשפט: He said (that) he was hungry. את that אפשר להשמיט. אחרי said לא בא האדם ששמע, אלא מיד that או המשפט.",
+    "כדי לספר מה מישהו אמר משתמשים ב-said ואחריו המשפט: He said (that) he was hungry. את that אפשר להשמיט. אחרי said לא בא ישירות האדם ששמע, אלא מיד that או המשפט.",
     [
       gap("He said ___ he was tired.", ["that", "what", "to", "me"], 0, "אחרי said בא that: He said that he was tired."),
       gap("My mother ___ that dinner was ready.", ["told", "said", "talked", "spoke"], 1, "בלי אדם אחרי הפועל: My mother said that dinner was ready."),
@@ -2078,7 +2175,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "She told me that… (היא אמרה לי ש)",
-    "אחרי told חייב לבוא האדם ששמע: She told me (that) she was busy. They told us that they were late. טעות נפוצה: She told that she was busy, בלי אדם. גם לא אומרים told to me.",
+    "כשמספרים מה מישהו אמר, אחרי told חייב לבוא האדם ששמע: She told me (that) she was busy. They told us that they were late. טעות נפוצה: She told that she was busy, בלי אדם. גם לא אומרים told to me.",
     [
       gap("She told ___ that she was busy.", ["to me", "me", "that", "for me"], 1, "told + אדם: She told me that she was busy."),
       gap("The teacher ___ us that the test was easy.", ["told", "said", "say", "talk"], 0, "יש אדם אחרי הפועל, לכן told: The teacher told us."),
@@ -2095,9 +2192,9 @@ export const A2_GRAMMAR = [
     "Am, is → was (הזמן זז אחורה)",
     "כשמספרים מה מישהו אמר בעבר, הפועל בדרך כלל זז צעד אחורה: am או is → was, are → were, like → liked, can → could, will → would. “I am tired,” he said → He said he was tired.",
     [
-      gap("Yesterday she said: “I am hungry.” She said she ___ hungry.", ["was", "is", "am", "were"], 0, "am זז אחורה ל-was: She said she was hungry."),
-      gap("Last year they said: “We are happy here.” They said they ___ happy there.", ["was", "are", "were", "is"], 2, "are זז אחורה ל-were: They said they were happy there."),
-      gap("Yesterday he said: “I like the film.” He said he ___ the film.", ["likes", "liked", "like", "liking"], 1, "like זז אחורה ל-liked: He said he liked the film."),
+      gap("Yesterday she said: “I am hungry.” She said she ___ hungry.", ["was", "be", "am", "were"], 0, "am זז אחורה ל-was: She said she was hungry."),
+      gap("Last year they said: “We are happy here.” They said they ___ happy there.", ["was", "is", "were", "am"], 2, "are זז אחורה ל-were: They said they were happy there."),
+      gap("Yesterday he said: “I like the film.” He said he ___ the film.", ["liking", "liked", "like", "is like"], 1, "like זז אחורה ל-liked: He said he liked the film."),
     ],
   ),
   lesson(
@@ -2105,7 +2202,7 @@ export const A2_GRAMMAR = [
     "חזרה על הכול: say בלי אדם, tell עם אדם, that אפשר להשמיט, והזמן זז אחורה. “I need help,” he said to me → He told me he needed help. “I'm cold,” she said → She said she was cold.",
     [
       gap("“I need help,” he said to me. He ___ me he needed help.", ["said", "told", "say", "asked to"], 1, "יש אדם אחרי הפועל: He told me he needed help."),
-      gap("“I want to go home,” she said last night. She said she ___ to go home.", ["want", "wants", "wanted", "wanting"], 2, "want זז אחורה ל-wanted: She said she wanted to go home."),
+      gap("“I want to go home,” she said last night. She said she ___ to go home.", ["want", "is want", "wanted", "wanting"], 2, "want זז אחורה ל-wanted: She said she wanted to go home."),
       pick(
         "Which sentence is correct?",
         "איזה משפט נכון?",
@@ -2116,79 +2213,32 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 39: Tenses review --------------------------------------------------
-  lesson(
-    "Every day or right now? (חזרה: הווה פשוט וממושך)",
-    "הווה פשוט הוא להרגלים ועובדות (every day, usually): I walk to school every day. הווה ממושך הוא למה שקורה עכשיו (now, Look!): I'm walking to school now. פעלים כמו know, like ו-want בדרך כלל לא באים בצורה ממושכת: אומרים I know ולא I am knowing.",
-    [
-      gap("Look! The baby ___.", ["sleeps", "is sleeping", "sleep", "slept"], 1, "Look! מראה שזה קורה עכשיו: The baby is sleeping."),
-      gap("My father usually ___ to work by bus.", ["goes", "is going", "go", "going"], 0, "usually מראה הרגל: My father usually goes to work by bus."),
-      gap("I ___ the answer to this question.", ["am knowing", "knowing", "knows", "know"], 3, "know לא בא בצורה ממושכת: I know the answer."),
-    ],
-  ),
-  lesson(
-    "Was doing or did? (חזרה: עבר פשוט וממושך)",
-    "עבר פשוט הוא לפעולה שהסתיימה: I went, I ate. עבר ממושך הוא לפעולה שהייתה באמצע: I was eating. ביחד: I was having a shower when the phone rang. אחרי while בא בדרך כלל עבר ממושך.",
-    [
-      gap("I was having a shower when the phone ___.", ["rang", "was ringing", "rings", "ring"], 0, "הפעולה הקצרה שהפריעה בעבר פשוט: when the phone rang."),
-      gap("While we ___ TV, the lights went out.", ["watched", "were watching", "watch", "are watching"], 1, "אחרי while עבר ממושך: While we were watching TV."),
-      gap("Yesterday I ___ to the shop and bought some milk.", ["go", "going", "was going", "went"], 3, "פעולות שהסתיימו אחת אחרי השנייה: I went to the shop and bought some milk."),
-    ],
-  ),
-  lesson(
-    "Have seen or saw? (חזרה: present perfect ועבר)",
-    "present perfect (have + צורה שלישית) הוא בלי זמן מוגדר, או עם ever, never, since: Have you ever been to a concert? עבר פשוט הוא עם זמן מוגדר: yesterday, last year, ago. טעות נפוצה: I have seen him yesterday.",
-    [
-      gap("I ___ him yesterday.", ["have seen", "saw", "see", "has seen"], 1, "עם yesterday עבר פשוט: I saw him yesterday."),
-      gap("___ you ever been to a big concert?", ["Have", "Did", "Were", "Has"], 0, "עם ever ו-been: Have you ever been to a big concert?"),
-      gap("We ___ in this house since 2015.", ["live", "lived", "have lived", "are living"], 2, "עם since: We have lived in this house since 2015."),
-    ],
-  ),
-  lesson(
-    "Will or going to? (חזרה: עתיד)",
-    "going to הוא לתוכנית שכבר החלטנו עליה, או כשרואים סימן עכשיו: Look at those clouds! It's going to rain. will הוא להחלטה ברגע הדיבור, להבטחה או להצעה: The phone is ringing. I'll answer it.",
-    [
-      gap("Look at those black clouds! It ___ rain.", ["will", "is going to", "going to", "goes to"], 1, "רואים סימן עכשיו: It is going to rain."),
-      gap("The phone is ringing. — OK, I ___ answer it.", ["am going to", "will", "going to", "am"], 1, "החלטה ברגע הדיבור: I will answer it."),
-      gap("We bought the tickets last week. We ___ visit my aunt on Saturday.", ["will", "going", "goes to", "are going to"], 3, "תוכנית שכבר החלטנו עליה: We are going to visit my aunt."),
-    ],
-  ),
-  lesson(
-    "Choose the tense (בחרו את הזמן)",
-    "כדי לבחור זמן מחפשים רמז במשפט: every day או usually → הווה פשוט; now → הווה ממושך; yesterday או ago → עבר פשוט; ever, never, since → present perfect; tomorrow או next → עתיד.",
-    [
-      gap("My brother ___ in a hospital. He has worked there for five years.", ["works", "is working", "worked", "will work"], 0, "עבודה קבועה היא עובדה: My brother works in a hospital."),
-      gap("Two years ago we ___ to a new city.", ["have moved", "moved", "move", "are moving"], 1, "עם ago עבר פשוט: Two years ago we moved to a new city."),
-      gap("I've never ___ a horse.", ["rode", "ride", "ridden", "riding"], 2, "אחרי have באה הצורה השלישית: I've never ridden a horse."),
-    ],
-  ),
-
-  // --- Week 40: Everything together --------------------------------------------
+  // --- Week 40: Everything together ------------------------------------------
   lesson(
     "Final review: tenses (חזרה סופית: זמנים)",
     "חזרה על כל הזמנים: הווה פשוט וממושך, עבר פשוט וממושך, present perfect ו-used to. לפני שעונים מחפשים את רמז הזמן: when, already, every summer.",
     [
-      gap("He ___ dinner when I arrived.", ["was cooking", "cooks", "has cooked", "is cooking"], 0, "פעולה באמצע כשמשהו קרה: He was cooking dinner when I arrived."),
-      gap("I ___ already seen this film.", ["has", "did", "have", "am"], 2, "already עם present perfect: I have already seen this film."),
+      gap("My dad ___ the car when it started to rain.", ["was washing", "washes", "has washed", "is washing"], 0, "פעולה באמצע כשמשהו קרה: My dad was washing the car when it started to rain."),
+      gap("I ___ already finished my homework, so I can play now.", ["has", "did", "have", "am"], 2, "already עם present perfect: I have already finished my homework."),
       gap("When I was a child, I ___ to swim in the sea every summer.", ["use", "used", "am used", "using"], 1, "הרגל ישן: I used to swim in the sea."),
     ],
   ),
   lesson(
     "Final review: modals (חזרה סופית: פעלי עזר)",
-    "חזרה: can ו-could ליכולת, must ו-have to לחובה, must not לאיסור, don't have to כשלא צריך, should לעצה, might ל״אולי״. אחרי כולם בא פועל בצורה הבסיסית.",
+    "חזרה: can ו-could ליכולת, must ו-have to לחובה, mustn't (must not) לאיסור, don't have to כשלא צריך, should לעצה, might ל״אולי״. אחרי כולם בא פועל בצורה הבסיסית.",
     [
-      gap("You ___ use your phone during the test. It's not allowed.", ["must not", "don't have to", "should", "might"], 0, "אסור: You must not use your phone during the test."),
-      gap("It's Saturday, so I ___ get up early. There's no school.", ["must not", "don't have to", "must", "can't"], 1, "לא צריך: I don't have to get up early."),
-      gap("You look ill. You ___ see a doctor.", ["must not", "might not", "can't", "should"], 3, "עצה: You should see a doctor."),
+      gap("You ___ run near the swimming pool. It's dangerous.", ["mustn't", "don't have to", "should", "might"], 0, "אסור: You mustn't run near the swimming pool."),
+      gap("It's Saturday, so I ___ get up early. There's no school.", ["mustn't", "don't have to", "must", "can't"], 1, "לא צריך: I don't have to get up early."),
+      gap("You look sick. You ___ see a doctor.", ["mustn't", "might not", "can't", "should"], 3, "עצה: You should see a doctor."),
     ],
   ),
   lesson(
     "Final review: verbs and if (חזרה סופית: דפוסי פועל ותנאי)",
-    "חזרה: אחרי enjoy, finish ו-stop בא פועל בצורה כמו reading; אחרי want, decide ו-hope בא to + פועל. במשפט תנאי: If + הווה, ובחלק השני will: If it rains, we will stay at home.",
+    "חזרה: אחרי enjoy ו-finish בא פועל בצורה כמו reading; אחרי want, decide ו-hope בא to + פועל. במשפט תנאי: If + הווה, ובחלק השני will: If it rains, we will stay at home.",
     [
       gap("I enjoy ___ books in bed.", ["read", "to read", "reading", "reads"], 2, "אחרי enjoy בא פועל בצורה כמו reading: I enjoy reading books."),
       gap("She decided ___ a new bike.", ["buying", "to buy", "buy", "bought"], 1, "אחרי decide בא to: She decided to buy a new bike."),
-      gap("If it rains tomorrow, we ___ at home.", ["stay", "stayed", "are stay", "will stay"], 3, "תנאי ראשון: If it rains, we will stay at home."),
+      gap("If it rains tomorrow, we ___ at home.", ["staying", "stayed", "are stay", "will stay"], 3, "תנאי ראשון: If it rains, we will stay at home."),
     ],
   ),
   lesson(
