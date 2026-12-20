@@ -234,4 +234,5 @@ export type Screen =
   | "speaking"
   | "calendar"
   | "missions"
-  | "memorize";
+  | "memorize"
+  | "leveltest";

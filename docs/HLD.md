@@ -278,6 +278,12 @@ holds 40 weekly foci, one lesson per course day (200 lessons for the 199-day cou
 readings and 200 listenings (the last 114 of each in `scripts/content/passages-extra16.mjs`),
 one per course day; its words are still the generated pool.
 
+A1 and A2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
+20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
+`offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
+questions. 16 right answers (`LEVEL_TEST_PASS_RATIO` in `data/levelTest.ts`) move the learner
+up a level through `passLevelTest`, with the same notice and points as the automatic promotion.
+
 `scripts/check-curated.mjs` and `scripts/check-curated.test.mjs` check that the app's vocabulary
 gate shows every one of them. Past day 175 the generated rotation takes over.
 

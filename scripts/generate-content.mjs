@@ -769,6 +769,47 @@ function buildLevel(level, levelIdx) {
   return { vocabulary, lessons, quizzes, readings, listenings, speakings };
 }
 
+// --- End-of-level test ----------------------------------------------------------
+// For the levels with a written syllabus: 12 grammar questions taken evenly from
+// the whole course (one per stretch of lessons) and 8 word questions (meaning and
+// reverse, alternating) on words from across the level. Passing it moves the
+// learner up a level (src/data/levelTest.ts has the pass mark).
+const LEVEL_TEST_GRAMMAR = 12;
+const LEVEL_TEST_WORDS = 8;
+const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR };
+
+function buildLevelTest(level, vocabulary) {
+  const written = WRITTEN_SYLLABUS[level]?.();
+  if (!written) return null;
+  const rng = rngFrom(`${level}:level-test`);
+  const used = new Set();
+  const step = written.length / LEVEL_TEST_GRAMMAR;
+  const grammar = Array.from({ length: LEVEL_TEST_GRAMMAR }, (_, k) => {
+    for (let n = Math.floor(k * step); n < Math.floor((k + 1) * step); n++) {
+      const q = written[n].questions.find((x) => !used.has(x.question));
+      if (q) {
+        used.add(q.question);
+        return q;
+      }
+    }
+    throw new Error(`${level} level test: no free grammar question in stretch ${k}`);
+  });
+  const bank = [...new Map(vocabulary.flatMap((v) => v.words).map((w) => [w.word, w])).values()];
+  const pool = bank.map((w) => w.word);
+  const words = [];
+  for (const w of shuffle(rng, bank)) {
+    if (words.length === LEVEL_TEST_WORDS) break;
+    const q =
+      words.length % 2 === 0
+        ? buildMeaningMcq(rng, w, bank)
+        : buildReverseMcq(rng, w, [w], bank, pool.filter((x) => x !== w.word));
+    if (used.has(q.question)) continue;
+    used.add(q.question);
+    words.push(q);
+  }
+  return { questions: [...grammar, ...words] };
+}
+
 // --- Validation: schema + answer sanity --------------------------------------
 function validateQuestion(q, where) {
   if (typeof q.question !== "string" || !q.question) throw new Error(`${where}: empty question`);
@@ -800,6 +841,7 @@ function main() {
   // against the current level's bank alone.
   const vocabIndex = {};
   const courseLength = {};
+  const levelTests = {};
   for (let i = 0; i < LEVELS.length; i++) {
     const level = LEVELS[i];
 
@@ -828,6 +870,12 @@ function main() {
     courseLength[level] = Math.ceil(mergedBank.length / 5);
 
     const { vocabulary, lessons, quizzes, readings, listenings, speakings } = buildLevel(level, i);
+    const levelTest = buildLevelTest(level, vocabulary);
+    if (levelTest) {
+      validateQuestionSet(levelTest.questions, LEVEL_TEST_GRAMMAR + LEVEL_TEST_WORDS, `${level} level test`);
+      levelTest.questions.forEach((q, n) => validateQuestion(q, `${level} level test q${n}`));
+      levelTests[level] = levelTest;
+    }
 
     // Validate every generated question, and that each set has the right number
     // of distinct questions.
@@ -944,6 +992,8 @@ function main() {
   writeFileSync(join(OUT_DIR, "vocab-index.json"), JSON.stringify(vocabIndex, null, 0));
   // Lessons in a level's course (five words each); the app offers a restart after the last.
   writeFileSync(join(OUT_DIR, "course-length.json"), JSON.stringify(courseLength, null, 0));
+  // End-of-level tests, for the levels whose course has a written syllabus.
+  writeFileSync(join(OUT_DIR, "level-test.json"), JSON.stringify(levelTests, null, 0));
 
   console.table(summary);
   const total = summary.reduce(

@@ -357,10 +357,13 @@ HighFive/
 │   │   │   ├── c2.speaking.q3.json
 │   │   │   ├── c2.speaking.q4.json
 │   │   │   ├── course-length.json
+│   │   │   ├── level-test.json
 │   │   │   └── vocab-index.json
 │   │   ├── course-length.ts
 │   │   ├── extras.ts
 │   │   ├── level-vocabulary.ts
+│   │   ├── levelTest.test.ts
+│   │   ├── levelTest.ts
 │   │   ├── offline.test.ts
 │   │   ├── offline.ts
 │   │   ├── operations.test.ts
@@ -386,6 +389,8 @@ HighFive/
 │   │   ├── Dashboard.tsx
 │   │   ├── DialogueCoach.test.tsx
 │   │   ├── DialogueCoach.tsx
+│   │   ├── LevelTest.test.tsx
+│   │   ├── LevelTest.tsx
 │   │   ├── Listening.tsx
 │   │   ├── Memorize.tsx
 │   │   ├── Onboarding.tsx
