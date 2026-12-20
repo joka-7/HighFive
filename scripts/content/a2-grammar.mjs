@@ -7,7 +7,7 @@
 // checks it), so each lesson can be shown in order.
 //
 // Each lesson: a Hebrew explanation with English examples, then 3 questions.
-// 40 weeks are written: 200 lessons, covering the whole 199-day A2 course. The
+// 43 weeks are written: 215 lessons, covering the whole 215-day A2 course. The
 // topics follow the A2 items of the CEFR-J Grammar Profile and the usual A2
 // syllabus (Cambridge, English Profile).
 
@@ -29,7 +29,7 @@ const pick = (question, questionHe, options, correctIndex, explanation) => ({
 });
 const lesson = (title, explanation, questions) => ({ title, explanation, questions });
 
-/** The 40 weekly foci, in teaching order. */
+/** The 43 weekly foci, in teaching order. */
 export const A2_GRAMMAR_WEEKS = [
   { week: 1, title: "Past simple: irregular verbs", titleHe: "עבר פשוט: פעלים חריגים" },
   { week: 2, title: "Past simple: more irregular verbs, questions and negatives", titleHe: "עבר פשוט: עוד פעלים חריגים, שאלות ושלילה" },
@@ -70,7 +70,10 @@ export const A2_GRAMMAR_WEEKS = [
   { week: 37, title: "Linking words", titleHe: "מילות קישור" },
   { week: 38, title: "-ed or -ing adjectives; so and such", titleHe: "תארים ב-ed וב-ing; so ו-such" },
   { week: 39, title: "Say and tell; reported speech", titleHe: "say ו-tell; דיבור עקיף" },
-  { week: 40, title: "Everything together", titleHe: "חזרה כללית" },
+  { week: 40, title: "Offers, invitations and suggestions", titleHe: "הצעות, הזמנות ורעיונות" },
+  { week: 41, title: "Question tags", titleHe: "שאלות זנב: …, isn't it?" },
+  { week: 42, title: "Which, whose, something nice", titleHe: "which, whose ו-something nice" },
+  { week: 43, title: "Everything together", titleHe: "חזרה כללית" },
 ];
 
 export const A2_GRAMMAR = [
@@ -2213,7 +2216,202 @@ export const A2_GRAMMAR = [
     ],
   ),
 
-  // --- Week 40: Everything together ------------------------------------------
+  // --- Week 40: Offers, invitations and suggestions ------------------------
+  lesson(
+    "Would you like some cake? (הצעה והזמנה)",
+    "כדי להציע משהו אומרים Would you like + שם עצם: Would you like some juice? כדי להזמין אומרים Would you like to + פועל: Would you like to come to my party? זה לא כמו Do you like…? ששואל מה אוהבים באופן כללי. עונים: Yes, please או No, thank you, ולהזמנה: Yes, I'd love to!",
+    [
+      gap("___ you like some more cake? — Yes, please. It's delicious.", ["Would", "Do", "Are", "Did"], 0, "הצעה מנומסת: Would you like some more cake?"),
+      gap("Would you like ___ to my party on Friday?", ["come", "coming", "to come", "came"], 2, "בהזמנה בא to + פועל: Would you like to come to my party on Friday?"),
+      pick(
+        "Which question is an offer?",
+        "איזו שאלה היא הצעה?",
+        ["Do you like oranges?", "Did you eat an orange?", "Would you like an orange?", "Are oranges good for you?"],
+        2,
+        "מציעים עם Would you like: Would you like an orange?",
+      ),
+    ],
+  ),
+  lesson(
+    "Do you want me to help? (הצעת עזרה)",
+    "כדי להציע עזרה אומרים Can I help you? או Do you want me to + פועל: Do you want me to open the window? (רוצה שאפתח את החלון?). אחרי want me בא to + פועל. עונים: Yes, please או No, thanks. It's OK. טעות נפוצה של דוברי עברית: Do you want that I open the window?",
+    [
+      gap("It's hot in here. Do you want me ___ the window?", ["open", "to open", "opening", "that I open"], 1, "אחרי want me בא to + פועל: Do you want me to open the window?"),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["Do you want that I help you?", "Do you want me help you?", "Do you want me to help you?", "Do you want I help you?"],
+        2,
+        "want + me + to + פועל: Do you want me to help you?",
+      ),
+      gap("Can I carry your bag? — Yes, ___. Thank you!", ["let's", "I can", "you can't", "please"], 3, "עונים להצעת עזרה: Yes, please."),
+    ],
+  ),
+  lesson(
+    "Why don't we…? Let's… (בואו נעשה)",
+    "Why don't we + פועל היא לא שאלה אמיתית על “למה”, אלא הצעה: Why don't we have a picnic? (למה שלא נעשה פיקניק?). Let's + פועל היא הצעה ישירה יותר: Let's go for a walk. בשלילה: Let's not watch TV. טעות נפוצה: Why we don't go? או Why don't we to go?",
+    [
+      gap("Why don't we ___ a picnic in the park?", ["having", "to have", "have", "had"], 2, "אחרי why don't we בא פועל בסיס: Why don't we have a picnic in the park?"),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["Why we don't play a game?", "Why don't we playing a game?", "Why not we play a game?", "Why don't we play a game?"],
+        3,
+        "הסדר הוא Why don't we + פועל: Why don't we play a game?",
+      ),
+      gap("I'm tired of TV. ___ go for a walk!", ["Let's", "Let", "Lets us", "Why don't"], 0, "הצעה ישירה: Let's go for a walk!"),
+    ],
+  ),
+  lesson(
+    "How about going? (מה דעתך על…?)",
+    "How about או What about הם עוד דרך להציע: How about going to the zoo? What about pizza? אחריהם בא פועל עם סיומת אינג׳ (going) או שם עצם, ולא פועל בסיס. טעות נפוצה: How about go? או How about to go?",
+    [
+      gap("We need a present for Grandma. How about ___ her some flowers?", ["buy", "buying", "to buy", "bought"], 1, "אחרי how about בא פועל עם סיומת אינג׳: How about buying her some flowers?"),
+      gap("___ about watching a film tonight?", ["Why", "Who", "How", "Which"], 2, "הצעה: How about watching a film tonight?"),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["How about play tennis after school?", "How about to play tennis after school?", "How about plays tennis after school?", "How about playing tennis after school?"],
+        3,
+        "How about + פועל עם סיומת אינג׳: How about playing tennis after school?",
+      ),
+    ],
+  ),
+  lesson(
+    "Good idea! / Sorry, I can't (מסכימים ומסרבים)",
+    "כשמסכימים אומרים: Yes, please. Good idea! I'd love to. כשמסרבים בנימוס אומרים: No, thank you. Sorry, I can't. I'd love to, but… ומוסיפים סיבה קצרה. באנגלית No לבד או I don't want נשמעים לא מנומסים.",
+    [
+      gap("Would you like to come to the beach? — I'd love to, ___ I have a test tomorrow.", ["and", "but", "so", "because"], 1, "מסרבים בנימוס עם but: I'd love to, but I have a test tomorrow."),
+      pick(
+        "Would you like some soup? Which answer is polite?",
+        "Would you like some soup? איזו תשובה מנומסת?",
+        ["No. I don't want.", "I not want soup.", "No, thank you. I'm not hungry.", "No soup!"],
+        2,
+        "מסרבים בנימוס: No, thank you. I'm not hungry.",
+      ),
+      gap("Let's go to the park! — That's a great ___!", ["think", "thinking", "ideas", "idea"], 3, "מסכימים: That's a great idea!"),
+    ],
+  ),
+
+  // --- Week 41: Question tags ----------------------------------------------
+  lesson(
+    "It's cold, isn't it? (זנב עם be)",
+    "שאלת זנב היא כמו “נכון?” בסוף המשפט. אחרי משפט חיובי בא זנב שלילי עם אותו פועל עזר ואותו גוף: It's cold, isn't it? You're tired, aren't you? It was fun, wasn't it? טעות נפוצה של דוברי עברית: לומר תמיד isn't it או no? בסוף כל משפט.",
+    [
+      gap("It's cold today, ___?", ["doesn't it", "isn't it", "isn't she", "wasn't it"], 1, "is הופך ל-isn't it: It's cold today, isn't it?"),
+      gap("You're hungry, ___?", ["aren't you", "don't you", "isn't it", "aren't they"], 0, "are you הופך ל-aren't you: You're hungry, aren't you?"),
+      gap("The film was great, ___?", ["isn't it", "didn't it", "weren't it", "wasn't it"], 3, "was הופך ל-wasn't: The film was great, wasn't it?"),
+    ],
+  ),
+  lesson(
+    "You don't eat meat, do you? (שלילה + זנב חיובי)",
+    "אחרי משפט שלילי בא זנב חיובי: You don't eat meat, do you? She isn't here, is she? They can't swim, can they? כלל קל: אם המשפט חיובי, הזנב שלילי, ואם המשפט שלילי, הזנב חיובי. טעות נפוצה: You don't eat meat, don't you?",
+    [
+      gap("You don't eat meat, ___?", ["don't you", "are you", "do you", "aren't you"], 2, "משפט שלילי, זנב חיובי: You don't eat meat, do you?"),
+      gap("She isn't at home, ___?", ["is she", "isn't she", "does she", "is it"], 0, "isn't הופך ל-is she: She isn't at home, is she?"),
+      gap("They can't swim, ___?", ["can't they", "do they", "are they", "can they"], 3, "can't הופך ל-can they: They can't swim, can they?"),
+    ],
+  ),
+  lesson(
+    "He plays, doesn't he? (זנב עם do, did ו-will)",
+    "כשאין פועל עזר במשפט, משתמשים ב-do: בהווה don't או doesn't, ובעבר didn't. You live here, don't you? He plays the guitar, doesn't he? You went home, didn't you? עם can ו-will לוקחים את אותה מילה: You can swim, can't you? She'll come, won't she? (won't הוא will not).",
+    [
+      gap("Your brother plays the guitar, ___?", ["doesn't he", "isn't he", "don't he", "didn't he"], 0, "בהווה עם he: Your brother plays the guitar, doesn't he?"),
+      gap("You went to the party yesterday, ___?", ["don't you", "weren't you", "didn't you", "went you"], 2, "בעבר פשוט: You went to the party yesterday, didn't you?"),
+      gap("Your sister will be at the party, ___?", ["isn't she", "won't she", "doesn't she", "will not she"], 1, "will הופך ל-won't: Your sister will be at the party, won't she?"),
+    ],
+  ),
+  lesson(
+    "Just checking (קול יורד: רק מוודאים)",
+    "לפעמים שאלת זנב היא לא שאלה אמיתית. כשאתם בטוחים ורק רוצים שהשני יסכים, הקול יורד בסוף: It's a nice day, isn't it? ↘ כשאתם באמת לא יודעים, הקול עולה ↗. ברמה הזאת מספיק לזכור: קול יורד אומר “אני חושב שזה נכון, נכון?”.",
+    [
+      pick(
+        "You're sure it's hot, and you want your friend to agree. What do you say?",
+        "אתם בטוחים שחם ורוצים שהחבר יסכים. מה אומרים?",
+        ["Is it hot today?", "It's hot today, isn't it?", "It's hot today, doesn't it?", "Hot today, is it not?"],
+        1,
+        "כדי לבקש הסכמה: It's hot today, isn't it?",
+      ),
+      pick(
+        "“This soup is delicious, isn't it?” Your voice goes down. What do you mean?",
+        "“This soup is delicious, isn't it?” הקול יורד. מה הכוונה?",
+        ["I don't know if it's delicious.", "I want more soup now.", "The soup isn't delicious.", "I think it's delicious, and I want you to agree."],
+        3,
+        "קול יורד אומר שאתם בטוחים: I think it's delicious, and I want you to agree.",
+      ),
+      gap("We met last summer, ___? I remember your face.", ["don't we", "didn't we", "weren't we", "haven't we"], 1, "בעבר פשוט: We met last summer, didn't we?"),
+    ],
+  ),
+  lesson(
+    "Question tags review (זנבות: תרגול מעורב)",
+    "חזרה: מוצאים את פועל העזר במשפט (is, are, was, can, will) או משתמשים ב-do, does, did. משפט חיובי מקבל זנב שלילי, ומשפט שלילי מקבל זנב חיובי. בזנב בא כינוי גוף: he, she, it, they, ולא שם: Your parents are here, aren't they?",
+    [
+      gap("Your parents aren't at home, ___?", ["aren't they", "are they", "do they", "is it"], 1, "משפט שלילי, זנב חיובי: Your parents aren't at home, are they?"),
+      gap("She can't come tonight, ___?", ["can't she", "does she", "can she", "is she"], 2, "can't הופך ל-can she: She can't come tonight, can she?"),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["You like pizza, don't you?", "You like pizza, isn't it?", "You like pizza, doesn't you?", "You like pizza, aren't you?"],
+        0,
+        "like בהווה עם you: You like pizza, don't you?",
+      ),
+    ],
+  ),
+
+  // --- Week 42: Which, whose, something nice -------------------------------
+  lesson(
+    "Which or what? (איזה או מה)",
+    "which שואלים כשיש בחירה בין כמה אפשרויות ידועות: Which color do you want, red or blue? what שואלים שאלה פתוחה, בלי רשימה של אפשרויות: What is your name? What do you want to eat? בעברית אומרים “איזה” בשני המקרים, ולכן קל להתבלבל.",
+    [
+      gap("We have apple juice and orange juice. ___ one do you want?", ["Which", "What", "Who", "Whose"], 0, "בחירה בין שתי אפשרויות: Which one do you want?"),
+      gap("___ is your name?", ["Which", "Whose", "What", "Who"], 2, "שאלה פתוחה: What is your name?"),
+      gap("___ bus goes to the city center, the 5 or the 12?", ["Who", "Which", "Whose", "Where"], 1, "בחירה בין שני אוטובוסים: Which bus goes to the city center?"),
+    ],
+  ),
+  lesson(
+    "Whose is it? (של מי זה?)",
+    "אפשר לשאול whose גם בלי שם עצם אחריו: Whose is this? Whose are these? עונים: It's mine או They're my dad's. אל תתבלבלו עם who's, שזה who is: Who's that boy? (מי הילד ההוא?). טעות נפוצה של דוברי עברית: Of who is it?",
+    [
+      gap("I found a phone on the floor. ___ is it?", ["Who's", "Whose", "Who", "Of who"], 1, "של מי: Whose is it?"),
+      gap("___ are these socks? — They're my dad's.", ["Who", "Which", "Who's", "Whose"], 3, "של מי, ברבים: Whose are these socks?"),
+      gap("___ that boy over there? — He's my cousin.", ["Who's", "Whose", "Who", "Whose is"], 0, "מי הוא = who is: Who's that boy over there?"),
+    ],
+  ),
+  lesson(
+    "Something nice (משהו נחמד)",
+    "אחרי something, someone, somewhere, anything ו-nothing בא שם התואר: something nice, someone famous, somewhere quiet, anything new. כאן הסדר כמו בעברית (משהו נחמד), אבל זה הפוך מהרגיל באנגלית (a nice book). טעות נפוצה: a nice something או something of nice.",
+    [
+      gap("Let's do ___ this weekend.", ["fun something", "something fun", "a fun something", "something of fun"], 1, "שם התואר בא אחרי something: Let's do something fun this weekend."),
+      gap("We saw ___ at the airport. He was on TV!", ["famous someone", "someone of famous", "a famous someone", "someone famous"], 3, "שם התואר בא אחרי someone: We saw someone famous at the airport."),
+      gap("Let's go ___. It's too loud here.", ["somewhere quiet", "quiet somewhere", "somewhere of quiet", "a quiet somewhere"], 0, "שם התואר בא אחרי somewhere: Let's go somewhere quiet."),
+    ],
+  ),
+  lesson(
+    "Everyone knows (everyone, everything + יחיד)",
+    "everyone ו-everything הם “כולם” ו“הכל”, אבל הפועל אחריהם תמיד ביחיד, כמו עם he או it: Everyone knows. Everything looks good. Everybody has a book. גם בשאלה: Does everyone have a pen? טעות נפוצה: Everyone know או Do everyone have.",
+    [
+      gap("Everyone in my family ___ how to cook.", ["know", "knows", "are knowing", "knowing"], 1, "אחרי everyone פועל ביחיד: Everyone in my family knows how to cook."),
+      gap("Everything in this shop ___ really cheap.", ["look", "are looking", "looking", "looks"], 3, "אחרי everything פועל ביחיד: Everything in this shop looks really cheap."),
+      gap("___ everyone have a pencil?", ["Do", "Are", "Does", "Have"], 2, "שאלה ביחיד: Does everyone have a pencil?"),
+    ],
+  ),
+  lesson(
+    "Which, whose, something new (חזרה מעורבת)",
+    "חזרה: which לבחירה בין אפשרויות ידועות, what לשאלה פתוחה. whose שואל “של מי”, ו-who's הוא who is. שם התואר בא אחרי something או someone, ו-everyone ו-everything באים עם פועל ביחיד.",
+    [
+      gap("___ bike is this? — It's my friend's.", ["Who's", "Who", "Whose", "What's"], 2, "של מי: Whose bike is this?"),
+      gap("There are three cakes. ___ one would you like?", ["Which", "What", "Whose", "Who"], 0, "בחירה בין שלוש עוגות: Which one would you like?"),
+      pick(
+        "Which sentence is right?",
+        "איזה משפט נכון?",
+        ["Everyone are here. Let's eat something hot.", "Everyone is here. Let's eat something hot.", "Everyone is here. Let's eat hot something.", "Everyone are here. Let's eat hot something."],
+        1,
+        "פועל ביחיד ושם תואר אחרי something: Everyone is here. Let's eat something hot.",
+      ),
+    ],
+  ),
+
+  // --- Week 43: Everything together -----------------------------------------
   lesson(
     "Final review: tenses (חזרה סופית: זמנים)",
     "חזרה על כל הזמנים: הווה פשוט וממושך, עבר פשוט וממושך, present perfect ו-used to. לפני שעונים מחפשים את רמז הזמן: when, already, every summer.",

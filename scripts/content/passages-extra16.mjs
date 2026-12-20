@@ -1,7 +1,7 @@
 // Round 16 of additional Reading and Listening content — A2, batch 2.
 //
-// Fills the A2 course: with round 15 and the earlier rounds there are now 200
-// hand-written readings and 200 listenings, one per learning day of the 199-day
+// Fills the A2 course: with round 15 and the earlier rounds there are now 215
+// hand-written readings and 215 listenings, one per learning day of the 215-day
 // course, so an A2 learner no longer falls back to the generated word-of-the-day
 // text. Same shape as round 15: fully bilingual (`textHe` / `transcriptHe`,
 // `questionHe` + `optionsHe`), two questions per item with the right answer first
@@ -1559,6 +1559,216 @@ export const MORE_READINGS16 = {
         q("Why must they not pick the flowers?", "למה אסור להם לקטוף את הפרחים?", ["They are protected","They are dangerous","They smell bad","They are expensive"], ["הם מוגנים","הם מסוכנים","יש להם ריח רע","הם יקרים"], 0, "כתוב 'because they are protected'."),
       ],
     ),
+    R(
+      "A New Seat in Class (מקום חדש בכיתה)",
+      "On Sunday our teacher changed all our seats. Now I sit next to Gal, a quiet boy who never talks in class. At first I was not happy, because my best friend sits far away. But Gal is very kind. He helped me with my math homework, and he lent me his blue pen when mine stopped working. Now we eat lunch together every day.",
+      "ביום ראשון המורה שלנו שינתה את כל המקומות בכיתה. עכשיו אני יושב ליד גל, ילד שקט שאף פעם לא מדבר בשיעור. בהתחלה לא הייתי מרוצה, כי החבר הכי טוב שלי יושב רחוק. אבל גל נחמד מאוד. הוא עזר לי בשיעורי הבית בחשבון, והוא השאיל לי את העט הכחול שלו כשהעט שלי הפסיק לכתוב. עכשיו אנחנו אוכלים ארוחת צהריים ביחד כל יום.",
+      [
+        g("seat", "noun", "המקום שבו יושבים", "I have a new seat in class.", "מקום ישיבה"),
+        g("lend", "verb", "לתת משהו לזמן קצר", "He lent me his blue pen.", "להשאיל"),
+        g("quiet", "adjective", "בלי הרבה רעש או דיבור", "Gal is a quiet boy.", "שקט"),
+      ],
+      [
+        q("Why was the writer not happy at first?", "למה הכותב לא היה מרוצה בהתחלה?", ["His best friend sits far away","Gal talks a lot in class","His new chair is broken","He does not like math"], ["החבר הכי טוב שלו יושב רחוק","גל מדבר הרבה בשיעור","הכיסא החדש שלו שבור","הוא לא אוהב חשבון"], 0, "כתוב 'I was not happy, because my best friend sits far away'."),
+        q("What did Gal lend him?", "מה גל השאיל לו?", ["A blue pen","A math book","His lunch","A red pencil"], ["עט כחול","ספר חשבון","את ארוחת הצהריים שלו","עיפרון אדום"], 0, "כתוב 'he lent me his blue pen'."),
+      ],
+    ),
+    R(
+      "Painting My Room (צובעים את החדר שלי)",
+      "My room was white for ten years, and I was bored of it. Last weekend my dad and I painted it light green. First we moved the bed and the desk to the middle of the room and put old sheets over them. Then we painted the walls. It took two days, and my hands were green too! Now my room feels new, and I love it.",
+      "החדר שלי היה לבן עשר שנים, ונמאס לי ממנו. בסוף השבוע שעבר אבא שלי ואני צבענו אותו בירוק בהיר. קודם הזזנו את המיטה ואת השולחן לאמצע החדר ושמנו עליהם סדינים ישנים. אחר כך צבענו את הקירות. זה לקח יומיים, וגם הידיים שלי היו ירוקות! עכשיו החדר שלי מרגיש חדש, ואני אוהב אותו.",
+      [
+        g("paint", "verb", "לשים צבע על משהו", "We painted the walls green.", "לצבוע"),
+        g("sheet", "noun", "בד גדול שמכסה את המיטה", "We put old sheets over the bed.", "סדין"),
+        g("wall", "noun", "הצד של החדר", "My room has white walls.", "קיר"),
+      ],
+      [
+        q("What color is the room now?", "באיזה צבע החדר עכשיו?", ["Light green","White","Dark blue","Yellow"], ["ירוק בהיר","לבן","כחול כהה","צהוב"], 0, "כתוב 'we painted it light green'."),
+        q("How long did the work take?", "כמה זמן לקחה העבודה?", ["Two days","One hour","One week","Ten days"], ["יומיים","שעה אחת","שבוע אחד","עשרה ימים"], 0, "כתוב 'It took two days'."),
+      ],
+    ),
+    R(
+      "An Old Pair of Shoes (זוג נעליים ישן)",
+      "My favorite shoes are three years old, and last week a hole opened in one of them. Mom wanted to throw them away, but I love them. So we took them to the small shoe shop on the corner of our street. The old man there looked at them and smiled. He fixed them in one day, and it cost only thirty shekels. Now they look almost new.",
+      "הנעליים האהובות עליי בנות שלוש שנים, ובשבוע שעבר נפתח חור באחת מהן. אמא רצתה לזרוק אותן, אבל אני אוהב אותן. אז לקחנו אותן לחנות הנעליים הקטנה בפינת הרחוב שלנו. האיש הזקן שם הסתכל עליהן וחייך. הוא תיקן אותן ביום אחד, וזה עלה רק שלושים שקלים. עכשיו הן נראות כמעט חדשות.",
+      [
+        g("hole", "noun", "מקום פתוח ושבור בדבר", "There is a hole in my shoe.", "חור"),
+        g("throw away", "phrase", "לשים בפח כי לא צריך יותר", "Mom wanted to throw them away.", "לזרוק"),
+        g("corner", "noun", "המקום שבו שני רחובות נפגשים", "The shop is on the corner.", "פינה"),
+      ],
+      [
+        q("Why did Mom want to throw the shoes away?", "למה אמא רצתה לזרוק את הנעליים?", ["There was a hole in one shoe","They were too small","They were very dirty","The writer did not like them"], ["היה חור באחת הנעליים","הן היו קטנות מדי","הן היו מלוכלכות מאוד","הכותב לא אהב אותן"], 0, "כתוב 'a hole opened in one of them. Mom wanted to throw them away'."),
+        q("How long did the man need to fix the shoes?", "כמה זמן האיש היה צריך כדי לתקן את הנעליים?", ["One day","One hour","One week","Two days"], ["יום אחד","שעה אחת","שבוע אחד","יומיים"], 0, "כתוב 'He fixed them in one day'."),
+      ],
+    ),
+    R(
+      "A Boat Trip from Jaffa (שיט מיפו)",
+      "Last summer we took a boat trip from Jaffa to see the city from the sea. The sky was blue, but the wind was strong, and the boat went up and down. After ten minutes I felt sick. A man who worked on the boat told me to look at the land, not at the water, and to breathe slowly. It helped a little. Next time I will see the city by bus!",
+      "בקיץ שעבר יצאנו לשיט מיפו כדי לראות את העיר מהים. השמיים היו כחולים, אבל הרוח הייתה חזקה, והסירה עלתה וירדה. אחרי עשר דקות הרגשתי רע. איש שעבד בסירה אמר לי להסתכל על היבשה, לא על המים, ולנשום לאט. זה עזר קצת. בפעם הבאה אראה את העיר מהאוטובוס!",
+      [
+        g("wind", "noun", "אוויר שזז מהר", "The wind was strong.", "רוח"),
+        g("land", "noun", "האדמה, לא הים", "Look at the land, not at the water.", "יבשה"),
+        g("breathe", "verb", "להכניס ולהוציא אוויר", "Breathe slowly and you will feel better.", "לנשום"),
+      ],
+      [
+        q("What was the weather like?", "איך היה מזג האוויר?", ["Blue sky but a strong wind","Rainy and cold","Very hot with no wind","Dark and cloudy"], ["שמיים כחולים אבל רוח חזקה","גשום וקר","חם מאוד בלי רוח","חשוך ומעונן"], 0, "כתוב 'The sky was blue, but the wind was strong'."),
+        q("What did the man tell the writer to do?", "מה האיש אמר לכותבת לעשות?", ["Look at the land and breathe slowly","Drink a lot of water","Lie down and sleep","Close her eyes and sing"], ["להסתכל על היבשה ולנשום לאט","לשתות הרבה מים","לשכב ולישון","לעצום עיניים ולשיר"], 0, "כתוב 'told me to look at the land, not at the water, and to breathe slowly'."),
+      ],
+    ),
+    R(
+      "My First Tennis Lesson (שיעור הטניס הראשון שלי)",
+      "Yesterday I had my first tennis lesson. I thought it was going to be easy, but it was not! The ball was very fast, and I missed it again and again. My teacher, Ruth, was very patient. She showed me how to hold the racket and told me to watch the ball, not the other player. By the end of the hour I hit the ball over the net five times. I can't wait for next week.",
+      "אתמול היה לי שיעור הטניס הראשון שלי. חשבתי שזה יהיה קל, אבל זה לא היה! הכדור היה מהיר מאוד, ופספסתי אותו שוב ושוב. המורה שלי, רות, הייתה סבלנית מאוד. היא הראתה לי איך להחזיק את המחבט ואמרה לי להסתכל על הכדור, לא על השחקן השני. בסוף השעה העברתי את הכדור מעל הרשת חמש פעמים. אני כבר מחכה לשבוע הבא.",
+      [
+        g("patient", "adjective", "מי שיכול לחכות בלי לכעוס", "My teacher was very patient.", "סבלני"),
+        g("racket", "noun", "מה שמכים בו בכדור בטניס", "She showed me how to hold the racket.", "מחבט"),
+        g("net", "noun", "מה שיש באמצע מגרש הטניס", "I hit the ball over the net.", "רשת"),
+      ],
+      [
+        q("What did the teacher tell the writer to watch?", "על מה המורה אמרה לכותבת להסתכל?", ["The ball","The other player","Her feet","The clock"], ["על הכדור","על השחקן השני","על הרגליים שלה","על השעון"], 0, "כתוב 'told me to watch the ball, not the other player'."),
+        q("How many times did she hit the ball over the net?", "כמה פעמים היא העבירה את הכדור מעל הרשת?", ["Five","One","Ten","Twenty"], ["חמש","אחת","עשר","עשרים"], 0, "כתוב 'I hit the ball over the net five times'."),
+      ],
+    ),
+    R(
+      "The Big Puzzle (הפאזל הגדול)",
+      "For my birthday my aunt gave me a puzzle with a thousand pieces. The picture shows a forest with a river and some deer. Every evening after homework I worked on it for half an hour. The sky was the hardest part, because all the pieces were the same blue. After three weeks I finished it. Now it is on the wall above my bed.",
+      "ליום ההולדת שלי הדודה שלי נתנה לי פאזל של אלף חלקים. בתמונה יש יער עם נהר וכמה צבאים. בכל ערב אחרי שיעורי הבית עבדתי עליו חצי שעה. השמיים היו החלק הכי קשה, כי כל החלקים היו באותו כחול. אחרי שלושה שבועות סיימתי אותו. עכשיו הוא על הקיר מעל המיטה שלי.",
+      [
+        g("puzzle", "noun", "משחק שמחברים בו חלקים לתמונה", "My aunt gave me a puzzle.", "פאזל"),
+        g("piece", "noun", "חלק קטן של משהו", "The puzzle has a thousand pieces.", "חלק"),
+        g("deer", "noun", "חיה ביער עם רגליים ארוכות", "The picture shows some deer.", "צבי"),
+      ],
+      [
+        q("Who gave the writer the puzzle?", "מי נתן לכותבת את הפאזל?", ["Her aunt","Her mother","Her best friend","Her teacher"], ["הדודה שלה","אמא שלה","החברה הכי טובה שלה","המורה שלה"], 0, "כתוב 'my aunt gave me a puzzle'."),
+        q("What was the hardest part?", "מה היה החלק הכי קשה?", ["The sky","The river","The trees","The animals"], ["השמיים","הנהר","העצים","החיות"], 0, "כתוב 'The sky was the hardest part'."),
+      ],
+    ),
+    R(
+      "The English Spelling Test (מבחן האיות באנגלית)",
+      "Every Thursday we have a spelling test in English. The teacher says ten words, and we write them in our notebooks. Last week I got only four right, so this week I tried something new. Every evening my brother read the words to me, and I wrote each word three times. On Thursday I got nine out of ten! I made only one mistake, in a very long word.",
+      "בכל יום חמישי יש לנו מבחן איות באנגלית. המורה אומרת עשר מילים, ואנחנו כותבים אותן במחברות. בשבוע שעבר הצלחתי רק בארבע, אז השבוע ניסיתי משהו חדש. בכל ערב אחי הקריא לי את המילים, ואני כתבתי כל מילה שלוש פעמים. ביום חמישי קיבלתי תשע מתוך עשר! עשיתי רק טעות אחת, במילה ארוכה מאוד.",
+      [
+        g("spelling", "noun", "איך כותבים מילה נכון, אות אחרי אות", "We have a spelling test every week.", "איות"),
+        g("notebook", "noun", "ספר עם דפים ריקים לכתיבה", "Write the words in your notebook.", "מחברת"),
+        g("mistake", "noun", "משהו לא נכון", "I made only one mistake.", "טעות"),
+      ],
+      [
+        q("How many words did the writer get right last week?", "בכמה מילים הכותב הצליח בשבוע שעבר?", ["Four","Nine","Ten","Three"], ["ארבע","תשע","עשר","שלוש"], 0, "כתוב 'Last week I got only four right'."),
+        q("Who helped the writer?", "מי עזר לכותב?", ["His brother","His teacher","His mother","His friend"], ["אחיו","המורה שלו","אמא שלו","החבר שלו"], 0, "כתוב 'my brother read the words to me'."),
+      ],
+    ),
+    R(
+      "Grandma Moves In (סבתא עוברת לגור איתנו)",
+      "Grandma lived alone in a big apartment, and she often felt lonely. Last month she moved in with us. My parents gave her my room, because it is next to the bathroom, and I moved in with my little brother. At first I was angry, but now I am happy that she is here. She tells us stories from when she was young, and every Friday she makes soup for the whole family.",
+      "סבתא גרה לבד בדירה גדולה, ולעיתים קרובות היא הרגישה בודדה. בחודש שעבר היא עברה לגור איתנו. ההורים שלי נתנו לה את החדר שלי, כי הוא ליד חדר האמבטיה, ואני עברתי לחדר של אחי הקטן. בהתחלה כעסתי, אבל עכשיו אני שמח שהיא כאן. היא מספרת לנו סיפורים מהזמן שהייתה צעירה, ובכל יום שישי היא מכינה מרק לכל המשפחה.",
+      [
+        g("lonely", "adjective", "עצוב כי אין אנשים לידך", "Grandma often felt lonely.", "בודד"),
+        g("move in", "phrase", "להתחיל לגור במקום", "Last month she moved in with us.", "לעבור לגור"),
+        g("alone", "adjective", "בלי אנשים אחרים", "Grandma lived alone.", "לבד"),
+      ],
+      [
+        q("Why did Grandma get the writer's room?", "למה סבתא קיבלה את החדר של הכותב?", ["It is next to the bathroom","It is the biggest room","It has a big window","It is very quiet"], ["הוא ליד חדר האמבטיה","הוא החדר הכי גדול","יש בו חלון גדול","הוא שקט מאוד"], 0, "כתוב 'gave her my room, because it is next to the bathroom'."),
+        q("What does Grandma make every Friday?", "מה סבתא מכינה בכל יום שישי?", ["Soup","A cake","Bread","Pizza"], ["מרק","עוגה","לחם","פיצה"], 0, "כתוב 'every Friday she makes soup for the whole family'."),
+      ],
+    ),
+    R(
+      "The Old Town Clock (השעון הישן של העיר)",
+      "In the middle of our town there is a very old clock on a tall stone tower. Everyone uses it to know the time. Last month the clock stopped at a quarter past four, and for two weeks it was always a quarter past four! People were late for buses and meetings. Then a man came from the city with his tools and fixed it. Now it works again, and it rings every hour.",
+      "באמצע העיר שלנו יש שעון ישן מאוד על מגדל אבן גבוה. כולם משתמשים בו כדי לדעת מה השעה. בחודש שעבר השעון נעצר בארבע ורבע, ובמשך שבועיים השעה הייתה תמיד ארבע ורבע! אנשים איחרו לאוטובוסים ולפגישות. אז הגיע איש מהעיר הגדולה עם הכלים שלו ותיקן אותו. עכשיו הוא עובד שוב, והוא מצלצל כל שעה.",
+      [
+        g("tower", "noun", "בניין צר וגבוה מאוד", "The clock is on a tall tower.", "מגדל"),
+        g("tool", "noun", "דבר שעובדים איתו, כמו פטיש", "The man came with his tools.", "כלי עבודה"),
+        g("fix", "verb", "לגרום לדבר שבור לעבוד שוב", "He fixed the old clock.", "לתקן"),
+      ],
+      [
+        q("What time did the clock show for two weeks?", "איזו שעה הראה השעון במשך שבועיים?", ["A quarter past four","Half past four","Four o'clock","A quarter to four"], ["ארבע ורבע","ארבע וחצי","ארבע בדיוק","רבע לארבע"], 0, "כתוב 'for two weeks it was always a quarter past four'."),
+        q("What does the clock do now?", "מה השעון עושה עכשיו?", ["It rings every hour","It shows the wrong time","It stops every day","It rings only at night"], ["מצלצל כל שעה","מראה שעה לא נכונה","נעצר כל יום","מצלצל רק בלילה"], 0, "כתוב 'Now it works again, and it rings every hour'."),
+      ],
+    ),
+    R(
+      "A Train Ride to Haifa (נסיעה ברכבת לחיפה)",
+      "On Monday I went to visit my friend in Haifa by train. I bought my ticket at the machine and found a seat by the window. For most of the trip I could see the sea on my left. A woman next to me was going to the same city, and she told me where to get off. My friend was waiting for me at the station with a big smile.",
+      "ביום שני נסעתי ברכבת לבקר את החברה שלי בחיפה. קניתי כרטיס במכונה ומצאתי מקום ליד החלון. ברוב הנסיעה יכולתי לראות את הים משמאלי. אישה שישבה לידי נסעה לאותה עיר, והיא אמרה לי איפה לרדת. החברה שלי חיכתה לי בתחנה עם חיוך גדול.",
+      [
+        g("ride", "noun", "נסיעה ברכב, באוטובוס או ברכבת", "The train ride was two hours long.", "נסיעה"),
+        g("get off", "phrase", "לרדת מאוטובוס או מרכבת", "She told me where to get off.", "לרדת"),
+        g("smile", "noun", "פנים שמחות עם פה פתוח קצת", "My friend had a big smile.", "חיוך"),
+      ],
+      [
+        q("What could the writer see from the window?", "מה הכותבת יכלה לראות מהחלון?", ["The sea","Snow on the mountains","A big lake","The desert"], ["את הים","שלג על ההרים","אגם גדול","את המדבר"], 0, "כתוב 'I could see the sea on my left'."),
+        q("Who was waiting at the station?", "מי חיכה בתחנה?", ["The writer's friend","The woman from the train","The writer's mother","A taxi driver"], ["החברה של הכותבת","האישה מהרכבת","אמא של הכותבת","נהג מונית"], 0, "כתוב 'My friend was waiting for me at the station'."),
+      ],
+    ),
+    R(
+      "Drinking More Water (שותים יותר מים)",
+      "I often had headaches in the afternoon, and I felt tired at school. The school nurse asked me how much water I drink. \"Only one glass in the morning,\" I said. She told me to drink six to eight glasses every day. Now I take a big bottle of water to school and fill it at the break. After two weeks, my headaches are gone, and I feel much better.",
+      "לעיתים קרובות כאב לי הראש אחר הצהריים, והרגשתי עייף בבית הספר. האחות של בית הספר שאלה אותי כמה מים אני שותה. “רק כוס אחת בבוקר,” אמרתי. היא אמרה לי לשתות שש עד שמונה כוסות בכל יום. עכשיו אני לוקח בקבוק מים גדול לבית הספר וממלא אותו בהפסקה. אחרי שבועיים כאבי הראש נעלמו, ואני מרגיש הרבה יותר טוב.",
+      [
+        g("headache", "noun", "כאב בראש", "I often had headaches.", "כאב ראש"),
+        g("nurse", "noun", "מי שעוזרת לאנשים חולים", "The school nurse asked me a question.", "אחות"),
+        g("fill", "verb", "לשים בתוך משהו עד שהוא מלא", "I fill my bottle at the break.", "למלא"),
+      ],
+      [
+        q("How much water did the writer drink before?", "כמה מים הכותב שתה קודם?", ["One glass in the morning","Six glasses a day","Eight glasses a day","A big bottle at school"], ["כוס אחת בבוקר","שש כוסות ביום","שמונה כוסות ביום","בקבוק גדול בבית הספר"], 0, "כתוב 'Only one glass in the morning'."),
+        q("How does the writer feel now?", "איך הכותב מרגיש עכשיו?", ["Much better","More tired","Sick and hungry","The same as before"], ["הרבה יותר טוב","יותר עייף","חולה ורעב","כמו קודם"], 0, "כתוב 'my headaches are gone, and I feel much better'."),
+      ],
+    ),
+    R(
+      "My Coin Collection (אוסף המטבעות שלי)",
+      "When I was eight, my grandpa gave me an old coin from his trip to Italy. Now I have more than two hundred coins from forty countries. I keep them in a special book with small plastic windows. My oldest coin is almost one hundred years old. When my friends travel, I ask them to bring me a coin. My dream is to have a coin from every country in the world.",
+      "כשהייתי בן שמונה, סבא שלי נתן לי מטבע ישן מהטיול שלו לאיטליה. עכשיו יש לי יותר ממאתיים מטבעות מארבעים ארצות. אני שומר אותם בספר מיוחד עם חלונות קטנים מפלסטיק. המטבע הכי ישן שלי בן כמעט מאה שנה. כשהחברים שלי נוסעים לחו״ל, אני מבקש מהם להביא לי מטבע. החלום שלי הוא שיהיה לי מטבע מכל ארץ בעולם.",
+      [
+        g("coin", "noun", "כסף קטן ועגול ממתכת", "Grandpa gave me an old coin.", "מטבע"),
+        g("plastic", "noun", "חומר קל שעושים ממנו בקבוקים וקופסאות", "The book has small plastic windows.", "פלסטיק"),
+        g("dream", "noun", "משהו שרוצים מאוד שיקרה", "My dream is to visit every country.", "חלום"),
+      ],
+      [
+        q("Who gave the writer the first coin?", "מי נתן לכותב את המטבע הראשון?", ["His grandpa","His father","A friend","His teacher"], ["סבא שלו","אבא שלו","חבר","המורה שלו"], 0, "כתוב 'my grandpa gave me an old coin'."),
+        q("What is the writer's dream?", "מה החלום של הכותב?", ["To have a coin from every country","To visit Italy","To sell all his coins","To make a new book"], ["שיהיה לו מטבע מכל ארץ","לבקר באיטליה","למכור את כל המטבעות שלו","להכין ספר חדש"], 0, "כתוב 'My dream is to have a coin from every country in the world'."),
+      ],
+    ),
+    R(
+      "A Letter from a Pen Pal (מכתב מחברה לעט)",
+      "This year our class writes letters in English to pen pals in Canada. Each of us writes to one student there. My pen pal is a girl my age. In her first letter she told me about the snow in her town. In winter it is much colder there than here, and the lakes turn to ice! I sent her a photo of our class on the beach in October. She could not believe it.",
+      "השנה הכיתה שלנו כותבת מכתבים באנגלית לחברים לעט בקנדה. כל אחד מאיתנו כותב לתלמיד אחד שם. החברה שלי לעט היא ילדה בגילי. במכתב הראשון שלה היא סיפרה לי על השלג בעיר שלה. בחורף הרבה יותר קר שם מאשר כאן, והאגמים הופכים לקרח! שלחתי לה תמונה של הכיתה שלנו בחוף הים באוקטובר. היא לא האמינה.",
+      [
+        g("pen pal", "noun", "חבר רחוק שכותבים לו מכתבים", "My pen pal lives far away.", "חבר לעט"),
+        g("turn", "verb", "להפוך למשהו אחר", "In winter the lakes turn to ice.", "להפוך"),
+        g("ice", "noun", "מים קרים וקשים", "The lake is ice in winter.", "קרח"),
+      ],
+      [
+        q("Where does the pen pal live?", "איפה גרה החברה לעט?", ["In Canada","Near the writer's school","In a very hot country","On a small island"], ["בקנדה","ליד בית הספר של הכותבת","בארץ חמה מאוד","על אי קטן"], 0, "כתוב 'pen pals in Canada'."),
+        q("What did the writer send to her pen pal?", "מה הכותבת שלחה לחברה לעט?", ["A photo of the class on the beach","A letter about the snow","A book in English","A birthday present"], ["תמונה של הכיתה בחוף הים","מכתב על השלג","ספר באנגלית","מתנת יום הולדת"], 0, "כתוב 'I sent her a photo of our class on the beach'."),
+      ],
+    ),
+    R(
+      "My Brother Joins the Army (אחי מתגייס)",
+      "Last week my big brother joined the army. The night before, the whole family had dinner together, and Mom made his favorite food. In the morning we drove him to the bus. Mom cried a little, and Dad gave him a long hug. Now his room is very quiet. He called us yesterday and said he is tired but happy. He will come home for the weekend in two weeks.",
+      "בשבוע שעבר אחי הגדול התגייס לצבא. בערב שלפני, כל המשפחה אכלה ארוחת ערב ביחד, ואמא הכינה את האוכל שהוא הכי אוהב. בבוקר הסענו אותו לאוטובוס. אמא בכתה קצת, ואבא חיבק אותו חיבוק ארוך. עכשיו החדר שלו שקט מאוד. הוא התקשר אלינו אתמול ואמר שהוא עייף אבל שמח. הוא יבוא הביתה לסוף שבוע בעוד שבועיים.",
+      [
+        g("army", "noun", "החיילים של מדינה", "My brother is in the army.", "צבא"),
+        g("join", "verb", "להיכנס לקבוצה ולהיות חלק ממנה", "He joined the army last week.", "להצטרף"),
+        g("hug", "noun", "כשמחזיקים מישהו קרוב בידיים", "Dad gave him a long hug.", "חיבוק"),
+      ],
+      [
+        q("What did Mom make for dinner?", "מה אמא הכינה לארוחת ערב?", ["Her son's favorite food","A big birthday cake","Only soup and bread","Nothing, they went out"], ["את האוכל שהבן שלה הכי אוהב","עוגת יום הולדת גדולה","רק מרק ולחם","כלום, הם יצאו"], 0, "כתוב 'Mom made his favorite food'."),
+        q("When will the brother come home?", "מתי האח יבוא הביתה?", ["For the weekend in two weeks","Tomorrow","Next month","In one week"], ["לסוף שבוע בעוד שבועיים","מחר","בחודש הבא","בעוד שבוע"], 0, "כתוב 'He will come home for the weekend in two weeks'."),
+      ],
+    ),
+    R(
+      "The Post Office Line (התור בדואר)",
+      "Yesterday I had to send a package to my cousin in Eilat. When I got to the post office, the line was very long, almost to the door. I took a number and saw that I had to wait for thirty people. So I went to the café next door, had a cup of tea, and came back forty minutes later. Only two people were before me. Next time I will go early in the morning.",
+      "אתמול הייתי צריכה לשלוח חבילה לבת הדודה שלי באילת. כשהגעתי לסניף הדואר, התור היה ארוך מאוד, כמעט עד הדלת. לקחתי מספר וראיתי שאני צריכה לחכות לשלושים אנשים. אז הלכתי לבית הקפה הסמוך, שתיתי כוס תה, וחזרתי אחרי ארבעים דקות. רק שני אנשים היו לפניי. בפעם הבאה אלך מוקדם בבוקר.",
+      [
+        g("line", "noun", "אנשים שמחכים אחד אחרי השני", "The line at the post office was long.", "תור"),
+        g("package", "noun", "קופסה ששולחים בדואר", "I sent a package to my cousin.", "חבילה"),
+        g("next door", "phrase", "במקום הקרוב ביותר, ליד", "I went to the café next door.", "בסמוך, בשכנות"),
+      ],
+      [
+        q("What did the writer do while she waited?", "מה הכותבת עשתה בזמן שחיכתה?", ["She had tea at the café next door","She read a book in the line","She went back home","She talked on the phone"], ["שתתה תה בבית הקפה הסמוך","קראה ספר בתור","חזרה הביתה","דיברה בטלפון"], 0, "כתוב 'I went to the café next door, had a cup of tea'."),
+        q("When will she go next time?", "מתי היא תלך בפעם הבאה?", ["Early in the morning","In the evening","At lunchtime","On Saturday"], ["מוקדם בבוקר","בערב","בצהריים","בשבת"], 0, "כתוב 'Next time I will go early in the morning'."),
+      ],
+    ),
   ],
 };
 
@@ -2475,6 +2685,126 @@ export const MORE_LISTENINGS16 = {
       [
         q("What can't Grandma do with her phone?", "מה סבתא לא יודעת לעשות בטלפון שלה?", ["Send photos","Call people","Read messages","Turn it on"], ["לשלוח תמונות","להתקשר לאנשים","לקרוא הודעות","להדליק אותו"], 0, "נאמר 'I don't know how to send photos'."),
         q("When does Grandma want a visit?", "מתי סבתא רוצה ביקור?", ["On Thursday after school","On Saturday morning","Tonight","On Sunday evening"], ["ביום חמישי אחרי בית הספר","בשבת בבוקר","הלילה","ביום ראשון בערב"], 0, "נאמר 'Can you come on Thursday after school'."),
+      ],
+    ),
+    L(
+      "Good morning, students. This is your principal. Next Thursday the whole school is going to see a play at the city theater. The buses will leave at half past eight, so please come to school on time. The play is about two hours long, and we will be back at school by one o'clock. Please bring water and a small snack. Your parents must sign the form by Monday.",
+      "בוקר טוב, תלמידים. מדברת המנהלת. ביום חמישי הבא כל בית הספר הולך לראות הצגה בתיאטרון העירוני. האוטובוסים ייצאו בשמונה וחצי, אז בבקשה תגיעו לבית הספר בזמן. ההצגה נמשכת בערך שעתיים, ונחזור לבית הספר עד השעה אחת. בבקשה הביאו מים וחטיף קטן. ההורים שלכם צריכים לחתום על הטופס עד יום שני.",
+      [
+        q("When will the buses leave?", "מתי ייצאו האוטובוסים?", ["At half past eight","At eight o'clock","At one o'clock","At half past nine"], ["בשמונה וחצי","בשמונה בדיוק","באחת","בתשע וחצי"], 0, "נאמר 'The buses will leave at half past eight'."),
+        q("What must the parents do by Monday?", "מה ההורים צריכים לעשות עד יום שני?", ["Sign the form","Pay for the bus","Call the teacher","Come to the school"], ["לחתום על הטופס","לשלם על האוטובוס","להתקשר למורה","לבוא לבית הספר"], 0, "נאמר 'Your parents must sign the form by Monday'."),
+      ],
+    ),
+    L(
+      "Hi, it's Mom. I'm still at work, and I'll be home late tonight, at about eight. Can you do a few things for me? Please feed the cat, and give some water to the plants on the balcony. There's soup in the fridge for dinner. You only need to make it hot. And please don't forget your homework. Thanks, sweetie. See you later.",
+      "היי, זאת אמא. אני עדיין בעבודה, ואחזור הביתה מאוחר הערב, בערך בשמונה. אתה יכול לעשות בשבילי כמה דברים? בבקשה תאכיל את החתול, ותשקה את העציצים במרפסת. יש מרק במקרר לארוחת ערב. צריך רק לחמם אותו. ובבקשה אל תשכח את שיעורי הבית. תודה, מתוק. נתראה אחר כך.",
+      [
+        q("What time will Mom be home?", "מתי אמא תחזור הביתה?", ["At about eight","At about six","At about ten","At noon"], ["בערך בשמונה","בערך בשש","בערך בעשר","בצהריים"], 0, "נאמר 'I'll be home late tonight, at about eight'."),
+        q("What is there for dinner?", "מה יש לארוחת ערב?", ["Soup","Pizza","Chicken","Pasta"], ["מרק","פיצה","עוף","פסטה"], 0, "נאמר 'There's soup in the fridge for dinner'."),
+      ],
+    ),
+    L(
+      "Thank you for calling City Bank. Our office on Main Street is open from Sunday to Thursday, from half past eight to two o'clock. On Friday we are closed. If you lost your card, please press one. If you want to speak to a worker, please press two and wait. You can also do most things on our website at any time.",
+      "תודה שהתקשרתם לבנק העירוני. הסניף שלנו ברחוב הראשי פתוח מיום ראשון עד יום חמישי, משמונה וחצי עד שתיים. ביום שישי אנחנו סגורים. אם איבדתם את הכרטיס, הקישו אחת. אם אתם רוצים לדבר עם עובד, הקישו שתיים וחכו. אפשר גם לעשות את רוב הדברים באתר שלנו בכל שעה.",
+      [
+        q("On which day is the bank office closed?", "באיזה יום הסניף סגור?", ["Friday","Sunday","Monday","Thursday"], ["שישי","ראשון","שני","חמישי"], 0, "נאמר 'On Friday we are closed'."),
+        q("What should you press if you lost your card?", "על מה צריך להקיש אם איבדת את הכרטיס?", ["One","Two","Three","Zero"], ["אחת","שתיים","שלוש","אפס"], 0, "נאמר 'If you lost your card, please press one'."),
+      ],
+    ),
+    L(
+      "Good afternoon, everyone. We have just landed in Rome. The time here is now three o'clock, one hour earlier than at home. Please stay in your seats until the plane stops. Don't forget to take your bags and your phones with you. Your suitcases will arrive at belt number six. Thank you for flying with us, and have a great holiday.",
+      "צהריים טובים לכולם. נחתנו עכשיו ברומא. השעה כאן עכשיו שלוש, שעה אחת מוקדם יותר מאשר בבית. בבקשה הישארו במקומות שלכם עד שהמטוס עוצר. אל תשכחו לקחת איתכם את התיקים והטלפונים. המזוודות שלכם יגיעו למסוע מספר שש. תודה שטסתם איתנו, וחופשה נהדרת.",
+      [
+        q("Where can the passengers get their suitcases?", "איפה הנוסעים יכולים לקבל את המזוודות שלהם?", ["At belt number six","At gate number six","At belt number three","At the information desk"], ["במסוע מספר שש","בשער מספר שש","במסוע מספר שלוש","בדלפק המידע"], 0, "נאמר 'Your suitcases will arrive at belt number six'."),
+        q("What time is it in Rome now?", "מה השעה עכשיו ברומא?", ["Three o'clock","Four o'clock","Two o'clock","Six o'clock"], ["שלוש","ארבע","שתיים","שש"], 0, "נאמר 'The time here is now three o'clock'."),
+      ],
+    ),
+    L(
+      "And now, our health tip for today. Many people sit for many hours every day, at a desk, in a car or in front of the TV. This is not good for your back. Try to stand up and walk for a few minutes every hour. When you talk on the phone, you can walk around the room. And when you can, take the stairs, not the elevator. Small changes can help a lot.",
+      "ועכשיו, טיפ הבריאות שלנו להיום. הרבה אנשים יושבים שעות רבות בכל יום, ליד שולחן, במכונית או מול הטלוויזיה. זה לא טוב לגב. נסו לקום וללכת כמה דקות כל שעה. כשאתם מדברים בטלפון, אפשר להסתובב בחדר. וכשאפשר, עלו במדרגות, לא במעלית. שינויים קטנים יכולים לעזור הרבה.",
+      [
+        q("How often should you stand up and walk?", "באיזו תדירות כדאי לקום וללכת?", ["Every hour","Once a day","Once a week","Every ten hours"], ["כל שעה","פעם ביום","פעם בשבוע","כל עשר שעות"], 0, "נאמר 'stand up and walk for a few minutes every hour'."),
+        q("What should you take, not the elevator?", "במה כדאי להשתמש במקום במעלית?", ["The stairs","A bus","A taxi","A bike"], ["במדרגות","באוטובוס","במונית","באופניים"], 0, "נאמר 'take the stairs, not the elevator'."),
+      ],
+    ),
+    L(
+      "Hello, and welcome to Sky Time on our radio. Tonight is a good night to look up. After nine o'clock you can see the moon, and very close to it there is a bright star. Well, it isn't really a star: it's a planet! You don't need anything special to see it. Just go outside, away from the city lights, and look to the east.",
+      "שלום, וברוכים הבאים ל״זמן שמיים״ ברדיו שלנו. הלילה הוא לילה טוב להסתכל למעלה. אחרי תשע אפשר לראות את הירח, וקרוב מאוד אליו יש כוכב בהיר. טוב, זה לא באמת כוכב: זה כוכב לכת! לא צריך שום דבר מיוחד כדי לראות אותו. פשוט צאו החוצה, רחוק מהאורות של העיר, והסתכלו מזרחה.",
+      [
+        q("What is the bright thing next to the moon?", "מה הדבר הבהיר שליד הירח?", ["A planet","An airplane","A cloud","A city light"], ["כוכב לכת","מטוס","ענן","אור של העיר"], 0, "נאמר 'it isn't really a star: it's a planet'."),
+        q("Where should you go to see it?", "לאן כדאי ללכת כדי לראות אותו?", ["Away from the city lights","To the city center","Into a big shop","Under a tree"], ["רחוק מהאורות של העיר","למרכז העיר","לתוך חנות גדולה","מתחת לעץ"], 0, "נאמר 'go outside, away from the city lights'."),
+      ],
+    ),
+    L(
+      "Hi, it's Noa from class. Sorry to call so late. Tomorrow we have the English test, and I lost the paper with the pages we need to learn. Is it pages twenty to thirty, or twenty to forty? Can you send me a photo of your paper? Also, do we need to learn the new words from the last lesson? Please call me back before ten. Thanks!",
+      "היי, זאת נועה מהכיתה. סליחה שאני מתקשרת כל כך מאוחר. מחר יש לנו מבחן באנגלית, ואיבדתי את הדף עם העמודים שצריך ללמוד. זה עמודים עשרים עד שלושים, או עשרים עד ארבעים? את יכולה לשלוח לי תמונה של הדף שלך? וגם, אנחנו צריכות ללמוד את המילים החדשות מהשיעור האחרון? בבקשה תתקשרי אליי בחזרה לפני עשר. תודה!",
+      [
+        q("Why is Noa calling?", "למה נועה מתקשרת?", ["She lost the paper with the test pages","She is sick and can't come","She wants to play after school","She found her friend's book"], ["היא איבדה את הדף עם עמודי המבחן","היא חולה ולא יכולה לבוא","היא רוצה לשחק אחרי בית הספר","היא מצאה את הספר של החברה"], 0, "נאמר 'I lost the paper with the pages we need to learn'."),
+        q("When should her friend call back?", "מתי החברה צריכה להתקשר בחזרה?", ["Before ten","Before eight","Tomorrow morning","After the test"], ["לפני עשר","לפני שמונה","מחר בבוקר","אחרי המבחן"], 0, "נאמר 'Please call me back before ten'."),
+      ],
+    ),
+    L(
+      "I share a room with my older sister, and it isn't always easy. She likes to listen to music when she does her homework, but I need a quiet room. She goes to sleep late, and I go to sleep early. So we made some rules. Now she listens to music only in the living room, and after ten o'clock she reads with a small light. We are much happier now.",
+      "אני חולקת חדר עם אחותי הגדולה, וזה לא תמיד קל. היא אוהבת לשמוע מוזיקה כשהיא עושה שיעורי בית, אבל אני צריכה חדר שקט. היא הולכת לישון מאוחר, ואני הולכת לישון מוקדם. אז קבענו כמה כללים. עכשיו היא שומעת מוזיקה רק בסלון, ואחרי עשר בלילה היא קוראת עם מנורה קטנה. אנחנו הרבה יותר מרוצות עכשיו.",
+      [
+        q("What does the sister like to do during homework?", "מה האחות אוהבת לעשות בזמן שיעורי הבית?", ["Listen to music","Watch TV","Talk on the phone","Eat snacks"], ["לשמוע מוזיקה","לראות טלוויזיה","לדבר בטלפון","לאכול חטיפים"], 0, "נאמר 'She likes to listen to music when she does her homework'."),
+        q("What does the sister do after ten o'clock?", "מה האחות עושה אחרי עשר?", ["She reads with a small light","She goes out with friends","She listens to loud music","She does her homework"], ["קוראת עם מנורה קטנה","יוצאת עם חברים","שומעת מוזיקה רועשת","עושה שיעורי בית"], 0, "נאמר 'after ten o'clock she reads with a small light'."),
+      ],
+    ),
+    L(
+      "Good morning, passengers. This is bus number four to the train station. Please pay with your bus card at the front when you get on. Please do not stand near the doors. The next stop is the city hospital, and after that the main post office. Passengers for the train, please get off at the last stop. Have a good day.",
+      "בוקר טוב, נוסעים. זה אוטובוס מספר ארבע לתחנת הרכבת. בבקשה שלמו עם כרטיס האוטובוס בדלת הקדמית כשאתם עולים. בבקשה אל תעמדו ליד הדלתות. התחנה הבאה היא בית החולים העירוני, ואחריה סניף הדואר הראשי. נוסעים לרכבת, בבקשה רדו בתחנה האחרונה. יום טוב.",
+      [
+        q("What is the next stop?", "מה התחנה הבאה?", ["The city hospital","The main post office","The train station","The school"], ["בית החולים העירוני","סניף הדואר הראשי","תחנת הרכבת","בית הספר"], 0, "נאמר 'The next stop is the city hospital'."),
+        q("Where should passengers for the train get off?", "איפה נוסעים לרכבת צריכים לרדת?", ["At the last stop","At the hospital","At the post office","At the first stop"], ["בתחנה האחרונה","בבית החולים","בסניף הדואר","בתחנה הראשונה"], 0, "נאמר 'Passengers for the train, please get off at the last stop'."),
+      ],
+    ),
+    L(
+      "Here is our travel tip for this week. Are you going on a long flight? Here are some ideas to feel good when you arrive. Drink a lot of water, and not much coffee. Every two hours, stand up and walk a little on the plane. Wear comfortable clothes and bring a warm sweater, because it is often cold on planes. And try to sleep at night, like at home.",
+      "הנה טיפ הטיולים שלנו השבוע. אתם יוצאים לטיסה ארוכה? הנה כמה רעיונות כדי להרגיש טוב כשמגיעים. שתו הרבה מים, ולא הרבה קפה. כל שעתיים, קומו והלכו קצת במטוס. לבשו בגדים נוחים והביאו סוודר חם, כי לעיתים קרובות קר במטוסים. ונסו לישון בלילה, כמו בבית.",
+      [
+        q("How often should you walk on the plane?", "באיזו תדירות כדאי ללכת במטוס?", ["Every two hours","Every ten minutes","Only one time","Every six hours"], ["כל שעתיים","כל עשר דקות","רק פעם אחת","כל שש שעות"], 0, "נאמר 'Every two hours, stand up and walk a little on the plane'."),
+        q("Why should you bring a warm sweater?", "למה כדאי להביא סוודר חם?", ["It is often cold on planes","You can sleep on it","The airport is very cold","It looks nice in photos"], ["לעיתים קרובות קר במטוסים","אפשר לישון עליו","שדה התעופה קר מאוד","הוא נראה יפה בתמונות"], 0, "נאמר 'because it is often cold on planes'."),
+      ],
+    ),
+    L(
+      "All right, team, sit down for a minute. We lost today, three to one, but I am not angry. You played very well in the first half. In the second half you were tired, and you stopped talking to each other. This week we will run more at practice, and we will work on kicking the ball to each other. See you on Tuesday at five.",
+      "טוב, קבוצה, שבו לרגע. הפסדנו היום, שלוש אחת, אבל אני לא כועס. שיחקתם טוב מאוד במחצית הראשונה. במחצית השנייה הייתם עייפים, והפסקתם לדבר אחד עם השני. השבוע נרוץ יותר באימון, ונעבוד על מסירות של הכדור אחד לשני. נתראה ביום שלישי בחמש.",
+      [
+        q("When did the team play very well?", "מתי הקבוצה שיחקה טוב מאוד?", ["In the first half","In the second half","In the whole game","Only at the end"], ["במחצית הראשונה","במחצית השנייה","בכל המשחק","רק בסוף"], 0, "נאמר 'You played very well in the first half'."),
+        q("When is the next practice?", "מתי האימון הבא?", ["On Tuesday at five","On Monday at five","On Tuesday at four","On Thursday at five"], ["ביום שלישי בחמש","ביום שני בחמש","ביום שלישי בארבע","ביום חמישי בחמש"], 0, "נאמר 'See you on Tuesday at five'."),
+      ],
+    ),
+    L(
+      "Every Saturday morning my dad and I go to the park with a small book about birds. We sit quietly near the lake and wait. In the book there are pictures of all the birds in our country, and we mark every bird we see. So far we have found thirty-two kinds. My favorite is a small blue bird that catches fish in the water.",
+      "בכל שבת בבוקר אבא שלי ואני הולכים לפארק עם ספר קטן על ציפורים. אנחנו יושבים בשקט ליד האגם ומחכים. בספר יש תמונות של כל הציפורים בארץ שלנו, ואנחנו מסמנים כל ציפור שאנחנו רואים. עד עכשיו מצאנו שלושים ושניים סוגים. האהובה עליי היא ציפור כחולה קטנה שתופסת דגים במים.",
+      [
+        q("What do they take to the park?", "מה הם לוקחים לפארק?", ["A small book about birds","A big camera","Food for the birds","A map of the city"], ["ספר קטן על ציפורים","מצלמה גדולה","אוכל לציפורים","מפה של העיר"], 0, "נאמר 'we go to the park with a small book about birds'."),
+        q("How many kinds of birds have they found?", "כמה סוגי ציפורים הם מצאו?", ["Thirty-two","Twenty-three","Twelve","Forty"], ["שלושים ושניים","עשרים ושלושה","שתים עשרה","ארבעים"], 0, "נאמר 'So far we have found thirty-two kinds'."),
+      ],
+    ),
+    L(
+      "Okay, class, it's raining hard, so today we are not going outside for the break. You can stay in the classroom and play quiet games, read or draw. Please don't run in the halls, because the floors are wet. The art room is open too, if you want to paint. When the bell rings, please go back to your seats.",
+      "טוב, כיתה, יורד גשם חזק, אז היום אנחנו לא יוצאים החוצה להפסקה. אפשר להישאר בכיתה ולשחק משחקים שקטים, לקרוא או לצייר. בבקשה אל תרוצו במסדרונות, כי הרצפות רטובות. גם חדר האמנות פתוח, אם אתם רוצים לצבוע. כשהפעמון מצלצל, בבקשה חזרו למקומות שלכם.",
+      [
+        q("Why are the children not going outside?", "למה הילדים לא יוצאים החוצה?", ["It's raining hard","It's too hot","There is a test","The teacher is sick"], ["יורד גשם חזק","חם מדי","יש מבחן","המורה חולה"], 0, "נאמר 'it's raining hard, so today we are not going outside'."),
+        q("Why must they not run in the halls?", "למה אסור לרוץ במסדרונות?", ["The floors are wet","The teachers are working","The art room is closed","It is too dark"], ["הרצפות רטובות","המורים עובדים","חדר האמנות סגור","חשוך מדי"], 0, "נאמר 'don't run in the halls, because the floors are wet'."),
+      ],
+    ),
+    L(
+      "My brother Ben and I were born on the same day. We look the same, and even our teachers sometimes call us by the wrong name. But inside we are very different. I love sports and I am always outside, but Ben likes to stay at home and read. I get up early, and he sleeps late. We fight sometimes, but when one of us is sad, the other one always helps.",
+      "אחי בן ואני נולדנו באותו יום. אנחנו נראים אותו דבר, ואפילו המורים שלנו לפעמים קוראים לנו בשם הלא נכון. אבל בפנים אנחנו שונים מאוד. אני אוהב ספורט ואני תמיד בחוץ, אבל בן אוהב להישאר בבית ולקרוא. אני קם מוקדם, והוא ישן עד מאוחר. לפעמים אנחנו רבים, אבל כשאחד מאיתנו עצוב, השני תמיד עוזר.",
+      [
+        q("Why do the teachers sometimes call them by the wrong name?", "למה המורים לפעמים קוראים להם בשם הלא נכון?", ["They look the same","They sit together","They have the same name","They are new at school"], ["הם נראים אותו דבר","הם יושבים ביחד","יש להם אותו שם","הם חדשים בבית הספר"], 0, "נאמר 'We look the same, and even our teachers sometimes call us by the wrong name'."),
+        q("What does Ben like to do?", "מה בן אוהב לעשות?", ["Stay at home and read","Play sports outside","Get up early","Watch TV all day"], ["להישאר בבית ולקרוא","לשחק ספורט בחוץ","לקום מוקדם","לראות טלוויזיה כל היום"], 0, "נאמר 'Ben likes to stay at home and read'."),
+      ],
+    ),
+    L(
+      "Hi, this is Tony's Pizza. We got your order for two large pizzas, one with cheese and one with vegetables. I'm sorry, but we are very busy tonight, so your pizzas will arrive in fifty minutes, not thirty. If you want, you can come and take them from the shop in twenty minutes. Please call us back and tell us what you want to do.",
+      "היי, כאן הפיצה של טוני. קיבלנו את ההזמנה שלך לשתי פיצות גדולות, אחת עם גבינה ואחת עם ירקות. אני מצטער, אבל יש לנו הרבה עבודה הערב, אז הפיצות שלך יגיעו בעוד חמישים דקות, לא שלושים. אם אתה רוצה, אפשר לבוא ולקחת אותן מהחנות בעוד עשרים דקות. בבקשה תתקשר אלינו בחזרה ותגיד לנו מה אתה רוצה לעשות.",
+      [
+        q("When will the pizzas arrive?", "מתי הפיצות יגיעו?", ["In fifty minutes","In thirty minutes","In twenty minutes","In two hours"], ["בעוד חמישים דקות","בעוד שלושים דקות","בעוד עשרים דקות","בעוד שעתיים"], 0, "נאמר 'your pizzas will arrive in fifty minutes, not thirty'."),
+        q("Why are the pizzas late?", "למה הפיצות מאחרות?", ["The shop is very busy tonight","The driver is sick","They forgot the order","The shop is closed"], ["יש בחנות הרבה עבודה הערב","השליח חולה","הם שכחו את ההזמנה","החנות סגורה"], 0, "נאמר 'we are very busy tonight'."),
       ],
     ),
   ],
