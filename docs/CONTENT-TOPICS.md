@@ -534,7 +534,7 @@ Whether the app shows an item is checked with
 258. In our garden there is an old brown chair. My grandfather sits on it in the afternoon.
 259. I do not sleep well tonight. My mother says, think about sheep.
 
-## A2 — readings (124)
+## A2 — readings (162)
 
 0. A Day at the Market
 1. Learning to Swim
@@ -660,8 +660,46 @@ Whether the app shows an item is checked with
 121. A Visit to the Bank
 122. A Bargain at the Market
 123. The Yard Sale
+124. A Funny Mistake
+125. Meeting an Old Friend
+126. A Kind Stranger
+127. Saying Sorry
+128. A Bad Mood
+129. Feeling Nervous
+130. Keeping a Promise
+131. A Good Neighbour
+132. The New Baby
+133. My Cousin's Visit
+134. A Slow Internet
+135. The Video Call
+136. A Lost Password
+137. Charging the Phone
+138. Learning to Type
+139. A Photo on My Phone
+140. The Computer Game
+141. A Wrong Number
+142. Learning Chess
+143. Painting a Picture
+144. A Book I Love
+145. Knitting with Grandma
+146. Playing Cards
+147. The Drum Class
+148. Fishing with Dad
+149. Gardening on the Balcony
+150. Flying a Kite
+151. Movie Night
+152. Dance Class
+153. Running in the Park
+154. Collecting Stamps
+155. The Magic Show
+156. A Windy Day
+157. The First Rain
+158. A Hot Night
+159. Snow on the Mountain
+160. A Storm at Night
+161. The Rainbow
 
-## A2 — listenings (118, first two sentences)
+## A2 — listenings (158, first two sentences)
 
 0. Hello, this is the dentist's office. Your appointment is on Tuesday at half past three.
 1. Attention passengers. The train to Haifa will leave from platform two, not platform four.
@@ -781,3 +819,43 @@ Whether the app shows an item is checked with
 115. This is a short message for everyone at the beach. Today the sea is dangerous because the waves are high.
 116. Hi, it is me. I am in the car, and we will be home in half an hour.
 117. Welcome to the computer class. Today we will learn how to write a short email.
+118. Hello, this is the doctor's office. I am calling about your appointment tomorrow at four.
+119. Hi, everyone. My name is Dana, and I live in apartment six.
+120. Excuse me, I have lost my cat. She is small and grey, and she has a white spot on her nose.
+121. Hello, this is the school office. The class play is on Thursday at six in the evening.
+122. Hi, this is the bike shop. Your bike is ready.
+123. Welcome to the camp. Here are the rules.
+124. Hi, it is Nir. I am at the train station, and my train is late again.
+125. Good morning, and welcome to the sports center. The swimming lesson for beginners is at ten in the pool.
+126. Hello, this is Mr. Ben from the next building.
+127. Hi, this is Aunt Ruth. I just bought a new apartment, and I want to invite you all for the first dinner.
+128. Welcome to the zoo. The big cats eat at eleven, and the monkeys eat at noon.
+129. Hi, it is Mom. I am at the shop, and they have your size in the blue sports shoes.
+130. This is a message for all passengers on the ferry. The sea is not calm today, so please sit down and hold on.
+131. Hello, I would like to ask about the English course. How much does it cost, and how long is each lesson?
+132. Good evening. This is the weather for the weekend.
+133. Hi, it is Liat. I am calling about the history homework.
+134. Welcome to the town market. Today the fruit is very cheap because it is the last day of the week.
+135. Hi, it is your brother. I have some great news.
+136. Attention, please. Today the library will close at one o'clock, not at six.
+137. Hello, this is Yossi from the building committee. On Sunday we are going to paint the stairs.
+138. Hi, it is Maya. I am so sorry, but I forgot your birthday present at home.
+139. Good afternoon, passengers. We are now flying over the mountains.
+140. Hello, this is a message for the parents of the football team. Because of the heat, tomorrow's game will start at six in the evening, not at noon.
+141. Hi, it is Eli. I am at the supermarket, and I cannot find the rice you asked for.
+142. Good morning, class. Today I want to tell you about our class trip.
+143. Hello, this is the coffee shop on the corner. We found a pink scarf on one of our chairs yesterday.
+144. Hi, it is Grandpa. Grandma and I are going to visit you next week, from Tuesday to Friday.
+145. Welcome to the nature walk. Please stay on the path, because the plants on both sides are special.
+146. Hello, this is the school bus company. Because of the rain, there is a delay on the road near the bridge.
+147. Hi, it is Tal. I want to ask you something.
+148. This is the school nurse. A few children in the school have a cold, so please wash your hands often and do not share your bottle.
+149. Hello, this is Mr. Green, your son's music teacher.
+150. Hi, this is the sandwich shop. You ordered a cheese sandwich, but we only have a chicken one now.
+151. Good evening, everyone. Tonight's dinner is a special one, because my daughter finished school today.
+152. Welcome to the information desk. If you need a taxi, the stand is outside on the left.
+153. Hi, it is Dad. I am on my way home, and I am going to be a little late.
+154. Good morning, and welcome to our school. Today is the open day for new students.
+155. Hello, this is the water company. Tomorrow morning there will be no water in your street from eight until noon.
+156. Hi, it is Rami. I am sorry about yesterday.
+157. Welcome to our cooking show. Today we will make a tomato salad.
