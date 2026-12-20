@@ -62,6 +62,11 @@ A2 syllabus. From A2 up, the starter words include the past forms of irregular v
 their base forms, and the negative short forms the lessons teach (haven't, mustn't). `node scripts/check-curated.mjs A2 --lessons` fails on any lesson the
 app would skip.
 
+**Daily quiz kinds.** Each word in the daily quiz gets one of three kinds of question, and the
+kind changes each time the word comes back (`QUIZ_KINDS` in `scripts/generate-content.mjs`):
+a gap in a real sentence, "What does X mean?" with Hebrew options, or "Which word means …?"
+with English options. A word met two or three times a year is asked about differently each time.
+
 **A2 speaking scripts.** `A2_SPEAKING` in `scripts/content/a2-speaking.mjs` holds one round of
 four sentences for each A2 course day, practising the structure of that day's grammar lesson,
 as A1 does. It replaces the sentence-chunked curated speaking pool at A2, so the pool index is
@@ -74,12 +79,12 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 875 | 2.1× | 182 | 830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 991 | 1.8× | 207 | 981 | 365 / 365 | 200 / 200 | 200 / 200 | 40 / 42 |
-| B1 | 420 | 4.3× | 6 | 427 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
-| B2 | 264 | 6.9× | 7 | 268 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
-| C1 | 258 | 7.1× | 11 | 257 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
-| C2 | 237 | 7.7× | 4 | 225 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 991 | 1.8× | 207 | 1811 | 365 / 365 | 200 / 200 | 200 / 200 | 40 / 42 |
+| B1 | 420 | 4.3× | 6 | 1253 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
+| B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
+| C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
 
@@ -171,7 +176,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B1 | listening | 401 | 16 | reminder (3), client (2), donate (1), estate (1), expired (1), inspect (1), landing (1), laptop (1) |
 | B1 | speaking | 462 | 0 | none |
 | B2 | word example | 264 | 0 | none |
-| B2 | daily quiz | 1833 | 0 | none |
+| B2 | daily quiz | 1832 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
 | B2 | reading | 396 | 7 | conditional (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 395 | 5 | enormously (1), norms (1), notable (1), patchy (1), scrutiny (1) |
