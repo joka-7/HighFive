@@ -62,6 +62,11 @@ A2 syllabus. From A2 up, the starter words include the past forms of irregular v
 their base forms, and the negative short forms the lessons teach (haven't, mustn't). `node scripts/check-curated.mjs A2 --lessons` fails on any lesson the
 app would skip.
 
+**A2 speaking scripts.** `A2_SPEAKING` in `scripts/content/a2-speaking.mjs` holds one round of
+four sentences for each A2 course day, practising the structure of that day's grammar lesson,
+as A1 does. It replaces the sentence-chunked curated speaking pool at A2, so the pool index is
+the course day.
+
 <!-- BEGIN GENERATED: npm run content:audit -->
 ## Summary
 
@@ -158,7 +163,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A2 | grammar question | 1039 | 0 | none |
 | A2 | reading | 451 | 0 | none |
 | A2 | listening | 451 | 0 | none |
-| A2 | speaking | 1002 | 0 | none |
+| A2 | speaking | 1762 | 0 | none |
 | B1 | word example | 420 | 0 | none |
 | B1 | daily quiz | 1835 | 2 | explodes (1), exploding (1), explosive (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |

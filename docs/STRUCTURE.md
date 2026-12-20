@@ -165,6 +165,8 @@ HighFive/
 │   │   ├── a1-speaking.test.mjs
 │   │   ├── a2-grammar.mjs
 │   │   ├── a2-grammar.test.mjs
+│   │   ├── a2-speaking.mjs
+│   │   ├── a2-speaking.test.mjs
 │   │   ├── banks.mjs
 │   │   ├── example-he.mjs
 │   │   ├── exercises-2026.mjs                    # 2026 B2–C1 grammar items and A1–B2 skill quiz questions (second meanings,…
