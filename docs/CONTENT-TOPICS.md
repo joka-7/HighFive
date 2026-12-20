@@ -635,7 +635,7 @@ Whether the app shows an item is checked with
 7. Attention, please. The supermarket will close in fifteen minutes.
 8. Good evening. The film starts at eight, but the doors open at half past seven.
 9. Hello, this is the garage. Your car is ready.
-10. Attention, please. The 9:15 train to Tel Aviv is delayed by twenty minutes.
+10. Attention, please. The 9:15 train is late by twenty minutes.
 11. Hi, this is the library. The book you reserved is now available.
 12. Welcome to the ferry to the island. The trip takes about forty minutes.
 13. Hi, this is the pharmacy. Your medicine is ready.
@@ -649,7 +649,7 @@ Whether the app shows an item is checked with
 21. Good afternoon. Because of the storm, today's outdoor concert has been moved inside to the main hall.
 22. Good evening. Please remember that the swimming pool closes early tomorrow, at four o'clock, for cleaning.
 23. Hi, it's Dana. I'm running about twenty minutes late because of traffic.
-24. Attention passengers: the flight to Rome is now boarding at gate twelve. Please have your passport and boarding pass ready.
+24. Attention passengers: your flight is now boarding at gate twelve. Please have your passport and boarding pass ready.
 25. Thank you for calling the dentist. We are closed now.
 26. Welcome to the gym. New members get a free class this week.
 27. Good afternoon. Because of road work, bus number five will not stop at Main Street today.
