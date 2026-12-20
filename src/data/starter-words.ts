@@ -39,6 +39,10 @@ const CORE_STARTER = [
   "you're", "he's", "she's", "it's", "we're", "they're", "i've", "you've", "we've",
   "they've", "i'll", "you'll", "he'll", "she'll", "we'll", "they'll", "let's",
   "o'clock", "n't", "s", "d", "m", "re", "ve", "ll",
+  // verb forms and endings the A2 grammar lessons teach
+  "bought", "found", "told", "wrote", "ran", "sat", "drank", "rang", "thought",
+  "slept", "spoke", "seen", "gone", "done", "eaten", "written", "taken", "given",
+  "haven't", "hasn't", "ed", "ing", "ied", "e", "y",
 ];
 
 // High-frequency English that no CEFR word bank teaches, because it isn't

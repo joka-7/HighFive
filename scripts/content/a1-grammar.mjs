@@ -19,7 +19,7 @@ const HINTS_HE = {
 const hintInHebrew = (sentence) =>
   sentence.replace(/\(([^)]+)\)\s*$/, (whole, hint) => (HINTS_HE[hint] ? `(${HINTS_HE[hint]})` : whole));
 
-const gap = (sentence, options, correctIndex, explanation) => ({
+export const gap = (sentence, options, correctIndex, explanation) => ({
   question: sentence,
   questionHe: `השלימו: ${hintInHebrew(sentence)}`,
   options,
@@ -27,7 +27,7 @@ const gap = (sentence, options, correctIndex, explanation) => ({
   correctIndex,
   explanation,
 });
-const pick = (question, questionHe, options, correctIndex, explanation) => ({
+export const pick = (question, questionHe, options, correctIndex, explanation) => ({
   question,
   questionHe,
   options,
@@ -35,7 +35,7 @@ const pick = (question, questionHe, options, correctIndex, explanation) => ({
   correctIndex,
   explanation,
 });
-const lesson = (title, explanation, questions) => ({ title, explanation, questions });
+export const lesson = (title, explanation, questions) => ({ title, explanation, questions });
 
 /** The 35 weekly foci, in teaching order. */
 export const A1_GRAMMAR_WEEKS = [

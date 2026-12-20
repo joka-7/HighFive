@@ -51,6 +51,14 @@ by the same `applyCurriculumOrder` as A1 and fails the same way when a bank word
 twice or not in the bank, so adding an A2 word means adding it to a theme there too. The weeks cut
 the list every 25 words, so a theme can start or end part-way through a week.
 
+**A2 grammar syllabus.** The A2 daily lesson is being written the same way:
+`A2_GRAMMAR` in `scripts/content/a2-grammar.mjs` holds the lessons written so far
+(weeks 1-7: past simple, irregular verbs, questions, past continuous, when/while
+and the present perfect), while `A2_GRAMMAR_WEEKS` lists all 40 weekly foci. The
+verb forms the lessons teach (bought, found, seen...) are in the starter words, and
+`node scripts/check-curated.mjs A2 --lessons` checks every written lesson has no
+unknown word. Days after the written ones keep the generated rotation.
+
 **A1 grammar syllabus.** The A1 daily lesson is written, not generated, for the
 course days covered by `A1_GRAMMAR` in `scripts/content/a1-grammar.mjs`: one lesson
 per learning day, five a week, following the 35 weekly foci in `A1_GRAMMAR_WEEKS`.
@@ -68,7 +76,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 991 | 1.8× | 7 | 985 | 365 / 365 | 199 / 199 | 199 / 199 | 40 / 42 |
+| A2 | 991 | 1.8× | 42 | 985 | 365 / 365 | 199 / 199 | 199 / 199 | 40 / 42 |
 | B1 | 420 | 4.3× | 6 | 427 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 268 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 257 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -153,7 +161,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | speaking | 1518 | 0 | none |
 | A2 | word example | 991 | 0 | none |
 | A2 | daily quiz | 1834 | 0 | none |
-| A2 | grammar question | 890 | 0 | none |
+| A2 | grammar question | 921 | 0 | none |
 | A2 | reading | 564 | 0 | none |
 | A2 | listening | 564 | 0 | none |
 | A2 | speaking | 1005 | 0 | none |
