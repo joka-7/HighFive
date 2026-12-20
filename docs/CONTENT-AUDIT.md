@@ -56,9 +56,10 @@ Hebrew quotation mark) would be skipped and the order would break;
 **A2 grammar syllabus.** The A2 daily lesson is written the same way, in
 `A2_GRAMMAR` in `scripts/content/a2-grammar.mjs`: 40 weekly foci in `A2_GRAMMAR_WEEKS`
 (200 lessons, covering the whole 199-day A2 course), using only A1/A2 card words and
-starter words. From A2 up, the starter words include the past forms of irregular verbs
+starter words. The weeks follow the A2 items of the CEFR-J Grammar Profile and the usual
+A2 syllabus. From A2 up, the starter words include the past forms of irregular verbs
 (`IRREGULAR_FORMS` in `src/data/starter-words.ts`), which the stemmer can't trace to
-their base forms. `node scripts/check-curated.mjs A2 --lessons` fails on any lesson the
+their base forms, and the negative short forms the lessons teach (haven't, mustn't). `node scripts/check-curated.mjs A2 --lessons` fails on any lesson the
 app would skip.
 
 <!-- BEGIN GENERATED: npm run content:audit -->
@@ -135,10 +136,10 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
 | A2 | 172 | 10 | 1.8% | 1.9% |
-| B1 | 73 | 11.2 | 1.9% | 2.1% |
-| B2 | 61 | 15.1 | 0.8% | 4.1% |
-| C1 | 60 | 16 | 0.4% | 4.7% |
-| C2 | 60 | 17.9 | 0% | 6.6% |
+| B1 | 73 | 11.2 | 1.9% | 1.9% |
+| B2 | 61 | 15.1 | 0.8% | 3.8% |
+| C1 | 60 | 16 | 0.4% | 4.5% |
+| C2 | 60 | 17.9 | 0% | 6.4% |
 
 ## Words above the learner's level
 
@@ -154,7 +155,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | speaking | 1518 | 0 | none |
 | A2 | word example | 991 | 0 | none |
 | A2 | daily quiz | 1834 | 0 | none |
-| A2 | grammar question | 1038 | 0 | none |
+| A2 | grammar question | 1039 | 0 | none |
 | A2 | reading | 451 | 0 | none |
 | A2 | listening | 451 | 0 | none |
 | A2 | speaking | 1002 | 0 | none |

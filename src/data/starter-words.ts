@@ -127,13 +127,20 @@ const IRREGULAR_FORMS = [
   "bit", "bitten", "blew", "blown", "shone", "stuck", "tore", "torn",
 ];
 
+// Negative and short forms the core list lacks, which A2 lessons teach
+// (present perfect, must, should, could, would).
+const A2_CONTRACTIONS = [
+  "haven't", "hasn't", "hadn't", "mustn't", "shouldn't", "couldn't",
+  "wouldn't", "needn't", "i'd", "you'd", "he'd", "she'd", "we'd", "they'd",
+];
+
 const coreSet = new Set([...CORE_STARTER, ...COMMON_HIGH_FREQUENCY]);
 
 /** Tokens always permitted regardless of learned-vocabulary progress. */
 export function starterWords(level: Level): Set<string> {
   const out = new Set(coreSet);
   for (const w of STARTER_BY_LEVEL[level]) out.add(w.toLowerCase());
-  if (level !== "A1") for (const w of IRREGULAR_FORMS) out.add(w);
+  if (level !== "A1") for (const w of [...IRREGULAR_FORMS, ...A2_CONTRACTIONS]) out.add(w);
   return out;
 }
 
