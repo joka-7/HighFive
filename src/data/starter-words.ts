@@ -38,7 +38,7 @@ const CORE_STARTER = [
   "didn't", "can't", "won't", "isn't", "aren't", "wasn't", "weren't", "i'm",
   "you're", "he's", "she's", "it's", "we're", "they're", "i've", "you've", "we've",
   "they've", "i'll", "you'll", "he'll", "she'll", "we'll", "they'll", "let's",
-  "o'clock", "n't", "s", "d", "m", "re", "ve", "ll",
+  "o'clock", "n't", "s", "d", "m", "re", "ve", "ll", "ing",
 ];
 
 // High-frequency English that no CEFR word bank teaches, because it isn't
