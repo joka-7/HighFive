@@ -7,7 +7,7 @@
 // learner who has studied the level's word cards but nothing else. Exits 1
 // when an item is over the tolerance, i.e. when the app would skip it and
 // fall back to generated text. `--from N` only checks items from index N on.
-// `--lessons` instead checks the written A1 grammar lessons: each must have no
+// `--lessons` instead checks the written A1 or A2 grammar lessons: each must have no
 // unknown word at all, or the app would skip to the next lesson and break the
 // syllabus order.
 
@@ -40,8 +40,14 @@ async function main() {
     const tol = content.CURATED_TOLERANCE[level];
     let bad = 0;
     if (rest.includes("--lessons")) {
-      const syllabus = level === "A2" ? (await import("./content/a2-grammar.mjs")).A2_GRAMMAR : (await import("./content/a1-grammar.mjs")).A1_GRAMMAR;
-      const quarters = [1, 2, 3, 4].flatMap((n) => JSON.parse(readFileSync(join(OFFLINE, `${level.toLowerCase()}.q${n}.json`), "utf8")).lessons);
+      const syllabi = {
+        A1: async () => (await import("./content/a1-grammar.mjs")).A1_GRAMMAR,
+        A2: async () => (await import("./content/a2-grammar.mjs")).A2_GRAMMAR,
+      };
+      if (!syllabi[level]) throw new Error(`--lessons: no written syllabus for ${level}`);
+      const syllabus = await syllabi[level]();
+      const file = level.toLowerCase();
+      const quarters = [1, 2, 3, 4].flatMap((n) => JSON.parse(readFileSync(join(OFFLINE, `${file}.q${n}.json`), "utf8")).lessons);
       const written = quarters.slice(0, syllabus.length);
       const over = overTolerance(written, content.lessonTexts ?? vocab.lessonTexts, allowed, 0, vocab.unknownWordsIn);
       for (const r of over) console.log(`${level} lesson #${r.index} ${written[r.index].title}: ${r.unknown.join(", ")}`);

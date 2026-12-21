@@ -39,10 +39,6 @@ const CORE_STARTER = [
   "you're", "he's", "she's", "it's", "we're", "they're", "i've", "you've", "we've",
   "they've", "i'll", "you'll", "he'll", "she'll", "we'll", "they'll", "let's",
   "o'clock", "n't", "s", "d", "m", "re", "ve", "ll",
-  // verb forms and endings the A2 grammar lessons teach
-  "bought", "found", "told", "wrote", "ran", "sat", "drank", "rang", "thought",
-  "slept", "spoke", "seen", "gone", "done", "eaten", "written", "taken", "given",
-  "haven't", "hasn't", "couldn't", "mustn't", "ed", "ing", "ied", "e", "y",
 ];
 
 // High-frequency English that no CEFR word bank teaches, because it isn't
@@ -114,12 +110,37 @@ const STARTER_BY_LEVEL: Record<Level, string[]> = {
   C2: ["quintessential", "ubiquitous", "tenuous"],
 };
 
+// Past and past-participle forms of irregular verbs whose base form is taught
+// at A1/A2. The banks store base forms and the stemmer only undoes regular
+// endings, so without these "bought" or "written" counted as unknown words and
+// the A2 lessons on the past simple and present perfect could never be shown.
+// From A2 up only: A1 teaches the regular past alone.
+const IRREGULAR_FORMS = [
+  "gone", "done", "seen", "eaten", "taken", "given", "bought", "thought",
+  "found", "wrote", "written", "sold", "sent", "spoke", "spoken", "told",
+  "heard", "knew", "known", "broke", "broken", "began", "begun", "drank",
+  "drunk", "drove", "driven", "flew", "flown", "forgotten", "felt", "kept",
+  "met", "paid", "ran", "sang", "sung", "sat", "slept", "stood", "swam", "swum",
+  "taught", "threw", "thrown", "woke", "woken", "wore", "worn", "won", "fell",
+  "fallen", "caught", "built", "grew", "grown", "hid", "hidden", "rode",
+  "ridden", "rang", "rung", "stole", "stolen", "shook", "chose", "chosen",
+  "bit", "bitten", "blew", "blown", "shone", "stuck", "tore", "torn",
+];
+
+// Negative and short forms the core list lacks, which A2 lessons teach
+// (present perfect, must, should, could, would).
+const A2_CONTRACTIONS = [
+  "haven't", "hasn't", "hadn't", "mustn't", "shouldn't", "couldn't",
+  "wouldn't", "needn't", "i'd", "you'd", "he'd", "she'd", "we'd", "they'd",
+];
+
 const coreSet = new Set([...CORE_STARTER, ...COMMON_HIGH_FREQUENCY]);
 
 /** Tokens always permitted regardless of learned-vocabulary progress. */
 export function starterWords(level: Level): Set<string> {
   const out = new Set(coreSet);
   for (const w of STARTER_BY_LEVEL[level]) out.add(w.toLowerCase());
+  if (level !== "A1") for (const w of [...IRREGULAR_FORMS, ...A2_CONTRACTIONS]) out.add(w);
   return out;
 }
 

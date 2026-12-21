@@ -86,9 +86,22 @@ function irregularForms(word, irregulars) {
   return [...direct, ...compound];
 }
 
-/** Lowercased word tokens of a text; a contraction keeps only its word ("I've" → "i"). */
+// Negative contractions whose stem isn't the verb once "n't" is cut off.
+const NEGATIVE_STEMS = { wo: "will", ca: "can", sha: "shall" };
+
+/**
+ * Lowercased word tokens of a text; a contraction keeps only its word ("I've" → "i").
+ * A negative contraction keeps its verb ("haven't" → "have", "won't" → "will"):
+ * cutting at the apostrophe made "haven't" the noun "haven".
+ */
 export function tokenize(text) {
-  return (text.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g) ?? []).map((t) => t.split("'")[0] ?? t);
+  return (text.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g) ?? []).map((t) => {
+    if (t.endsWith("n't")) {
+      const stem = t.slice(0, -3);
+      return NEGATIVE_STEMS[stem] ?? stem;
+    }
+    return t.split("'")[0] ?? t;
+  });
 }
 
 /** Levenshtein distance, bounded: returns limit + 1 as soon as it is exceeded. */
