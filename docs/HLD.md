@@ -279,6 +279,11 @@ readings and 215 listenings (the last 129 of each in `scripts/content/passages-e
 one per course day. Its word bank adds 84 everyday A2 words that the CEFR-J list has and the
 earlier rounds missed (`scripts/content/wordbank-extra17.mjs`, the last word round).
 
+B1 is being extended the same way, to a 215-day course. Its word bank adds 653 B1 words that the
+CEFR-J list has and no level taught yet (`scripts/content/wordbank-extra18.mjs` to
+`wordbank-extra22.mjs`: verbs and adverbs, adjectives, then nouns). The B1 grammar syllabus,
+speaking rounds, themed word order and passages follow in later steps.
+
 A1 and A2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
 `offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
