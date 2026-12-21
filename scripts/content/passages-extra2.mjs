@@ -130,9 +130,9 @@ export const MORE_LISTENINGS2 = {
     L("Hello, this is the garage. Your car is ready. The brakes are fixed. You can pick it up before six today.",
       "שלום, כאן המוסך. הרכב שלך מוכן. הבלמים תוקנו. אפשר לאסוף אותו היום לפני שש.",
       [q("What was fixed on the car?", "מה תוקן ברכב?", ["The engine", "The brakes", "The lights", "The tyres"], ["המנוע", "הבלמים", "האורות", "הצמיגים"], 1, "'The brakes are fixed'."), q("By when can it be picked up?", "עד מתי אפשר לאסוף אותו?", ["Before five", "Before six", "Before seven", "Tomorrow"], ["לפני חמש", "לפני שש", "לפני שבע", "מחר"], 1, "'before six today'.")]),
-    L("Attention, please. The 9:15 train is late by twenty minutes. We are sorry.",
-      "לתשומת לבכם, בבקשה. הרכבת של 9:15 מאחרת בעשרים דקות. אנחנו מצטערים.",
-      [q("What is wrong with the train?", "מה לא בסדר עם הרכבת?", ["It is late", "It is full", "It is old", "It is new"], ["היא מאחרת", "היא מלאה", "היא ישנה", "היא חדשה"], 0, "'The 9:15 train is late'."), q("How late is the train?", "בכמה זמן הרכבת מאחרת?", ["Ten minutes", "Twenty minutes", "Thirty minutes", "An hour"], ["עשר דקות", "עשרים דקות", "שלושים דקות", "שעה"], 1, "'late by twenty minutes'.")]),
+    L("Attention, please. The 9:15 train to Tel Aviv is twenty minutes late. We are sorry about this.",
+      "לתשומת לבכם, בבקשה. הרכבת של 9:15 לתל אביב מאחרת בעשרים דקות. אנו מצטערים על כך.",
+      [q("What time is the train?", "באיזו שעה הרכבת?", ["9:50", "9:15", "8:15", "10:15"], ["9:50", "9:15", "8:15", "10:15"], 1, "'The 9:15 train'."), q("How late is the train?", "בכמה הרכבת מאחרת?", ["Ten minutes", "Twenty minutes", "Thirty minutes", "An hour"], ["עשר דקות", "עשרים דקות", "שלושים דקות", "שעה"], 1, "'twenty minutes late'.")]),
   ],
   B1: [
     L("Hi, this is the dry cleaner's. Your jacket is ready, but the stain on the sleeve didn't come out completely. Let us know if you'd like us to try again.",

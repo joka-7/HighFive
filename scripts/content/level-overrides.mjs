@@ -11,8 +11,6 @@ export const LEVEL_OVERRIDES = {
   sometimes: "A1",
   // Classroom language from the first lesson ("I don't understand").
   understand: "A1",
-  // The stem of "haven't", which the audit splits at the apostrophe.
-  haven: "A1",
   // Common in beginner materials; CEFR-J rates them B2 and B1.
   friendly: "A2",
   fresh: "A2",

@@ -17,6 +17,7 @@ const SCREENS: readonly Screen[] = [
   "calendar",
   "missions",
   "memorize",
+  "leveltest",
 ] as const;
 
 const SCREEN_SET = new Set<string>(SCREENS);

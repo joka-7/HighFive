@@ -2,14 +2,8 @@ import { describe, it, expect } from "vitest";
 import { A2_GRAMMAR, A2_GRAMMAR_WEEKS } from "./a2-grammar.mjs";
 
 describe("A2_GRAMMAR", () => {
-  it("has 40 weekly foci numbered 1..N in order", () => {
-    expect(A2_GRAMMAR_WEEKS.map((w) => w.week)).toEqual(A2_GRAMMAR_WEEKS.map((_, i) => i + 1));
-    expect(A2_GRAMMAR_WEEKS.length).toBe(40);
-  });
-
-  it("writes whole weeks of five lessons, never past the weekly foci", () => {
-    expect(A2_GRAMMAR.length % 5).toBe(0);
-    expect(A2_GRAMMAR.length).toBeLessThanOrEqual(A2_GRAMMAR_WEEKS.length * 5);
+  it("covers every weekly focus with five lessons", () => {
+    expect(A2_GRAMMAR.length).toBe(A2_GRAMMAR_WEEKS.length * 5);
   });
 
   it.each(A2_GRAMMAR.map((l, day) => [day, l]))("lesson %i is a well-formed 3-question set", (_day, l) => {
@@ -28,5 +22,9 @@ describe("A2_GRAMMAR", () => {
   it("gives every lesson a different title", () => {
     const titles = A2_GRAMMAR.map((l) => l.title);
     expect(titles.length - new Set(titles).size).toBe(0);
+  });
+
+  it("numbers the weeks 1..N in order", () => {
+    expect(A2_GRAMMAR_WEEKS.map((w) => w.week)).toEqual(A2_GRAMMAR_WEEKS.map((_, i) => i + 1));
   });
 });

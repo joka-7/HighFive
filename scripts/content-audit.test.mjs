@@ -75,6 +75,7 @@ describe("content-audit", () => {
       { text: "I've been there.", tokens: ["i", "been", "there"] },
       { text: "Well-known, 3 times!", tokens: ["well", "known", "times"] },
       { text: "", tokens: [] },
+      { text: "I haven't, he won't, we can't.", tokens: ["i", "have", "he", "will", "we", "can"] },
     ])("splits $text", ({ text, tokens }) => {
       expect(tokenize(text)).toEqual(tokens);
     });
