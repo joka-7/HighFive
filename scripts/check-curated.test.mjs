@@ -6,6 +6,7 @@ import { CURATED_TOLERANCE } from "../src/services/content";
 import { overTolerance } from "./check-curated.mjs";
 import { themeScore } from "./content-align.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
+import { A2_ORDER } from "./content/a2-order.mjs";
 
 const textsOf = (item) => [item.text];
 const allowed = new Set(["i", "see", "a", "and", "cat", "dog"]);
@@ -61,6 +62,32 @@ describe("check-curated", () => {
     it("gives every A1 reading a different title", () => {
       const titles = read("a1.reading.curated.json").map((r) => r.title);
       expect(titles.filter((t, i) => titles.indexOf(t) !== i)).toEqual([]);
+    });
+  });
+
+  describe("the generated A2 pools", () => {
+    const read = (file) => JSON.parse(readFileSync(resolve("src/data/offline", file), "utf8"));
+    const index = read("vocab-index.json");
+    const allowedA2 = buildAllowedVocabulary("A2", [], [], [...index.A1, ...index.A2]);
+    const tolerance = CURATED_TOLERANCE.A2;
+
+    it.each([
+      { kind: "reading", file: "a2.reading.curated.json", textsOf: readingTexts, max: tolerance.reading },
+      { kind: "listening", file: "a2.listening.curated.json", textsOf: listeningTexts, max: tolerance.listening },
+      { kind: "speaking", file: "a2.speaking.curated.json", textsOf: speakingTexts, max: tolerance.speaking },
+    ])("shows every $kind item to a learner who knows the A2 cards", ({ file, textsOf, max }) => {
+      const over = overTolerance(read(file), textsOf, allowedA2, max, unknownWordsIn);
+      expect(over.map((r) => `#${r.index}: ${r.unknown.join(", ")}`)).toEqual([]);
+    });
+
+    it("orders the A2 readings and listenings by the weekly word themes", () => {
+      const words = A2_ORDER.flatMap((theme) => theme.words);
+      const weekWords = (day) => words.slice(Math.floor(day / 5) * 25, Math.floor(day / 5) * 25 + 25);
+      const total = (items, textOf) => items.slice(0, 215).reduce((sum, item, day) => sum + themeScore(textOf(item), weekWords(day)), 0);
+      const readings = total(read("a2.reading.curated.json"), (r) => `${r.title} ${r.text}`);
+      const listenings = total(read("a2.listening.curated.json"), (l) => l.transcript);
+      // Written order scored 15 and 22; aligned order scores about 195.
+      expect([readings >= 150, listenings >= 150]).toEqual([true, true]);
     });
   });
 });

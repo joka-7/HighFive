@@ -702,10 +702,12 @@ function curriculum(levelIdx) {
   return [...byLevel[levelIdx], ...base];
 }
 
+const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER };
+
 // --- Build everything for one level ------------------------------------------
 function buildLevel(level, levelIdx) {
   const bankWords = [...WORD_BANKS[level], ...merge(WORD_ROUNDS, level)];
-  const order = { A1: A1_ORDER, A2: A2_ORDER }[level];
+  const order = CURRICULUM_ORDERS[level];
   const allWords = order ? applyCurriculumOrder(bankWords, order, level) : bankWords;
   const ctx = {
     verbs: VERBS.filter((v) => v.lvl <= levelIdx),
@@ -917,9 +919,9 @@ function main() {
     // Curated (hand-written) pools, validated to the same standard.
     let readingPool = curatedReadings(level);
     let listeningPool = curatedListenings(level);
-    if (level === "A1") {
+    if (CURRICULUM_ORDERS[level]) {
       // Day d reads pool[d]; order the passages so each course week follows its word theme.
-      const ordered = applyCurriculumOrder(mergedBank, A1_ORDER, level).map((w) => w.word);
+      const ordered = applyCurriculumOrder(mergedBank, CURRICULUM_ORDERS[level], level).map((w) => w.word);
       const weekWords = Array.from({ length: Math.floor(ordered.length / 25) }, (_, w) => ordered.slice(w * 25, w * 25 + 25));
       readingPool = alignToWeeks(readingPool, (r) => `${r.title} ${r.text}`, weekWords, 5);
       listeningPool = alignToWeeks(listeningPool, (l) => l.transcript, weekWords, 5);
