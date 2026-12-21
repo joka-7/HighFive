@@ -55,6 +55,7 @@ import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
 import { A2_ORDER } from "./content/a2-order.mjs";
+import { B1_ORDER } from "./content/b1-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
 import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
@@ -707,7 +708,7 @@ function curriculum(levelIdx) {
   return [...byLevel[levelIdx], ...base];
 }
 
-const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER };
+const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER, B1: B1_ORDER };
 
 // --- Build everything for one level ------------------------------------------
 function buildLevel(level, levelIdx) {
