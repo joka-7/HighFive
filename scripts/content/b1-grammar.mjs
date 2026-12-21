@@ -405,4 +405,333 @@ export const B1_GRAMMAR = [
       gap("Don't call at nine. I ___ be sleeping.", ["will", "am", "had", "was"], 0, "will be sleeping."),
     ],
   ),
+
+  // --- Week 8: talking about the future --------------------------------------
+  lesson(
+    "Timetables: present simple for the future",
+    "הווה פשוט משמש לעתיד כשמדברים על לוח זמנים קבוע: The train leaves at six. The shop opens at nine tomorrow. The film starts at eight.",
+    [
+      gap("The train ___ at six tomorrow.", ["leaves", "will leaving", "left", "leaving"], 0, "לוח זמנים: הווה פשוט leaves."),
+      gap("The shop ___ at nine on Monday.", ["opens", "opened", "opening", "will opening"], 0, "לוח זמנים: opens."),
+      gap("What time ___ the film start tonight?", ["does", "did", "is", "will"], 0, "שאלה בהווה פשוט: What time does the film start?"),
+    ],
+  ),
+  lesson(
+    "About to (עומד ל)",
+    "be about to + פועל אומר שמשהו עומד לקרות ממש עכשיו: Hurry up! The bus is about to leave. I was about to call you when you came.",
+    [
+      gap("Hurry up! The film is about ___ start.", ["to", "for", "of", "at"], 0, "המבנה: about to start."),
+      gap("I was about ___ call you when you came in.", ["to", "for", "of", "at"], 0, "was about to call."),
+      gap("Be quiet! The class is ___ to begin.", ["about", "going", "will", "just"], 0, "is about to begin."),
+    ],
+  ),
+  lesson(
+    "Will, going to and the present continuous",
+    "will להחלטה ברגע הדיבור או להבטחה, going to לתוכנית או לסימן, והווה ממושך לתוכנית קבועה עם זמן: I'll help you. I'm going to learn to swim. I'm meeting my teacher at five.",
+    [
+      gap("I ___ meeting my teacher at five tomorrow.", ["am", "will", "did", "have"], 0, "תוכנית קבועה: am meeting."),
+      gap("Look at those clouds! It is going ___ rain.", ["to", "for", "at", "will"], 0, "סימן עכשיו: going to rain."),
+      gap("There is no milk. I ___ buy some.", ["will", "am going", "have", "did"], 0, "החלטה ברגע הדיבור: will."),
+    ],
+  ),
+  lesson(
+    "Probably, maybe, might (אולי)",
+    "probably (כנראה) בא אחרי will: I will probably be late. maybe בתחילת משפט: Maybe it will rain. might + פועל: It might rain. כולם מדברים על אפשרות בעתיד.",
+    [
+      gap("I will ___ be late tonight.", ["probably", "maybe", "yet", "ago"], 0, "probably בא אחרי will."),
+      gap("___ it will rain tomorrow.", ["Maybe", "Probably", "Yet", "Ago"], 0, "maybe פותח את המשפט."),
+      gap("It ___ rain later, so take an umbrella.", ["might", "might to", "is might", "mights"], 0, "might + פועל בסיס."),
+    ],
+  ),
+  lesson(
+    "Review: the future (חזרה)",
+    "חזרה: הווה פשוט ללוח זמנים, about to לדבר שקורה ממש עכשיו, will להחלטה, going to לתוכנית, והווה ממושך לתוכנית קבועה.",
+    [
+      gap("The bus ___ at seven in the morning.", ["leaves", "is leave", "leaving", "will leaving"], 0, "לוח זמנים."),
+      gap("I think she ___ win the game.", ["will", "is", "does", "has"], 0, "ניחוש: will pass."),
+      gap("We ___ going to visit my aunt next week.", ["are", "will", "do", "have"], 0, "תוכנית: are going to."),
+    ],
+  ),
+
+  // --- Week 9: second conditional ---------------------------------------------
+  lesson(
+    "If I had… I would… (תנאי שני)",
+    "תנאי שני מדבר על מצב דמיוני בהווה או בעתיד: if + עבר פשוט, would + פועל בסיס. If I had a lot of money, I would travel the world.",
+    [
+      gap("If I ___ a lot of money, I would travel.", ["had", "have", "will have", "would have"], 0, "if + עבר פשוט: had."),
+      gap("If she knew the answer, she ___ tell us.", ["would", "will", "did", "has"], 0, "תוצאה: would tell."),
+      gap("I ___ buy a big house if I won the lottery.", ["would", "will", "did", "have"], 0, "would buy."),
+    ],
+  ),
+  lesson(
+    "Real or imaginary? (אמיתי או דמיוני)",
+    "תנאי ראשון מדבר על מצב אפשרי: If it rains, I will stay home. תנאי שני מדבר על מצב לא סביר או דמיוני: If I were a bird, I would fly.",
+    [
+      gap("If it ___ tomorrow, I will stay home.", ["rains", "rained", "would rain", "rain"], 0, "אפשרי: if + הווה פשוט: rains."),
+      gap("If I ___ a bird, I would fly over the sea.", ["were", "am", "will be", "would be"], 0, "דמיוני: were."),
+      pick("Which sentence is not real?", "איזה משפט הוא דמיוני?", ["If I won a lot of money, I would buy a boat.", "If I win, I will buy a boat.", "If I win a lot of money, I buy a boat.", "If I will win, I buy a boat."], 0, "if + עבר פשוט + would הוא תנאי שני."),
+    ],
+  ),
+  lesson(
+    "What would you do if…? (שאלות)",
+    "בשאלה would בא לפני הנושא: What would you do if you saw a snake? Would you tell the police? התשובה הקצרה: Yes, I would. No, I wouldn't.",
+    [
+      gap("What ___ you do if you saw a snake?", ["would", "will", "did", "do"], 0, "שאלת תנאי שני: What would you do."),
+      gap("Would you help him? Yes, I ___.", ["would", "will", "did", "do"], 0, "תשובה קצרה: Yes, I would."),
+      gap("What would she say if she ___ the truth?", ["knew", "knows", "will know", "would know"], 0, "if + עבר פשוט: knew."),
+    ],
+  ),
+  lesson(
+    "If I were you (אם הייתי במקומך)",
+    "בתנאי שני אומרים was או were עם I, he ו-she, ובעצות אומרים If I were you, I would…: If I were you, I would talk to him. If she were here, she would help.",
+    [
+      gap("If I ___ you, I would talk to him.", ["were", "was", "am", "will be"], 0, "בעצה: If I were you."),
+      gap("If she ___ here, she would help us.", ["were", "is", "will be", "has been"], 0, "דמיוני: were."),
+      gap("I wouldn't do that if I ___ you.", ["were", "am", "have been", "will be"], 0, "If I were you."),
+    ],
+  ),
+  lesson(
+    "Review: first or second? (ראשון או שני)",
+    "חזרה: if + הווה פשוט + will לאפשרי (If I see her, I will tell her), ו-if + עבר פשוט + would לדמיוני (If I saw her, I would tell her).",
+    [
+      gap("If I see her tomorrow, I ___ tell her.", ["will", "would", "did", "have"], 0, "אפשרי: will."),
+      gap("If I saw a ghost, I ___ run away.", ["would", "will", "did", "have"], 0, "דמיוני: would."),
+      gap("If they ___ more money, they would buy a new car.", ["had", "have", "will have", "have had"], 0, "דמיוני: if + עבר פשוט: had."),
+    ],
+  ),
+
+  // --- Week 10: wish and if only -----------------------------------------------
+  lesson(
+    "I wish I had (הלוואי)",
+    "wish + עבר פשוט מדבר על משהו שאנחנו רוצים שיהיה אחרת עכשיו: I wish I had a bigger house (אין לי). I wish I were taller. אחרי wish אומרים were גם עם I.",
+    [
+      gap("I wish I ___ a bigger house.", ["had", "have", "will have", "would have"], 0, "wish + עבר פשוט: had."),
+      gap("She wishes she ___ taller.", ["were", "is", "will be", "has been"], 0, "wish + were."),
+      gap("I wish I ___ swim very fast.", ["could", "can", "will", "do"], 0, "wish + could."),
+    ],
+  ),
+  lesson(
+    "I wish you would (הלוואי שהיית)",
+    "wish + would מבטא תסכול ממשהו שמישהו עושה, או רצון שישתנה: I wish you would stop talking. I wish it would stop raining.",
+    [
+      gap("I wish you ___ stop talking.", ["would", "will", "did", "had"], 0, "wish + would: תסכול."),
+      gap("I wish it ___ stop raining.", ["would", "will", "does", "is"], 0, "wish it would."),
+      gap("She wishes her brother ___ clean his room.", ["would", "will", "did", "has"], 0, "wish + would."),
+    ],
+  ),
+  lesson(
+    "I wish I had done (חרטה על העבר)",
+    "wish + עבר מושלם מדבר על חרטה על העבר: I wish I had studied more (לא למדתי). She wishes she hadn't said that.",
+    [
+      gap("I wish I ___ studied more.", ["had", "have", "would", "did"], 0, "חרטה על העבר: had studied."),
+      gap("She wishes she ___ said that.", ["hadn't", "didn't", "wouldn't", "hasn't"], 0, "wish + hadn't said."),
+      gap("They wish they had ___ early.", ["left", "leave", "leaving", "leaves"], 0, "אחרי had בא past participle: left."),
+    ],
+  ),
+  lesson(
+    "If only (הלוואי ו)",
+    "if only חזק מ-wish ומשמש כמו wish: If only I had more time! If only I hadn't lost my phone! If only he would listen!",
+    [
+      gap("If only I ___ more time!", ["had", "have", "would have", "will have"], 0, "if only + עבר פשוט."),
+      gap("If only I hadn't ___ my phone!", ["lost", "lose", "losing", "loses"], 0, "hadn't + past participle: lost."),
+      gap("If only he ___ listen to me!", ["would", "will", "did", "has"], 0, "if only + would."),
+    ],
+  ),
+  lesson(
+    "Review: wish (חזרה)",
+    "חזרה: wish + עבר פשוט להווה (I wish I had), wish + would לתסכול, ו-wish + עבר מושלם לחרטה על העבר (I wish I had known).",
+    [
+      gap("I wish I ___ known about the party.", ["had", "have", "would", "did"], 0, "חרטה על העבר."),
+      gap("I wish I ___ a car, but I don't.", ["had", "have", "would have", "will have"], 0, "wish + עבר פשוט."),
+      gap("I wish the neighbours ___ be quieter.", ["would", "will", "are", "do"], 0, "wish + would."),
+    ],
+  ),
+
+  // --- Week 11: third conditional --------------------------------------------
+  lesson(
+    "If I had known… (תנאי שלישי)",
+    "תנאי שלישי מדבר על מצב דמיוני בעבר: if + עבר מושלם, would have + צורה שלישית. If I had known, I would have come.",
+    [
+      gap("If I had known, I ___ have come.", ["would", "will", "did", "had"], 0, "תוצאה: would have come."),
+      gap("If she ___ studied, she would have won.", ["had", "has", "would", "did"], 0, "if + had studied."),
+      gap("They would have won if they ___ played better.", ["had", "have", "would", "did"], 0, "if + had played."),
+    ],
+  ),
+  lesson(
+    "Regrets (חרטות)",
+    "בתנאי שלישי מדברים על מה שהיה יכול לקרות, אבל לא קרה: If I hadn't missed the bus, I wouldn't have been late. הוא מתאר חרטה.",
+    [
+      gap("If I hadn't missed the bus, I ___ have been late.", ["wouldn't", "won't", "didn't", "hadn't"], 0, "wouldn't have been."),
+      gap("If it hadn't rained, we ___ have gone to the beach.", ["would", "will", "did", "had"], 0, "would have gone."),
+      gap("If he ___ eaten so much, he wouldn't have felt sick.", ["hadn't", "didn't", "wouldn't", "hasn't"], 0, "if + hadn't eaten."),
+    ],
+  ),
+  lesson(
+    "Could have and might have",
+    "במקום would have אפשר could have (יכולתי) או might have (אולי): If I had left early, I could have caught the train. We might have won if we had tried harder.",
+    [
+      gap("If I had left early, I ___ have caught the train.", ["could", "can", "will", "do"], 0, "could have caught."),
+      gap("We ___ have won if we had tried harder.", ["might", "may", "can", "will"], 0, "might have won."),
+      gap("She could have ___ the job if she had asked.", ["got", "get", "getting", "gets"], 0, "could have + past participle: got."),
+    ],
+  ),
+  lesson(
+    "Third conditional questions (שאלות ושלילה)",
+    "בשאלה: What would you have done if you had seen him? Would you have helped? תשובה קצרה: Yes, I would have. No, I wouldn't have.",
+    [
+      gap("What ___ you have done if you had seen him?", ["would", "will", "did", "do"], 0, "שאלת תנאי שלישי: would."),
+      gap("Would you have helped? Yes, I would ___.", ["have", "had", "has", "do"], 0, "תשובה קצרה: Yes, I would have."),
+      gap("If I had known, I ___ have said that.", ["wouldn't", "won't", "don't", "hadn't"], 0, "שלילה: wouldn't have said."),
+    ],
+  ),
+  lesson(
+    "Second or third? (שני או שלישי)",
+    "תנאי שני: if + עבר פשוט + would (דמיוני בהווה). תנאי שלישי: if + עבר מושלם + would have (דמיוני בעבר). If I were rich, I would help. If I had been rich, I would have helped.",
+    [
+      gap("If I ___ rich, I would buy a house now.", ["were", "had been", "would be", "am"], 0, "דמיוני בהווה: were."),
+      gap("If I ___ rich then, I would have bought a house.", ["had been", "were", "was being", "am"], 0, "דמיוני בעבר: had been."),
+      gap("If he had come, we ___ have been happy.", ["would", "will", "did", "do"], 0, "תנאי שלישי: would have."),
+    ],
+  ),
+
+  // --- Week 12: if, unless, as long as ---------------------------------------
+  lesson(
+    "Unless (אלא אם כן)",
+    "unless פירושו אם לא: Unless you hurry, you will be late = If you don't hurry, you will be late. אחרי unless אין שלילה נוספת.",
+    [
+      gap("___ you hurry, you will be late.", ["Unless", "If", "When", "Because"], 0, "unless = אם לא."),
+      gap("I won't go ___ you come with me.", ["unless", "if", "when", "because"], 0, "אלא אם כן: unless."),
+      gap("She will not win ___ she tries.", ["unless", "if", "because", "while"], 0, "אלא אם כן היא תלמד."),
+    ],
+  ),
+  lesson(
+    "As long as and provided",
+    "as long as ו-provided (that) פירושם בתנאי ש: You can go out as long as you are home by ten. I will lend you the book provided you give it back.",
+    [
+      gap("You can go out ___ you are home by ten.", ["as long as", "unless", "so", "because"], 0, "בתנאי ש: as long as."),
+      gap("I will lend you the book ___ you give it back.", ["provided", "unless", "although", "while"], 0, "בתנאי ש: provided."),
+      gap("We can play outside as long as it ___ rain.", ["doesn't", "won't", "didn't", "isn't"], 0, "אחרי as long as בהווה פשוט: doesn't rain."),
+    ],
+  ),
+  lesson(
+    "In case (למקרה ש)",
+    "in case פירושו למקרה ש: Take an umbrella in case it rains. הוא לא אומר ש-it will rain, אלא שהפעולה היא הכנה. אחריו הווה פשוט.",
+    [
+      gap("Take an umbrella ___ it rains.", ["in case", "unless", "when", "because of"], 0, "למקרה ש: in case."),
+      gap("I will write it down in case I ___.", ["forget", "will forget", "forgot", "forgetting"], 0, "אחרי in case הווה פשוט: forget."),
+      gap("She took a map in case she ___ lost.", ["got", "gets", "will get", "getting"], 0, "בעבר: got."),
+    ],
+  ),
+  lesson(
+    "Zero conditional (תנאי אפס)",
+    "תנאי אפס מדבר על עובדות כלליות: if + הווה פשוט, הווה פשוט. If you heat ice, it melts. If I drink coffee at night, I can't sleep.",
+    [
+      gap("If you heat ice, it ___.", ["melts", "will melted", "melting", "melt"], 0, "עובדה כללית: melts."),
+      gap("If I ___ coffee at night, I can't sleep.", ["drink", "drank", "will drink", "drunk"], 0, "תנאי אפס: drink."),
+      gap("If water gets very cold, it ___ ice.", ["becomes", "become", "became", "will became"], 0, "becomes."),
+    ],
+  ),
+  lesson(
+    "Review: types of conditionals (חזרה)",
+    "חזרה: אפס (עובדה), ראשון (אפשרי בעתיד), שני (דמיוני בהווה), שלישי (דמיוני בעבר).",
+    [
+      gap("If you mix red and blue, you ___ purple.", ["get", "will got", "would get", "got"], 0, "עובדה: get."),
+      gap("If I ___ you, I would call him.", ["were", "am", "will be", "had been"], 0, "דמיוני."),
+      gap("If we hadn't hurried, we ___ have missed the train.", ["would", "will", "did", "had"], 0, "תנאי שלישי: would have."),
+    ],
+  ),
+
+  // --- Week 13: review of conditionals ------------------------------------------
+  lesson(
+    "Choose the right form 1 (בחרו צורה 1)",
+    "חזרה מעורבת: אפשרי בעתיד (if + הווה, will), דמיוני בהווה (if + עבר, would), דמיוני בעבר (if + had, would have).",
+    [
+      gap("If the weather is nice, we ___ go to the beach.", ["will", "would", "would have", "did"], 0, "אפשרי בעתיד: will."),
+      gap("If I had a car, I ___ drive to work.", ["would", "will", "would have", "did"], 0, "דמיוני בהווה: would."),
+      gap("If I had seen you, I ___ have said hello.", ["would", "will", "did", "had"], 0, "דמיוני בעבר: would have."),
+    ],
+  ),
+  lesson(
+    "Choose the right form 2 (בחרו צורה 2)",
+    "חזרה מעורבת: if + was/were, unless, as long as, in case. בכל אחד מהם יש כלל משלו.",
+    [
+      gap("I will help you ___ you tell me the truth.", ["as long as", "unless", "although", "while"], 0, "בתנאי ש: as long as."),
+      gap("___ you ask him, he won't tell you.", ["Unless", "If", "When", "So"], 0, "אלא אם כן: Unless."),
+      gap("Take your phone in case you ___ help.", ["need", "will need", "needed", "needing"], 0, "אחרי in case: need."),
+    ],
+  ),
+  lesson(
+    "Mixed conditionals (תנאים מעורבים)",
+    "לפעמים התנאי בעבר והתוצאה בהווה: If I had studied harder, I would be a doctor now. התנאי: had studied (עבר מושלם). התוצאה: would be (עכשיו).",
+    [
+      gap("If I had studied harder, I ___ be a doctor now.", ["would", "will", "would have", "had"], 0, "התוצאה בהווה: would be."),
+      gap("If she had taken the job, she ___ be rich now.", ["would", "will", "would have", "did"], 0, "התוצאה בהווה: would be."),
+      gap("If we had left early, we ___ be at home now.", ["would", "will", "would have", "had"], 0, "התוצאה בהווה: would be."),
+    ],
+  ),
+  lesson(
+    "Wishes and conditionals (משאלות ותנאים)",
+    "wish ו-if only הולכים עם אותם זמנים כמו תנאי שני ושלישי: I wish I had more time. I wish I had left early. If I had more time, I would learn to dance.",
+    [
+      gap("If I had more time, I ___ learn to dance.", ["would", "will", "did", "had"], 0, "תנאי שני."),
+      gap("I wish I ___ left early.", ["had", "have", "would", "did"], 0, "חרטה על העבר."),
+      gap("If only I ___ a bigger house!", ["had", "have", "would", "did"], 0, "if only + עבר פשוט."),
+    ],
+  ),
+  lesson(
+    "Review: all the conditionals (חזרה כללית)",
+    "חזרה על כל המבנים: if + הווה פשוט (עובדה או אפשרי), if + עבר פשוט + would (דמיוני), if + עבר מושלם + would have (עבר), unless, as long as ו-in case.",
+    [
+      gap("Unless it ___ , we will play outside.", ["rains", "rained", "will rain", "rain"], 0, "אחרי unless הווה פשוט: rains."),
+      gap("If I had known you were ill, I ___ have come.", ["would", "will", "did", "had"], 0, "תנאי שלישי."),
+      gap("What ___ you do if you won a prize?", ["would", "will", "did", "have"], 0, "תנאי שני בשאלה."),
+    ],
+  ),
+
+  // --- Week 14: the passive: present and past ---------------------------------
+  lesson(
+    "Is made, are made (סביל בהווה)",
+    "בסביל הנושא לא עושה את הפעולה, אלא מקבל אותה. הצורה: am/is/are + צורה שלישית. Rice is grown here. These shoes are made in a big factory. מעניין מה נעשה, לא מי עשה.",
+    [
+      gap("Rice ___ grown in many countries.", ["is", "are", "was", "does"], 0, "סביל בהווה: is grown."),
+      gap("These cars ___ made in a big factory.", ["are", "is", "was", "do"], 0, "cars הוא רבים: are made."),
+      gap("Bread is ___ in a bakery.", ["made", "make", "making", "makes"], 0, "אחרי is בא past participle: made."),
+    ],
+  ),
+  lesson(
+    "Was made, were made (סביל בעבר)",
+    "סביל בעבר: was/were + צורה שלישית. The bridge was built in 1990. The windows were broken last night.",
+    [
+      gap("The bridge ___ built in 1990.", ["was", "were", "is", "did"], 0, "סביל בעבר: was built."),
+      gap("The windows ___ broken last night.", ["were", "was", "are", "did"], 0, "windows הוא רבים: were broken."),
+      gap("My phone was ___ yesterday.", ["stolen", "steal", "stealing", "stole"], 0, "אחרי was בא past participle: stolen."),
+    ],
+  ),
+  lesson(
+    "By: who did it? (מי עשה)",
+    "אם חשוב מי עשה את הפעולה, מוסיפים by: The book was written by a famous poet. The cake was made by my sister. בדרך כלל לא צריך by אם לא חשוב מי עשה.",
+    [
+      gap("The book was written ___ a famous poet.", ["by", "from", "of", "with"], 0, "מי עשה: by."),
+      gap("The cake was made ___ my sister.", ["by", "with", "for", "at"], 0, "by my sister."),
+      gap("This song was sung ___ a very young girl.", ["by", "of", "in", "on"], 0, "by + מי עשה."),
+    ],
+  ),
+  lesson(
+    "Passive questions (שאלות ושלילה)",
+    "בשאלה is/are/was/were בא לפני הנושא: Was the window broken? Where is it made? בשלילה: It isn't made here. They weren't invited.",
+    [
+      gap("___ the window broken last night?", ["Was", "Did", "Has", "Were"], 0, "שאלה בסביל עבר: Was."),
+      gap("Where ___ these shoes made?", ["are", "do", "did", "does"], 0, "שאלה בסביל הווה: are."),
+      gap("They ___ invited to the party.", ["weren't", "didn't", "haven't", "aren't"], 0, "שלילה בעבר: weren't."),
+    ],
+  ),
+  lesson(
+    "Active or passive? (פעיל או סביל)",
+    "משפט פעיל: The boy broke the window. משפט סביל: The window was broken by the boy. בוחרים סביל כשהפעולה או התוצאה חשובות יותר ממי שעשה.",
+    [
+      pick("Which sentence is passive?", "איזה משפט הוא סביל?", ["The window was broken.", "The boy broke the window.", "The boy is breaking the window.", "The boy has broken the window."], 0, "was broken הוא סביל."),
+      gap("My car ___ repaired last week.", ["was", "is", "has", "did"], 0, "סביל בעבר: was repaired."),
+      gap("Many books ___ sold every year.", ["are", "is", "was", "did"], 0, "סביל בהווה: are sold."),
+    ],
+  ),
 ];
