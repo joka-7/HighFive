@@ -30,7 +30,7 @@ title. Spellings follow the word cards (color, mom, gray, center). Track topics 
 
 **A1 and A2 passages follow the weeks.** `alignToWeeks` in `scripts/content-align.mjs` reorders the
 A1 and A2 reading and listening pools so that, for each course week, the five passages that use the
-most of that week's 25 words come first (the order in `a1-order.mjs` or `a2-order.mjs` decides the week's
+most of that week's 25 words come first (the order in `a1-order.mjs`, `a2-order.mjs` or `b1-order.mjs` decides the week's
 words). Nothing is added or removed, and the pick rule is unchanged: day N still reads item N.
 
 **A1 speaking scripts.** `A1_SPEAKING` in `scripts/content/a1-speaking.mjs` holds one round of
@@ -71,6 +71,10 @@ with English options. A word met two or three times a year is asked about differ
 `scripts/content/a2-order.mjs` (31 themes, 1075 words), applied by `applyCurriculumOrder`
 in `scripts/content-order.mjs`, which fails if the order and the word bank disagree.
 
+**B1 word order.** The B1 cards are taught in the themed order of `B1_ORDER` in
+`scripts/content/b1-order.mjs` (32 themes, 1073 words), applied by `applyCurriculumOrder`,
+which fails if the order and the word bank disagree.
+
 **A2 speaking scripts.** `A2_SPEAKING` in `scripts/content/a2-speaking.mjs` holds one round of
 four sentences for each A2 course day, practising the structure of that day's grammar lesson,
 as A1 does. It replaces the sentence-chunked curated speaking pool at A2, so the pool index is
@@ -85,7 +89,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1075 | 1.7× | 222 | 1817 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
-| B1 | 1073 | 1.7× | 6 | 1820 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
+| B1 | 1073 | 1.7× | 6 | 1823 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -120,8 +124,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 ### B1
 
 - **Two or more levels harder:** none
-- **Two or more levels easier:** successful (A1), social (A1), result (A1), reason (A1), goal (A1), skill (A1), culture (A1), discuss (A1), focus (A1), imagine (A1), celebrate (A1), collect (A1), feed (A1), greet (A1), pollution (A1), technology (A1), contest (A1), living (A1), learned (A1), bank (A1), strict (A1)
-- **In neither list:** authentic, boundary, in that case, on the other hand, situated, give away, take into account, tired of, painless, pregnancy, robber, expecting a baby, blow up, burst into tears, check out, don't ask, get away with, hang out, mix up, on board, see off, shake your head, show you around, split up, stay up, strangely enough, take a risk, take out
+- **Two or more levels easier:** discuss (A1), focus (A1), imagine (A1), celebrate (A1), collect (A1), feed (A1), greet (A1), strict (A1), learned (A1), successful (A1), social (A1), result (A1), reason (A1), goal (A1), skill (A1), culture (A1), pollution (A1), technology (A1), contest (A1), living (A1), bank (A1)
+- **In neither list:** in that case, on the other hand, strangely enough, take into account, give away, situated, blow up, burst into tears, check out, don't ask, get away with, hang out, mix up, on board, see off, shake your head, show you around, split up, stay up, take a risk, take out, expecting a baby, tired of, painless, authentic, pregnancy, boundary, robber
 
 ### B2
 
@@ -174,11 +178,11 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A2 | listening | 580 | 0 | none |
 | A2 | speaking | 1873 | 0 | none |
 | B1 | word example | 1073 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
-| B1 | daily quiz | 1835 | 7 | cables (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), peaches (1), project (1) |
+| B1 | daily quiz | 1835 | 9 | cables (1), calmly (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1) |
 | B1 | grammar question | 817 | 0 | none |
-| B1 | reading | 402 | 21 | calmly (3), cables (2), media (2), peaches (2), plaster (2), concrete (1), decades (1), enforce (1) |
-| B1 | listening | 401 | 27 | reminder (3), cables (2), calmly (2), client (2), media (2), peaches (2), plaster (2), donate (1) |
-| B1 | speaking | 1051 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
+| B1 | reading | 402 | 25 | calmly (3), cables (2), erupted (2), media (2), peaches (2), plaster (2), ramp (2), scar (2) |
+| B1 | listening | 401 | 31 | reminder (3), cables (2), calmly (2), client (2), erupted (2), media (2), peaches (2), plaster (2) |
+| B1 | speaking | 1050 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B2 | word example | 264 | 0 | none |
 | B2 | daily quiz | 1832 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
