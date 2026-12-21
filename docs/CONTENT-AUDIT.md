@@ -85,7 +85,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1075 | 1.7× | 222 | 1817 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
-| B1 | 420 | 4.3× | 6 | 1253 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
+| B1 | 1073 | 1.7× | 6 | 1820 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -100,7 +100,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 |---|---|---|---|---|---|
 | A1 | 805 | 46 | 0 | 0 | 24 |
 | A2 | 828 | 227 | 0 | 0 | 20 |
-| B1 | 181 | 190 | 0 | 21 | 28 |
+| B1 | 828 | 196 | 0 | 21 | 28 |
 | B2 | 103 | 83 | 0 | 8 | 70 |
 | C1 | 34 | 80 | 0 | 8 | 136 |
 | C2 | 27 | 9 | 0 | 1 | 200 |
@@ -173,12 +173,12 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A2 | reading | 580 | 0 | none |
 | A2 | listening | 580 | 0 | none |
 | A2 | speaking | 1873 | 0 | none |
-| B1 | word example | 420 | 0 | none |
-| B1 | daily quiz | 1835 | 2 | explodes (1), exploding (1), explosive (1), project (1) |
+| B1 | word example | 1073 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
+| B1 | daily quiz | 1835 | 7 | cables (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), peaches (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |
-| B1 | reading | 402 | 9 | calmly (1), concrete (1), decades (1), enforce (1), expectation (1), faith (1), fame (1), fluency (1) |
-| B1 | listening | 401 | 15 | reminder (3), client (2), donate (1), estate (1), expired (1), inspect (1), laptop (1), lower (1) |
-| B1 | speaking | 462 | 0 | none |
+| B1 | reading | 402 | 21 | calmly (3), cables (2), media (2), peaches (2), plaster (2), concrete (1), decades (1), enforce (1) |
+| B1 | listening | 401 | 27 | reminder (3), cables (2), calmly (2), client (2), media (2), peaches (2), plaster (2), donate (1) |
+| B1 | speaking | 1051 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B2 | word example | 264 | 0 | none |
 | B2 | daily quiz | 1832 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
