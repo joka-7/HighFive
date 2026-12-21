@@ -67,6 +67,10 @@ kind changes each time the word comes back (`QUIZ_KINDS` in `scripts/generate-co
 a gap in a real sentence, "What does X mean?" with Hebrew options, or "Which word means …?"
 with English options. A word met two or three times a year is asked about differently each time.
 
+**A2 word order.** The A2 cards are taught in the themed order of `A2_ORDER` in
+`scripts/content/a2-order.mjs` (31 themes, 1075 words), applied by `applyCurriculumOrder`
+in `scripts/content-order.mjs`, which fails if the order and the word bank disagree.
+
 **A2 speaking scripts.** `A2_SPEAKING` in `scripts/content/a2-speaking.mjs` holds one round of
 four sentences for each A2 course day, practising the structure of that day's grammar lesson,
 as A1 does. It replaces the sentence-chunked curated speaking pool at A2, so the pool index is
@@ -80,7 +84,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1075 | 1.7× | 222 | 1815 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| A2 | 1075 | 1.7× | 222 | 1817 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 420 | 4.3× | 6 | 1253 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -111,7 +115,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** none
-- **In neither list:** allergy, chore, by accident, on purpose, supposed to, willing to, break down, can't stand, carry on, carry out, deal with, depend on, fill in, get rid of, in charge of, look after, look forward to, make a difference, play a trick on, quite a while
+- **In neither list:** allergy, chore, by accident, on purpose, supposed to, willing to, break down, look after, look forward to, make a difference, in charge of, carry on, carry out, deal with, depend on, fill in, get rid of, quite a while, can't stand, play a trick on
 
 ### B1
 
@@ -168,7 +172,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
 | A2 | listening | 580 | 0 | none |
-| A2 | speaking | 1872 | 0 | none |
+| A2 | speaking | 1873 | 0 | none |
 | B1 | word example | 420 | 0 | none |
 | B1 | daily quiz | 1835 | 2 | explodes (1), exploding (1), explosive (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |
