@@ -11,6 +11,8 @@ import {
 import { allMissions } from "../utils/missions";
 import { missionsPerDay, quizScorePerDay } from "../utils/progressCharts";
 import MiniBarChart from "../components/MiniBarChart";
+import { hasLevelTest } from "../data/levelTest";
+import { navigateHash } from "../utils/routing";
 
 export default function Progress() {
   const {
@@ -106,6 +108,18 @@ export default function Progress() {
               />
             </div>
           </div>
+        </div>
+      )}
+
+      {hasLevelTest(level) && (
+        <div className="card">
+          <h3>מבחן סוף רמה {level}</h3>
+          <p className="muted mb-3">
+            20 שאלות על כל הרמה. מי שעובר{upcoming ? ` עולה לרמה ${upcoming}` : ""}. כדאי לעשות אותו בסוף הקורס.
+          </p>
+          <button className="btn" onClick={() => navigateHash("leveltest")}>
+            למבחן
+          </button>
         </div>
       )}
 

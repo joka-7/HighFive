@@ -8,6 +8,7 @@ describe("routing", () => {
     expect(screenFromHash("#/")).toBe("dashboard");
     expect(screenFromHash("")).toBe("dashboard");
     expect(screenFromHash("#/nope")).toBe("dashboard");
+    expect(screenFromHash("#/leveltest")).toBe("leveltest");
   });
 
   it("builds hashes for screens", () => {

@@ -53,6 +53,29 @@ the A1 cards (a misspelt answer option counts, and so does an apostrophe used as
 Hebrew quotation mark) would be skipped and the order would break;
 `node scripts/check-curated.mjs A1 --lessons` fails on any such lesson.
 
+**A2 grammar syllabus.** The A2 daily lesson is written the same way, in
+`A2_GRAMMAR` in `scripts/content/a2-grammar.mjs`: 43 weekly foci in `A2_GRAMMAR_WEEKS`
+(215 lessons, covering the whole 215-day A2 course), using only A1/A2 card words and
+starter words. The weeks follow the A2 items of the CEFR-J Grammar Profile and the usual
+A2 syllabus. From A2 up, the starter words include the past forms of irregular verbs
+(`IRREGULAR_FORMS` in `src/data/starter-words.ts`), which the stemmer can't trace to
+their base forms, and the negative short forms the lessons teach (haven't, mustn't). `node scripts/check-curated.mjs A2 --lessons` fails on any lesson the
+app would skip.
+
+**Daily quiz kinds.** Each word in the daily quiz gets one of three kinds of question, and the
+kind changes each time the word comes back (`QUIZ_KINDS` in `scripts/generate-content.mjs`):
+a gap in a real sentence, "What does X mean?" with Hebrew options, or "Which word means …?"
+with English options. A word met two or three times a year is asked about differently each time.
+
+**A2 word order.** The A2 cards are taught in the themed order of `A2_ORDER` in
+`scripts/content/a2-order.mjs` (31 themes, 1075 words), applied by `applyCurriculumOrder`
+in `scripts/content-order.mjs`, which fails if the order and the word bank disagree.
+
+**A2 speaking scripts.** `A2_SPEAKING` in `scripts/content/a2-speaking.mjs` holds one round of
+four sentences for each A2 course day, practising the structure of that day's grammar lesson,
+as A1 does. It replaces the sentence-chunked curated speaking pool at A2, so the pool index is
+the course day.
+
 <!-- BEGIN GENERATED: npm run content:audit -->
 ## Summary
 
@@ -60,12 +83,12 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 875 | 2.1× | 182 | 830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 991 | 1.8× | 7 | 981 | 365 / 365 | 86 / 86 | 86 / 86 | 40 / 42 |
-| B1 | 420 | 4.3× | 6 | 427 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
-| B2 | 264 | 6.9× | 7 | 268 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
-| C1 | 258 | 7.1× | 11 | 257 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
-| C2 | 237 | 7.7× | 4 | 225 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 1075 | 1.7× | 222 | 1817 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| B1 | 420 | 4.3× | 6 | 1253 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
+| B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
+| C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
 
@@ -76,7 +99,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | Level | Same level | One level off | 2+ harder | 2+ easier | In neither list |
 |---|---|---|---|---|---|
 | A1 | 805 | 46 | 0 | 0 | 24 |
-| A2 | 744 | 227 | 0 | 0 | 20 |
+| A2 | 828 | 227 | 0 | 0 | 20 |
 | B1 | 181 | 190 | 0 | 21 | 28 |
 | B2 | 103 | 83 | 0 | 8 | 70 |
 | C1 | 34 | 80 | 0 | 8 | 136 |
@@ -92,7 +115,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** none
-- **In neither list:** allergy, chore, by accident, on purpose, supposed to, willing to, break down, can't stand, carry on, carry out, deal with, depend on, fill in, get rid of, in charge of, look after, look forward to, make a difference, play a trick on, quite a while
+- **In neither list:** allergy, chore, by accident, on purpose, supposed to, willing to, break down, look after, look forward to, make a difference, in charge of, carry on, carry out, deal with, depend on, fill in, get rid of, quite a while, can't stand, play a trick on
 
 ### B1
 
@@ -126,11 +149,11 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | Level | Passages | Words per sentence | Above level | In neither list |
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
-| A2 | 172 | 10 | 1.8% | 1.9% |
-| B1 | 73 | 11.2 | 1.9% | 2.1% |
-| B2 | 61 | 15.1 | 0.8% | 4.1% |
-| C1 | 60 | 16 | 0.4% | 4.7% |
-| C2 | 60 | 17.9 | 0% | 6.6% |
+| A2 | 430 | 10 | 1.2% | 1.7% |
+| B1 | 73 | 11.2 | 1.9% | 1.9% |
+| B2 | 61 | 15.1 | 0.8% | 3.8% |
+| C1 | 60 | 16 | 0.4% | 4.5% |
+| C2 | 60 | 17.9 | 0% | 6.4% |
 
 ## Words above the learner's level
 
@@ -144,20 +167,20 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | reading | 625 | 0 | none |
 | A1 | listening | 625 | 0 | none |
 | A1 | speaking | 1518 | 0 | none |
-| A2 | word example | 991 | 0 | none |
+| A2 | word example | 1075 | 0 | none |
 | A2 | daily quiz | 1834 | 0 | none |
-| A2 | grammar question | 890 | 0 | none |
-| A2 | reading | 451 | 0 | none |
-| A2 | listening | 451 | 0 | none |
-| A2 | speaking | 1002 | 0 | none |
+| A2 | grammar question | 1048 | 0 | none |
+| A2 | reading | 580 | 0 | none |
+| A2 | listening | 580 | 0 | none |
+| A2 | speaking | 1873 | 0 | none |
 | B1 | word example | 420 | 0 | none |
 | B1 | daily quiz | 1835 | 2 | explodes (1), exploding (1), explosive (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |
 | B1 | reading | 402 | 9 | calmly (1), concrete (1), decades (1), enforce (1), expectation (1), faith (1), fame (1), fluency (1) |
-| B1 | listening | 401 | 16 | reminder (3), client (2), donate (1), estate (1), expired (1), inspect (1), landing (1), laptop (1) |
+| B1 | listening | 401 | 15 | reminder (3), client (2), donate (1), estate (1), expired (1), inspect (1), laptop (1), lower (1) |
 | B1 | speaking | 462 | 0 | none |
 | B2 | word example | 264 | 0 | none |
-| B2 | daily quiz | 1833 | 0 | none |
+| B2 | daily quiz | 1832 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
 | B2 | reading | 396 | 7 | conditional (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 395 | 5 | enormously (1), norms (1), notable (1), patchy (1), scrutiny (1) |

@@ -534,7 +534,7 @@ Whether the app shows an item is checked with
 258. In our garden there is an old brown chair. My grandfather sits on it in the afternoon.
 259. I do not sleep well tonight. My mother says, think about sheep.
 
-## A2 — readings (86)
+## A2 — readings (215)
 
 0. A Day at the Market
 1. Learning to Swim
@@ -622,8 +622,137 @@ Whether the app shows an item is checked with
 83. Saving Money
 84. The Fire Drill
 85. Alone on the Bus
+86. The Forgotten Homework
+87. Our New Dog
+88. A Package for Grandma
+89. My First Flight
+90. A Broken Arm
+91. The First Rain
+92. The Chess Club
+93. The Chore Chart
+94. Story Time at the Library
+95. Stars over the Desert
+96. Breakfast Every Day
+97. A Very Hot Week
+98. My First Guitar
+99. Grandpa's New Phone
+100. Ask the Pharmacist
+101. By Bike to School
+102. Our Favorite Café
+103. Our New Puppy
+104. A Note from the Teacher
+105. My Brother Turns Six
+106. Found: A Small Black Dog
+107. An Honest Taxi Driver
+108. Too Much Sugar
+109. The Bird on the Balcony
+110. A Bad Grade
+111. A Note on the Fridge
+112. The Wrong Size
+113. An Email to a Hotel
+114. Chess with Grandpa
+115. A Walk in the Forest
+116. Sports Day
+117. The New Neighbors
+118. In the Waiting Room
+119. When the Phone Died
+120. Early to Bed
+121. Sunset at the Beach
+122. Our New English Teacher
+123. Baking Bread on Friday
+124. The Book Swap
+125. The Night Train
+126. A Winter Cold
+127. Rules for the Dog Park
+128. The School Garden
+129. Our Orange Fish
+130. Friday Errands
+131. Where Is My Suitcase?
+132. Dinner by the Sea
+133. My Guitar Teacher
+134. Learning to Code
+135. A Sweet New Year
+136. The Umbrella on the Bus
+137. Bikes for Rent
+138. Before the Big Game
+139. A Drawing a Day
+140. The End-of-Year Party
+141. Washing the Car with Dad
+142. My First Library Card
+143. A Weekend in Eilat
+144. A Note from the School Nurse
+145. A Book I Could Not Stop Reading
+146. My Little Brother's First Day
+147. Looking After My Cousin
+148. The Old Man at the Market
+149. No Money on My Bus Card
+150. Walking to School
+151. Game Night
+152. The Drama Club Play
+153. Locked Out
+154. A Copy of the Key
+155. A Message from Paris
+156. My Morning Routine
+157. A Strange Message
+158. Helping a Friend with Math
+159. Fifty Years Together
+160. Thank You, Dr Cohen
+161. How to Get to My House
+162. A Bad Mood
+163. Our Family Phone Rules
+164. The Class Trip to the Desert
+165. An Email to My Uncle
+166. The Spring Festival
+167. Hotel Rules
+168. A Dance Class
+169. A Good Password
+170. Mom Goes Back to School
+171. Grandma's Balcony Garden
+172. Grandpa's Glasses
+173. Walking from Sea to Sea
+174. A Healthy Lunch Box
+175. My Mom the Nurse
+176. My Favorite Place at School
+177. A Notice in Our Building
+178. The New Bakery
+179. Packing for a Trip
+180. The Wrong Order
+181. Jobs Day at School
+182. The Class Rabbit
+183. Breakfast in Bed
+184. Collecting Food for Families
+185. Around the Lake by Bike
+186. Yoga with Mom
+187. The Baker on Our Street
+188. The School Newspaper
+189. Game Night at Home
+190. A Parcel for the Neighbor
+191. Help at the Ticket Machine
+192. Too Much Screen Time
+193. Snow in the North
+194. Homework for a Sick Friend
+195. Our Old Dog
+196. The Second-Hand Shop
+197. A Rainy Night at the Campsite
+198. Missing My Best Friend
+199. Spring Flowers
+200. A New Seat in Class
+201. Painting My Room
+202. An Old Pair of Shoes
+203. A Boat Trip from Jaffa
+204. My First Tennis Lesson
+205. The Big Puzzle
+206. The English Spelling Test
+207. Grandma Moves In
+208. The Old Town Clock
+209. A Train Ride to Haifa
+210. Drinking More Water
+211. My Coin Collection
+212. A Letter from a Pen Pal
+213. My Brother Joins the Army
+214. The Post Office Line
 
-## A2 — listenings (86, first two sentences)
+## A2 — listenings (215, first two sentences)
 
 0. Hello, this is the dentist's office. Your appointment is on Tuesday at half past three.
 1. Attention passengers. The train to Haifa will leave from platform two, not platform four.
@@ -635,7 +764,7 @@ Whether the app shows an item is checked with
 7. Attention, please. The supermarket will close in fifteen minutes.
 8. Good evening. The film starts at eight, but the doors open at half past seven.
 9. Hello, this is the garage. Your car is ready.
-10. Attention, please. The 9:15 train to Tel Aviv is delayed by twenty minutes.
+10. Attention, please. The 9:15 train to Tel Aviv is twenty minutes late.
 11. Hi, this is the library. The book you reserved is now available.
 12. Welcome to the ferry to the island. The trip takes about forty minutes.
 13. Hi, this is the pharmacy. Your medicine is ready.
@@ -649,7 +778,7 @@ Whether the app shows an item is checked with
 21. Good afternoon. Because of the storm, today's outdoor concert has been moved inside to the main hall.
 22. Good evening. Please remember that the swimming pool closes early tomorrow, at four o'clock, for cleaning.
 23. Hi, it's Dana. I'm running about twenty minutes late because of traffic.
-24. Attention passengers: the flight to Rome is now boarding at gate twelve. Please have your passport and boarding pass ready.
+24. Attention passengers: the flight to Rome is now boarding at gate twelve. Please have your passport and ticket ready.
 25. Thank you for calling the dentist. We are closed now.
 26. Welcome to the gym. New members get a free class this week.
 27. Good afternoon. Because of road work, bus number five will not stop at Main Street today.
@@ -711,3 +840,132 @@ Whether the app shows an item is checked with
 83. Last summer I worked in my uncle's ice cream shop. I got up at six every morning and washed the floors before we opened.
 84. Good evening, this is the local news. A young boy from our town saw a wallet with a lot of money on the street yesterday.
 85. Hello, I am calling about the lesson tomorrow. I am sorry, but I can't come because I am ill.
+86. Okay, everyone, listen, please. For homework, I want you to write a short story about your weekend.
+87. Hi, it's Grandpa. My computer is doing something strange again.
+88. Good morning and welcome to the post office. Please take a number from the machine by the door.
+89. Hello, this is the front desk of the Palm Hotel. Your room is ready early, so you can check in at eleven, not at three.
+90. Hello, this is the school nurse. I am calling about your daughter.
+91. Attention, please. Here is a message for everyone on the beach.
+92. Good morning. Please put your phones and books in your bags and put the bags at the back of the room.
+93. Hello, this is a message for everyone in the building. The elevator will not work on Tuesday from nine in the morning until four in the afternoon, because workers are going to fix it.
+94. Hello, this is a message from the post office on King Street. We have a box for you, but nobody was at home when we came.
+95. Hi, this is City Taxi. Your taxi is on the way and will arrive in about ten minutes.
+96. Good morning. What can I get you?
+97. Good morning, visitors, and welcome to the zoo. Today at eleven o'clock you can watch the elephants take a shower in the big pool.
+98. Hi, this is the teacher from the after-school art club. Our first meeting is next Monday at four o'clock in room twelve.
+99. Sister: Mom said we have to clean the house before Grandma comes. Brother: OK.
+100. Hello, children, and welcome to story time. Please sit on the floor in a circle.
+101. Okay, here is your bike. First, check the brakes before you start.
+102. Okay, everyone, sit down for a minute. I know you are sad.
+103. Look up, everyone! Every autumn hundreds of birds fly over our country on their way to the south, where the winter is warm.
+104. Hello, and welcome to Study Time. Exams are coming, so here are three simple ideas.
+105. Here is today's tip for families with pets. This week is going to be very hot, so please take care of your animals.
+106. Woman: Hello, I have a cold and a little fever. What can I take?
+107. Excuse me, how do I get to the train station? — It is not far.
+108. And now, our health tip for today. It is going to be very hot this week, up to thirty-eight degrees.
+109. Hello, this is the animal hospital. We are calling about your cat.
+110. Girl: Hi, were you in the history lesson today? Boy: Yes, why?
+111. Hi, it's your neighbor from the second floor. A man came with a big box for you this morning, but nobody was home, so I took it.
+112. Come, come, everybody! Fresh apples from the farm, this morning!
+113. Good morning, everyone, and welcome on our tour bus to Jerusalem. The drive takes about one hour.
+114. Okay, class, listen. First we are going to warm up.
+115. Hi, it's your neighbors from the second floor. We think your dog is in our garden.
+116. Good morning, students. This is a message from the school office.
+117. OK, kids, Mom and I are going to a friend's birthday dinner, and we'll be back around eleven. The pizza is coming at seven, and the money is on the kitchen table.
+118. Attention, please. A little boy is waiting for his parents at the information desk on the ground floor, next to the main door.
+119. And now, our travel tip for this week. Many people take too many clothes on holiday.
+120. Excuse me, can we have the bill, please? — Of course.
+121. OK, everyone, that is the end of our lesson. For next week, please practice the new song for ten minutes every day.
+122. Today we are going to do a science lesson with water and salt. Before we start, put on your glasses and tie back long hair.
+123. Hi, it's your aunt. As you know, Grandma is going to be eighty next month.
+124. Hi, my name is Daniel. I think I found your keys.
+125. Good evening, campers. A few rules for tonight.
+126. Hi, it's Yoni. Bad news: I can't play in the game on Friday.
+127. Good afternoon, everyone. Today we are going to paint the sea.
+128. Mom: Your teacher called. There is a parents' meeting on Wednesday evening.
+129. On Saturday mornings in my family, nobody gets up early. At about nine my dad makes a big breakfast with eggs, salad and warm bread.
+130. This is your local radio with town news. On Friday morning we are going to have a big clean-up day in the town.
+131. Hello, this message is from the lost bags office at the airport. We have found your suitcase.
+132. Good morning, students. Today is our school sports day.
+133. And now, our book tip of the week. If you love animals, try a new novel called The Last Wolf.
+134. Hello, everyone, and welcome to the school swimming team. We practice twice a week, on Sunday and Wednesday, from four to five.
+135. Hello, young cooks! Today we are making a very easy fruit salad.
+136. Hello, this is the health center on Rose Street. We want to tell you that the health center is moving to a new building next month.
+137. The next station is Central Park. Passengers for the green line, please change trains here.
+138. Good morning, honey. I left early for work today, so here is what you need to do.
+139. Son: Dad, do you want to play a game? Dad: Sure, but not chess again.
+140. My favorite lesson at school is about the countries of the world. I love maps, and I want to know about every country in the world.
+141. Hello, this is the animal doctor's office. Your cat needs her check next week.
+142. Good afternoon, everyone. Today only, all fruit and vegetables are half price!
+143. Good morning. One ticket to Haifa, please.
+144. Hi, I want to tell you about my favorite snack. After school I am always hungry, and before, I usually ate cookies.
+145. Before we start using the computers, listen carefully. On the internet, never write your home address, your phone number or the name of your school.
+146. Welcome to your first dance class. Before we start, please take off your shoes and leave them by the door.
+147. Son: Mom, can we get a rabbit? Mom: A rabbit?
+148. Man: Excuse me, do you have this sweater in a bigger size? Woman: Let me check.
+149. Hi, it's Uncle Dan. I will pick you up at the airport tomorrow.
+150. Hey, what's wrong? You look sad.
+151. Here is a tip from the city police. Every week we see people who cross the road while they look at their phones.
+152. This is a message from the school office. We have a lot of lost things in the big box next to the office: jackets, water bottles, lunch boxes and even one shoe!
+153. Hi, it's your neighbor from apartment six. We're going on holiday to the north for a week, from Sunday.
+154. I have run this small bread shop for twenty years. I get up at three every morning and start the bread at four.
+155. Listen, everyone, before we get on the bus. Each of you has a seat number on your ticket, so please sit in your seat.
+156. Welcome to the city hospital. Visiting hours are from eleven in the morning to eight in the evening.
+157. Daughter: Mom, can I download this new game? All my friends have it.
+158. Boy: Which club are you going to join this year? Girl: I'm not sure.
+159. Hi, it's Grandma. For the holiday dinner on Monday, please come at seven, not eight, because the little children get tired late at night.
+160. Here is today's money tip. If you shop at the market, go in the last hour before it closes.
+161. This is the traffic report. Tomorrow is the first day of the holiday, and the roads will be very busy.
+162. Are you hot and thirsty? Come to Fresh Corner, the new juice bar on Park Street!
+163. I have been a bus driver for fifteen years. I start at half past five in the morning and drive the same line through the city eight times a day.
+164. Next week each of you will speak to the class for three minutes about an animal. Choose any animal you like, but tell me by Thursday, so two people don't choose the same one.
+165. My pet is a bird. She is green and yellow, and she lives in a big bird house in our kitchen.
+166. This is a message from the town water office. On Tuesday there will be no water in the houses on Oak Street and Palm Street from nine in the morning until two in the afternoon.
+167. Hello, front desk? This is room 204.
+168. Hello, students. This is a message about the new chess club.
+169. Good morning, and welcome to our farm. My grandfather planted these trees sixty years ago, and today we have about five hundred orange and lemon trees.
+170. Hello, this is the school nurse. Your daughter hurt her knee in the playground during the break.
+171. Good morning, parents! Today's tip is about chores.
+172. Listen, class. Tomorrow we are going to visit the fire station in town.
+173. Good morning, passengers. Before the check, please take your computer out of your bag and put it in a box.
+174. It's ten o'clock. Time for bed.
+175. Do you love animals? Are you looking for a summer job?
+176. Last year my grandmother decided to learn to use a computer. She was seventy-five, and she was a little afraid.
+177. Hey, it's your cousin. My parents are going away this weekend, so I'm coming to stay at your place from Thursday to Saturday.
+178. Woman: Excuse me, how do I get to the post office? Man: It is not far.
+179. I would like to rent a small car for three days, please. — Of course.
+180. Attention, please. This Friday morning there will be a bike race in the city.
+181. Mom: Do you have everything for the beach? Son: A towel, my swimsuit and a ball.
+182. Good morning, students. From next Sunday there is a new rule about phones.
+183. Hi, it's Dad. The washing machine is broken again, and there's water all over the bathroom floor.
+184. Hello, everyone. Our center has new evening classes this year.
+185. Good news for people who ride bikes in our city. This month the city opened a new bike path from the university to the beach.
+186. Class, please listen. Next Monday is our healthy food day.
+187. Good morning, and welcome to the spring festival in City Park! The flower show is next to the lake, and it is open until four.
+188. Girl: Excuse me, can I give you my work on Monday and not today? Teacher: Why?
+189. When I was a little girl, we lived in a small house with my grandparents, my parents and six children. For the holidays, my mother and grandmother cooked for two days.
+190. Man: Hello, I left my black bag on bus number eighteen this morning. Woman: What time was that?
+191. My favorite way to travel is by train. On a bus I feel sick when I read, but on a train I can read or sleep.
+192. Hi, it's me. I'm calling about my birthday dinner on Thursday.
+193. My favorite time of year is winter. Most people here love summer and the beach, but I don't like the heat.
+194. Okay, class, we are almost at the beach. Before you get off the bus, listen carefully.
+195. Girl: Dad's birthday is on Friday. What should we buy him?
+196. Good evening, neighbors, and welcome to our street party! Thank you all for coming.
+197. Hi sweetie, it's Grandma. I'm so happy you're coming on Friday.
+198. Do you feel nervous before a test? Here is a simple idea.
+199. Hi, it's Grandma. Thank you for helping me choose my new phone.
+200. Good morning, students. This is your principal.
+201. Hi, it's Mom. I'm still at work, and I'll be home late tonight, at about eight.
+202. Thank you for calling City Bank. Our office on Main Street is open from Sunday to Thursday, from half past eight to two o'clock.
+203. Good afternoon, everyone. We have just landed in Rome.
+204. And now, our health tip for today. Many people sit for many hours every day, at a desk, in a car or in front of the TV.
+205. Hello, and welcome to Sky Time on our radio. Tonight is a good night to look up.
+206. Hi, it's Noa from class. Sorry to call so late.
+207. I share a room with my older sister, and it isn't always easy. She likes to listen to music when she does her homework, but I need a quiet room.
+208. Good morning, passengers. This is bus number four to the train station.
+209. Here is our travel tip for this week. Are you going on a long flight?
+210. All right, team, sit down for a minute. We lost today, three to one, but I am not angry.
+211. Every Saturday morning my dad and I go to the park with a small book about birds. We sit quietly near the lake and wait.
+212. Okay, class, it's raining hard, so today we are not going outside for the break. You can stay in the classroom and play quiet games, read or draw.
+213. My brother Ben and I were born on the same day. We look the same, and even our teachers sometimes call us by the wrong name.
+214. Hi, this is Tony's Pizza. We got your order for two large pizzas, one with cheese and one with vegetables.
