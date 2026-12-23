@@ -4,20 +4,28 @@ import {
   END_MARKER,
   aboveLevelWords,
   buildIrregulars,
+  capitalizationIssues,
   cefrLevelOf,
+  clozeMisfits,
+  contentOverlap,
   crossLevelDuplicates,
   exampleHasWord,
+  fragmentExamples,
   incompleteWords,
   lemmaCandidates,
   levelFit,
   namesIn,
+  overlappingDays,
+  overlappingDistractors,
   mergeCefrIndexes,
   parseCefrCsv,
   passageStats,
   renderReport,
   repetition,
   replaceGenerated,
+  tautologicalWords,
   tokenize,
+  translationsShareMeaning,
   violations,
   withOverrides,
 } from "./content-audit.mjs";
@@ -292,5 +300,116 @@ describe("content-audit", () => {
     it("fails loudly when the markers are missing", () => {
       expect(() => replaceGenerated("# No markers", "new")).toThrow("markers");
     });
+  });
+});
+
+describe("clozeMisfits", () => {
+  const cloze = (sentence, options, correctIndex = 0) => ({ question: `Choose the right word: "${sentence}"`, options, correctIndex });
+
+  it.each([
+    ["a lemma after a plural cue", cloze("Two ___.", ["kid", "tree", "hat", "dog"]), 1],
+    ["a plural after a singular cue", cloze("I have a ___.", ["kids", "tree", "hat", "dog"]), 1],
+    ["a regular plural after a plural cue", cloze("I have two ___.", ["kids", "tree", "hat", "dog"]), 0],
+    ["an irregular plural after a plural cue", cloze("I have two ___.", ["children", "tree", "hat", "dog"]), 0],
+    ["a blank an adjective can follow", cloze("She has two ___ sons.", ["teenage", "tree", "hat", "dog"]), 0],
+    ["a time answer with an apostrophe", cloze("It is seven ___.", ["o'clock", "tree", "hat", "dog"]), 0],
+    ["a question that is not a cloze", { question: "What is two?", options: ["a"], correctIndex: 0 }, 0],
+  ])("finds %s", (_label, question, expected) => {
+    expect(clozeMisfits([question], irregulars)).toHaveLength(expected);
+  });
+});
+
+describe("translationsShareMeaning", () => {
+  it.each([
+    ["להתראות", "ביי, להתראות", true],
+    ["שלום/היי", "היי", true],
+    ["ילד", "ילד", true],
+    ["אבא", "אמא", false],
+  ])("compares %s with %s", (a, b, expected) => {
+    expect(translationsShareMeaning(a, b)).toBe(expected);
+  });
+});
+
+describe("overlappingDistractors", () => {
+  it.each([
+    ["a distractor sharing a meaning", { question: "Q", options: ["a", "b"], optionsHe: ["ילד", "ילד"], correctIndex: 0 }, 1],
+    ["distinct meanings", { question: "Q", options: ["a", "b"], optionsHe: ["ילד", "ילדה"], correctIndex: 0 }, 0],
+    ["English-only options", { question: "Q", options: ["I play, and she read.", "I play, and she reads."], correctIndex: 1 }, 0],
+  ])("finds %s", (_label, question, expected) => {
+    expect(overlappingDistractors([question])).toHaveLength(expected);
+  });
+});
+
+describe("capitalizationIssues", () => {
+  it.each([
+    ["friday", ["Friday"]],
+    ["On Friday we watch a dvd", ["DVD"]],
+    ["The cd player is ok", ["OK", "CD"]],
+    ["Ok, let's go on Monday", ["OK"]],
+    ["OK, on Monday we use the CD player", []],
+  ])("checks %s", (text, expected) => {
+    expect(capitalizationIssues(text).sort()).toEqual([...expected].sort());
+  });
+});
+
+describe("fragmentExamples", () => {
+  it.each([
+    ["a two-word fragment", { word: "friday", example: "On Friday." }, 1],
+    ["a short full sentence", { word: "friday", example: "We swim on Friday." }, 0],
+    ["a missing example", { word: "friday" }, 1],
+  ])("checks %s", (_label, entry, expected) => {
+    expect(fragmentExamples([entry])).toHaveLength(expected);
+  });
+});
+
+describe("tautologicalWords", () => {
+  it("lists words whose definition repeats the translation", () => {
+    const entries = [
+      { word: "dad", definition: "אבא.", translation: "אבא" },
+      { word: "kid", definition: "ילד בדיבור", translation: "ילד" },
+    ];
+    expect(tautologicalWords(entries)).toEqual(["dad"]);
+  });
+});
+
+describe("contentOverlap and overlappingDays", () => {
+  it("scores a reordered copy as identical and unrelated texts as zero", () => {
+    expect(contentOverlap("Brush every tooth. Open the window.", "Open the window. Brush every tooth.")).toBe(1);
+    expect(contentOverlap("Brush every tooth.", "The garden looks lovely today.")).toBe(0);
+  });
+
+  it("reports the 1-based days whose reading and listening match", () => {
+    const readings = [{ text: "Brush every tooth." }, { text: "Open the window slowly." }];
+    const listenings = [{ transcript: "Brush every tooth." }, { transcript: "A cat sleeps outside." }];
+    expect(overlappingDays(readings, listenings)).toEqual([1]);
+  });
+});
+
+describe("exampleHasWord and lemmaCandidates spelling rules", () => {
+  it.each([
+    ["knife", "Cut it with the knives.", true],
+    ["wife", "Their wives came.", true],
+    ["book", "I kick the boot.", false],
+    ["food", "My foot hurts.", false],
+    ["play", "We plan a trip.", false],
+  ])("matches %s in %s", (word, example, expected) => {
+    expect(exampleHasWord(word, example, irregulars)).toBe(expected);
+  });
+
+  it("offers the -f and -fe lemmas of a -ves plural", () => {
+    expect(lemmaCandidates("knives", irregulars)).toContain("knife");
+    expect(lemmaCandidates("shelves", irregulars)).toContain("shelf");
+  });
+});
+
+describe("violations quality rules", () => {
+  const quality = { clozeMisfits: [], overlappingDistractors: [], capitalization: [], fragments: [], tautologies: [], overlappingDays: [] };
+  const level = (name, q) => ({ level: name, incomplete: [], examplesMissingWord: [], aboveLevel: { items: [] }, quality: { ...quality, ...q } });
+
+  it("fails A1 and A2 on quality problems but only reports them at B1", () => {
+    const found = violations({
+      levels: [level("A1", { capitalization: ['"friday" (Friday)'], overlappingDays: [4] }), level("B1", { capitalization: ["x"] })],
+    });
+    expect(found).toEqual(['A1 wrong capitalization: "friday" (Friday)', "A1 day 4: reading and listening are nearly the same text"]);
   });
 });

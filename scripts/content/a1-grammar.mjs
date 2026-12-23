@@ -207,7 +207,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "-es and -ies (רבים מיוחדים)",
-    "בשמות כמו bus ו-box מוסיפים בסוף עוד הברה: buses, boxes. בשמות כמו baby (עיצור לפני סוף המילה) משנים את סוף המילה: babies. אחרי תנועה, כמו ב-boy, רק מוסיפים s: boys.",
+    "בשמות שנגמרים ב-s, x, ch או sh (כמו bus ו-box) מוסיפים es בסוף: buses, boxes. בשמות שנגמרים ב-y אחרי עיצור (כמו baby) מוחקים את y ומוסיפים ies: babies. אחרי תנועה (a, e, i, o, u), כמו ב-boy, רק מוסיפים s: boys.",
     [
       gap("one box, two ___", ["boxs", "boxes", "box", "a box"], 1, "אחרי הצליל האחרון של box מוסיפים סיומת נוספת: boxes."),
       gap("one baby, three ___", ["babys", "babyes", "babies", "baby"], 2, "האות האחרונה של baby מוחלפת: babies."),
@@ -395,7 +395,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Watches, goes (סיומות מיוחדות)",
-    "בפעלים כמו watch ו-go מוסיפים בסוף שתי אותיות ולא רק אחת: He watches TV. She goes to school. בשאר הפעלים מוסיפים רק s.",
+    "בפעלים שנגמרים ב-ch, sh, s, x או o (כמו watch ו-go) מוסיפים es ולא רק s: He watches TV. She goes to school. בשאר הפעלים מוסיפים רק s.",
     [
       gap("He ___ TV at night.", ["watch", "watchs", "watches", "watching"], 2, "אחרי watch מוסיפים עוד הברה: watches."),
       gap("She ___ to school.", ["go", "gos", "goes", "going"], 2, "go הופך ל-goes."),
@@ -404,7 +404,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Study becomes studies (שינוי סוף הפועל)",
-    "בפועל כמו study, שיש עיצור לפני האות האחרונה שלו, משנים את סוף המילה: study → studies. בפועל כמו play, שיש תנועה לפני האות האחרונה שלו, רק מוסיפים s: play → plays. She studies at school. He plays football.",
+    "בפועל שנגמר ב-y אחרי עיצור (כמו study) מוחקים את y ומוסיפים ies: study → studies. בפועל שנגמר ב-y אחרי תנועה (כמו play) רק מוסיפים s: play → plays. She studies at school. He plays football.",
     [
       gap("She ___ at school.", ["study", "studys", "studies", "studying"], 2, "study הופך ל-studies."),
       gap("She ___ football.", ["plays", "plaies", "playes", "play"], 0, "אחרי תנועה רק מוסיפים s: plays."),

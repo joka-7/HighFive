@@ -94,7 +94,16 @@ export const GRAMMAR_2026_RULES = {
   collocations: "צירופים קבועים (collocations) הם מילים שבאות יחד באופן טבעי: pose a threat, play a role, take sth for granted. לומדים אותם כיחידה אחת.",
 };
 
-const q = (question, questionHe, options, correctIndex, explanation) => ({ question, questionHe, options, correctIndex, explanation });
+// `requires` names words the question tests that its text doesn't quote; the quiz
+// shows it only once they are taught.
+const q = (question, questionHe, options, correctIndex, explanation, requires) => ({
+  question,
+  questionHe,
+  options,
+  correctIndex,
+  explanation,
+  ...(requires ? { requires } : {}),
+});
 
 export const SKILL_QUIZ_2026 = {
   A1: [
@@ -103,8 +112,8 @@ export const SKILL_QUIZ_2026 = {
     q('In which sentence does "well" mean "בקו הבריאות"?', 'באיזה משפט "well" פירושו "בקו הבריאות"?', ["She sings well.", "He did the job well.", "Well, let's start.", "I don't feel well today."], 3, "I don't feel well = אני לא מרגיש טוב. בשאר: well = היטב, או מילת פתיחה."),
     q('In which sentence does "letter" mean "מכתב"?', 'באיזה משפט "letter" פירושו "מכתב"?', ["I wrote a letter to my cousin.", "A is the first letter.", "Write each letter on the line.", "This word has five letters."], 0, "write a letter to sb = לכתוב מכתב. בשאר letter = אות."),
     q('In which sentence does "grade" mean "ציון"?', 'באיזה משפט "grade" פירושו "ציון"?', ["She is in sixth grade.", "I got a good grade on the test.", "The sixth grade went on a trip.", "Which grade is your brother in?"], 1, "a good grade = ציון טוב. בשאר grade = כיתה."),
-    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["I am waiting to the bus.", "I am waiting the bus to.", "I am waiting for the bus.", "I am wait for the bus."], 2, "wait for = לחכות ל-, תמיד עם for."),
-    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["She is interested at music.", "She is interesting in music.", "She interested in music.", "She is interested in music."], 3, "interested in = מתעניין ב-, תמיד עם in."),
+    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["I am waiting to the bus.", "I am waiting the bus to.", "I am waiting for the bus.", "I am wait for the bus."], 2, "wait for = לחכות ל-, תמיד עם for.", ["wait"]),
+    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["She is interested at music.", "She is interesting in music.", "She interested in music.", "She is interested in music."], 3, "interested in = מתעניין ב-, תמיד עם in.", ["interested"]),
     q('In which sentence does "smart" mean "אלגנטי"?', 'באיזה משפט "smart" פירושו "אלגנטי"?', ["He is a smart student.", "You look smart in that dress.", "That was a smart idea.", "Dogs are smart animals."], 1, "look smart = להיראות אלגנטי. בשאר smart = חכם."),
   ],
   A2: [

@@ -143,6 +143,14 @@ function shuffle(rng, arr) {
   return a;
 }
 
+const normalizeText = (text) => String(text).trim().toLowerCase().replace(/[.!?]+$/, "");
+
+/** "word" = translation, plus the definition unless it only repeats the translation. */
+function formatExplanation(w) {
+  const base = `"${w.word}" = ${w.translation}.`;
+  return normalizeText(w.definition) === normalizeText(w.translation) ? base : `${base} ${w.definition}.`;
+}
+
 // Build a 4-option MCQ with optional Hebrew translations for question/options.
 function mcq(rng, question, correct, distractors, explanation, fallback = [], he = {}) {
   const opts = [];
@@ -274,10 +282,44 @@ function sentenceForWord(w, level, templateIndex = 0) {
   return englishSentence(w, templateIndex);
 }
 
+/** How `form` inflects `lemma` ("s", "es", "ies", "ed", "ied", "d", "ing"), or null when it is irregular. */
+function inflectionKind(lemma, form) {
+  const base = lemma.toLowerCase();
+  const f = form.toLowerCase();
+  if (f === base) return "";
+  if (IRREGULAR_PLURALS.some((p) => p.sg === base && p.pl === f)) return "s";
+  const trimmed = base.slice(0, -1);
+  const kinds = [
+    ["s", `${base}s`], ["es", `${base}es`], ["ies", `${trimmed}ies`], ["ed", `${base}ed`],
+    ["ied", `${trimmed}ied`], ["d", `${base}d`], ["ing", `${base}ing`], ["ing", `${trimmed}ing`],
+  ];
+  return kinds.find(([, text]) => text === f)?.[0] ?? (new RegExp(`^${base}(.)\\1(ed|ing)$`).exec(f)?.[2] ?? null);
+}
+
+/** `word` with the inflection `kind` and the usual spelling rules; null kind (irregular) leaves it as it is. */
+function applyInflection(kind, word) {
+  const consonantY = /[^aeiou]y$/.test(word);
+  if (kind === null || kind === "") return word;
+  if (kind === "s" || kind === "es" || kind === "ies") {
+    const irregular = IRREGULAR_PLURALS.find((p) => p.sg === word);
+    if (irregular) return irregular.pl;
+    if (consonantY) return `${word.slice(0, -1)}ies`;
+    return /(s|x|z|ch|sh)$/.test(word) ? `${word}es` : `${word}s`;
+  }
+  if (kind === "ed" || kind === "ied" || kind === "d") {
+    if (consonantY) return `${word.slice(0, -1)}ied`;
+    return word.endsWith("e") ? `${word}d` : `${word}ed`;
+  }
+  if (word.endsWith("ie")) return `${word.slice(0, -2)}ying`;
+  return word.endsWith("e") && !word.endsWith("ee") ? `${word.slice(0, -1)}ing` : `${word}ing`;
+}
+
 /** Ask which English word fits a real sentence — not a circular "which word is X". */
 function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, templateIndex = 0,
                           hint = "") {
-  const sentence = blankWordInText(sentenceForWord(w, level, templateIndex), w.word);
+  const full = sentenceForWord(w, level, templateIndex);
+  const sentence = blankWordInText(full, w.word);
+  const form = wordFormInText(full, w.word) ?? w.word;
   const hintSuffix = hint ? ` ${hint}` : "";
   const context =
     contextNote === "from the passage"
@@ -285,16 +327,26 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
       : contextNote
         ? contextNote
         : null;
+  const distinct = distractorPool.filter((d) => !translationsOverlap(wordTranslation(d, today, bank), w.translation));
+  const samePos = distinct.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
+  const pool = samePos.length >= 3 ? samePos : distinct;
+  const kind = inflectionKind(w.word, form);
+  const lemmaOf = new Map([[form, w.word]]);
+  const distractors = shuffle(rng, pool).slice(0, 3).map((d) => {
+    const shown = applyInflection(kind, d);
+    lemmaOf.set(shown, d);
+    return shown;
+  });
   return mcq(
     rng,
     `Choose the right word: "${sentence}"${hintSuffix}`,
-    w.word,
-    shuffle(rng, distractorPool).slice(0, 3),
-    `"${w.word}" = ${w.translation}. ${w.definition}.`,
+    form,
+    distractors,
+    formatExplanation(w),
     ["table", "chair", "window"],
     {
       questionHe: `איזו מילה משלימה את המשפט: "${sentence}"?${hintSuffix}${context ? ` (${context})` : ""}`,
-      optionHe: (opt) => wordTranslation(opt, today, bank),
+      optionHe: (opt) => wordTranslation(lemmaOf.get(opt) ?? opt, today, bank),
     },
   );
 }
@@ -322,19 +374,26 @@ function uniqueExampleMcq(rng, w, today, bank, distractorPool, contextNote, leve
   return fallback;
 }
 
-function buildProgressiveReading(day, vocabulary, bank, level, rng) {
+/**
+ * Without a curated passage the reading takes today's first three words and the
+ * listening the last three, so the two on one day share a single sentence and
+ * ask about different words.
+ */
+function buildProgressiveReading(day, vocabulary, bank, level, rng, listening = false) {
   const today = vocabulary[day].words;
   const glossary = today.slice(0, 3);
-  const sentences = today.map((w, i) => englishSentence(w, i));
-  const text = sentences.join(" ");
-  const textHe = today.map((w, i) => hebrewSentence(w, level, i)).join(" ");
+  const order = today.map((w, i) => ({ w, i }));
+  const part = listening ? order.slice(-3) : order.slice(0, 3);
+  const text = part.map(({ w, i }) => englishSentence(w, i)).join(" ");
+  const textHe = part.map(({ w, i }) => hebrewSentence(w, level, i)).join(" ");
   const title = `Today's Words (מילות היום)`;
   const distractorPool = bank.map((w) => w.word).filter((w) => !today.some((t) => t.word === w));
 
-  const w0 = today[0];
-  const w1 = today[1] ?? today[0];
-  const q1 = buildExampleMcq(rng, w0, today, bank, distractorPool, "from the passage", level, 0);
-  const q2 = buildExampleMcq(rng, w1, today, bank, distractorPool, "from the passage", level, 1);
+  const w0 = part[0]?.w ?? today[0];
+  const w1 = part[1]?.w ?? w0;
+  const shift = listening ? 2 : 0;
+  const q1 = buildExampleMcq(rng, w0, today, bank, distractorPool, "from the passage", level, shift);
+  const q2 = buildExampleMcq(rng, w1, today, bank, distractorPool, "from the passage", level, shift + 1);
 
   return { title, text, textHe, glossary, questions: [q1, q2] };
 }
@@ -344,14 +403,54 @@ function wordTranslation(opt, today, bank) {
   return hit ? hit.translation : opt;
 }
 
+/** Whether two Hebrew translations share a comma- or slash-separated meaning ("להתראות" in "ביי, להתראות"). */
+function translationsOverlap(a, b) {
+  const tokens = (t) => new Set(String(t).split(/[,/]/).map((x) => x.trim()).filter(Boolean));
+  const bTokens = tokens(b);
+  return [...tokens(a)].some((t) => bTokens.has(t));
+}
+
+/** The words a skill question tests: the quoted ones in its text, and those it names itself. */
+function skillRequirements(item) {
+  const quoted = [...item.question.matchAll(/"([^"]+)"/g)].flatMap((m) => m[1].toLowerCase().split(/\s+/));
+  return [...quoted, ...(item.requires ?? [])];
+}
+
+/**
+ * The sixth question of a daily quiz. Even days use a skill question whose words
+ * have already been taught (the bank cycles, so each is reused only every other
+ * eligible day); odd days review a word taught on or before today, so nothing
+ * advanced appears early and nothing repeats every eight days.
+ */
+function dailyExtraQuestion(day, vocabulary, bank, skillBank, rng, used) {
+  const firstDay = new Map();
+  vocabulary.slice(0, day + 1).forEach(({ words }, d) => {
+    for (const w of words) if (!firstDay.has(w.word.toLowerCase())) firstDay.set(w.word.toLowerCase(), d);
+  });
+  const bankWords = new Set(bank.map((w) => w.word.toLowerCase()));
+  const taught = (word) => !bankWords.has(word) || firstDay.has(word);
+  const eligible = skillBank.filter((item) => skillRequirements(item).every(taught));
+  if (day % 2 === 0 && eligible.length) {
+    const { requires, ...item } = eligible[(day / 2) % eligible.length];
+    return item;
+  }
+  const asked = new Set(used.map((q) => q.question));
+  const seen = vocabulary.slice(0, day + 1).flatMap(({ words }) => words);
+  for (let tries = 0; tries < 50; tries++) {
+    const q = buildMeaningMcq(rng, pick(rng, seen), bank);
+    if (!asked.has(q.question)) return q;
+  }
+  throw new Error(`day ${day + 1}: no review question distinct from the quiz`);
+}
+
 /** "What does X mean?" — the options are Hebrew translations of other bank words, of the same part of speech when possible. */
 function buildMeaningMcq(rng, w, bank) {
-  const candidates = bank.filter((b) => b.word !== w.word && b.translation && b.translation !== w.translation);
+  const candidates = bank.filter((b) => b.word !== w.word && b.translation && !translationsOverlap(b.translation, w.translation));
   const samePos = candidates.filter((b) => b.partOfSpeech === w.partOfSpeech);
   const others = shuffle(rng, samePos.length >= 3 ? samePos : candidates);
   const distractors = [...new Set(others.map((b) => b.translation))].slice(0, 3);
   const englishOf = new Map([[w.translation, w.word], ...others.map((b) => [b.translation, b.word])]);
-  return mcq(rng, `What does "${w.word}" mean?`, w.translation, distractors, `"${w.word}" = ${w.translation}. ${w.definition}.`, [], {
+  return mcq(rng, `What does "${w.word}" mean?`, w.translation, distractors, formatExplanation(w), [], {
     questionHe: `מה הפירוש של "${w.word}"?`,
     optionHe: (opt) => englishOf.get(opt) ?? opt,
   });
@@ -361,8 +460,8 @@ function buildMeaningMcq(rng, w, bank) {
 function buildReverseMcq(rng, w, today, bank, distractorPool) {
   const samePos = distractorPool.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
   const pool = samePos.length >= 3 ? samePos : distractorPool;
-  const distractors = shuffle(rng, pool).filter((d) => wordTranslation(d, today, bank) !== w.translation);
-  return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors.slice(0, 6), `"${w.word}" = ${w.translation}. ${w.definition}.`, [], {
+  const distractors = shuffle(rng, pool).filter((d) => !translationsOverlap(wordTranslation(d, today, bank), w.translation));
+  return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors.slice(0, 6), formatExplanation(w), [], {
     questionHe: `איזו מילה פירושה "${w.translation}"?`,
     optionHe: (opt) => wordTranslation(opt, today, bank),
   });
@@ -400,7 +499,7 @@ function buildProgressiveQuiz(day, vocabulary, bank, level, rng) {
 }
 
 function buildProgressiveListening(day, vocabulary, bank, level, rng) {
-  const reading = buildProgressiveReading(day, vocabulary, bank, level, rng);
+  const reading = buildProgressiveReading(day, vocabulary, bank, level, rng, true);
   const transcript = reading.text;
   const transcriptHe = reading.textHe;
   return { transcript, transcriptHe, questions: reading.questions };
@@ -629,7 +728,7 @@ const GEN = {
     const w = pick(rng, ctx.words);
     const others = shuffle(
       rng,
-      ctx.words.filter((x) => x.translation !== w.translation),
+      ctx.words.filter((x) => !translationsOverlap(x.translation, w.translation)),
     )
       .slice(0, 5)
       .map((x) => x.translation);
@@ -638,7 +737,7 @@ const GEN = {
       `What does "${w.word}" mean?`,
       w.translation,
       others,
-      `"${w.word}" = ${w.translation}. ${w.definition}.`,
+      formatExplanation(w),
       ["שולחן", "דלת", "חלון"],
       {
         questionHe: `מה הפירוש של "${w.word}"?`,
@@ -759,7 +858,7 @@ function buildLevel(level, levelIdx) {
   for (let d = 0; d < DAYS; d++) {
     const rng = rngFrom(`${level}:quiz:${d}`);
     const quiz = buildProgressiveQuiz(d, vocabulary, bank, level, rng);
-    quizzes.push(skillBank.length ? { questions: [...quiz.questions, skillBank[d % skillBank.length]] } : quiz);
+    quizzes.push(skillBank.length ? { questions: [...quiz.questions, dailyExtraQuestion(d, vocabulary, bank, skillBank, rng, quiz.questions)] } : quiz);
   }
 
   // Reading & Listening: 365 progressive sets using only cumulative vocabulary.
@@ -860,7 +959,7 @@ function main() {
     // fields (base + extra together).
     const mergedBank = [...WORD_BANKS[level], ...merge(WORD_ROUNDS, level)];
     const bankWords = mergedBank.map((w) => w.word);
-    const dup = bankWords.find((w, n) => bankWords.indexOf(w) !== n);
+    const dup = bankWords.find((w, n) => bankWords.findIndex((x) => x.toLowerCase() === w.toLowerCase()) !== n);
     if (dup) throw new Error(`${level} word bank has duplicate word: "${dup}"`);
     for (const w of mergedBank) {
       if (!w.word || !w.translation || !w.definition || !w.example) {

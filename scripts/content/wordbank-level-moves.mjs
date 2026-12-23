@@ -9,11 +9,11 @@ export const LEVEL_MOVES = {
     { word: "cancel", partOfSpeech: "verb", definition: "לבטל", example: "They cancelled the trip.", translation: "לבטל", exampleHe: "הם ביטלו את הטיול." },
     { word: "available", partOfSpeech: "adjective", definition: "זמין — קיים ואפשר להשתמש בו", example: "Tickets are available online.", translation: "זמין", exampleHe: "כרטיסים זמינים באינטרנט." },
     { word: "confirm", partOfSpeech: "verb", definition: "לאשר", example: "Please confirm your booking.", translation: "לאשר", exampleHe: "בבקשה אשר את ההזמנה." },
-    { word: "boot", partOfSpeech: "noun", definition: "נעל גבוהה", example: "Winter boots.", translation: "מגף", exampleHe: "מגפי חורף." },
+    { word: "boot", partOfSpeech: "noun", definition: "נעל גבוהה", example: "She wears winter boots in the rain.", translation: "מגף", exampleHe: "היא נועלת מגפי חורף בגשם." },
     { word: "pillow", partOfSpeech: "noun", definition: "כרית לראש", example: "A soft pillow.", translation: "כרית", exampleHe: "כרית רכה." },
     { word: "pot", partOfSpeech: "noun", definition: "סיר", example: "A big pot.", translation: "סיר", exampleHe: "סיר גדול." },
     { word: "sand", partOfSpeech: "noun", definition: "חול", example: "Sand on the beach.", translation: "חול", exampleHe: "חול על החוף." },
-    { word: "candle", partOfSpeech: "noun", definition: "נר", example: "Seven candles.", translation: "נר", exampleHe: "שבעה נרות." },
+    { word: "candle", partOfSpeech: "noun", definition: "נר", example: "The cake has seven candles.", translation: "נר", exampleHe: "על העוגה יש שבעה נרות." },
   ],
   B1: [
     { word: "rub", partOfSpeech: "verb", definition: "לשפשף", example: "Rub your hands.", translation: "לשפשף", exampleHe: "שפשף את הידיים." },

@@ -80,6 +80,18 @@ four sentences for each A2 course day, practising the structure of that day's gr
 as A1 does. It replaces the sentence-chunked curated speaking pool at A2, so the pool index is
 the course day.
 
+**Question and word quality rules (A1 and A2).** `scripts/content-audit.mjs` also fails CI
+when a cloze answer does not fit its blank's number (`clozeMisfits`), when a Hebrew-labelled
+distractor shares a comma- or slash-separated meaning with the answer
+(`overlappingDistractors`), when a day, month or acronym such as `OK`, `CD` or `DVD` is
+written in the wrong case (`capitalizationIssues`), when a word's example has fewer than
+three words (`fragmentExamples`), and when a day's reading and listening share most of their
+content words (`overlappingDays`). Words whose definition only repeats the translation
+(`tautologicalWords`) are listed under "For review" and not gated. The generator avoids the
+same cases: cloze answers keep the form used in the sentence, distractors are of the same part
+of speech and inflected the same way, and the sixth question of a daily quiz only tests words
+already taught, alternating with a review of a taught word.
+
 <!-- BEGIN GENERATED: npm run content:audit -->
 ## Summary
 
@@ -87,9 +99,9 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 875 | 2.1× | 182 | 1778 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1075 | 1.7× | 222 | 1817 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
-| B1 | 1073 | 1.7× | 6 | 1823 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
+| A1 | 875 | 2.1× | 182 | 1820 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 1075 | 1.7× | 222 | 1879 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| B1 | 1073 | 1.7× | 6 | 1880 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -166,25 +178,25 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | Level | Part of the app | Items | Items with a word above level | Most common such words |
 |---|---|---|---|---|
 | A1 | word example | 875 | 0 | none |
-| A1 | daily quiz | 1833 | 0 | none |
+| A1 | daily quiz | 2015 | 0 | none |
 | A1 | grammar question | 1052 | 0 | none |
 | A1 | reading | 625 | 0 | none |
 | A1 | listening | 625 | 0 | none |
-| A1 | speaking | 1518 | 0 | none |
+| A1 | speaking | 1517 | 0 | none |
 | A2 | word example | 1075 | 0 | none |
-| A2 | daily quiz | 1834 | 0 | none |
+| A2 | daily quiz | 2016 | 0 | none |
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
 | A2 | listening | 580 | 0 | none |
 | A2 | speaking | 1873 | 0 | none |
 | B1 | word example | 1073 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
-| B1 | daily quiz | 1835 | 9 | cables (1), calmly (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1) |
+| B1 | daily quiz | 2017 | 9 | cables (1), calmly (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1) |
 | B1 | grammar question | 817 | 0 | none |
-| B1 | reading | 402 | 25 | calmly (3), cables (2), erupted (2), media (2), peaches (2), plaster (2), ramp (2), scar (2) |
-| B1 | listening | 401 | 31 | reminder (3), cables (2), calmly (2), client (2), erupted (2), media (2), peaches (2), plaster (2) |
+| B1 | reading | 402 | 17 | calmly (2), cables (1), concrete (1), decades (1), enforce (1), erupted (1), expectation (1), faith (1) |
+| B1 | listening | 401 | 26 | reminder (3), calmly (2), client (2), media (2), ramp (2), cables (1), donate (1), erupted (1) |
 | B1 | speaking | 1050 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B2 | word example | 264 | 0 | none |
-| B2 | daily quiz | 1832 | 0 | none |
+| B2 | daily quiz | 2014 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
 | B2 | reading | 396 | 7 | conditional (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 395 | 5 | enormously (1), norms (1), notable (1), patchy (1), scrutiny (1) |
@@ -262,6 +274,19 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 ## Hand-written passages not shown (missing Hebrew)
 
 None.
+
+## For review
+
+Words whose definition only repeats the translation. Quiz explanations leave the definition out for these, so they are information, not a gate.
+
+| Level | Definition repeats translation |
+|---|---|
+| A1 | 193 |
+| A2 | 414 |
+| B1 | 115 |
+| B2 | 23 |
+| C1 | 12 |
+| C2 | 4 |
 
 ## Rules CI enforces
 
