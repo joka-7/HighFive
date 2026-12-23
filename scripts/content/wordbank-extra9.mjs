@@ -18,7 +18,7 @@ export const MORE_WORDS9 = {
     { word: "outside", partOfSpeech: "adverb", definition: "בחוץ", example: "The children play outside.", translation: "בחוץ" },
     { word: "draw", partOfSpeech: "verb", definition: "לצייר", example: "I draw pictures.", translation: "לצייר" },
     { word: "birthday", partOfSpeech: "noun", definition: "יום הולדת", example: "Today is my birthday.", translation: "יום הולדת" },
-    { word: "favourite", partOfSpeech: "adjective", definition: "אהוב", example: "My favourite food.", translation: "אהוב" },
+    { word: "favorite", partOfSpeech: "adjective", definition: "אהוב", example: "My favorite food.", translation: "אהוב" },
     { word: "zoo", partOfSpeech: "noun", definition: "גן חיות", example: "We go to the zoo.", translation: "גן חיות" },
     { word: "funny", partOfSpeech: "adjective", definition: "מצחיק", example: "He is funny.", translation: "מצחיק" },
     { word: "doctor", partOfSpeech: "noun", definition: "רופא", example: "See a doctor.", translation: "רופא" },

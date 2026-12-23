@@ -1,6 +1,6 @@
 // The A2 speaking scripts: one round of four sentences per learning day,
 // matching the grammar lesson of the same course day in a2-grammar.mjs, so the
-// learner says aloud the structure they just practised. The app shows
+// learner says aloud the structure they just practiced. The app shows
 // `speaking[courseDay]` from the curated pool (index = course day), so round N is
 // what a learner meets on their Nth finished day. Every sentence uses only A1/A2
 // card words and starter words (`node scripts/check-curated.mjs A2` verifies that

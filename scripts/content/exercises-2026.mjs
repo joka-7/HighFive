@@ -18,7 +18,7 @@ export const GRAMMAR_2026 = {
     { before: "Little ", after: " that the party was for him.", correct: "did he know", wrong: ["he knew", "he did know", "knew he"] },
     { before: "Seldom ", after: " late for a meeting.", correct: "is she", wrong: ["she is", "she being", "does she is"] },
     { before: "No sooner ", after: " the lights than the music started.", correct: "had they turned off", wrong: ["they had turned off", "they turned off", "did they turned off"] },
-    { before: "Only after the storm ", after: " how much damage it had caused.", correct: "did we realise", wrong: ["we realised", "we did realise", "realised we"] },
+    { before: "Only after the storm ", after: " how much damage it had caused.", correct: "did we realize", wrong: ["we realized", "we did realize", "realized we"] },
     { before: "Not until the end of the film ", after: " the truth.", correct: "did I understand", wrong: ["I understood", "I did understand", "understood I"] },
   ],
   participleClauses: [
@@ -34,12 +34,12 @@ export const GRAMMAR_2026 = {
   reportingVerbs: [
     { before: "Researchers ", after: " the decline in attention span to screen time.", correct: "attribute", wrong: ["blame", "explain", "suggest"] },
     { before: "The minister ", after: " that mistakes had been made.", correct: "acknowledged", wrong: ["attributed", "urged", "advocated"] },
-    { before: "She ", after: " the students to start revising early.", correct: "urged", wrong: ["suggested", "acknowledged", "emphasised"] },
-    { before: "The report ", after: " the importance of sleep for learning.", correct: "emphasises", wrong: ["urges", "alleges", "attributes"] },
+    { before: "She ", after: " the students to start revising early.", correct: "urged", wrong: ["suggested", "acknowledged", "emphasized"] },
+    { before: "The report ", after: " the importance of sleep for learning.", correct: "emphasizes", wrong: ["urges", "alleges", "attributes"] },
     { before: "Many experts ", after: " a shorter school day.", correct: "advocate", wrong: ["insist", "allege", "attribute"] },
     { before: "The newspaper ", after: " that the company had hidden the problem.", correct: "alleged", wrong: ["advocated", "urged", "attributed"] },
     { before: "He ", after: " having broken the window.", correct: "denied", wrong: ["refused", "urged", "attributed"] },
-    { before: "The teacher ", after: " us of the deadline.", correct: "reminded", wrong: ["remembered", "emphasised", "advocated"] },
+    { before: "The teacher ", after: " us of the deadline.", correct: "reminded", wrong: ["remembered", "emphasized", "advocated"] },
   ],
   subjunctive: [
     { before: "It is essential that every student ", after: " the form.", correct: "complete", wrong: ["to complete", "completed", "will complete"] },
@@ -144,7 +144,7 @@ export const SKILL_QUIZ_2026 = {
     q('Choose the right word: "After the ___, they sold the house."', 'איזו מילה משלימה את המשפט: "After the ___, they sold the house."?', ["divorced", "divorcing", "divorces", "divorce"], 3, "אחרי the צריך שם עצם ביחיד: divorce (גירושין). divorce (n) → divorced (adj)."),
     q('Choose the right word: "Be careful, the soup is ___ hot."', 'איזו מילה משלימה את המשפט: "Be careful, the soup is ___ hot."?', ["boiling", "boiled", "boil", "boils"], 0, "boiling hot = רותח. boiled = מבושל במים."),
     q('In which sentence does "deck" mean "סיפון"?', 'באיזה משפט "deck" פירושו "סיפון"?', ["She shuffled the deck of cards.", "He bought a new deck of cards.", "We stood on the deck of the ship.", "Deal the cards from the deck."], 2, "the deck of the ship = סיפון. בשאר deck = חפיסת קלפים."),
-    q('Choose the right word: "It is ___ that the match will be cancelled."', 'איזו מילה משלימה את המשפט: "It is ___ that the match will be cancelled."?', ["probably", "probable", "probability", "probabilities"], 1, "It is probable that = סביר ש- (שם תואר אחרי is). probably הוא תואר הפועל."),
+    q('Choose the right word: "It is ___ that the match will be canceled."', 'איזו מילה משלימה את המשפט: "It is ___ that the match will be canceled."?', ["probably", "probable", "probability", "probabilities"], 1, "It is probable that = סביר ש- (שם תואר אחרי is). probably הוא תואר הפועל."),
     q('Choose the right word: "The new law will ___ thousands of families."', 'איזו מילה משלימה את המשפט: "The new law will ___ thousands of families."?', ["effect", "affection", "effective", "affect"], 3, "אחרי will צריך פועל: affect (להשפיע על). effect כפועל פירושו לחולל (effect change), ובדרך כלל הוא שם עצם (השפעה)."),
     q('In which sentence does "range" mean "רכס"?', 'באיזה משפט "range" פירושו "רכס"?', ["The shop has a wide range of shoes.", "We hiked across the mountain range.", "Prices range from 10 to 50 shekels.", "The age range is 12 to 15."], 1, "a mountain range = רכס הרים. בשאר range = טווח או מגוון."),
     q('Which phrase completes the sentence: "Use an eraser to ___ the mistake."', 'איזה צירוף משלים את המשפט: "Use an eraser to ___ the mistake."?', ["rub out", "rub in", "run out", "put out"], 0, "rub out = למחוק בעזרת מחק."),

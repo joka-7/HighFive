@@ -4,6 +4,7 @@ import {
   END_MARKER,
   aboveLevelWords,
   buildIrregulars,
+  britishSpellings,
   capitalizationIssues,
   cefrLevelOf,
   clozeMisfits,
@@ -352,6 +353,18 @@ describe("capitalizationIssues", () => {
   });
 });
 
+describe("britishSpellings", () => {
+  it.each([
+    ["My favourite colour is grey.", ["favourite", "colour", "grey"]],
+    ["She realised the neighbours were travelling.", ["realised", "neighbours", "travelling"]],
+    ["My favorite color is gray.", []],
+    ["She realized the neighbors were traveling and practiced math.", []],
+    ["That is realistic and an analysis.", []],
+  ])("checks %s", (text, expected) => {
+    expect(britishSpellings(text)).toEqual(expected);
+  });
+});
+
 describe("fragmentExamples", () => {
   it.each([
     ["a two-word fragment", { word: "friday", example: "On Friday." }, 1],
@@ -403,7 +416,7 @@ describe("exampleHasWord and lemmaCandidates spelling rules", () => {
 });
 
 describe("violations quality rules", () => {
-  const quality = { clozeMisfits: [], overlappingDistractors: [], capitalization: [], fragments: [], tautologies: [], overlappingDays: [] };
+  const quality = { britishSpelling: [], clozeMisfits: [], overlappingDistractors: [], capitalization: [], fragments: [], tautologies: [], overlappingDays: [] };
   const level = (name, q) => ({ level: name, incomplete: [], examplesMissingWord: [], aboveLevel: { items: [] }, quality: { ...quality, ...q } });
 
   it("fails A1 and A2 on quality problems but only reports them at B1", () => {

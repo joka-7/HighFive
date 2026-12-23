@@ -27,7 +27,7 @@ export const MORE_READINGS10 = {
       ],
       [
         q("When do they eat at Grandma's house?", "מתי הם אוכלים בבית של סבתא?", ["Every Monday", "Every Friday", "Every Sunday", "Every morning"], ["כל יום שני", "כל יום שישי", "כל יום ראשון", "כל בוקר"], 1, "כתוב 'Every Friday we eat dinner'."),
-        q("Who comes too?", "מי בא גם?", ["The neighbours", "The cousins", "The teacher", "The doctor"], ["השכנים", "בני הדודים", "המורה", "הרופא"], 1, "כתוב 'All my cousins come too'."),
+        q("Who comes too?", "מי בא גם?", ["The neighbors", "The cousins", "The teacher", "The doctor"], ["השכנים", "בני הדודים", "המורה", "הרופא"], 1, "כתוב 'All my cousins come too'."),
       ],
     ),
     R(
@@ -284,7 +284,7 @@ export const MORE_READINGS10 = {
     ),
     R(
       "Falafel for Lunch (פלאפל לארוחת צהריים)",
-      "After school I am very hungry. I go to a small shop and I buy falafel in a pita. The pita is warm and I put salad inside. It is my favourite lunch.",
+      "After school I am very hungry. I go to a small shop and I buy falafel in a pita. The pita is warm and I put salad inside. It is my favorite lunch.",
       "אחרי בית הספר אני מאוד רעב. אני הולך לחנות קטנה וקונה פלאפל בפיתה. הפיתה חמה ואני שם בפנים סלט. זו ארוחת הצהריים האהובה עליי.",
       [
         g("falafel", "noun", "כדורי חומוס מטוגנים", "I eat falafel.", "פלאפל"),
@@ -970,10 +970,10 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "Hello, class. Take a pencil and a piece of paper. Draw your favourite animal. Use the pencil first. Then use a red pen.",
+      "Hello, class. Take a pencil and a piece of paper. Draw your favorite animal. Use the pencil first. Then use a red pen.",
       "שלום, כיתה. קחו עיפרון וחתיכת נייר. ציירו את החיה האהובה עליכם. השתמשו קודם בעיפרון. אחר כך השתמשו בעט אדום.",
       [
-        q("What must the children draw?", "מה הילדים צריכים לצייר?", ["Their favourite animal", "Their house", "Their family", "Their teacher"], ["את החיה האהובה עליהם", "את הבית שלהם", "את המשפחה שלהם", "את המורה שלהם"], 0, "נאמר 'Draw your favourite animal'."),
+        q("What must the children draw?", "מה הילדים צריכים לצייר?", ["Their favorite animal", "Their house", "Their family", "Their teacher"], ["את החיה האהובה עליהם", "את הבית שלהם", "את המשפחה שלהם", "את המורה שלהם"], 0, "נאמר 'Draw your favorite animal'."),
         q("What do they use first?", "במה הם משתמשים קודם?", ["The pencil", "A red pen", "A ruler", "A book"], ["בעיפרון", "בעט אדום", "בסרגל", "בספר"], 0, "נאמר 'Use the pencil first'."),
       ],
     ),
@@ -1034,10 +1034,10 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "My favourite subject is science. We learn about the sun and the moon. Our teacher shows us a big picture of the sky. I want to be a scientist.",
+      "My favorite subject is science. We learn about the sun and the moon. Our teacher shows us a big picture of the sky. I want to be a scientist.",
       "המקצוע האהוב עליי הוא מדעים. אנחנו לומדים על השמש ועל הירח. המורה שלנו מראה לנו תמונה גדולה של השמיים. אני רוצה להיות מדען.",
       [
-        q("What is the favourite subject?", "מהו המקצוע האהוב?", ["Science", "Math", "Music", "Sport"], ["מדעים", "חשבון", "מוזיקה", "ספורט"], 0, "נאמר 'My favourite subject is science'."),
+        q("What is the favorite subject?", "מהו המקצוע האהוב?", ["Science", "Math", "Music", "Sport"], ["מדעים", "חשבון", "מוזיקה", "ספורט"], 0, "נאמר 'My favorite subject is science'."),
         q("What do they learn about?", "על מה הם לומדים?", ["The sun and the moon", "Animals and trees", "Food and water", "Cars and trains"], ["על השמש והירח", "על חיות ועצים", "על אוכל ומים", "על מכוניות ורכבות"], 0, "נאמר 'about the sun and the moon'."),
       ],
     ),

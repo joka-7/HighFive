@@ -20,7 +20,7 @@ export const A2_ORDER = [
   {
     theme: "Describing words 1",
     themeHe: "מילות תיאור 1",
-    words: ["different","enough","busy","afraid","careful","ready","able","sure","real","true","possible","impossible","free","full","empty","dirty","local","lucky","favourite","funny","terrible","perfect","special","several","various","certain","alone","comfortable","uncomfortable","acceptable","basic","clear"],
+    words: ["different","enough","busy","afraid","careful","ready","able","sure","real","true","possible","impossible","free","full","empty","dirty","local","lucky","favorite","funny","terrible","perfect","special","several","various","certain","alone","comfortable","uncomfortable","acceptable","basic","clear"],
   },
   {
     theme: "Describing words 2",
@@ -95,7 +95,7 @@ export const A2_ORDER = [
   {
     theme: "People & relationships",
     themeHe: "אנשים ומערכות יחסים",
-    words: ["adult","teenager","teenage","elderly","female","citizen","couple","member","neighbour","neighbourhood","passenger","stranger","tourist","traveler","visitor","winner","learner","speaker","dancer","queen","enemy","friendship","childhood","grandchild","granddaughter","grandson","marry","wedding","anniversary","reunion","kiss","hug","invite","introduce","surname","first name","native","nation","national","crowd","crowded","host","bride","orphan","granny","granddad","psychologist","schoolchild","pal","youth"],
+    words: ["adult","teenager","teenage","elderly","female","citizen","couple","member","neighbor","neighborhood","passenger","stranger","tourist","traveler","visitor","winner","learner","speaker","dancer","queen","enemy","friendship","childhood","grandchild","granddaughter","grandson","marry","wedding","anniversary","reunion","kiss","hug","invite","introduce","surname","first name","native","nation","national","crowd","crowded","host","bride","orphan","granny","granddad","psychologist","schoolchild","pal","youth"],
   },
   {
     theme: "Jobs",

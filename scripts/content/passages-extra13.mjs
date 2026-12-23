@@ -223,16 +223,16 @@ export const MORE_READINGS13 = {
       ],
     ),
     R(
-      "My Favourite Month (החודש האהוב עליי)",
-      "My favourite month is April. The weather is warm and the garden is green. My birthday is in April, and we also have a holiday. I love the flowers and the long days.",
+      "My Favorite Month (החודש האהוב עליי)",
+      "My favorite month is April. The weather is warm and the garden is green. My birthday is in April, and we also have a holiday. I love the flowers and the long days.",
       "החודש האהוב עליי הוא אפריל. מזג האוויר חם והגינה ירוקה. יום ההולדת שלי באפריל, ויש לנו גם חג. אני אוהב את הפרחים ואת הימים הארוכים.",
       [
-        g("favourite", "adjective", "האהוב ביותר", "April is my favourite month.", "אהוב"),
+        g("favorite", "adjective", "האהוב ביותר", "April is my favorite month.", "אהוב"),
         g("weather", "noun", "גשם, שמש ורוח", "The weather is warm.", "מזג אוויר"),
         g("holiday", "noun", "יום בלי לימודים", "We have a holiday.", "חג"),
       ],
       [
-        q("What is the favourite month?", "מהו החודש האהוב?", ["April", "June", "March", "July"], ["אפריל", "יוני", "מרץ", "יולי"], 0, "כתוב 'My favourite month is April'."),
+        q("What is the favorite month?", "מהו החודש האהוב?", ["April", "June", "March", "July"], ["אפריל", "יוני", "מרץ", "יולי"], 0, "כתוב 'My favorite month is April'."),
         q("What is the garden like?", "איך הגינה?", ["Green", "Dry", "Cold", "White"], ["ירוקה", "יבשה", "קרה", "לבנה"], 0, "כתוב 'the garden is green'."),
       ],
     ),
@@ -588,12 +588,12 @@ export const MORE_READINGS13 = {
     ),
     R(
       "A Window Seat (מושב ליד החלון)",
-      "I love to sit near the window on the bus. I watch the houses, the trees and the people. Sometimes I see a dog or a cat. The trip to school is short, but it is my favourite part of the day.",
+      "I love to sit near the window on the bus. I watch the houses, the trees and the people. Sometimes I see a dog or a cat. The trip to school is short, but it is my favorite part of the day.",
       "אני אוהבת לשבת ליד החלון באוטובוס. אני מסתכלת על הבתים, העצים והאנשים. לפעמים אני רואה כלב או חתול. הנסיעה לבית הספר קצרה, אבל זה החלק האהוב עליי ביום.",
       [
         g("window", "noun", "פתח בקיר", "I sit near the window.", "חלון"),
         g("watch", "verb", "להסתכל", "I watch the houses.", "להסתכל"),
-        g("part", "noun", "חלק", "It is my favourite part.", "חלק"),
+        g("part", "noun", "חלק", "It is my favorite part.", "חלק"),
       ],
       [
         q("Where does the writer love to sit?", "איפה הכותבת אוהבת לשבת?", ["Near the window", "Near the door", "At the back", "At the front"], ["ליד החלון", "ליד הדלת", "מאחור", "מלפנים"], 0, "כתוב 'near the window on the bus'."),
@@ -685,8 +685,8 @@ export const MORE_READINGS13 = {
       ],
     ),
     R(
-      "My Favourite Cartoon (הסרט המצויר האהוב עליי)",
-      "My favourite cartoon is about a little bear and his friends. I watch it every day after school. The bear is funny and he always helps his friends. I laugh a lot and I sing the song at the end.",
+      "My Favorite Cartoon (הסרט המצויר האהוב עליי)",
+      "My favorite cartoon is about a little bear and his friends. I watch it every day after school. The bear is funny and he always helps his friends. I laugh a lot and I sing the song at the end.",
       "הסרט המצויר האהוב עליי הוא על דוב קטן והחברים שלו. אני רואה אותו בכל יום אחרי בית הספר. הדוב מצחיק והוא תמיד עוזר לחברים שלו. אני צוחק הרבה ושר את השיר בסוף.",
       [
         g("cartoon", "noun", "סרט מצויר", "I watch a cartoon.", "סרט מצויר"),
@@ -1055,10 +1055,10 @@ export const MORE_LISTENINGS13 = {
       ],
     ),
     L(
-      "My favourite animal is the horse. It is big and strong, and it is very kind. My uncle has a brown horse on his farm. Every summer I ride it. One day I want to have my own horse.",
+      "My favorite animal is the horse. It is big and strong, and it is very kind. My uncle has a brown horse on his farm. Every summer I ride it. One day I want to have my own horse.",
       "החיה האהובה עליי היא הסוס. הוא גדול וחזק, והוא נחמד מאוד. לדוד שלי יש סוס חום בחווה שלו. בכל קיץ אני רוכב עליו. יום אחד אני רוצה סוס משלי.",
       [
-        q("What is the speaker's favourite animal?", "מהי החיה האהובה על הדובר?", ["The horse", "The dog", "The cat", "The cow"], ["הסוס", "הכלב", "החתול", "הפרה"], 0, "נאמר 'My favourite animal is the horse'."),
+        q("What is the speaker's favorite animal?", "מהי החיה האהובה על הדובר?", ["The horse", "The dog", "The cat", "The cow"], ["הסוס", "הכלב", "החתול", "הפרה"], 0, "נאמר 'My favorite animal is the horse'."),
         q("Whose horse does he ride?", "על הסוס של מי הוא רוכב?", ["His uncle's", "His father's", "His friend's", "His own"], ["של הדוד שלו", "של אבא שלו", "של חבר", "שלו"], 0, "נאמר 'My uncle has a brown horse'."),
       ],
     ),

@@ -61,7 +61,7 @@ export const A1_ORDER = [
     words: ["shoe","shirt","hat","dress","coat","sock","trousers","jacket","skirt","glove","scarf","sweater","belt","shorts","shoes","lace","clothes","apron","cap","cloth","jeans","jewelry","pants","pocket","ribbon","T-shirt","glasses"],
   },
   {
-    theme: "Colours & shapes",
+    theme: "Colors & shapes",
     themeHe: "צבעים וצורות",
     words: ["red","blue","green","white","black","color","yellow","brown","pink","purple","gray","circle","gold"],
   },
@@ -163,6 +163,6 @@ export const A1_ORDER = [
   {
     theme: "More useful words",
     themeHe: "עוד מילים שימושיות",
-    words: ["work","together","favourite","about","action","activity","address","awake","block","both","care","carefully","character","collection","design","everywhere","fairy","false","fan","feeling","file","form","get","habit","haircut","hometown","item","king","left","life","list","live","luck","memory","noise","peace","pleasure","point","pretty","prince","princess","program","review","role","rose","rule","show","sign","size","stage","step","sum","surprise","thing","TV","type","way","wrong","matter","bar","sight","spot","tube","smell","copy","personal"],
+    words: ["work","together","favorite","about","action","activity","address","awake","block","both","care","carefully","character","collection","design","everywhere","fairy","false","fan","feeling","file","form","get","habit","haircut","hometown","item","king","left","life","list","live","luck","memory","noise","peace","pleasure","point","pretty","prince","princess","program","review","role","rose","rule","show","sign","size","stage","step","sum","surprise","thing","TV","type","way","wrong","matter","bar","sight","spot","tube","smell","copy","personal"],
   },
 ];

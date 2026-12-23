@@ -6,7 +6,7 @@
 
 export const LEVEL_MOVES = {
   A2: [
-    { word: "cancel", partOfSpeech: "verb", definition: "לבטל", example: "They cancelled the trip.", translation: "לבטל", exampleHe: "הם ביטלו את הטיול." },
+    { word: "cancel", partOfSpeech: "verb", definition: "לבטל", example: "They canceled the trip.", translation: "לבטל", exampleHe: "הם ביטלו את הטיול." },
     { word: "available", partOfSpeech: "adjective", definition: "זמין — קיים ואפשר להשתמש בו", example: "Tickets are available online.", translation: "זמין", exampleHe: "כרטיסים זמינים באינטרנט." },
     { word: "confirm", partOfSpeech: "verb", definition: "לאשר", example: "Please confirm your booking.", translation: "לאשר", exampleHe: "בבקשה אשר את ההזמנה." },
     { word: "boot", partOfSpeech: "noun", definition: "נעל גבוהה", example: "She wears winter boots in the rain.", translation: "מגף", exampleHe: "היא נועלת מגפי חורף בגשם." },

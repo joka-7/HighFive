@@ -16,6 +16,7 @@ import { LEVEL_OVERRIDES } from "./content/level-overrides.mjs";
 import {
   LEVELS,
   aboveLevelWords,
+  britishSpellings,
   capitalizationIssues,
   clozeMisfits,
   buildIrregulars,
@@ -143,6 +144,7 @@ function qualityChecks(level, irregulars) {
   return {
     clozeMisfits: unique(clozeMisfits(questions, irregulars)),
     overlappingDistractors: unique(overlappingDistractors(questions)),
+    britishSpelling: unique(learnerTexts(level).flatMap(({ items }) => items.flatMap(({ text }) => britishSpellings(text)))),
     capitalization: unique([
       ...words.flatMap((w) => capitalizationIssues(`${w.word} ${w.example}`).map((t) => `"${w.word}" (${t})`)),
       ...questions.flatMap((q) => capitalizationIssues(shownText(q)).map((t) => `${q.question.slice(0, 50)} (${t})`)),
