@@ -126,7 +126,7 @@ export default function Progress() {
       <div className="card">
         <h3>היסטוריית חידונים</h3>
         {quizHistory.length === 0 ? (
-          <p className="muted">עדיין לא עשית חידונים.</p>
+          <p className="muted">עדיין לא עשיתם חידונים.</p>
         ) : (
           quizHistory.slice(0, 10).map((h) => (
             <div className="row-between py-row" key={h.id}>

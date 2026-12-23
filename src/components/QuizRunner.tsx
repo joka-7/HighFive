@@ -126,12 +126,12 @@ export default function QuizRunner({ questions, onFinish }: Props) {
               disabled={translating}
               onClick={toggleHe}
             >
-              {translating ? "…" : showHe ? "הסתר תרגום" : "הצג תרגום"}
+              {translating ? "…" : showHe ? "הסתירו תרגום" : "הציגו תרגום"}
             </button>
             <button
               className="icon-btn"
-              title="השמע"
-              aria-label="השמע את השאלה"
+              title="השמיעו"
+              aria-label="השמיעו את השאלה"
               onClick={() => speak(q.question)}
             >
               <span aria-hidden="true">🔊</span>

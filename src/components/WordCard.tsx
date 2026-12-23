@@ -29,16 +29,16 @@ export default function WordCard({ word, saved, onToggleSave }: Props) {
         <div className="icon-row">
           <button
             className="icon-btn"
-            title="השמע"
-            aria-label={`השמע את המילה ${word.word}`}
+            title="השמיעו"
+            aria-label={`השמיעו את המילה ${word.word}`}
             onClick={() => speak(word.word)}
           >
             <span aria-hidden="true">🔊</span>
           </button>
           <button
             className="icon-btn"
-            title={saved ? "הסר מהשמורים" : "שמור מילה (+10)"}
-            aria-label={saved ? `הסר את ${word.word} מהשמורים` : `שמור את ${word.word}`}
+            title={saved ? "הסירו מהשמורים" : "שמרו מילה (+10)"}
+            aria-label={saved ? `הסירו את ${word.word} מהשמורים` : `שמרו את ${word.word}`}
             aria-pressed={saved}
             onClick={onToggleSave}
           >

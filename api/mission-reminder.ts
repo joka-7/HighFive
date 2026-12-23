@@ -41,7 +41,7 @@ function reminderMessage(token: string): TokenMessage {
     token,
     notification: {
       title: "High5 — היי, לא שוכחים היום? 👋",
-      body: "עוד לא השלמת את המשימות היומיות שלך. כמה דקות מספיקות!",
+      body: "עוד לא השלמתם את המשימות היומיות שלכם. כמה דקות מספיקות!",
     },
     webpush: { fcmOptions: { link: "/" } },
   };

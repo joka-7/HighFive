@@ -70,7 +70,7 @@ export default function LevelTest() {
           {stage.score}/{total} נכון
         </h2>
         {passed ? (
-          <p>{upcoming ? `עברת את המבחן! עלית לרמה ${upcoming}.` : "עברת את המבחן!"}</p>
+          <p>{upcoming ? `עברתם את המבחן! עליתם לרמה ${upcoming}.` : "עברתם את המבחן!"}</p>
         ) : (
           <>
             <p>צריך {needed} תשובות נכונות כדי לעבור. כדאי לחזור על השיעורים ולנסות שוב.</p>

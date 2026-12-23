@@ -28,7 +28,7 @@ export default function Review() {
         <div className="emoji-xl">🌱</div>
         <h2>אין מילים לחזרה כרגע</h2>
         <p className="muted">
-          שמור מילים חדשות ממסך אוצר המילים, או חזור מאוחר יותר — נזכיר לך כשמילים
+          שמרו מילים חדשות ממסך אוצר המילים, או חזרו מאוחר יותר — נזכיר לכם כשמילים
           יהיו מוכנות לחזרה.
         </p>
       </div>
@@ -39,8 +39,8 @@ export default function Review() {
     return (
       <div className="celebrate">
         <div className="big">🎉</div>
-        <h2>סיימת את החזרה!</h2>
-        <p className="muted">חזרת על {done} מילים. כל הכבוד!</p>
+        <h2>סיימתם את החזרה!</h2>
+        <p className="muted">חזרתם על {done} מילים. כל הכבוד!</p>
       </div>
     );
   }
@@ -75,8 +75,8 @@ export default function Review() {
         <div className="pos">{word.partOfSpeech}</div>
         <button
           className="icon-btn mx-block"
-          title="השמע"
-          aria-label={`השמע את המילה ${word.word}`}
+          title="השמיעו"
+          aria-label={`השמיעו את המילה ${word.word}`}
           onClick={() => speak(word.word)}
         >
           <span aria-hidden="true">🔊</span>
@@ -104,7 +104,7 @@ export default function Review() {
           </>
         ) : (
           <button className="btn mt-3" onClick={() => setRevealed(true)}>
-            הצג תרגום 👁️
+            הציגו תרגום 👁️
           </button>
         )}
       </div>
