@@ -323,7 +323,7 @@ export const MORE_LISTENINGS17 = {
     L(
       "I have a headache and a sore throat, and I think I am getting a cold. The pharmacist told me to drink a lot of water and to rest for two days. She also gave me some tablets, but only if the pain gets worse.",
       "יש לי כאב ראש וכאב גרון, ואני חושב שאני מתקרר. הרוקחת אמרה לי לשתות הרבה מים ולנוח יומיים. היא גם נתנה לי כמה כדורים, אבל רק אם הכאב יחמיר.",
-      [["What did the pharmacist advise?", "מה הרוקחת יעצה?", ["Drink water and rest", "Go to work", "Eat ice cream", "Run every day"], ["לשתות מים ולנוח", "ללכת לעבודה", "לאכול גלידה", "לרוץ כל יום"], "נאמר 'drink a lot of water and rest'."], ["When should he take the tablets?", "מתי הוא צריך לקחת את הכדורים?", ["If the pain gets worse", "Every hour", "Before sleep only", "Never"], ["אם הכאב יחמיר", "כל שעה", "רק לפני השינה", "אף פעם"], "נאמר 'only if the pain gets worse'."]],
+      [["What did the pharmacist advise?", "מה הרוקחת יעצה?", ["Drink water and rest", "Go to work", "Eat ice cream", "Run every day"], ["לשתות מים ולנוח", "ללכת לעבודה", "לאכול גלידה", "לרוץ כל יום"], "נאמר 'drink a lot of water and to rest'."], ["When should he take the tablets?", "מתי הוא צריך לקחת את הכדורים?", ["If the pain gets worse", "Every hour", "Before sleep only", "Never"], ["אם הכאב יחמיר", "כל שעה", "רק לפני השינה", "אף פעם"], "נאמר 'only if the pain gets worse'."]],
     ),
     L(
       "Last weekend we visited my aunt in the countryside. She has a small farm with chickens, two goats and a very old horse. In the morning my children collected eggs, and in the afternoon we picked apples. They did not want to go home.",

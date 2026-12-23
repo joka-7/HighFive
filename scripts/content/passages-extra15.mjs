@@ -775,7 +775,7 @@ export const MORE_LISTENINGS15 = {
       "Hi, it is Dad. I am on the highway, and the cars are not moving because of an accident. I will be at least an hour late. Please start dinner without me. There is rice in the fridge, and you can make a salad. Mom is working until eight, so you have to look after your sister.",
       "היי, זה אבא. אני בכביש המהיר, והמכוניות לא זזות בגלל תאונה. אאחר לפחות בשעה. בבקשה התחילו ארוחת ערב בלעדיי. יש אורז במקרר, ואפשר להכין סלט. אמא עובדת עד שמונה, אז אתה צריך לשמור על אחותך.",
       [
-        q("Why is Dad late?", "למה אבא מאחר?", ["There is an accident", "His car broke", "He is working late", "He forgot"], ["יש תאונה", "המכונית שלו התקלקלה", "הוא עובד עד מאוחר", "הוא שכח"], 0, "נאמר 'an accident on the highway'."),
+        q("Why is Dad late?", "למה אבא מאחר?", ["There is an accident", "His car broke", "He is working late", "He forgot"], ["יש תאונה", "המכונית שלו התקלקלה", "הוא עובד עד מאוחר", "הוא שכח"], 0, "נאמר 'because of an accident'."),
         q("What must the son do?", "מה הבן צריך לעשות?", ["Look after his sister", "Go to bed", "Call Mom", "Go shopping"], ["לשמור על אחותו", "ללכת לישון", "להתקשר לאמא", "לעשות קניות"], 0, "נאמר 'look after your sister'."),
       ],
     ),

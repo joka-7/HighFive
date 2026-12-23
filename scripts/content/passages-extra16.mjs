@@ -1583,7 +1583,7 @@ export const MORE_READINGS16 = {
         g("wall", "noun", "הצד של החדר", "My room has white walls.", "קיר"),
       ],
       [
-        q("What color is the room now?", "באיזה צבע החדר עכשיו?", ["Light green","White","Dark blue","Yellow"], ["ירוק בהיר","לבן","כחול כהה","צהוב"], 0, "כתוב 'we painted it light green'."),
+        q("What color is the room now?", "באיזה צבע החדר עכשיו?", ["Light green","White","Dark blue","Yellow"], ["ירוק בהיר","לבן","כחול כהה","צהוב"], 0, "כתוב 'painted it light green'."),
         q("How long did the work take?", "כמה זמן לקחה העבודה?", ["Two days","One hour","One week","Ten days"], ["יומיים","שעה אחת","שבוע אחד","עשרה ימים"], 0, "כתוב 'It took two days'."),
       ],
     ),
@@ -2779,7 +2779,7 @@ export const MORE_LISTENINGS16 = {
       "Every Saturday morning my dad and I go to the park with a small book about birds. We sit quietly near the lake and wait. In the book there are pictures of all the birds in our country, and we mark every bird we see. So far we have found thirty-two kinds. My favorite is a small blue bird that catches fish in the water.",
       "בכל שבת בבוקר אבא שלי ואני הולכים לפארק עם ספר קטן על ציפורים. אנחנו יושבים בשקט ליד האגם ומחכים. בספר יש תמונות של כל הציפורים בארץ שלנו, ואנחנו מסמנים כל ציפור שאנחנו רואים. עד עכשיו מצאנו שלושים ושניים סוגים. האהובה עליי היא ציפור כחולה קטנה שתופסת דגים במים.",
       [
-        q("What do they take to the park?", "מה הם לוקחים לפארק?", ["A small book about birds","A big camera","Food for the birds","A map of the city"], ["ספר קטן על ציפורים","מצלמה גדולה","אוכל לציפורים","מפה של העיר"], 0, "נאמר 'we go to the park with a small book about birds'."),
+        q("What do they take to the park?", "מה הם לוקחים לפארק?", ["A small book about birds","A big camera","Food for the birds","A map of the city"], ["ספר קטן על ציפורים","מצלמה גדולה","אוכל לציפורים","מפה של העיר"], 0, "נאמר 'a small book about birds'."),
         q("How many kinds of birds have they found?", "כמה סוגי ציפורים הם מצאו?", ["Thirty-two","Twenty-three","Twelve","Forty"], ["שלושים ושניים","עשרים ושלושה","שתים עשרה","ארבעים"], 0, "נאמר 'So far we have found thirty-two kinds'."),
       ],
     ),

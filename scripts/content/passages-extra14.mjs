@@ -456,7 +456,7 @@ export const MORE_LISTENINGS14 = {
       "Look at this picture. Four kids play with a kite on a hill. The sky is blue and the kite is red. A dog runs next to them. A woman sits under a tree and reads a book.",
       "הסתכלו על התמונה הזאת. ארבעה ילדים משחקים עם עפיפון על גבעה. השמיים כחולים והעפיפון אדום. כלב רץ לידם. אישה יושבת מתחת לעץ וקוראת ספר.",
       [
-        q("How many kids are in the picture?", "כמה ילדים יש בתמונה?", ["Four", "Two", "Six", "Three"], ["ארבעה", "שניים", "שישה", "שלושה"], 0, "נאמר 'Four children'."),
+        q("How many kids are in the picture?", "כמה ילדים יש בתמונה?", ["Four", "Two", "Six", "Three"], ["ארבעה", "שניים", "שישה", "שלושה"], 0, "נאמר 'Four kids'."),
         q("What color is the kite?", "באיזה צבע העפיפון?", ["Red", "Blue", "Green", "Yellow"], ["אדום", "כחול", "ירוק", "צהוב"], 0, "נאמר 'the kite is red'."),
       ],
     ),

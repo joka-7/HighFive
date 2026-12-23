@@ -492,7 +492,7 @@ export const MORE_LISTENINGS9 = {
       "גיוס מרחוק הרחיב מאוד את מאגר המועמדים שלנו, אבל הוא גם חשף עד כמה התהליך הישן שלנו הסתמך על אותות בלתי פורמליים. נאלצנו להגדיר, בפעם הראשונה, מה בעצם אנחנו מעריכים. זה התברר כתועלת האמיתית.",
       [
         q("What did remote hiring expose?", "מה חשף הגיוס מרחוק?", ["Weak candidates", "Reliance on informal signals", "High costs", "Slow interviews"], ["מועמדים חלשים", "הסתמכות על אותות בלתי פורמליים", "עלויות גבוהות", "ראיונות איטיים"], 1, "נאמר 'depended on informal signals'."),
-        q("What was the real benefit?", "מה הייתה התועלת האמיתית?", ["A bigger pool", "Defining what was being assessed", "Lower costs", "Faster hiring"], ["מאגר גדול יותר", "הגדרת מה נבחן", "עלויות נמוכות יותר", "גיוס מהיר יותר"], 1, "נאמר 'define what we were actually assessing'."),
+        q("What was the real benefit?", "מה הייתה התועלת האמיתית?", ["A bigger pool", "Defining what was being assessed", "Lower costs", "Faster hiring"], ["מאגר גדול יותר", "הגדרת מה נבחן", "עלויות נמוכות יותר", "גיוס מהיר יותר"], 1, "נאמר 'what we were actually assessing'."),
       ],
     ),
     L(
@@ -518,7 +518,7 @@ export const MORE_LISTENINGS9 = {
       "מה שהרשים אותי בתערוכה היה האיפוק של האוצר. כמעט שום דבר לא הוסבר, והתוויות נתנו רק תאריכים. המבקרים נותרו לעשות את עבודת הפרשנות בעצמם, מה שחלקם מצאו מתסכל ואחרים מצאו מכבד באופן חריג.",
       [
         q("What characterised the curator's approach?", "מה איפיין את גישת האוצר?", ["Detailed explanation", "Restraint", "Loud design", "Chronology"], ["הסבר מפורט", "איפוק", "עיצוב רועש", "כרונולוגיה"], 1, "נאמר 'the curator's restraint'."),
-        q("How did visitors react?", "איך הגיבו המבקרים?", ["All were pleased", "Reactions were divided", "All complained", "Nobody noticed"], ["כולם היו מרוצים", "התגובות היו חלוקות", "כולם התלוננו", "איש לא שם לב"], 1, "נאמר 'some found frustrating and others found respectful'."),
+        q("How did visitors react?", "איך הגיבו המבקרים?", ["All were pleased", "Reactions were divided", "All complained", "Nobody noticed"], ["כולם היו מרוצים", "התגובות היו חלוקות", "כולם התלוננו", "איש לא שם לב"], 1, "נאמר 'some found frustrating and others found unusually respectful'."),
       ],
     ),
     L(
