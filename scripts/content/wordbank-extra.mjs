@@ -19,7 +19,7 @@ export const MORE_WORDS = {
     { word: "sun", partOfSpeech: "noun", definition: "הכוכב שמאיר ביום", example: "The sun is bright today.", translation: "שמש" },
     { word: "moon", partOfSpeech: "noun", definition: "הגוף שמאיר בשמיים בלילה", example: "Look at the moon!", translation: "ירח" },
     { word: "rain", partOfSpeech: "noun", definition: "מים שיורדים מהשמיים", example: "I don't like the rain.", translation: "גשם" },
-    { word: "night", partOfSpeech: "noun", definition: "החלק החשוך של היממה", example: "Good night!", translation: "לילה" },
+    { word: "night", partOfSpeech: "noun", definition: "החלק החשוך של היממה", example: "Good night, sleep well.", translation: "לילה" },
     { word: "week", partOfSpeech: "noun", definition: "שבעה ימים", example: "See you next week.", translation: "שבוע" },
     { word: "hand", partOfSpeech: "noun", definition: "חלק הגוף בקצה הזרוע", example: "Wash your hands.", translation: "יד" },
     { word: "eye", partOfSpeech: "noun", definition: "האיבר שבו רואים", example: "She has blue eyes.", translation: "עין" },

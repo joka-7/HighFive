@@ -177,7 +177,7 @@ export const WORD_BANKS = {
     { word: "big", partOfSpeech: "adjective", definition: "גדול בגודלו", example: "They live in a big city.", translation: "גדול" },
     { word: "eat", partOfSpeech: "verb", definition: "להכניס אוכל לפה ולבלוע", example: "We eat dinner at seven.", translation: "לאכול" },
     { word: "go", partOfSpeech: "verb", definition: "לנוע ממקום למקום", example: "I go to work by bus.", translation: "ללכת/לנסוע" },
-    { word: "morning", partOfSpeech: "noun", definition: "החלק הראשון של היום", example: "Good morning!", translation: "בוקר" },
+    { word: "morning", partOfSpeech: "noun", definition: "החלק הראשון של היום", example: "Good morning, how are you?", translation: "בוקר" },
     { word: "school", partOfSpeech: "noun", definition: "מקום שבו לומדים", example: "The children are at school.", translation: "בית ספר" },
     { word: "family", partOfSpeech: "noun", definition: "ההורים, הילדים והקרובים", example: "I love my family.", translation: "משפחה" },
     { word: "day", partOfSpeech: "noun", definition: "תקופה של 24 שעות", example: "Have a nice day.", translation: "יום" },

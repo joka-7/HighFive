@@ -8,7 +8,7 @@ export const A1_ORDER = [
   {
     theme: "Greetings & politeness",
     themeHe: "ברכות ונימוס",
-    words: ["hello","good morning","good afternoon","good night","goodbye","bye","please","thank","thanks","sorry","excuse me","pardon","welcome","sir","Mr","Mrs","Miss","Dr","ok","nice","dear"],
+    words: ["hello","good morning","good afternoon","good night","goodbye","bye","please","thank","thanks","sorry","excuse me","pardon","welcome","sir","Mr","Mrs","Miss","Dr","OK","nice","dear"],
   },
   {
     theme: "Me & my family",
@@ -23,7 +23,7 @@ export const A1_ORDER = [
   {
     theme: "Days, months & time",
     themeHe: "ימים, חודשים וזמן",
-    words: ["morning","day","time","night","week","today","tomorrow","yesterday","year","now","again","month","evening","afternoon","sunday","saturday","friday","monday","April","August","date","December","February","January","July","June","March","May","November","October","September","Thursday","tonight","Tuesday","Wednesday","a.m.","p.m.","o'clock"],
+    words: ["morning","day","time","night","week","today","tomorrow","yesterday","year","now","again","month","evening","afternoon","Sunday","Saturday","Friday","Monday","April","August","date","December","February","January","July","June","March","May","November","October","September","Thursday","tonight","Tuesday","Wednesday","a.m.","p.m.","o'clock"],
   },
   {
     theme: "The home",
@@ -33,7 +33,7 @@ export const A1_ORDER = [
   {
     theme: "Things in the house",
     themeHe: "חפצים בבית",
-    words: ["phone","letter","picture","spoon","fork","cup","plate","bowl","radio","towel","soap","blanket","basket","bottle","glass","watch","camera","computer","television","map","knife","paper","wheel","bell","bucket","button","garbage","machine","mobile phone","poster","telephone","tool","cd","dvd","cd player","mobile"],
+    words: ["phone","letter","picture","spoon","fork","cup","plate","bowl","radio","towel","soap","blanket","basket","bottle","glass","watch","camera","computer","television","map","knife","paper","wheel","bell","bucket","button","garbage","machine","mobile phone","poster","telephone","tool","CD","DVD","CD player","mobile"],
   },
   {
     theme: "Food I eat",

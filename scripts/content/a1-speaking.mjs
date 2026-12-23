@@ -14,7 +14,7 @@ export const A1_SPEAKING = [
   day(["He is a teacher.", "הוא מורה."], ["She is my sister.", "היא אחותי."], ["It is a cat.", "זה חתול."], ["He is happy.", "הוא שמח."]),
   day(["We are friends.", "אנחנו חברים."], ["They are at school.", "הם בבית הספר."], ["We are happy.", "אנחנו שמחים."], ["They are my friends.", "הם החברים שלי."]),
   day(["I am not tired.", "אני לא עייף."], ["He is not happy.", "הוא לא שמח."], ["They are not at home.", "הם לא בבית."], ["She is not at school.", "היא לא בבית הספר."]),
-  day(["Are you a student?", "האם אתה תלמיד?"], ["Is she your sister?", "האם היא אחותך?"], ["Is he happy?", "האם הוא שמח?"], ["Yes, I am.", "כן, אני."]),
+  day(["Are you a student?", "האם אתה תלמיד?"], ["Is she your sister?", "האם היא אחותך?"], ["Is he happy?", "האם הוא שמח?"], ["Yes, I am.", "כן, אני תלמיד."]),
   // --- Week 2: to be in use ---
   day(["The book is on the table.", "הספר על השולחן."], ["My brothers are in the kitchen.", "האחים שלי במטבח."], ["Where is my bag?", "איפה התיק שלי?"], ["My bag is here.", "התיק שלי כאן."]),
   day(["The water is cold.", "המים קרים."], ["The apples are red.", "התפוחים אדומים."], ["I am hungry.", "אני רעב."], ["The cat is small.", "החתול קטן."]),
