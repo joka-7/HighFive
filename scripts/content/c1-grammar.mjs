@@ -1531,4 +1531,239 @@ export const C1_GRAMMAR = [
       gap("Some animals, ___ cats, like water.", ["such as", "so as", "like of", "for"], 0, "such as."),
     ],
   ),
+
+  // --- Week 32: hedging and stance --------------------------------------------
+  lesson(
+    "Hedging verbs and adverbs (ריכוך בפעלים ובתארי פועל)",
+    "כדי לא לקבוע בביטחון מלא: This suggests that…, It seems that…, The results may indicate…, perhaps, possibly, probably, generally. מתאים לכתיבה אקדמית.",
+    [
+      gap("The results ___ that the method works.", ["suggest", "prove", "say of", "insist"], 0, "suggest = ריכוך."),
+      gap("This is ___ the best solution.", ["probably", "certainly of", "absolutely", "definitely of"], 0, "probably = ריכוך."),
+      gap("It ___ that prices will fall.", ["seems", "knows", "proves", "says to"], 0, "It seems that."),
+    ],
+  ),
+  lesson(
+    "Expressing opinion (להביע דעה)",
+    "In my opinion, From my point of view, I would argue that, As far as I am concerned, It seems to me that. כדי להישמע מנומס: I tend to think that…",
+    [
+      gap("In my ___, the plan is too expensive.", ["opinion", "think", "view of", "mind of"], 0, "in my opinion."),
+      gap("As far as I am ___, the idea is good.", ["concerned", "concern", "concerning of", "worried"], 0, "as far as I am concerned."),
+      gap("I would ___ that the plan is a mistake.", ["argue", "fight", "say of", "speak"], 0, "I would argue that."),
+    ],
+  ),
+  lesson(
+    "Agreeing and disagreeing politely (להסכים ולהתנגד בנימוס)",
+    "הסכמה: I completely agree, That's a good point. הסתייגות: I see what you mean, but…, I'm afraid I can't agree, That may be true, however… כך מתנגדים בלי להעליב.",
+    [
+      gap("I see what you ___, but I disagree.", ["mean", "say of", "tell", "think of"], 0, "I see what you mean, but."),
+      gap("I'm ___ I can't agree with you.", ["afraid", "worried", "scared of", "sorry of"], 0, "I'm afraid I can't agree."),
+      gap("That is a good ___, but there is another side.", ["point", "pointing", "pointed", "points of"], 0, "a good point."),
+    ],
+  ),
+  lesson(
+    "Stance adverbs and attitude (עמדה)",
+    "תארים ותארי פועל מביעים עמדה: surprisingly, sadly, luckily, clearly, honestly. Honestly, I think it is a mistake. Luckily, nobody was hurt. הם מראים מה אנחנו חושבים.",
+    [
+      gap("___, I think it is a mistake.", ["Honestly", "Honest", "Honestly of", "Honesty"], 0, "honestly."),
+      gap("___, nobody was hurt.", ["Luckily", "Lucky", "Luck", "Lucks"], 0, "luckily."),
+      gap("___, the result was a surprise to everyone.", ["Clearly", "Clear", "Clearer", "Clears"], 0, "clearly."),
+    ],
+  ),
+  lesson(
+    "Review: hedging and stance (חזרה: ריכוך ועמדה)",
+    "סיכום: ריכוך (suggest, seem, probably), הבעת דעה (in my opinion, I would argue) והסתייגות מנומסת (I see what you mean, but). שימוש נכון מראה כתיבה בוגרת.",
+    [
+      gap("The study ___ that sleep matters.", ["suggests", "proves", "says of", "insists"], 0, "suggests = ריכוך."),
+      gap("I'm afraid I can't ___ with you.", ["agree", "agrees", "agreed", "agreeing"], 0, "can't agree."),
+      gap("To my ___, the plan is risky.", ["mind", "think", "idea of", "view of"], 0, "to my mind."),
+    ],
+  ),
+
+  // --- Week 33: register, formal and informal ---------------------------------
+  lesson(
+    "Formal and informal verbs (פעלים רשמיים ולא רשמיים)",
+    "ברשמי: purchase, request, inform, require, attend, assist. בלא רשמי: buy, ask, tell, need, go to, help. בחרו לפי הקורא: מכתב רשמי או הודעה לחבר.",
+    [
+      pick("Which verb is more formal?", "איזה פועל רשמי יותר?", ["purchase", "buy", "get", "pick up"], 0, "purchase = רשמי."),
+      gap("We would like to ___ you of the change.", ["inform", "tell off", "say", "get"], 0, "inform = רשמי."),
+      gap("Please ___ the meeting on Friday.", ["attend", "go to to", "turn up of", "show off"], 0, "attend."),
+    ],
+  ),
+  lesson(
+    "Contractions and full forms (קיצורים)",
+    "בדיבור וכתיבה לא רשמית: don't, can't, it's. בכתיבה רשמית: do not, it is. הקפידו על סגנון אחד לאורך הטקסט.",
+    [
+      pick("Which sentence is more formal?", "איזה משפט רשמי יותר?", ["We do not accept late work.", "We don't take late stuff.", "We don't accept late work.", "We can't take late work."], 0, "ללא קיצורים."),
+      gap("I ___ not able to attend the meeting.", ["am", "are", "is", "be"], 0, "I am not able to."),
+      gap("It ___ not possible to refund the money.", ["is", "are", "am", "be"], 0, "It is not possible."),
+    ],
+  ),
+  lesson(
+    "Polite and formal requests in writing (בקשות בכתב)",
+    "במייל רשמי: I would be grateful if you could…, Could you please let me know…, I am writing to ask about… הימנעו מ-Can you give me…? אם אינכם מכירים את הנמען.",
+    [
+      gap("I would be ___ if you could send the report.", ["grateful", "thank", "thankful of", "happy of"], 0, "I would be grateful if."),
+      gap("I am ___ to ask about the job.", ["writing", "write", "wrote", "written"], 0, "I am writing to."),
+      gap("Could you please ___ me know the date?", ["let", "make", "say", "tell to"], 0, "let me know."),
+    ],
+  ),
+  lesson(
+    "Idioms and slang: when to avoid (ניבים וסלנג)",
+    "ניבים כמו a piece of cake או it's raining cats and dogs מתאימים לדיבור. בכתיבה אקדמית עדיפה שפה ישירה: The task was easy, ולא The task was a piece of cake.",
+    [
+      pick("Which sentence is better in a formal report?", "איזה משפט מתאים לדוח רשמי?", ["The task was easy.", "The task was a piece of cake.", "The task was a breeze.", "The task was too easy."], 0, "שפה ישירה."),
+      gap("Informal: kids. Formal: ___.", ["children", "kids", "babies", "boys"], 0, "children."),
+      gap("Informal: a lot of. Formal: a great ___ of.", ["deal", "much", "many", "pile"], 0, "a great deal of."),
+    ],
+  ),
+  lesson(
+    "Review: register (חזרה: משלב)",
+    "לפני שכותבים שאלו: למי זה מיועד? אם הנמען לא מוכר או הכתיבה רשמית, השתמשו בפעלים רשמיים, בלי קיצורים ובלי ניבים.",
+    [
+      gap("Informal: ask for. Formal: ___.", ["request", "ask", "want", "need"], 0, "request."),
+      gap("Informal: get. Formal: ___.", ["obtain", "gets", "got", "catch"], 0, "obtain."),
+      gap("We ___ to inform you that the office is closed.", ["regret", "like", "enjoy", "mind"], 0, "We regret to inform you."),
+    ],
+  ),
+
+  // --- Week 34: collocations 1, verbs and nouns --------------------------------
+  lesson(
+    "Make and do (make ו-do)",
+    "make: make a decision, make a mistake, make progress, make an effort, make money. do: do homework, do business, do research, do damage, do the cleaning. הצירופים צריך לזכור.",
+    [
+      gap("Everyone can ___ a mistake.", ["make", "do", "take", "have"], 0, "make a mistake."),
+      gap("She is ___ research on sleep.", ["doing", "making", "taking", "having"], 0, "do research."),
+      gap("We have ___ great progress this year.", ["made", "done", "taken", "had"], 0, "make progress."),
+    ],
+  ),
+  lesson(
+    "Take, give and have (take, give ו-have)",
+    "take: take a break, take a risk, take advantage of, take place. give: give advice, give a speech, give an answer. have: have a look, have a chat, have a rest. take place = להתקיים.",
+    [
+      gap("The meeting will ___ place on Friday.", ["take", "make", "do", "give"], 0, "take place."),
+      gap("Let's ___ a short break.", ["take", "do", "give", "put"], 0, "take a break."),
+      gap("She ___ a speech at the end.", ["gave", "did", "made of", "took"], 0, "give a speech."),
+    ],
+  ),
+  lesson(
+    "Verb + noun in work and business (בעסקים)",
+    "meet a deadline, run a business, reach a goal, hold a meeting, sign a contract, raise a question, solve a problem, pay attention. כל צירוף נלמד כיחידה.",
+    [
+      gap("We must ___ the deadline.", ["meet", "do", "reach of", "hit up"], 0, "meet a deadline."),
+      gap("He ___ a small business.", ["runs", "does", "goes", "walks"], 0, "run a business."),
+      gap("They will ___ a contract tomorrow.", ["sign", "do", "write down of", "give up"], 0, "sign a contract."),
+    ],
+  ),
+  lesson(
+    "Verb + noun with feelings and thinking (רגשות וחשיבה)",
+    "express an opinion, hold a belief, reach a conclusion, draw attention to, raise money, pay a compliment, show interest, lose track of time, keep a secret. They reached a conclusion.",
+    [
+      gap("They finally ___ a conclusion.", ["reached", "made up", "did", "gave"], 0, "reach a conclusion."),
+      gap("She likes to ___ a secret.", ["keep", "hold in", "do", "make"], 0, "keep a secret."),
+      gap("The group will ___ money for the school.", ["raise", "rise", "bring", "put"], 0, "raise money."),
+    ],
+  ),
+  lesson(
+    "Review: verb and noun collocations (חזרה: צירופי פועל ושם)",
+    "השתמשו בצירופים נכונים: make a decision (לא do a decision), take a risk (לא make a risk), reach a conclusion. כשיש ספק, בדקו במילון.",
+    [
+      gap("We must ___ a decision soon.", ["make", "do", "take of", "put"], 0, "make a decision."),
+      gap("It is time to ___ a risk.", ["take", "make", "do", "give"], 0, "take a risk."),
+      gap("She paid close ___ to the details.", ["attention", "care of", "look", "mind"], 0, "pay attention."),
+    ],
+  ),
+
+  // --- Week 35: collocations 2, adjectives and adverbs ------------------------
+  lesson(
+    "Adjective + noun collocations (תואר + שם)",
+    "heavy rain (לא strong rain), strong coffee, deep sleep, fast food, high hopes, big problem, bitter disappointment, close friend. אי אפשר להחליף את התואר.",
+    [
+      gap("We had ___ rain all day.", ["heavy", "strong", "big", "high"], 0, "heavy rain."),
+      gap("I need a cup of ___ coffee.", ["strong", "heavy", "high", "big"], 0, "strong coffee."),
+      gap("He is a very ___ friend of mine.", ["close", "near of", "tight", "deep"], 0, "close friend."),
+    ],
+  ),
+  lesson(
+    "Adverb + adjective collocations (תואר פועל + תואר)",
+    "deeply grateful, highly successful, completely wrong, fully aware, bitterly cold, painfully slow, perfectly clear, extremely hard. not very: אפשר להחליף ב-adverb חזק יותר.",
+    [
+      gap("She is ___ aware of the risks.", ["fully", "much", "high", "heavy"], 0, "fully aware."),
+      gap("It was a ___ successful project.", ["highly", "deeply", "strongly", "much"], 0, "highly successful."),
+      gap("The line moved ___ slowly.", ["painfully", "highly", "fully", "deeply"], 0, "painfully slow."),
+    ],
+  ),
+  lesson(
+    "Adverb + verb collocations (תואר פועל + פועל)",
+    "strongly recommend, deeply regret, closely follow, fully understand, seriously consider, highly doubt. I strongly recommend this book.",
+    [
+      gap("I ___ recommend this book.", ["strongly", "highly of", "much", "heavy"], 0, "strongly recommend."),
+      gap("They ___ believe in the project.", ["really", "high", "heavy", "large"], 0, "really believe."),
+      gap("Please ___ consider my offer.", ["seriously", "serious", "hardly", "mainly of"], 0, "seriously consider."),
+    ],
+  ),
+  lesson(
+    "Strong adjectives (תארים חזקים)",
+    "תארים חזקים כמו huge, tiny, terrible, wonderful, fascinating, exhausted לא באים עם very: very huge שגוי. נאמר absolutely huge, really tiny, completely exhausted.",
+    [
+      gap("The room was ___ huge.", ["absolutely", "very", "more", "so of"], 0, "absolutely huge."),
+      gap("I was ___ exhausted after the trip.", ["completely", "very", "more", "much"], 0, "completely exhausted."),
+      gap("The view was ___ wonderful.", ["really", "very much", "more", "quite of"], 0, "really wonderful."),
+    ],
+  ),
+  lesson(
+    "Review: collocations 2 (חזרה: צירופים 2)",
+    "תארים ותארי פועל באים בזוגות קבועים. כשלומדים מילה, למדו איתה שותפים טבעיים. זה משפר שפה ומשמעות.",
+    [
+      gap("There was ___ traffic this morning.", ["heavy", "strong", "big", "high"], 0, "heavy traffic."),
+      gap("She was ___ grateful for the help.", ["deeply", "highly", "very much", "much"], 0, "deeply grateful."),
+      gap("It is a ___ important decision.", ["highly", "deeply of", "strongly", "much"], 0, "highly important."),
+    ],
+  ),
+
+  // --- Week 36: idioms and fixed expressions ----------------------------------
+  lesson(
+    "Idioms with body parts (ניבים עם איברי גוף)",
+    "keep an eye on = לשמור על, give someone a hand = לעזור, cost an arm and a leg = יקר מאוד, pull someone's leg = לצחוק על מישהו, off the top of my head = מהזיכרון. She gave me a hand.",
+    [
+      gap("Could you keep an ___ on my bag?", ["eye", "arm", "hand", "foot"], 0, "keep an eye on."),
+      gap("That car must have cost an arm and a ___.", ["leg", "hand", "eye", "foot"], 0, "an arm and a leg."),
+      gap("Don't believe him; he is pulling your ___.", ["leg", "arm", "head", "hand"], 0, "pull someone's leg."),
+    ],
+  ),
+  lesson(
+    "Idioms about time and money (זמן וכסף)",
+    "in the long run = לטווח ארוך, once in a blue moon = לעיתים נדירות, time is money, break the bank = לבזבז הרבה, save for a rainy day = לחסוך לעת צרה, on the spot = מיד.",
+    [
+      gap("Once in a blue ___, we eat out.", ["moon", "sun", "year", "day"], 0, "once in a blue moon."),
+      gap("In the long ___, saving is wise.", ["run", "walk", "way", "time"], 0, "in the long run."),
+      gap("It won't break the ___; it's cheap.", ["bank", "table", "wallet of", "shop"], 0, "break the bank."),
+    ],
+  ),
+  lesson(
+    "Idioms about difficulty and success (קושי והצלחה)",
+    "a piece of cake = קל מאוד, hit the nail on the head = לקלוע בול, in the same boat = באותה סירה, back to square one = חזרה להתחלה, the last straw = הטיפה האחרונה.",
+    [
+      gap("The test was a piece of ___.", ["cake", "bread", "milk", "fruit"], 0, "a piece of cake."),
+      gap("You hit the nail on the ___.", ["head", "hand", "wall", "foot"], 0, "hit the nail on the head."),
+      gap("We are all in the same ___.", ["boat", "room", "ship of", "car"], 0, "in the same boat."),
+    ],
+  ),
+  lesson(
+    "Fixed pairs and expressions (זוגות קבועים)",
+    "יש זוגות שהסדר שלהם קבוע: black and white, salt and pepper, ups and downs, more or less, sooner or later, here and there, now and then. הסדר כמעט לא משתנה.",
+    [
+      gap("Sooner or ___, you must decide.", ["later", "never", "after", "last"], 0, "sooner or later."),
+      gap("Life has its ups and ___.", ["downs", "ins", "outs", "lows"], 0, "ups and downs."),
+      gap("It is more or ___ finished.", ["less", "most", "fewer", "much"], 0, "more or less."),
+    ],
+  ),
+  lesson(
+    "Review: idioms (חזרה: ניבים)",
+    "ניבים מוסיפים צבע, אבל אל תפריזו. למדו אותם בהקשר, בדקו את המשמעות והשתמשו בהם בדיבור לא רשמי.",
+    [
+      gap("It rains once in a blue ___ here.", ["moon", "day", "year of", "week"], 0, "once in a blue moon."),
+      gap("Back to square ___: we must start again.", ["one", "two", "first", "last"], 0, "back to square one."),
+      gap("That was the last ___; I quit.", ["straw", "stick", "hair", "leaf"], 0, "the last straw."),
+    ],
+  ),
 ];
