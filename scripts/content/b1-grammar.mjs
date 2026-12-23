@@ -80,9 +80,9 @@ export const B1_GRAMMAR = [
   // --- Week 1: review of past and present perfect -----------------------------
   lesson(
     "Present perfect or past simple? (חזרה)",
-    "הווה מושלם (have/has + צורה שלישית) מדבר על חוויה או על משהו שחשוב עכשיו, בלי לומר מתי: I have seen that film. עבר פשוט מדבר על זמן מסוים בעבר: I saw that film last week.",
+    "הווה מושלם (have/has + צורה שלישית) מדבר על חוויה או על משהו שחשוב עכשיו, בלי לומר מתי: I have seen that movie. עבר פשוט מדבר על זמן מסוים בעבר: I saw that movie last week.",
     [
-      gap("I ___ that film last week.", ["saw", "have seen", "see", "has seen"], 0, "last week הוא זמן מסוים, לכן עבר פשוט: saw."),
+      gap("I ___ that movie last week.", ["saw", "have seen", "see", "has seen"], 0, "last week הוא זמן מסוים, לכן עבר פשוט: saw."),
       gap("She ___ to the sea three times.", ["has been", "was", "is", "went"], 0, "אין זמן מסוים, ויש מספר פעמים, לכן הווה מושלם: has been."),
       gap("When ___ you buy this bag?", ["did", "have", "do", "has"], 0, "שאלה עם when דורשת עבר פשוט: did."),
     ],
@@ -98,7 +98,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "So far, recently, this week (מילות זמן)",
-    "עם הווה מושלם משתמשים במילים שמדברות על תקופה שעוד נמשכת: so far (עד עכשיו), recently (לאחרונה), this week (השבוע), today (היום). I have seen three films this week.",
+    "עם הווה מושלם משתמשים במילים שמדברות על תקופה שעוד נמשכת: so far (עד עכשיו), recently (לאחרונה), this week (השבוע), today (היום). I have seen three movies this week.",
     [
       gap("I have read two books ___ this month.", ["so far", "last year", "yesterday", "ago"], 0, "so far מתאים להווה מושלם: עד עכשיו."),
       gap("We have had a lot of rain ___.", ["recently", "last week", "in 2010", "yesterday"], 0, "recently מתאים להווה מושלם."),
@@ -221,9 +221,9 @@ export const B1_GRAMMAR = [
   // --- Week 4: past perfect ---------------------------------------------------
   lesson(
     "Had + past participle (עבר מושלם)",
-    "עבר מושלם בנוי מ-had + צורה שלישית. הוא מדבר על פעולה שקרתה לפני פעולה אחרת בעבר: When I arrived, the film had started. הוא זהה לכל הגופים: I had, she had, they had.",
+    "עבר מושלם בנוי מ-had + צורה שלישית. הוא מדבר על פעולה שקרתה לפני פעולה אחרת בעבר: When I arrived, the movie had started. הוא זהה לכל הגופים: I had, she had, they had.",
     [
-      gap("When I arrived, the film ___ started.", ["had", "has", "have", "was"], 0, "פעולה מוקדמת בעבר: had started."),
+      gap("When I arrived, the movie ___ started.", ["had", "has", "have", "was"], 0, "פעולה מוקדמת בעבר: had started."),
       gap("She ___ already left when I called.", ["had", "has", "have", "is"], 0, "had already left."),
       gap("They had ___ dinner before we came.", ["finished", "finish", "finishing", "finishes"], 0, "אחרי had בא past participle: finished."),
     ],
@@ -250,7 +250,7 @@ export const B1_GRAMMAR = [
     "Negatives and questions (שלילה ושאלות)",
     "בשלילה hadn't (had not): I hadn't seen him before. בשאלה had בא לפני הנושא: Had you finished? Had she met him before? תשובה קצרה: Yes, I had. No, I hadn't.",
     [
-      gap("I ___ seen that film before.", ["hadn't", "haven't", "didn't", "wasn't"], 0, "שלילה בעבר מושלם: hadn't."),
+      gap("I ___ seen that movie before.", ["hadn't", "haven't", "didn't", "wasn't"], 0, "שלילה בעבר מושלם: hadn't."),
       gap("___ you finished when I called?", ["Had", "Have", "Did", "Were"], 0, "שאלה בעבר מושלם: Had you finished?"),
       gap("Had she met him before? No, she ___.", ["hadn't", "didn't", "wasn't", "hasn't"], 0, "תשובה קצרה: No, she hadn't."),
     ],
@@ -289,7 +289,7 @@ export const B1_GRAMMAR = [
     "אחרי when אפשר לשים עבר פשוט או עבר מושלם לפי מה שקרה קודם: When I got home, they had gone (הם הלכו לפני). When I got home, they went (הם הלכו אחרי).",
     [
       gap("When I got to the party, my friends ___ gone.", ["had", "has", "have", "are"], 0, "הם הלכו לפני שהגעתי: had gone."),
-      pick("Which sentence means the film started first?", "איזה משפט אומר שהסרט התחיל קודם?", ["When I arrived, the film had started.", "When I arrived, the film started.", "When I arrive, the film starts.", "When I arrived, the film starts."], 0, "had started אומר שהסרט כבר התחיל."),
+      pick("Which sentence means the movie started first?", "איזה משפט אומר שהסרט התחיל קודם?", ["When I arrived, the movie had started.", "When I arrived, the movie started.", "When I arrive, the movie starts.", "When I arrived, the movie starts."], 0, "had started אומר שהסרט כבר התחיל."),
       gap("When she called, I ___ my work.", ["had finished", "finish", "finishes", "finishing"], 0, "סיימתי קודם: had finished."),
     ],
   ),
@@ -328,7 +328,7 @@ export const B1_GRAMMAR = [
     [
       gap("I was walking home when I ___ an accident.", ["saw", "was seeing", "had seen", "see"], 0, "הפעולה הקצרה: saw."),
       gap("While she ___ TV, the phone rang.", ["was watching", "watched", "had watched", "watches"], 0, "הפעולה הארוכה: was watching."),
-      gap("They were playing football ___ it started to rain.", ["when", "while", "because", "so"], 0, "פעולה קצרה אחרי when: when it started."),
+      gap("They were playing soccer ___ it started to rain.", ["when", "while", "because", "so"], 0, "פעולה קצרה אחרי when: when it started."),
     ],
   ),
   lesson(
@@ -409,18 +409,18 @@ export const B1_GRAMMAR = [
   // --- Week 8: talking about the future --------------------------------------
   lesson(
     "Timetables: present simple for the future",
-    "הווה פשוט משמש לעתיד כשמדברים על לוח זמנים קבוע: The train leaves at six. The shop opens at nine tomorrow. The film starts at eight.",
+    "הווה פשוט משמש לעתיד כשמדברים על לוח זמנים קבוע: The train leaves at six. The shop opens at nine tomorrow. The movie starts at eight.",
     [
       gap("The train ___ at six tomorrow.", ["leaves", "will leaving", "left", "leaving"], 0, "לוח זמנים: הווה פשוט leaves."),
       gap("The shop ___ at nine on Monday.", ["opens", "opened", "opening", "will opening"], 0, "לוח זמנים: opens."),
-      gap("What time ___ the film start tonight?", ["does", "did", "is", "will"], 0, "שאלה בהווה פשוט: What time does the film start?"),
+      gap("What time ___ the movie start tonight?", ["does", "did", "is", "will"], 0, "שאלה בהווה פשוט: What time does the movie start?"),
     ],
   ),
   lesson(
     "About to (עומד ל)",
     "be about to + פועל אומר שמשהו עומד לקרות ממש עכשיו: Hurry up! The bus is about to leave. I was about to call you when you came.",
     [
-      gap("Hurry up! The film is about ___ start.", ["to", "for", "of", "at"], 0, "המבנה: about to start."),
+      gap("Hurry up! The movie is about ___ start.", ["to", "for", "of", "at"], 0, "המבנה: about to start."),
       gap("I was about ___ call you when you came in.", ["to", "for", "of", "at"], 0, "was about to call."),
       gap("Be quiet! The class is ___ to begin.", ["about", "going", "will", "just"], 0, "is about to begin."),
     ],
@@ -543,7 +543,7 @@ export const B1_GRAMMAR = [
     [
       gap("I wish I ___ known about the party.", ["had", "have", "would", "did"], 0, "חרטה על העבר."),
       gap("I wish I ___ a car, but I don't.", ["had", "have", "would have", "will have"], 0, "wish + עבר פשוט."),
-      gap("I wish the neighbours ___ be quieter.", ["would", "will", "are", "do"], 0, "wish + would."),
+      gap("I wish the neighbors ___ be quieter.", ["would", "will", "are", "do"], 0, "wish + would."),
     ],
   ),
 
