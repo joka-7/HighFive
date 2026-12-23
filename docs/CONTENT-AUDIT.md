@@ -99,8 +99,8 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 868 | 2.1× | 182 | 1831 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| A1 | 868 | 2.1× | 182 | 1830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 1074 | 1.7× | 222 | 1880 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -184,10 +184,10 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | listening | 625 | 0 | none |
 | A1 | speaking | 1511 | 0 | none |
 | A2 | word example | 1074 | 0 | none |
-| A2 | daily quiz | 2016 | 0 | none |
+| A2 | daily quiz | 2016 | 2 | bent (1), stuck (1) |
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
-| A2 | listening | 580 | 0 | none |
+| A2 | listening | 580 | 1 | stuck (1) |
 | A2 | speaking | 1871 | 0 | none |
 | B1 | word example | 1069 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B1 | daily quiz | 2017 | 7 | cables (1), calmly (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1), project (1) |
@@ -292,5 +292,8 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 
 Every word entry has a word, part of speech, definition, example and translation, and its example uses the word. At A1 and A2, every word card example, quiz, grammar question, reading, listening and speaking sentence uses only words at or below the level, words already taught at or below it, or (in a reading) words in its glossary.
 
+- A2 daily quiz: "Choose the right word: "The loud noise ___…" uses words above A2: bent
+- A2 daily quiz: "Choose the right word: "She ___ a secret.".…" uses words above A2: stuck
+- A2 listening: "Dive into the pool. They danced all night.…" uses words above A2: stuck
 - A2 British spelling: flat
 <!-- END GENERATED -->

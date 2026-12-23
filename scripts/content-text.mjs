@@ -1,4 +1,4 @@
-// Finding a taught word inside its example sentence, for the content
+// Finding and inflecting taught words, for the content
 // generator (scripts/generate-content.mjs): quizzes blank it out, and a word
 // whose example doesn't contain it falls back to a template sentence.
 
@@ -39,4 +39,57 @@ export function blankWordInText(text, word) {
   const form = wordFormInText(text, word);
   if (!form) return text;
   return text.replace(new RegExp(`(?<![\\w'-])${escapeRegExp(form)}(?![\\w'-])`, "i"), "___");
+}
+
+const IRREGULAR_PAST = {
+  go: "went", do: "did", eat: "ate", drink: "drank", see: "saw", make: "made", take: "took", come: "came",
+  give: "gave", run: "ran", sleep: "slept", write: "wrote", read: "read", buy: "bought", bring: "brought",
+  think: "thought", find: "found", speak: "spoke", feel: "felt", tell: "told", leave: "left", meet: "met",
+  pay: "paid", build: "built", choose: "chose", win: "won", teach: "taught", send: "sent", spend: "spent",
+  understand: "understood", rise: "rose", deal: "dealt", draw: "drew", seek: "sought", arise: "arose",
+  bear: "bore", undertake: "undertook", forgo: "forwent", undergo: "underwent", beat: "beat", bend: "bent",
+  bet: "bet", bite: "bit", bleed: "bled", blow: "blew", break: "broke", burst: "burst", catch: "caught",
+  cost: "cost", cut: "cut", dig: "dug", drive: "drove", fall: "fell", feed: "fed", fight: "fought",
+  fly: "flew", forbid: "forbade", foresee: "foresaw", forget: "forgot", forgive: "forgave", freeze: "froze",
+  gainsay: "gainsaid", get: "got", grow: "grew", hang: "hung", hear: "heard", hide: "hid", hit: "hit",
+  hold: "held", hurt: "hurt", keep: "kept", know: "knew", lead: "led", lend: "lent", let: "let",
+  lose: "lost", mean: "meant", offset: "offset", overcome: "overcame", oversee: "oversaw", put: "put",
+  quit: "quit", repay: "repaid", ride: "rode", ring: "rang", say: "said", sell: "sold", set: "set",
+  sew: "sewed", shake: "shook", shine: "shone", shut: "shut", sing: "sang", sit: "sat", spill: "spilled",
+  spread: "spread", stand: "stood", steal: "stole", stick: "stuck", strike: "struck", swim: "swam",
+  swing: "swung", tear: "tore", throw: "threw", wake: "woke", wear: "wore", lay: "laid",
+};
+
+const PLURAL_ONLY = new Set(["clothes", "glasses", "goods", "headphones", "jeans", "news", "pants", "scissors", "shorts", "stairs", "sunglasses"]);
+
+// Longer verbs that double their last letter; short consonant-vowel-consonant ones follow the rule below.
+const DOUBLING = new Set(["admit", "begin", "commit", "control", "demur", "deter", "embed", "incur", "occur", "permit", "prefer", "refer", "regret", "transfer", "transmit", "underpin"]);
+
+const doubled = (word) =>
+  DOUBLING.has(word) || /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(word) ? `${word}${word.at(-1)}` : word;
+
+/**
+ * `word` inflected the way `kind` says ("s", "es", "ies", "ed", "ied", "d",
+ * "ing"), so a quiz distractor matches the answer's form. A null or empty kind
+ * leaves it as it is.
+ */
+export function applyInflection(kind, word, irregularPlurals = []) {
+  const consonantY = /[^aeiou]y$/.test(word);
+  if (kind === null || kind === "") return word;
+  if (kind === "s" || kind === "es" || kind === "ies") {
+    const irregular = irregularPlurals.find((p) => p.sg === word);
+    if (irregular) return irregular.pl;
+    if (PLURAL_ONLY.has(word)) return word;
+    if (word.endsWith("man") && word !== "human") return `${word.slice(0, -3)}men`;
+    if (consonantY) return `${word.slice(0, -1)}ies`;
+    return /(s|x|z|ch|sh|go|hero)$/.test(word) ? `${word}es` : `${word}s`;
+  }
+  if (word.endsWith("ing") && word.length > 5) return word;
+  if (kind === "ed" || kind === "ied" || kind === "d") {
+    if (Object.hasOwn(IRREGULAR_PAST, word)) return IRREGULAR_PAST[word];
+    if (consonantY) return `${word.slice(0, -1)}ied`;
+    return word.endsWith("e") ? `${word}d` : `${doubled(word)}ed`;
+  }
+  if (word.endsWith("ie")) return `${word.slice(0, -2)}ying`;
+  return word.endsWith("e") && !word.endsWith("ee") ? `${word.slice(0, -1)}ing` : `${doubled(word)}ing`;
 }
