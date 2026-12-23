@@ -192,7 +192,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B1 | word example | 1069 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B1 | daily quiz | 2017 | 7 | cables (1), calmly (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1), project (1) |
 | B1 | grammar question | 1038 | 5 | whereas (3), neither (2) |
-| B1 | reading | 581 | 39 | recipe (4), lower (3), cables (2), decades (2), neither (2), calmly (1), concrete (1), conductor (1) |
+| B1 | reading | 581 | 38 | recipe (4), lower (3), cables (2), decades (2), neither (2), calmly (1), concrete (1), conductor (1) |
 | B1 | listening | 581 | 67 | reminder (4), calmly (3), skip (3), clap (2), clapped (2), client (2), decades (2), erupted (2) |
 | B1 | speaking | 1854 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
 | B2 | word example | 264 | 0 | none |
