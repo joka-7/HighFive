@@ -1260,7 +1260,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "Can't be: I am sure it is not true (can't be)",
-    "כשאנחנו בטוחים שמשהו לא נכון אומרים can't be: He just ate a big lunch. He can't be hungry. (אי אפשר שהוא רעב.)",
+    "כשאנחנו בטוחים שמשהו לא נכון אומרים can't be: He just ate a big lunch. He can't be hungry. (לא ייתכן שהוא רעב.)",
     [
       gap("He just ate a big lunch. He ___ hungry.", ["can't be", "must be", "should be", "will be"], 0, "בטוחים שזה לא נכון: can't be."),
       gap("She is only five. She ___ a doctor.", ["can't be", "must be", "should be", "will be"], 0, "can't be."),
