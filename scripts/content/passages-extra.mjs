@@ -176,7 +176,7 @@ export const MORE_LISTENINGS = {
   B2: [
     L("Good afternoon. Due to essential maintenance, the lifts in the building will be out of service this Sunday. We apologize for the inconvenience and recommend using the stairs.",
       "צהריים טובים. בשל עבודות תחזוקה הכרחיות, המעליות בבניין לא יפעלו ביום ראשון הקרוב. אנו מתנצלים על אי-הנוחות וממליצים להשתמש במדרגות.",
-      [q("Why will the lifts be out of service?", "למה המעליות לא יפעלו?", ["A power cut", "Essential maintenance", "An accident", "A holiday"], ["הפסקת חשמל", "עבודות תחזוקה הכרחיות", "תאונה", "חג"], 1, "'Due to essential maintenance'."),
+      [q("Why will the elevators be out of service?", "למה המעליות לא יפעלו?", ["A power cut", "Essential maintenance", "An accident", "A holiday"], ["הפסקת חשמל", "עבודות תחזוקה הכרחיות", "תאונה", "חג"], 1, "'Due to essential maintenance'."),
        q("What is recommended?", "מה מומלץ לעשות?", ["Stay home", "Use the stairs", "Wait", "Use another building"], ["להישאר בבית", "להשתמש במדרגות", "לחכות", "להשתמש בבניין אחר"], 1, "'recommend using the stairs'.")]),
     L("Thanks for joining the webinar. A quick note: your microphones are muted by default. If you have a question, please type it in the chat, and we'll address questions in the last fifteen minutes.",
       "תודה שהצטרפתם לוובינר. הערה קצרה: המיקרופונים שלכם מושתקים כברירת מחדל. אם יש לכם שאלה, נא להקליד אותה בצ׳אט, ונתייחס לשאלות ברבע השעה האחרונה.",

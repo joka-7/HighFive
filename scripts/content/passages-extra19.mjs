@@ -130,14 +130,14 @@ export const MORE_READINGS19 = {
     R(
       "The Vegetable Garden Diet (תזונה מהגינה)",
       "Since I started growing my own vegetables, I eat differently. A tomato from the garden tastes like a different fruit from the one in the store. I also eat more of them, because I do not want any to go bad. My daughter, who never touched vegetables, now asks to pick the beans with me.",
-      "מאז שהתחלתי לגדל ירקות בעצמי, אני אוכל אחרת. עגבנייה מהגינה טעימה כמו פרי אחר משזו שבחנות. אני גם אוכל יותר מהם, כי אני לא רוצה שיתקלקלו. הבת שלי, שמעולם לא נגעה בירקות, מבקשת עכשיו לקטוף איתי את השעועית.",
+      "מאז שהתחלתי לגדל ירקות בעצמי, אני אוכל אחרת. עגבנייה מהגינה טעמה כמו פרי אחר מזו שבחנות. אני גם אוכל יותר מהם, כי אני לא רוצה שיתקלקלו. הבת שלי, שמעולם לא נגעה בירקות, מבקשת עכשיו לקטוף איתי את השעועית.",
       [["grow", "verb", "לגרום לצמח לגדול", "We grow vegetables.", "לגדל"], ["bean", "noun", "זרע ירוק או חום לאכילה", "She likes green beans.", "שעועית"]],
       [["How does the garden tomato taste?", "איך טעם העגבנייה מהגינה?", ["Like a different fruit", "Bad", "The same as the store", "Sour"], ["כמו פרי אחר", "רע", "כמו בחנות", "חמוץ"], "כתוב 'tastes like a different fruit'."], ["What does the daughter ask for now?", "מה הבת מבקשת עכשיו?", ["To pick beans", "To eat sweets", "To cook", "To go to the store"], ["לקטוף שעועית", "לאכול מתוקים", "לבשל", "ללכת לחנות"], "כתוב 'asks to pick the beans with me'."]],
     ),
     R(
       "Quitting Coffee (מפסיקים קפה)",
       "I decided to stop drinking coffee for a month, mainly to see if I could. The first three days gave me a terrible headache. Then I slowly felt calmer, and I slept deeper. I missed the smell and the warm cup, so I switched to herbal tea. After the month, I returned to coffee, but only one cup a day, and I enjoy it much more.",
-      "החלטתי להפסיק לשתות קפה חודש, בעיקר כדי לראות אם אני יכול. שלושת הימים הראשונים נתנו לי כאב ראש נורא. אחר כך הרגשתי רגוע יותר ושינה שלי הייתה עמוקה יותר. התגעגעתי לריח ולכוס החמה, אז עברתי לתה צמחים. אחרי החודש חזרתי לקפה, אבל רק כוס אחת ביום, ואני נהנה ממנו הרבה יותר.",
+      "החלטתי להפסיק לשתות קפה חודש, בעיקר כדי לראות אם אני יכול. שלושת הימים הראשונים נתנו לי כאב ראש נורא. אחר כך הרגשתי רגוע יותר והשינה שלי הייתה עמוקה יותר. התגעגעתי לריח ולכוס החמה, אז עברתי לתה צמחים. אחרי החודש חזרתי לקפה, אבל רק כוס אחת ביום, ואני נהנה ממנו הרבה יותר.",
       [["herbal", "adjective", "עשוי מצמחים", "I drink herbal tea.", "של צמחים"], ["switch", "verb", "לעבור לדבר אחר", "She switched to tea.", "לעבור"]],
       [["What did he miss?", "למה הוא התגעגע?", ["The smell and the warm cup", "The taste of sugar", "The noise", "His friends"], ["לריח ולכוס החמה", "לטעם הסוכר", "לרעש", "לחברים"], "כתוב 'missed the smell and the warm cup'."], ["How much coffee does he drink now?", "כמה קפה הוא שותה עכשיו?", ["One cup a day", "Five cups", "None", "Two cups"], ["כוס אחת ביום", "חמש כוסות", "בכלל לא", "שתי כוסות"], "כתוב 'only one cup a day'."]],
     ),
@@ -339,7 +339,7 @@ export const MORE_LISTENINGS19 = {
     ),
     L(
       "There is a small park near my office with a few old trees. At lunch I take my sandwich there and sit under one of them for twenty minutes without my phone. It is not a long break, but it helps me think. When I return to my desk, my problems look smaller.",
-      "יש פארק קטן ליד המשרד שלי עם כמה עצים ישנים. בצהריים אני לוקח את הכריך שלי לשם וישב מתחת לאחד מהם עשרים דקות בלי הטלפון. זו לא הפסקה ארוכה, אבל היא עוזרת לי לחשוב. כשאני חוזר לשולחן, הבעיות שלי נראות קטנות יותר.",
+      "יש פארק קטן ליד המשרד שלי עם כמה עצים ישנים. בצהריים אני לוקח את הכריך שלי לשם ויושב מתחת לאחד מהם עשרים דקות בלי הטלפון. זו לא הפסקה ארוכה, אבל היא עוזרת לי לחשוב. כשאני חוזר לשולחן, הבעיות שלי נראות קטנות יותר.",
       [["How long does he sit under the tree?", "כמה זמן הוא יושב מתחת לעץ?", ["Twenty minutes", "Two hours", "Five minutes", "All afternoon"], ["עשרים דקות", "שעתיים", "חמש דקות", "כל אחר הצהריים"], "נאמר 'for twenty minutes'."], ["What happens when he returns to his desk?", "מה קורה כשהוא חוזר לשולחן?", ["His problems look smaller", "He feels tired", "He sleeps", "He is angry"], ["הבעיות נראות קטנות יותר", "הוא מרגיש עייף", "הוא ישן", "הוא כועס"], "נאמר 'my problems look smaller'."]],
     ),
     L(
@@ -368,7 +368,7 @@ export const MORE_LISTENINGS19 = {
       [["What should you do if you feel sick?", "מה צריך לעשות אם מרגישים לא טוב?", ["Stay at home", "Go to work", "Run", "Travel"], ["להישאר בבית", "ללכת לעבודה", "לרוץ", "לנסוע"], "נאמר 'stay at home'."], ["What can a day of rest do?", "מה יום מנוחה יכול לעשות?", ["Save a week of illness", "Cost money", "Cause problems", "Nothing"], ["לחסוך שבוע של מחלה", "לעלות כסף", "לגרום לבעיות", "כלום"], "נאמר 'save you a week of illness'."]],
     ),
     L(
-      "I tried a new sport on my holiday: surfing. I fell about fifty times. Salt water filled my nose, and my arms felt like jelly. But on the last day, I stood on the board for five seconds, and it was the best five seconds of the trip.",
+      "I tried a new sport on my vacation: surfing. I fell about fifty times. Salt water filled my nose, and my arms felt like jelly. But on the last day, I stood on the board for five seconds, and it was the best five seconds of the trip.",
       "ניסיתי ספורט חדש בחופשה: גלישה. נפלתי בערך חמישים פעמים. מים מלוחים מילאו לי את האף, והידיים הרגישו כמו ג׳לי. אבל ביום האחרון עמדתי על הלוח חמש שניות, וזה היה חמש השניות הכי טובות בטיול.",
       [["Which sport did he try?", "איזה ספורט הוא ניסה?", ["Surfing", "Skiing", "Golf", "Tennis"], ["גלישה", "סקי", "גולף", "טניס"], "נאמר 'surfing'."], ["How long did he stand on the board?", "כמה זמן הוא עמד על הלוח?", ["Five seconds", "Five minutes", "An hour", "One second"], ["חמש שניות", "חמש דקות", "שעה", "שנייה"], "נאמר 'stood on the board for five seconds'."]],
     ),

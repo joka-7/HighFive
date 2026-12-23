@@ -141,7 +141,7 @@ export const MORE_READINGS22 = {
     R(
       "The Painter's Gift (המתנה של הצייר)",
       "A friend of mine paints beautiful pictures, but she never shows them. For my wedding, she gave me a picture of the place where we met. I was speechless. It was not perfect, but it contained something that no photo can: the warmth of an afternoon, seen through the eyes of a person who loves us. It hangs above our bed.",
-      "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. היא לא הייתה מושלמת, אבל הייתה בה משהו שאף צילום לא יכול: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
+      "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. היא לא הייתה מושלמת, אבל היה בה משהו שאף צילום לא יכול: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
       [["speechless", "adjective", "לא יכול להגיד כלום", "I was speechless.", "ללא מילים"], ["warmth", "noun", "תחושה נעימה", "The warmth of the sun.", "חום"]],
       [["What did the friend give for the wedding?", "מה החברה נתנה לחתונה?", ["A painting of their meeting place", "Money", "A book", "A cake"], ["ציור של מקום הפגישה", "כסף", "ספר", "עוגה"], "כתוב 'a picture of the place where we met'."], ["Where does it hang?", "איפה זה תלוי?", ["Above their bed", "In the kitchen", "At work", "In the hall"], ["מעל המיטה שלהם", "במטבח", "בעבודה", "במסדרון"], "כתוב 'above our bed'."]],
     ),
@@ -228,7 +228,7 @@ export const MORE_READINGS22 = {
 export const MORE_LISTENINGS22 = {
   B1: [
     L(
-      "Welcome to the school open day. This morning, the parents can visit the classrooms and meet the teachers. At eleven o'clock, there will be a short concert by the children's choir. After that, tea and cake will be served in the hall, and the headmaster would like to talk to everyone.",
+      "Welcome to the school open day. This morning, the parents can visit the classrooms and meet the teachers. At eleven o'clock, there will be a short concert by the children's choir. After that, tea and cake will be served in the hall, and the principal would like to talk to everyone.",
       "ברוכים הבאים ליום הפתוח של בית הספר. הבוקר ההורים יכולים לבקר בכיתות ולפגוש את המורים. בשעה אחת עשרה יהיה קונצרט קצר של מקהלת הילדים. אחר כך יוגשו תה ועוגה באולם, והמנהל ירצה לדבר עם כולם.",
       [["What happens at eleven?", "מה קורה בשעה אחת עשרה?", ["A concert by the choir", "A meeting", "A game", "Lunch"], ["קונצרט של המקהלה", "פגישה", "משחק", "ארוחת צהריים"], "נאמר 'a short concert by the children's choir'."], ["What will be served after that?", "מה יוגש אחר כך?", ["Tea and cake", "Lunch", "Juice", "Fruit"], ["תה ועוגה", "ארוחת צהריים", "מיץ", "פירות"], "נאמר 'tea and cake will be served'."]],
     ),
@@ -263,7 +263,7 @@ export const MORE_LISTENINGS22 = {
       [["What does the brother love?", "מה אחיו אוהב?", ["Silence", "Noise", "Running", "Parties"], ["שקט", "רעש", "ריצה", "מסיבות"], "נאמר 'He loves silence'."], ["What has the speaker learned?", "מה הדובר למד?", ["You can be different and on the same side", "Brothers are alike", "Silence is better", "Noise is bad"], ["אפשר להיות שונים ובאותו צד", "אחים דומים", "שקט עדיף", "רעש רע"], "נאמר 'very different and still be on the same side'."]],
     ),
     L(
-      "Today we celebrate a very special day: the last day of school before the summer holiday. The children are excited, and the teachers are tired but happy. Please remember to take all your things from the classroom, and have a wonderful summer. See you in September.",
+      "Today we celebrate a very special day: the last day of school before the summer vacation. The children are excited, and the teachers are tired but happy. Please remember to take all your things from the classroom, and have a wonderful summer. See you in September.",
       "היום אנחנו חוגגים יום מיוחד מאוד: היום האחרון בבית הספר לפני חופשת הקיץ. הילדים מתרגשים והמורים עייפים אבל שמחים. בבקשה זכרו לקחת את כל הדברים שלכם מהכיתה, ושיהיה לכם קיץ נפלא. נתראה בספטמבר.",
       [["What is special about today?", "מה מיוחד בהיום?", ["The last day of school", "A holiday", "A concert", "A test"], ["היום האחרון בבית הספר", "חג", "קונצרט", "מבחן"], "נאמר 'the last day of school'."], ["When will they see each other again?", "מתי הם יתראו שוב?", ["In September", "Tomorrow", "In June", "In winter"], ["בספטמבר", "מחר", "ביוני", "בחורף"], "נאמר 'See you in September'."]],
     ),

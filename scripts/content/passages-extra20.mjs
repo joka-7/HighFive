@@ -74,7 +74,7 @@ export const MORE_READINGS20 = {
     R(
       "The Last Day at School (היום האחרון בבית הספר)",
       "On the last day of school, our teacher asked each of us to write a letter to ourselves, to be opened in ten years. I wrote that I hoped to be a pilot. Last month the teacher called and sent me the letter. I am now an accountant, and I have never flown a plane. But I laughed when I read it, and I booked my first flying lesson the same day.",
-      "ביום האחרון בבית הספר המורה שלנו ביקשה מכל אחד לכתוב מכתב לעצמו, שייפתח בעוד עשר שנים. כתבתי שאני מקווה להיות טייס. בחודש שעבר המורה התקשרה ושלחה לי את המכתב. אני עכשיו רואה חשבון ומעולם לא טסתי במטוס. אבל צחקתי כשקראתי אותו, וקבעתי את שיעור הטיסה הראשון שלי באותו יום.",
+      "ביום האחרון בבית הספר המורה שלנו ביקשה מכל אחד לכתוב מכתב לעצמו, שייפתח בעוד עשר שנים. כתבתי שאני מקווה להיות טייס. בחודש שעבר המורה התקשרה ושלחה לי את המכתב. אני עכשיו רואה חשבון ומעולם לא הטסתי מטוס. אבל צחקתי כשקראתי אותו, וקבעתי את שיעור הטיסה הראשון שלי באותו יום.",
       [["accountant", "noun", "מי שעובד עם מספרים וכסף", "My uncle is an accountant.", "רואה חשבון"], ["pilot", "noun", "מי שמוביל מטוס", "The pilot is flying.", "טייס"]],
       [["What did the writer hope to be at school?", "מה הכותב קיווה להיות בבית הספר?", ["A pilot", "A doctor", "A teacher", "A cook"], ["טייס", "רופא", "מורה", "טבח"], "כתוב 'I hoped to be a pilot'."], ["What did he do after reading the letter?", "מה הוא עשה אחרי שקרא את המכתב?", ["Booked a flying lesson", "Quit his job", "Wrote a new letter", "Called a friend"], ["קבע שיעור טיסה", "התפטר", "כתב מכתב חדש", "התקשר לחבר"], "כתוב 'booked my first flying lesson'."]],
     ),
@@ -243,8 +243,8 @@ export const MORE_LISTENINGS20 = {
       [["What should you press for payment problems?", "מה להקיש לבעיות בתשלום?", ["Two", "One", "Three", "Nine"], ["שתיים", "אחת", "שלוש", "תשע"], "נאמר 'For problems with a payment, press two'."], ["When is the office open?", "מתי המשרד פתוח?", ["From nine to five", "At night", "On weekends", "All day and night"], ["מתשע עד חמש", "בלילה", "בסופי שבוע", "כל היום והלילה"], "נאמר 'open from nine to five'."]],
     ),
     L(
-      "Our company is looking for a new assistant. You must speak two languages, work well in a team and be ready to learn fast. The job is full time, and the salary is good. If you are interested, send your story and your email address before the end of the month.",
-      "החברה שלנו מחפשת עוזר חדש. עליכם לדבר שתי שפות, לעבוד טוב בצוות ולהיות מוכנים ללמוד מהר. המשרה היא משרה מלאה והמשכורת טובה. אם אתם מעוניינים, שלחו את הסיפור שלכם ואת כתובת המייל לפני סוף החודש.",
+      "Our company is looking for a new assistant. You must speak two languages, work well in a team and be ready to learn fast. The job is full time, and the salary is good. If you are interested, send a short letter and your email address before the end of the month.",
+      "החברה שלנו מחפשת עוזר חדש. עליכם לדבר שתי שפות, לעבוד טוב בצוות ולהיות מוכנים ללמוד מהר. המשרה היא משרה מלאה והמשכורת טובה. אם אתם מעוניינים, שלחו מכתב קצר ואת כתובת המייל לפני סוף החודש.",
       [["How many languages should you speak?", "כמה שפות צריך לדבר?", ["Two", "One", "Five", "Three"], ["שתיים", "אחת", "חמש", "שלוש"], "נאמר 'speak two languages'."], ["When is the deadline?", "מתי המועד האחרון?", ["Before the end of the month", "Tomorrow", "Next year", "Today"], ["לפני סוף החודש", "מחר", "בשנה הבאה", "היום"], "נאמר 'before the end of the month'."]],
     ),
     L(
@@ -264,7 +264,7 @@ export const MORE_LISTENINGS20 = {
     ),
     L(
       "I had a problem with my internet last week. I called the company, and they told me to turn the router off and on. It did not help. Then they sent a technician, who found out that the cable outside was damaged. It took him ten minutes to fix it, and I wasted two days.",
-      "היה לי בעיה באינטרנט בשבוע שעבר. התקשרתי לחברה, והם אמרו לי לכבות ולהדליק את הנתב. זה לא עזר. אז הם שלחו טכנאי, שגילה שהכבל בחוץ ניזוק. לקח לו עשר דקות לתקן, ואני בזבזתי יומיים.",
+      "הייתה לי בעיה באינטרנט בשבוע שעבר. התקשרתי לחברה, והם אמרו לי לכבות ולהדליק את הנתב. זה לא עזר. אז הם שלחו טכנאי, שגילה שהכבל בחוץ ניזוק. לקח לו עשר דקות לתקן, ואני בזבזתי יומיים.",
       [["What did the company first suggest?", "מה החברה הציעה קודם?", ["Turn the router off and on", "Buy a new one", "Wait", "Call again"], ["לכבות ולהדליק את הנתב", "לקנות חדש", "לחכות", "להתקשר שוב"], "נאמר 'turn the router off and on'."], ["What was the real problem?", "מהי הבעיה האמיתית?", ["A damaged cable outside", "The computer", "The phone", "The password"], ["כבל פגום בחוץ", "המחשב", "הטלפון", "הסיסמה"], "נאמר 'the cable outside was damaged'."]],
     ),
     L(

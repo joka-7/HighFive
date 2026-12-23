@@ -102,7 +102,7 @@ export const MORE_READINGS17 = {
       "When the weather is bad, my children get bored quickly. So we made a rule: on rainy days, everyone chooses one activity. Last Sunday my son chose a board game, my daughter wanted to bake cookies, and I picked a puzzle. We did all three. By the evening the rain had stopped, but nobody wanted to go outside. We had too much fun at home.",
       "כשמזג האוויר רע, הילדים שלי משתעממים מהר. אז קבענו כלל: בימים גשומים כל אחד בוחר פעילות אחת. ביום ראשון האחרון הבן שלי בחר משחק לוח, הבת שלי רצתה לאפות עוגיות, ואני בחרתי פאזל. עשינו את שלושתם. עד הערב הגשם פסק, אבל אף אחד לא רצה לצאת. היה לנו יותר מדי כיף בבית.",
       [["rule", "noun", "הנחיה מה מותר ומה אסור", "We have a rule at home.", "כלל"], ["puzzle", "noun", "משחק של חלקים שמרכיבים לתמונה", "We finished the puzzle.", "פאזל"]],
-      [["What is the family's rule for rainy days?", "מה הכלל של המשפחה בימים גשומים?", ["Everyone chooses one activity", "Everyone stays in bed", "They go to the cinema", "They clean the house"], ["כל אחד בוחר פעילות אחת", "כולם נשארים במיטה", "הם הולכים לקולנוע", "הם מנקים את הבית"], "כתוב 'everyone chooses one activity'."], ["Why did nobody want to go outside in the evening?", "למה אף אחד לא רצה לצאת בערב?", ["They were having fun at home", "It was still raining", "They were tired", "It was too cold"], ["הם נהנו בבית", "עדיין ירד גשם", "הם היו עייפים", "היה קר מדי"], "כתוב 'We had too much fun at home'."]],
+      [["What is the family's rule for rainy days?", "מה הכלל של המשפחה בימים גשומים?", ["Everyone chooses one activity", "Everyone stays in bed", "They go to the movies", "They clean the house"], ["כל אחד בוחר פעילות אחת", "כולם נשארים במיטה", "הם הולכים לקולנוע", "הם מנקים את הבית"], "כתוב 'everyone chooses one activity'."], ["Why did nobody want to go outside in the evening?", "למה אף אחד לא רצה לצאת בערב?", ["They were having fun at home", "It was still raining", "They were tired", "It was too cold"], ["הם נהנו בבית", "עדיין ירד גשם", "הם היו עייפים", "היה קר מדי"], "כתוב 'We had too much fun at home'."]],
     ),
     R(
       "The Lunch Break (הפסקת הצהריים)",
@@ -282,7 +282,7 @@ export const MORE_LISTENINGS17 = {
     ),
     L(
       "For the soup, you need two onions, three carrots and a little salt. First, cut the vegetables into small pieces. Then put them in a pot with water and cook for thirty minutes. Taste it at the end, and add more salt if you need to.",
-      "למרק אתם צריכים שני בצלים, שלוש גזרים וקצת מלח. קודם חתכו את הירקות לחתיכות קטנות. אחר כך שימו אותם בסיר עם מים ובשלו שלושים דקות. טעמו בסוף, והוסיפו עוד מלח אם צריך.",
+      "למרק אתם צריכים שני בצלים, שלושה גזרים וקצת מלח. קודם חתכו את הירקות לחתיכות קטנות. אחר כך שימו אותם בסיר עם מים ובשלו שלושים דקות. טעמו בסוף, והוסיפו עוד מלח אם צריך.",
       [["How long do you cook the soup?", "כמה זמן מבשלים את המרק?", ["Thirty minutes", "Three hours", "Ten minutes", "One day"], ["שלושים דקות", "שלוש שעות", "עשר דקות", "יום אחד"], "נאמר 'cook for thirty minutes'."], ["What should you do at the end?", "מה צריך לעשות בסוף?", ["Taste it", "Throw it away", "Add sugar", "Freeze it"], ["לטעום", "לזרוק", "להוסיף סוכר", "להקפיא"], "נאמר 'Taste it at the end'."]],
     ),
     L(
@@ -353,7 +353,7 @@ export const MORE_LISTENINGS17 = {
     L(
       "I am sorry I could not come to the meeting this morning. My car would not start, and I had to wait for a mechanic. He said that the battery was old and changed it in ten minutes. I will be at the office after lunch.",
       "אני מצטער שלא יכולתי לבוא לפגישה הבוקר. המכונית שלי לא התניעה והייתי צריך לחכות למכונאי. הוא אמר שהסוללה ישנה והחליף אותה בעשר דקות. אהיה במשרד אחרי ארוחת הצהריים.",
-      [["Why did he miss the meeting?", "למה הוא פספס את הפגישה?", ["His car would not start", "He was sick", "He forgot", "He was on vacation"], ["המכונית שלא התניעה", "הוא היה חולה", "הוא שכח", "הוא היה בחופשה"], "נאמר 'My car would not start'."], ["When will he arrive?", "מתי הוא יגיע?", ["After lunch", "Tomorrow", "Before noon", "Tonight"], ["אחרי ארוחת הצהריים", "מחר", "לפני הצהריים", "הערב"], "נאמר 'after lunch'."]],
+      [["Why did he miss the meeting?", "למה הוא פספס את הפגישה?", ["His car would not start", "He was sick", "He forgot", "He was on vacation"], ["המכונית לא התניעה", "הוא היה חולה", "הוא שכח", "הוא היה בחופשה"], "נאמר 'My car would not start'."], ["When will he arrive?", "מתי הוא יגיע?", ["After lunch", "Tomorrow", "Before noon", "Tonight"], ["אחרי ארוחת הצהריים", "מחר", "לפני הצהריים", "הערב"], "נאמר 'after lunch'."]],
     ),
     L(
       "Last night I watched a movie about a man who lost his memory. At the beginning it was slow, and I almost fell asleep. But in the second half, everything changed, and the ending surprised me completely. I would recommend it to anyone who enjoys a good mystery.",

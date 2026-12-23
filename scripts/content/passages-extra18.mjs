@@ -288,7 +288,7 @@ export const MORE_LISTENINGS18 = {
     L(
       "Next week I am going to visit my cousin in another city. I will take the early train, so I have to wake up at five. I already bought the ticket online, and my cousin will pick me up at the station. We plan to spend the weekend hiking.",
       "בשבוע הבא אני נוסע לבקר את בן הדוד שלי בעיר אחרת. אקח את הרכבת המוקדמת, אז אני צריך לקום בחמש. כבר קניתי את הכרטיס באינטרנט, ובן הדוד שלי יאסוף אותי בתחנה. אנחנו מתכננים לבלות את סוף השבוע בטיולים.",
-      [["How will he travel?", "איך הוא יטייל?", ["By train", "By plane", "By car", "By bus"], ["ברכבת", "במטוס", "במכונית", "באוטובוס"], "נאמר 'I will take the early train'."], ["Who will pick him up?", "מי יאסוף אותו?", ["His cousin", "A taxi", "His father", "A friend"], ["בן הדוד שלו", "מונית", "אביו", "חבר"], "נאמר 'my cousin will pick me up'."]],
+      [["How will he travel?", "איך הוא ייסע?", ["By train", "By plane", "By car", "By bus"], ["ברכבת", "במטוס", "במכונית", "באוטובוס"], "נאמר 'I will take the early train'."], ["Who will pick him up?", "מי יאסוף אותו?", ["His cousin", "A taxi", "His father", "A friend"], ["בן הדוד שלו", "מונית", "אביו", "חבר"], "נאמר 'my cousin will pick me up'."]],
     ),
     L(
       "I lost my phone on the beach yesterday. I looked for it for an hour, but the sand was everywhere. A little girl found it and gave it to the lifeguard. When I picked it up, the lifeguard said that she had waited for two hours for the owner to come.",

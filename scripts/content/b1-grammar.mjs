@@ -421,7 +421,7 @@ export const B1_GRAMMAR = [
     [
       gap("Hurry up! The movie is about ___ start.", ["to", "for", "of", "at"], 0, "המבנה: about to start."),
       gap("I was about ___ call you when you came in.", ["to", "for", "of", "at"], 0, "was about to call."),
-      gap("Be quiet! The class is ___ to begin.", ["about", "going", "will", "just"], 0, "is about to begin."),
+      gap("Be quiet! The class is ___ to begin.", ["about", "gone", "will", "just"], 0, "is about to begin."),
     ],
   ),
   lesson(
@@ -438,7 +438,7 @@ export const B1_GRAMMAR = [
     "probably (כנראה) בא אחרי will: I will probably be late. maybe בתחילת משפט: Maybe it will rain. might + פועל: It might rain. כולם מדברים על אפשרות בעתיד.",
     [
       gap("I will ___ be late tonight.", ["probably", "maybe", "yet", "ago"], 0, "probably בא אחרי will."),
-      gap("___ it will rain tomorrow.", ["Maybe", "Probably", "Yet", "Ago"], 0, "maybe פותח את המשפט."),
+      gap("___ it will rain tomorrow.", ["Maybe", "Already", "Yet", "Ago"], 0, "maybe פותח את המשפט."),
       gap("It ___ rain later, so take an umbrella.", ["might", "might to", "is might", "mights"], 0, "might + פועל בסיס."),
     ],
   ),
@@ -570,7 +570,7 @@ export const B1_GRAMMAR = [
     "במקום would have אפשר could have (יכולתי) או might have (אולי): If I had left early, I could have caught the train. We might have won if we had tried harder.",
     [
       gap("If I had left early, I ___ have caught the train.", ["could", "can", "will", "do"], 0, "could have caught."),
-      gap("We ___ have won if we had tried harder.", ["might", "may", "can", "will"], 0, "might have won."),
+      gap("We ___ have won if we had tried harder.", ["might", "must", "can", "will"], 0, "might have won."),
       gap("She could have ___ the job if she had asked.", ["got", "get", "getting", "gets"], 0, "could have + past participle: got."),
     ],
   ),
@@ -1843,7 +1843,7 @@ export const B1_GRAMMAR = [
     "during + שם עצם: During the movie, we ate popcorn. while + משפט: While we watched the movie, we ate popcorn. before/after + ing: After eating, we left.",
     [
       gap("___ the movie, we ate popcorn.", ["During", "While", "Since", "Until"], 0, "during + שם עצם."),
-      gap("___ eating, we went out.", ["After", "During", "While", "Since"], 0, "after + ing."),
+      gap("First we ate, and then we went out. ___ eating, we went out.", ["After", "During", "While", "Since"], 0, "after + ing."),
       gap("Wash your hands ___ eating.", ["before", "during", "since", "until"], 0, "before + ing."),
     ],
   ),

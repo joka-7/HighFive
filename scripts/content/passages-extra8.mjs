@@ -279,10 +279,10 @@ export const MORE_LISTENINGS8 = {
       ]),
   ],
   B1: [
-    L("Good morning, everyone. A reminder that the office will work from home this Friday while the lifts are repaired. Please make sure your laptop is charged and take it home tonight.",
+    L("Good morning, everyone. A reminder that the office will work from home this Friday while the elevators are repaired. Please make sure your laptop is charged and take it home tonight.",
       "בוקר טוב לכולם. תזכורת: ביום שישי הקרוב המשרד יעבוד מהבית בזמן שהמעליות יתוקנו. בבקשה ודאו שהמחשב הנייד שלכם טעון וקחו אותו הביתה הערב.",
       [
-        q("Why will people work from home?", "למה האנשים יעבדו מהבית?", ["A holiday", "The lifts are being repaired", "Bad weather", "A meeting"], ["חג", "המעליות בתיקון", "מזג אוויר גרוע", "פגישה"], 1, "'while the lifts are repaired'."),
+        q("Why will people work from home?", "למה האנשים יעבדו מהבית?", ["A holiday", "The elevators are being repaired", "Bad weather", "A meeting"], ["חג", "המעליות בתיקון", "מזג אוויר גרוע", "פגישה"], 1, "'while the elevators are repaired'."),
         q("What should people do tonight?", "מה האנשים צריכים לעשות הערב?", ["Stay late", "Take their charged laptop home", "Email the boss", "Nothing"], ["להישאר עד מאוחר", "לקחת הביתה את המחשב הנייד הטעון", "לשלוח מייל לבוס", "כלום"], 1, "'take it home tonight'."),
       ]),
     L("This is a neighborhood notice. We're starting a tool-sharing shed in the community garden. Instead of everyone buying a ladder they use once, we'll share one. Sign up at Saturday's meeting.",
