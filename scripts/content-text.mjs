@@ -61,10 +61,12 @@ const IRREGULAR_PAST = {
   swing: "swung", tear: "tore", throw: "threw", wake: "woke", wear: "wore", lay: "laid",
 };
 
+const LATIN_PLURALS = { phenomenon: "phenomena", criterion: "criteria" };
+
 const PLURAL_ONLY = new Set(["clothes", "glasses", "goods", "headphones", "jeans", "news", "pants", "scissors", "shorts", "stairs", "sunglasses"]);
 
 // Longer verbs that double their last letter; short consonant-vowel-consonant ones follow the rule below.
-const DOUBLING = new Set(["admit", "begin", "commit", "control", "demur", "deter", "embed", "incur", "occur", "permit", "prefer", "refer", "regret", "transfer", "transmit", "underpin"]);
+const DOUBLING = new Set(["admit", "begin", "commit", "control", "demur", "deter", "embed", "extol", "incur", "occur", "permit", "prefer", "refer", "regret", "transfer", "transmit", "underpin"]);
 
 const doubled = (word) =>
   DOUBLING.has(word) || /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(word) ? `${word}${word.at(-1)}` : word;
@@ -80,6 +82,7 @@ export function applyInflection(kind, word, irregularPlurals = []) {
   if (kind === "s" || kind === "es" || kind === "ies") {
     const irregular = irregularPlurals.find((p) => p.sg === word);
     if (irregular) return irregular.pl;
+    if (Object.hasOwn(LATIN_PLURALS, word)) return LATIN_PLURALS[word];
     if (PLURAL_ONLY.has(word)) return word;
     if (word.endsWith("man") && word !== "human") return `${word.slice(0, -3)}men`;
     if (consonantY) return `${word.slice(0, -1)}ies`;
