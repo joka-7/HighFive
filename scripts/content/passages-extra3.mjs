@@ -99,7 +99,7 @@ export const MORE_LISTENINGS3 = {
       [q("How long is the ferry trip?", "כמה זמן נמשכת ההפלגה במעבורת?", ["Twenty minutes", "Forty minutes", "An hour", "Two hours"], ["20 דקות", "40 דקות", "שעה", "שעתיים"], 1, "'about forty minutes'."), q("Where can you get hot drinks?", "איפה אפשר לקבל משקאות חמים?", ["Downstairs", "Upstairs", "Outside", "At the café"], ["למטה", "למעלה", "בחוץ", "בבית הקפה"], 1, "'Hot drinks are available upstairs'.")]),
   ],
   B1: [
-    L("Hi, it's the estate agent. The apartment you liked is still available, but there's a lot of interest. If you'd like to see it again, I'd suggest coming this week rather than next.",
+    L("Hi, it's the real estate agent. The apartment you liked is still available, but there's a lot of interest. If you'd like to see it again, I'd suggest coming this week rather than next.",
       "שלום, מדבר המתווך. הדירה שאהבת עדיין פנויה, אבל יש הרבה מתעניינים. אם תרצה לראות אותה שוב, הייתי מציע לבוא השבוע ולא בשבוע הבא.",
       [q("What is the agent calling about?", "בקשר למה המתווך מתקשר?", ["a sold apartment", "an apartment still available with lots of interest", "A price drop", "A new listing"], ["דירה שנמכרה", "דירה שעדיין פנויה ויש בה הרבה מתעניינים", "ירידת מחיר", "מודעה חדשה"], 1, "'still available, but there's a lot of interest'."), q("What does the agent suggest?", "מה המתווך מציע?", ["Wait a month", "Come this week rather than next", "Buy now", "Look elsewhere"], ["לחכות חודש", "לבוא השבוע ולא בשבוע הבא", "לקנות עכשיו", "לחפש במקום אחר"], 1, "'coming this week rather than next'.")]),
     L("Thanks for joining the cooking class. Today we'll make a simple soup. Everything you need is on your table. If you're missing anything, just raise your hand and I'll bring it over.",
