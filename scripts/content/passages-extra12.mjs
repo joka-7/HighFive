@@ -321,7 +321,7 @@ export const MORE_READINGS12 = {
       ],
     ),
     R(
-      "The soccer Shoes (נעלי הכדורגל)",
+      "The Soccer Shoes (נעלי הכדורגל)",
       "I need new shoes for soccer. My old shoes are too small and they have holes. My father takes me to the sports shop. I choose black shoes with a red line on the side.",
       "אני צריך נעליים חדשות לכדורגל. הנעליים הישנות שלי קטנות מדי ויש בהן חורים. אבא שלי לוקח אותי לחנות הספורט. אני בוחר נעליים שחורות עם פס אדום בצד.",
       [

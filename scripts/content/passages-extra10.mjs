@@ -31,7 +31,7 @@ export const MORE_READINGS10 = {
       ],
     ),
     R(
-      "The soccer Game (משחק הכדורגל)",
+      "The Soccer Game (משחק הכדורגל)",
       "Today we play soccer at school. There are two teams. I am in the red team. My friend is in the blue team. We play for one hour and we are very hot after the game.",
       "היום אנחנו משחקים כדורגל בבית הספר. יש שתי קבוצות. אני בקבוצה האדומה. החבר שלי בקבוצה הכחולה. אנחנו משחקים שעה אחת ואחרי המשחק חם לנו מאוד.",
       [
