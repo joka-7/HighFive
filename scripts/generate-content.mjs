@@ -76,6 +76,7 @@ import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { B1_GRAMMAR } from "./content/b1-grammar.mjs";
 import { B2_GRAMMAR } from "./content/b2-grammar.mjs";
 import { C1_GRAMMAR } from "./content/c1-grammar.mjs";
+import { C2_GRAMMAR } from "./content/c2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
 import { A2_SPEAKING } from "./content/a2-speaking.mjs";
 import { B1_SPEAKING } from "./content/b1-speaking.mjs";
@@ -897,7 +898,7 @@ function buildLevel(level, levelIdx) {
   }
   // The written A1, A2, B1, B2 and C1 syllabi take the first course days; later days keep
   // the generated rotation until their weeks are written.
-  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B2_GRAMMAR, C1: C1_GRAMMAR }[level] ?? [];
+  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B2_GRAMMAR, C1: C1_GRAMMAR, C2: C2_GRAMMAR }[level] ?? [];
   written.forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
