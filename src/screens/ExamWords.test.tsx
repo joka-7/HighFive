@@ -66,4 +66,31 @@ describe("ExamWords", () => {
     fireEvent.click(screen.getByRole("button", { name: "מחק את resilient" }));
     expect(screen.queryByText("resilient")).toBeNull();
   });
+
+  it("keeps the quiz disabled until four exam words exist", () => {
+    renderExam();
+    fill("one", "אחת");
+    const quiz = screen.getByRole("button", { name: /חידון על מילות המבחן/ });
+    expect((quiz as HTMLButtonElement).disabled).toBe(true);
+    expect(screen.getByText(/הוסף עוד 3 מילים/)).toBeTruthy();
+  });
+
+  it("runs a multiple-choice quiz over the exam words", () => {
+    renderExam();
+    fill("one", "אחת");
+    fill("two", "שתיים");
+    fill("three", "שלוש");
+    fill("four", "ארבע");
+    fireEvent.click(screen.getByRole("button", { name: /חידון על מילות המבחן/ }));
+    expect(screen.getByText(/שאלה 1\/4/)).toBeTruthy();
+    expect(screen.getAllByRole("button").filter((b) => b.className.includes("option"))).toHaveLength(4);
+  });
+
+  it("shows the countdown for a saved exam date", () => {
+    const tomorrow = new Date(Date.now() + 86_400_000);
+    const key = `${tomorrow.getFullYear()}-${String(tomorrow.getMonth() + 1).padStart(2, "0")}-${String(tomorrow.getDate()).padStart(2, "0")}`;
+    renderExam();
+    fireEvent.change(screen.getByLabelText("תאריך המבחן"), { target: { value: key } });
+    expect(screen.getByText("המבחן מחר")).toBeTruthy();
+  });
 });
