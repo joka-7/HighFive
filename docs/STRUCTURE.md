@@ -171,11 +171,13 @@ HighFive/
 │   │   ├── b1-grammar.mjs
 │   │   ├── b1-grammar.test.mjs
 │   │   ├── b1-order.mjs
+│   │   ├── b1-speaking.mjs
+│   │   ├── b1-speaking.test.mjs
 │   │   ├── b2-grammar.mjs
 │   │   ├── b2-grammar.test.mjs
 │   │   ├── b2-order.mjs
-│   │   ├── b1-speaking.mjs
-│   │   ├── b1-speaking.test.mjs
+│   │   ├── b2-speaking.mjs
+│   │   ├── b2-speaking.test.mjs
 │   │   ├── banks.mjs
 │   │   ├── example-he.mjs
 │   │   ├── exercises-2026.mjs                    # 2026 B2–C1 grammar items and A1–B2 skill quiz questions (second meanings,…

@@ -70,6 +70,7 @@ import { B2_GRAMMAR } from "./content/b2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
 import { A2_SPEAKING } from "./content/a2-speaking.mjs";
 import { B1_SPEAKING } from "./content/b1-speaking.mjs";
+import { B2_SPEAKING } from "./content/b2-speaking.mjs";
 import { alignToWeeks } from "./content-align.mjs";
 import { shuffleOptions } from "./content-questions.mjs";
 import { MORE_READINGS, MORE_LISTENINGS } from "./content/passages-extra.mjs";
@@ -1065,7 +1066,7 @@ function main() {
     }
     // A1, A2 and B1 have one written round per course day (index = course day), so it
     // replaces the sentence-chunked pool.
-    const speakingPool = { A1: A1_SPEAKING, A2: A2_SPEAKING, B1: B1_SPEAKING }[level] ?? curatedSpeaking(level);
+    const speakingPool = { A1: A1_SPEAKING, A2: A2_SPEAKING, B1: B1_SPEAKING, B2: B2_SPEAKING }[level] ?? curatedSpeaking(level);
     readingPool.forEach((r, d) => {
       if (!r.text || !r.textHe) throw new Error(`${level} curated reading ${d}: missing text`);
       if (!Array.isArray(r.glossary) || r.glossary.length === 0) {
