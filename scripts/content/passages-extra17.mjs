@@ -277,7 +277,7 @@ export const MORE_LISTENINGS17 = {
     ),
     L(
       "This morning I got up late, and I missed my bus. Then it started to rain, and I did not have an umbrella. By the time I got to the office, I was soaking wet and my manager was already waiting for me. It was not the best Monday.",
-      "הבוקר קמתי מאוחר ופספסתי את האוטובוס. אחר כך התחיל גשם ולא היה לי מטריה. עד שהגעתי למשרד הייתי רטוב לגמרי והמנהלת שלי כבר חיכתה לי. זה לא היה יום שני הכי טוב.",
+      "הבוקר קמתי מאוחר ופספסתי את האוטובוס. אחר כך התחיל גשם ולא הייתה לי מטריה. עד שהגעתי למשרד הייתי רטוב לגמרי והמנהלת שלי כבר חיכתה לי. זה לא היה יום שני הכי טוב.",
       [["What happened first?", "מה קרה קודם?", ["He got up late", "It rained", "He met his manager", "He lost his umbrella"], ["הוא קם מאוחר", "ירד גשם", "הוא פגש את המנהלת", "הוא איבד מטריה"], "נאמר 'I got up late'."], ["Who was waiting at the office?", "מי חיכה במשרד?", ["His manager", "His wife", "A friend", "A customer"], ["המנהלת שלו", "אשתו", "חבר", "לקוח"], "נאמר 'my manager was already waiting'."]],
     ),
     L(

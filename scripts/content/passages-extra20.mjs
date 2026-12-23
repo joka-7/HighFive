@@ -46,7 +46,7 @@ export const MORE_READINGS20 = {
     R(
       "The Job Interview (ראיון העבודה)",
       "I prepared for the interview for a week, but when I sat in the room, my mind went blank. The manager noticed and asked me a simple question: what do you enjoy doing in your free time? I started to talk about cooking, and slowly I relaxed. In the end, they did not hire me because of my answers, but because I was honest about being nervous.",
-      "התכוננתי לראיון שבוע, אבל כשישבתי בחדר, המוח שלי התרוקן. המנהל שם לב ושאל שאלה פשוטה: מה אתה אוהב לעשות בזמן הפנוי? התחלתי לדבר על בישול, ולאט לאט נרגעתי. בסוף הם לא קיבלו אותי בגלל התשובות שלי, אלא בגלל שהייתי כן לגבי זה שאני לחוץ.",
+      "התכוננתי לראיון שבוע, אבל כשישבתי בחדר, המוח שלי התרוקן. המנהל שם לב ושאל שאלה פשוטה: מה אתה אוהב לעשות בזמן הפנוי? התחלתי לדבר על בישול, ולאט לאט נרגעתי. בסוף הם קיבלו אותי לא בגלל התשובות שלי, אלא בגלל שהייתי כן לגבי זה שאני לחוץ.",
       [["interview", "noun", "שיחה לפני קבלה לעבודה", "I have an interview today.", "ראיון"], ["honest", "adjective", "אומר את האמת", "She is an honest person.", "כן"]],
       [["What happened when he sat in the room?", "מה קרה כשהוא ישב בחדר?", ["His mind went blank", "He fell asleep", "He ran away", "He cried"], ["המוח שלו התרוקן", "הוא נרדם", "הוא ברח", "הוא בכה"], "כתוב 'my mind went blank'."], ["Why did they hire him?", "למה הם קיבלו אותו?", ["He was honest about being nervous", "He knew everything", "He was early", "He was rich"], ["הוא היה כן לגבי הלחץ שלו", "הוא ידע הכול", "הוא היה מוקדם", "הוא היה עשיר"], "כתוב 'because I was honest about being nervous'."]],
     ),
