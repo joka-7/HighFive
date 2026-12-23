@@ -272,6 +272,24 @@ All five operations of a course day are written, not generated:
 | Speaking | `scripts/content/a1-speaking.mjs` | round N practises grammar lesson N |
 | Reading, listening | `scripts/content/passages*.mjs` | reordered by `content-align.mjs` so each week follows its words |
 
+A2 follows the same course model for grammar and speaking: `scripts/content/a2-grammar.mjs`
+holds 43 weekly foci, one lesson per course day (215 lessons for the 215-day course), and
+`scripts/content/a2-speaking.mjs` one speaking round per lesson. A2 has 215 hand-written
+readings and 215 listenings (the last 129 of each in `scripts/content/passages-extra16.mjs`),
+one per course day. Its word bank adds 84 everyday A2 words that the CEFR-J list has and the
+earlier rounds missed (`scripts/content/wordbank-extra17.mjs`, the last word round).
+
+B1 is being extended the same way, to a 215-day course. Its word bank adds 653 B1 words that the
+CEFR-J list has and no level taught yet (`scripts/content/wordbank-extra18.mjs` to
+`wordbank-extra22.mjs`: verbs and adverbs, adjectives, then nouns). The B1 grammar syllabus,
+speaking rounds, themed word order and passages follow in later steps.
+
+A1 and A2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
+20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
+`offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
+questions. 16 right answers (`LEVEL_TEST_PASS_RATIO` in `data/levelTest.ts`) move the learner
+up a level through `passLevelTest`, with the same notice and points as the automatic promotion.
+
 `scripts/check-curated.mjs` and `scripts/check-curated.test.mjs` check that the app's vocabulary
 gate shows every one of them. Past day 175 the generated rotation takes over.
 

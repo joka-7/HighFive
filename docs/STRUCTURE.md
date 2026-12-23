@@ -163,6 +163,12 @@ HighFive/
 │   │   ├── a1-order.mjs
 │   │   ├── a1-speaking.mjs
 │   │   ├── a1-speaking.test.mjs
+│   │   ├── a2-grammar.mjs
+│   │   ├── a2-grammar.test.mjs
+│   │   ├── a2-order.mjs
+│   │   ├── a2-speaking.mjs
+│   │   ├── a2-speaking.test.mjs
+│   │   ├── b1-order.mjs
 │   │   ├── banks.mjs
 │   │   ├── example-he.mjs
 │   │   ├── exercises-2026.mjs                    # 2026 B2–C1 grammar items and A1–B2 skill quiz questions (second meanings,…
@@ -175,6 +181,7 @@ HighFive/
 │   │   ├── passages-extra13.mjs
 │   │   ├── passages-extra14.mjs
 │   │   ├── passages-extra15.mjs
+│   │   ├── passages-extra16.mjs
 │   │   ├── passages-extra2.mjs
 │   │   ├── passages-extra3.mjs
 │   │   ├── passages-extra4.mjs
@@ -193,7 +200,13 @@ HighFive/
 │   │   ├── wordbank-extra14.mjs
 │   │   ├── wordbank-extra15.mjs
 │   │   ├── wordbank-extra16.mjs
+│   │   ├── wordbank-extra17.mjs
+│   │   ├── wordbank-extra18.mjs
+│   │   ├── wordbank-extra19.mjs
 │   │   ├── wordbank-extra2.mjs
+│   │   ├── wordbank-extra20.mjs
+│   │   ├── wordbank-extra21.mjs
+│   │   ├── wordbank-extra22.mjs
 │   │   ├── wordbank-extra3.mjs
 │   │   ├── wordbank-extra4.mjs
 │   │   ├── wordbank-extra5.mjs
@@ -352,10 +365,13 @@ HighFive/
 │   │   │   ├── c2.speaking.q3.json
 │   │   │   ├── c2.speaking.q4.json
 │   │   │   ├── course-length.json
+│   │   │   ├── level-test.json
 │   │   │   └── vocab-index.json
 │   │   ├── course-length.ts
 │   │   ├── extras.ts
 │   │   ├── level-vocabulary.ts
+│   │   ├── levelTest.test.ts
+│   │   ├── levelTest.ts
 │   │   ├── offline.test.ts
 │   │   ├── offline.ts
 │   │   ├── operations.test.ts
@@ -383,6 +399,8 @@ HighFive/
 │   │   ├── DialogueCoach.tsx
 │   │   ├── ExamWords.test.tsx
 │   │   ├── ExamWords.tsx
+│   │   ├── LevelTest.test.tsx
+│   │   ├── LevelTest.tsx
 │   │   ├── Listening.tsx
 │   │   ├── Memorize.tsx
 │   │   ├── Onboarding.tsx

@@ -26,6 +26,7 @@ import { contentDay, finishCourseDay, NEW_COURSE } from "../utils/course";
 import { isDue, isSrsMastered, scheduleNext } from "../utils/srs";
 import {
   isWordAtOrBelowLevel,
+  nextLevel,
   promotionTarget,
 } from "../utils/levelProgress";
 import {
@@ -176,6 +177,8 @@ interface LingoContextValue {
   restartCourse: (level: Level) => void;
   levelUpNotice: Level | null;
   clearLevelUpNotice: () => void;
+  // Passing the end-of-level test of the learner's current level moves them up one level.
+  passLevelTest: (level: Level) => void;
   addPoints: (points: number) => void;
   // Sets the exam date (YYYY-MM-DD) shown on the exam screen; null clears it.
   setExamDate: (date: string | null) => void;
@@ -375,6 +378,30 @@ export function LingoProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const clearLevelUpNotice = useCallback(() => setLevelUpNotice(null), []);
+
+  // Same reward as the automatic promotion below, earned by passing the test.
+  const passLevelTest = useCallback(
+    (level: Level) => {
+      const target = nextLevel(level);
+      if (!target || progress?.currentLevel !== level) return;
+      setLevelUpNotice(target);
+      setMissionLog((ml) =>
+        capMissionLog([
+          {
+            id: uid(),
+            kind: "lesson",
+            label: `עברת את מבחן סוף רמה ${level} ועלית לרמה ${target}! 🎉`,
+            timestamp: Date.now(),
+          },
+          ...ml,
+        ]),
+      );
+      setProgress((prev) =>
+        prev && prev.currentLevel === level ? { ...prev, currentLevel: target, points: prev.points + 100 } : prev,
+      );
+    },
+    [progress?.currentLevel],
+  );
 
   // Auto-promote when vocabulary mastery thresholds are met at the current level.
   const currentLevel = progress?.currentLevel;
@@ -817,6 +844,7 @@ export function LingoProvider({ children }: { children: ReactNode }) {
       restartCourse,
       levelUpNotice,
       clearLevelUpNotice,
+      passLevelTest,
       addPoints,
       setExamDate,
       awardSpeakingPoints,
@@ -861,6 +889,7 @@ export function LingoProvider({ children }: { children: ReactNode }) {
       restartCourse,
       levelUpNotice,
       clearLevelUpNotice,
+      passLevelTest,
       addPoints,
       setExamDate,
       awardSpeakingPoints,

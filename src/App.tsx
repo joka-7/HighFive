@@ -15,6 +15,7 @@ import DialogueCoach from "./screens/DialogueCoach";
 import PracticeQuiz from "./screens/PracticeQuiz";
 import SavedWords from "./screens/SavedWords";
 import Progress from "./screens/Progress";
+import LevelTest from "./screens/LevelTest";
 import Settings from "./screens/Settings";
 import Review from "./screens/Review";
 import Reading from "./screens/Reading";
@@ -42,6 +43,7 @@ const TITLES: Record<Screen, string> = {
   missions: "חמש ביום",
   memorize: "שינון",
   exam: "מילים למבחן",
+  leveltest: "מבחן סוף רמה",
 };
 
 // The app's top-level areas — deliberately *not* a copy of the hub's tiles.
@@ -137,6 +139,8 @@ export default function App() {
         return <Memorize />;
       case "exam":
         return <ExamWords />;
+      case "leveltest":
+        return <LevelTest />;
       default:
         return <Dashboard go={go} />;
     }

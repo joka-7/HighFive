@@ -40,6 +40,12 @@ import { MORE_WORDS13 } from "./content/wordbank-extra13.mjs";
 import { MORE_WORDS14 } from "./content/wordbank-extra14.mjs";
 import { MORE_WORDS15 } from "./content/wordbank-extra15.mjs";
 import { MORE_WORDS16 } from "./content/wordbank-extra16.mjs";
+import { MORE_WORDS17 } from "./content/wordbank-extra17.mjs";
+import { MORE_WORDS18 } from "./content/wordbank-extra18.mjs";
+import { MORE_WORDS19 } from "./content/wordbank-extra19.mjs";
+import { MORE_WORDS20 } from "./content/wordbank-extra20.mjs";
+import { MORE_WORDS21 } from "./content/wordbank-extra21.mjs";
+import { MORE_WORDS22 } from "./content/wordbank-extra22.mjs";
 import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
@@ -48,8 +54,12 @@ import { blankWordInText, wordFormInText } from "./content-text.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
+import { A2_ORDER } from "./content/a2-order.mjs";
+import { B1_ORDER } from "./content/b1-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
+import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
+import { A2_SPEAKING } from "./content/a2-speaking.mjs";
 import { alignToWeeks } from "./content-align.mjs";
 import { shuffleOptions } from "./content-questions.mjs";
 import { MORE_READINGS, MORE_LISTENINGS } from "./content/passages-extra.mjs";
@@ -67,11 +77,12 @@ import { MORE_READINGS12, MORE_LISTENINGS12 } from "./content/passages-extra12.m
 import { MORE_READINGS13, MORE_LISTENINGS13 } from "./content/passages-extra13.mjs";
 import { MORE_READINGS14, MORE_LISTENINGS14 } from "./content/passages-extra14.mjs";
 import { MORE_READINGS15, MORE_LISTENINGS15 } from "./content/passages-extra15.mjs";
+import { MORE_READINGS16, MORE_LISTENINGS16 } from "./content/passages-extra16.mjs";
 
 // All extra vocabulary rounds, merged in order. Append new rounds here.
-const WORD_ROUNDS = [MORE_WORDS, MORE_WORDS2, MORE_WORDS3, MORE_WORDS4, MORE_WORDS5, MORE_WORDS6, MORE_WORDS7, MORE_WORDS8, MORE_WORDS9, MORE_WORDS10, MORE_WORDS11, MORE_WORDS12, MORE_WORDS13, MORE_WORDS14, MORE_WORDS15, MORE_WORDS16, LEVEL_MOVES, WORDS_2026];
-const READING_ROUNDS = [MORE_READINGS, MORE_READINGS2, MORE_READINGS3, MORE_READINGS4, MORE_READINGS5, MORE_READINGS6, MORE_READINGS7, MORE_READINGS8, MORE_READINGS9, MORE_READINGS10, MORE_READINGS11, MORE_READINGS12, MORE_READINGS13, MORE_READINGS14, MORE_READINGS15, READINGS_2026];
-const LISTENING_ROUNDS = [MORE_LISTENINGS, MORE_LISTENINGS2, MORE_LISTENINGS3, MORE_LISTENINGS4, MORE_LISTENINGS5, MORE_LISTENINGS6, MORE_LISTENINGS7, MORE_LISTENINGS8, MORE_LISTENINGS9, MORE_LISTENINGS10, MORE_LISTENINGS11, MORE_LISTENINGS12, MORE_LISTENINGS13, MORE_LISTENINGS14, MORE_LISTENINGS15];
+const WORD_ROUNDS = [MORE_WORDS, MORE_WORDS2, MORE_WORDS3, MORE_WORDS4, MORE_WORDS5, MORE_WORDS6, MORE_WORDS7, MORE_WORDS8, MORE_WORDS9, MORE_WORDS10, MORE_WORDS11, MORE_WORDS12, MORE_WORDS13, MORE_WORDS14, MORE_WORDS15, MORE_WORDS16, LEVEL_MOVES, WORDS_2026, MORE_WORDS17, MORE_WORDS18, MORE_WORDS19, MORE_WORDS20, MORE_WORDS21, MORE_WORDS22];
+const READING_ROUNDS = [MORE_READINGS, MORE_READINGS2, MORE_READINGS3, MORE_READINGS4, MORE_READINGS5, MORE_READINGS6, MORE_READINGS7, MORE_READINGS8, MORE_READINGS9, MORE_READINGS10, MORE_READINGS11, MORE_READINGS12, MORE_READINGS13, MORE_READINGS14, MORE_READINGS15, MORE_READINGS16, READINGS_2026];
+const LISTENING_ROUNDS = [MORE_LISTENINGS, MORE_LISTENINGS2, MORE_LISTENINGS3, MORE_LISTENINGS4, MORE_LISTENINGS5, MORE_LISTENINGS6, MORE_LISTENINGS7, MORE_LISTENINGS8, MORE_LISTENINGS9, MORE_LISTENINGS10, MORE_LISTENINGS11, MORE_LISTENINGS12, MORE_LISTENINGS13, MORE_LISTENINGS14, MORE_LISTENINGS15, MORE_LISTENINGS16];
 const SPEAKING_ROUNDS = [MORE_SPEAKING, MORE_SPEAKING3, MORE_SPEAKING4, MORE_SPEAKING5, MORE_SPEAKING6, MORE_SPEAKING7, MORE_SPEAKING8, MORE_SPEAKING9];
 const merge = (rounds, level) => rounds.flatMap((r) => r[level] || []);
 
@@ -333,12 +344,55 @@ function wordTranslation(opt, today, bank) {
   return hit ? hit.translation : opt;
 }
 
+/** "What does X mean?" — the options are Hebrew translations of other bank words, of the same part of speech when possible. */
+function buildMeaningMcq(rng, w, bank) {
+  const candidates = bank.filter((b) => b.word !== w.word && b.translation && b.translation !== w.translation);
+  const samePos = candidates.filter((b) => b.partOfSpeech === w.partOfSpeech);
+  const others = shuffle(rng, samePos.length >= 3 ? samePos : candidates);
+  const distractors = [...new Set(others.map((b) => b.translation))].slice(0, 3);
+  const englishOf = new Map([[w.translation, w.word], ...others.map((b) => [b.translation, b.word])]);
+  return mcq(rng, `What does "${w.word}" mean?`, w.translation, distractors, `"${w.word}" = ${w.translation}. ${w.definition}.`, [], {
+    questionHe: `מה הפירוש של "${w.word}"?`,
+    optionHe: (opt) => englishOf.get(opt) ?? opt,
+  });
+}
+
+/** "Which word means <Hebrew>?" — the options are English words of the same part of speech when possible. */
+function buildReverseMcq(rng, w, today, bank, distractorPool) {
+  const samePos = distractorPool.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
+  const pool = samePos.length >= 3 ? samePos : distractorPool;
+  const distractors = shuffle(rng, pool).filter((d) => wordTranslation(d, today, bank) !== w.translation);
+  return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors.slice(0, 6), `"${w.word}" = ${w.translation}. ${w.definition}.`, [], {
+    questionHe: `איזו מילה פירושה "${w.translation}"?`,
+    optionHe: (opt) => wordTranslation(opt, today, bank),
+  });
+}
+
+// Each word gets one of three kinds of question, rotating with each time the
+// word comes back, so a word met two or three times a year is asked about in a
+// different way each time: a gap in a real sentence, its Hebrew meaning, or the
+// English word for a Hebrew meaning.
+const QUIZ_KINDS = ["gap", "meaning", "reverse"];
+
 function buildProgressiveQuiz(day, vocabulary, bank, level, rng) {
   const today = vocabulary[day].words;
   const distractorPool = bank.map((w) => w.word).filter((w) => !today.some((t) => t.word === w));
   const usedQuestions = new Set();
   const questions = today.map((w, i) => {
-    const q = uniqueExampleMcq(rng, w, today, bank, distractorPool, null, level, i, usedQuestions);
+    const seenBefore = vocabulary.slice(0, day).filter((v) => v.words.some((x) => x.word === w.word)).length;
+    const position = bank.findIndex((b) => b.word === w.word);
+    const kind = QUIZ_KINDS[(Math.max(position, i) + seenBefore) % QUIZ_KINDS.length];
+    const other =
+      kind === "meaning"
+        ? buildMeaningMcq(rng, w, bank)
+        : kind === "reverse"
+          ? buildReverseMcq(rng, w, today, bank, distractorPool)
+          : null;
+    // Two of today's words can share a translation; the second then gets a gap question.
+    const q =
+      other && !usedQuestions.has(other.question)
+        ? other
+        : uniqueExampleMcq(rng, w, today, bank, distractorPool, null, level, i, usedQuestions);
     usedQuestions.add(q.question);
     return q;
   });
@@ -654,10 +708,13 @@ function curriculum(levelIdx) {
   return [...byLevel[levelIdx], ...base];
 }
 
+const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER, B1: B1_ORDER };
+
 // --- Build everything for one level ------------------------------------------
 function buildLevel(level, levelIdx) {
   const bankWords = [...WORD_BANKS[level], ...merge(WORD_ROUNDS, level)];
-  const allWords = level === "A1" ? applyCurriculumOrder(bankWords, A1_ORDER, level) : bankWords;
+  const order = CURRICULUM_ORDERS[level];
+  const allWords = order ? applyCurriculumOrder(bankWords, order, level) : bankWords;
   const ctx = {
     verbs: VERBS.filter((v) => v.lvl <= levelIdx),
     adjs: ADJECTIVES.filter((a) => a.lvl <= levelIdx),
@@ -689,9 +746,10 @@ function buildLevel(level, levelIdx) {
     const questions = genDistinct(() => GEN[topic.key](rng, ctx), 3);
     lessons.push({ title: topic.title, explanation: topic.explanation, questions });
   }
-  // The written A1 syllabus takes the first course days; later days keep the
-  // generated rotation until their weeks are written.
-  if (level === "A1") A1_GRAMMAR.forEach((l, d) => (lessons[d] = l));
+  // The written A1 and A2 syllabi take the first course days; later days keep
+  // the generated rotation until their weeks are written.
+  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR }[level] ?? [];
+  written.forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
   // rotating 2026 skill question (second meaning, word family, confusing pair)
@@ -720,6 +778,47 @@ function buildLevel(level, levelIdx) {
   }
 
   return { vocabulary, lessons, quizzes, readings, listenings, speakings };
+}
+
+// --- End-of-level test ----------------------------------------------------------
+// For the levels with a written syllabus: 12 grammar questions taken evenly from
+// the whole course (one per stretch of lessons) and 8 word questions (meaning and
+// reverse, alternating) on words from across the level. Passing it moves the
+// learner up a level (src/data/levelTest.ts has the pass mark).
+const LEVEL_TEST_GRAMMAR = 12;
+const LEVEL_TEST_WORDS = 8;
+const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR };
+
+function buildLevelTest(level, vocabulary) {
+  const written = WRITTEN_SYLLABUS[level]?.();
+  if (!written) return null;
+  const rng = rngFrom(`${level}:level-test`);
+  const used = new Set();
+  const step = written.length / LEVEL_TEST_GRAMMAR;
+  const grammar = Array.from({ length: LEVEL_TEST_GRAMMAR }, (_, k) => {
+    for (let n = Math.floor(k * step); n < Math.floor((k + 1) * step); n++) {
+      const q = written[n].questions.find((x) => !used.has(x.question));
+      if (q) {
+        used.add(q.question);
+        return q;
+      }
+    }
+    throw new Error(`${level} level test: no free grammar question in stretch ${k}`);
+  });
+  const bank = [...new Map(vocabulary.flatMap((v) => v.words).map((w) => [w.word, w])).values()];
+  const pool = bank.map((w) => w.word);
+  const words = [];
+  for (const w of shuffle(rng, bank)) {
+    if (words.length === LEVEL_TEST_WORDS) break;
+    const q =
+      words.length % 2 === 0
+        ? buildMeaningMcq(rng, w, bank)
+        : buildReverseMcq(rng, w, [w], bank, pool.filter((x) => x !== w.word));
+    if (used.has(q.question)) continue;
+    used.add(q.question);
+    words.push(q);
+  }
+  return { questions: [...grammar, ...words] };
 }
 
 // --- Validation: schema + answer sanity --------------------------------------
@@ -753,6 +852,7 @@ function main() {
   // against the current level's bank alone.
   const vocabIndex = {};
   const courseLength = {};
+  const levelTests = {};
   for (let i = 0; i < LEVELS.length; i++) {
     const level = LEVELS[i];
 
@@ -781,6 +881,12 @@ function main() {
     courseLength[level] = Math.ceil(mergedBank.length / 5);
 
     const { vocabulary, lessons, quizzes, readings, listenings, speakings } = buildLevel(level, i);
+    const levelTest = buildLevelTest(level, vocabulary);
+    if (levelTest) {
+      validateQuestionSet(levelTest.questions, LEVEL_TEST_GRAMMAR + LEVEL_TEST_WORDS, `${level} level test`);
+      levelTest.questions.forEach((q, n) => validateQuestion(q, `${level} level test q${n}`));
+      levelTests[level] = levelTest;
+    }
 
     // Validate every generated question, and that each set has the right number
     // of distinct questions.
@@ -819,16 +925,16 @@ function main() {
     // Curated (hand-written) pools, validated to the same standard.
     let readingPool = curatedReadings(level);
     let listeningPool = curatedListenings(level);
-    if (level === "A1") {
+    if (CURRICULUM_ORDERS[level]) {
       // Day d reads pool[d]; order the passages so each course week follows its word theme.
-      const ordered = applyCurriculumOrder(mergedBank, A1_ORDER, level).map((w) => w.word);
+      const ordered = applyCurriculumOrder(mergedBank, CURRICULUM_ORDERS[level], level).map((w) => w.word);
       const weekWords = Array.from({ length: Math.floor(ordered.length / 25) }, (_, w) => ordered.slice(w * 25, w * 25 + 25));
       readingPool = alignToWeeks(readingPool, (r) => `${r.title} ${r.text}`, weekWords, 5);
       listeningPool = alignToWeeks(listeningPool, (l) => l.transcript, weekWords, 5);
     }
-    // A1 has one written round per course day (index = course day), so it replaces the
-    // sentence-chunked pool.
-    const speakingPool = level === "A1" ? A1_SPEAKING : curatedSpeaking(level);
+    // A1 and A2 have one written round per course day (index = course day), so it
+    // replaces the sentence-chunked pool.
+    const speakingPool = { A1: A1_SPEAKING, A2: A2_SPEAKING }[level] ?? curatedSpeaking(level);
     readingPool.forEach((r, d) => {
       if (!r.text || !r.textHe) throw new Error(`${level} curated reading ${d}: missing text`);
       if (!Array.isArray(r.glossary) || r.glossary.length === 0) {
@@ -897,6 +1003,8 @@ function main() {
   writeFileSync(join(OUT_DIR, "vocab-index.json"), JSON.stringify(vocabIndex, null, 0));
   // Lessons in a level's course (five words each); the app offers a restart after the last.
   writeFileSync(join(OUT_DIR, "course-length.json"), JSON.stringify(courseLength, null, 0));
+  // End-of-level tests, for the levels whose course has a written syllabus.
+  writeFileSync(join(OUT_DIR, "level-test.json"), JSON.stringify(levelTests, null, 0));
 
   console.table(summary);
   const total = summary.reduce(
