@@ -1202,4 +1202,238 @@ export const B1_GRAMMAR = [
       gap("She is tired of ___ the same song.", ["hearing", "to hear", "hear", "heard"], 0, "of + ing."),
     ],
   ),
+  // --- Week 25: gerund and infinitive 2 ---------------------------------------
+  lesson(
+    "Remember, forget, stop: to or -ing? (remember, forget, stop)",
+    "remember to + פועל = לא לשכוח לעשות: Remember to lock the door. remember + ing = לזכור משהו שקרה: I remember hearing this song. stop + ing = להפסיק את הפעולה: He stopped walking.",
+    [
+      gap("Remember ___ the door before you leave.", ["to lock", "locking", "lock", "locked"], 0, "לא לשכוח לעשות: remember to lock."),
+      gap("I remember ___ this song when I was small.", ["hearing", "to hear", "hear", "heard"], 0, "זיכרון מהעבר: remember + ing."),
+      gap("He stopped ___ because he was tired.", ["walking", "to walk", "walk", "walked"], 0, "הפסיק ללכת: stop + ing."),
+    ],
+  ),
+  lesson(
+    "Stop to do (stop to)",
+    "stop + to + פועל = לעצור כדי לעשות משהו אחר: We stopped to have a rest. stop + ing = להפסיק לעשות: Please stop talking.",
+    [
+      gap("We stopped ___ a rest.", ["to have", "having", "have", "had"], 0, "עצרנו כדי לנוח: stop to have."),
+      gap("Please stop ___. I can't hear the teacher.", ["talking", "to talk", "talk", "talked"], 0, "להפסיק לדבר: stop + ing."),
+      gap("She stopped ___ a picture of the sea.", ["to take", "taking", "take", "took"], 0, "עצרה כדי לצלם: stop to take."),
+    ],
+  ),
+  lesson(
+    "Try to or try -ing? (try)",
+    "try to + פועל = לנסות לעשות משהו קשה: I tried to open the door. try + ing = לנסות משהו כניסוי: If you can't sleep, try drinking warm milk.",
+    [
+      gap("I tried ___ the door, but it was locked.", ["to open", "opening", "open", "opened"], 0, "ניסיון קשה: try to open."),
+      gap("If you can't sleep, try ___ warm milk.", ["drinking", "to drink", "drink", "drank"], 0, "רעיון לנסות: try + ing."),
+      gap("He tried ___ the heavy box, but he couldn't.", ["to lift", "lifting", "lift", "lifted"], 0, "ניסיון קשה: try to lift."),
+    ],
+  ),
+  lesson(
+    "Want, ask, allow + person + to (פועל + אדם + to)",
+    "אחרי want, ask, tell, allow, invite בא אדם ואז to + פועל: My parents want me to come home early. They allowed us to enter the park.",
+    [
+      gap("My parents want me ___ home early.", ["to come", "come", "coming", "came"], 0, "want + אדם + to."),
+      gap("They allowed us ___ the park.", ["to enter", "enter", "entering", "entered"], 0, "allow + אדם + to."),
+      gap("She asked him ___ the window.", ["to close", "close", "closing", "closed"], 0, "ask + אדם + to."),
+    ],
+  ),
+  lesson(
+    "Let and make: no to (let ו-make)",
+    "אחרי let ו-make בא פועל בסיסי בלי to: My mom let me stay up late. The movie made me cry. They made him clean his room.",
+    [
+      gap("My mom let me ___ up late.", ["stay", "to stay", "staying", "stayed"], 0, "let + אדם + פועל בסיסי."),
+      gap("The movie made me ___.", ["cry", "to cry", "crying", "cried"], 0, "make + אדם + פועל בסיסי."),
+      gap("They made him ___ his room.", ["clean", "to clean", "cleaning", "cleaned"], 0, "make + אדם + פועל בסיסי."),
+    ],
+  ),
+
+  // --- Week 26: modals of deduction -------------------------------------------
+  lesson(
+    "Must be: I am sure (must be)",
+    "כשאנחנו בטוחים שמשהו נכון אומרים must be: She has been working for twelve hours. She must be tired. (אני בטוח שהיא עייפה.)",
+    [
+      gap("She has been working for twelve hours. She ___ tired.", ["must be", "can't be", "isn't", "won't be"], 0, "בטוחים שזה נכון: must be."),
+      gap("He lives in a very big house. He ___ rich.", ["must be", "can't be", "isn't", "won't be"], 0, "מסיקים מהעובדות: must be."),
+      gap("They have been running all day. They ___ hungry.", ["must be", "can't be", "isn't", "won't be"], 0, "must be."),
+    ],
+  ),
+  lesson(
+    "Can't be: I am sure it is not true (can't be)",
+    "כשאנחנו בטוחים שמשהו לא נכון אומרים can't be: He just ate a big lunch. He can't be hungry. (אי אפשר שהוא רעב.)",
+    [
+      gap("He just ate a big lunch. He ___ hungry.", ["can't be", "must be", "should be", "will be"], 0, "בטוחים שזה לא נכון: can't be."),
+      gap("She is only five. She ___ a doctor.", ["can't be", "must be", "should be", "will be"], 0, "can't be."),
+      gap("That ___ the right answer. It makes no sense.", ["can't be", "must be", "should be", "will be"], 0, "can't be."),
+    ],
+  ),
+  lesson(
+    "Might, may, could: perhaps (might, may, could)",
+    "כשלא בטוחים אומרים might, may או could + be: I don't know where he is. He might be at home. She may be late. It could be true.",
+    [
+      gap("I'm not sure where he is. He ___ at home.", ["might be", "must be", "can't be", "has been"], 0, "לא בטוחים: might be."),
+      gap("She isn't here yet. She ___ late.", ["may be", "must be", "can't be", "will be"], 0, "אולי: may be."),
+      gap("It ___ true, but I'm not sure.", ["could be", "must be", "can't be", "will be"], 0, "אולי: could be."),
+    ],
+  ),
+  lesson(
+    "Deduction with -ing (must be doing)",
+    "כשאנחנו מסיקים על משהו שקורה עכשיו: must be + ing. I hear music. Somebody must be playing the piano.",
+    [
+      gap("I hear music. Somebody ___ playing the piano.", ["must be", "must", "can", "might"], 0, "מסיקים על משהו שקורה עכשיו: must be playing."),
+      gap("The lights are on. They ___ watching TV.", ["must be", "must", "can", "might"], 0, "must be watching."),
+      gap("She isn't answering. She ___ sleeping.", ["must be", "must", "can", "might"], 0, "must be sleeping."),
+    ],
+  ),
+  lesson(
+    "How sure am I? (עד כמה בטוח)",
+    "100% בטוח שכן: must. 100% בטוח שלא: can't. אולי: might, may, could. בוחרים לפי כמה אנחנו בטוחים.",
+    [
+      pick("Which sentence means I am sure it is true?", "איזה משפט אומר שאני בטוח שזה נכון?", ["He must be at home.", "He might be at home.", "He may be at home.", "He could be at home."], 0, "must = בטוח."),
+      pick("Which sentence means I am sure it is not true?", "איזה משפט אומר שאני בטוח שזה לא נכון?", ["He can't be at home.", "He might be at home.", "He may be at home.", "He must be at home."], 0, "can't = בטוח שלא."),
+      pick("Which sentence means perhaps?", "איזה משפט אומר אולי?", ["He might be at home.", "He must be at home.", "He can't be at home.", "He is at home now."], 0, "might = אולי."),
+    ],
+  ),
+
+  // --- Week 27: modals in the past --------------------------------------------
+  lesson(
+    "Must have: I am sure it happened (must have)",
+    "אנחנו בטוחים שמשהו קרה בעבר: must have + צורה שלישית. The road is wet. It must have rained last night.",
+    [
+      gap("The road is wet. It ___ rained last night.", ["must have", "must", "should", "can have"], 0, "בטוחים שזה קרה: must have rained."),
+      gap("She isn't here. She ___ forgotten about the party.", ["must have", "must", "should", "can have"], 0, "must have forgotten."),
+      gap("The window is open. Someone ___ come in.", ["must have", "must", "should", "can have"], 0, "must have come."),
+    ],
+  ),
+  lesson(
+    "Can't have: I am sure it did not happen (can't have)",
+    "אנחנו בטוחים שמשהו לא קרה: can't have + צורה שלישית. He can't have seen me. He wasn't there.",
+    [
+      gap("He ___ seen me. He wasn't there.", ["can't have", "must have", "should have", "might"], 0, "בטוחים שלא קרה: can't have seen."),
+      gap("She ___ eaten the cake. It is still on the table.", ["can't have", "must have", "should have", "might"], 0, "can't have eaten."),
+      gap("They ___ arrived yet. The door is still closed.", ["can't have", "must have", "should have", "might"], 0, "can't have arrived."),
+    ],
+  ),
+  lesson(
+    "Might have, could have: perhaps it happened (might have)",
+    "אנחנו לא בטוחים שמשהו קרה: might have או could have + צורה שלישית. She might have missed the bus.",
+    [
+      gap("I don't know why she is late. She ___ missed the bus.", ["might have", "must", "should", "can't"], 0, "אולי קרה: might have missed."),
+      gap("He isn't answering. He ___ lost his phone.", ["could have", "must", "should", "can't"], 0, "אולי: could have lost."),
+      gap("They aren't here. They ___ forgotten the time.", ["may have", "must", "should", "can't"], 0, "אולי: may have forgotten."),
+    ],
+  ),
+  lesson(
+    "Should have: it was a mistake (should have)",
+    "should have + צורה שלישית אומר שהיה צריך לעשות משהו ולא עשינו: You look sick. You should have stayed home. shouldn't have = לא היה צריך לעשות.",
+    [
+      gap("You look sick. You ___ stayed home.", ["should have", "should", "must", "can have"], 0, "היה צריך להישאר: should have stayed."),
+      gap("I'm hungry. I ___ eaten breakfast.", ["should have", "should", "must", "can have"], 0, "should have eaten."),
+      gap("It was a bad idea. We ___ gone there.", ["shouldn't have", "mustn't", "can't", "needn't"], 0, "לא היה צריך ללכת: shouldn't have gone."),
+    ],
+  ),
+  lesson(
+    "Review: modals in the past (חזרה)",
+    "בטוח שקרה: must have. בטוח שלא קרה: can't have. אולי קרה: might/could have. היה צריך: should have. כולם עם צורה שלישית.",
+    [
+      pick("Which sentence means I am sure it happened?", "איזה משפט אומר שאני בטוח שזה קרה?", ["She must have left.", "She might have left.", "She can't have left.", "She should have left."], 0, "must have = בטוח שקרה."),
+      pick("Which sentence means it was a mistake not to do it?", "איזה משפט אומר שזו הייתה טעות לא לעשות?", ["You should have called.", "You must have called.", "You can't have called.", "You might have called."], 0, "should have = היה צריך."),
+      gap("I don't know. He ___ taken the key.", ["might have", "must", "should", "can't"], 0, "אולי: might have taken."),
+    ],
+  ),
+
+  // --- Week 28: must, have to, need to, needn't -------------------------------
+  lesson(
+    "Must: my opinion (must)",
+    "must אומר שאני חושב שזה חשוב מאוד: You must see this movie. It's great! I must call my mom.",
+    [
+      gap("You ___ see this movie. It's great!", ["must", "have", "should to", "need"], 0, "דעה אישית: must."),
+      gap("I ___ call my mom. I miss her.", ["must", "have", "should to", "need"], 0, "must call."),
+      gap("We ___ visit the old city. It is beautiful.", ["must", "have", "should to", "need"], 0, "must visit."),
+    ],
+  ),
+  lesson(
+    "Have to: a rule (have to)",
+    "have to אומר שיש חוק או חובה מבחוץ: Students have to wear a uniform. בעבר: had to. בעתיד: will have to.",
+    [
+      gap("Yesterday I ___ get up early.", ["had to", "have to", "must", "will have to"], 0, "אתמול: had to."),
+      gap("Next week she ___ work on Saturday.", ["will have to", "had to", "must to", "has"], 0, "בעתיד: will have to."),
+      gap("My brother ___ wear a uniform at work.", ["has to", "have to", "must to", "has"], 0, "הנושא יחיד: has to."),
+    ],
+  ),
+  lesson(
+    "Mustn't or don't have to? (mustn't או don't have to)",
+    "mustn't = אסור: You mustn't run near the pool. don't have to = אפשר אבל לא חייבים: It's Sunday, so we don't have to go to school.",
+    [
+      gap("You ___ run near the pool. It's dangerous.", ["mustn't", "don't have to", "needn't", "haven't to"], 0, "אסור: mustn't."),
+      gap("It's Sunday, so we ___ go to school.", ["don't have to", "mustn't", "can't to", "needn't to"], 0, "לא חייבים: don't have to."),
+      pick("Which sentence means it is not allowed?", "איזה משפט אומר שזה אסור?", ["You mustn't run here.", "You don't have to run here.", "You needn't run here.", "You may run here."], 0, "mustn't = אסור."),
+    ],
+  ),
+  lesson(
+    "Need to and needn't (need to ו-needn't)",
+    "need to = צריך: I need to buy milk. needn't או don't need to = לא צריך: You needn't bring food. We have plenty.",
+    [
+      gap("You ___ bring food. We have plenty.", ["needn't", "mustn't", "can't", "don't must"], 0, "לא צריך: needn't."),
+      gap("I ___ to buy some milk.", ["need", "needn't", "mustn't", "must"], 0, "צריך: need to."),
+      gap("She doesn't ___ to come early.", ["need", "needn't", "must", "have"], 0, "אחרי doesn't בא need to."),
+    ],
+  ),
+  lesson(
+    "Needn't have (needn't have + צורה שלישית)",
+    "needn't have + צורה שלישית: עשיתי משהו, אבל לא היה צורך. I needn't have taken an umbrella. It didn't rain.",
+    [
+      pick("Which sentence means I took an umbrella, but it was not necessary?", "איזה משפט אומר שלקחתי מטריה אבל לא היה צורך?", ["I needn't have taken an umbrella.", "I mustn't have taken an umbrella.", "I can't have taken an umbrella.", "I should have taken an umbrella."], 0, "needn't have = עשיתי, אבל לא היה צורך."),
+      gap("We ___ have hurried. The train was late.", ["needn't", "mustn't", "can't", "don't"], 0, "אחרי have + צורה שלישית: needn't have hurried."),
+      gap("She ___ have cooked so much food.", ["needn't", "mustn't", "can't", "doesn't"], 0, "needn't have cooked."),
+    ],
+  ),
+
+  // --- Week 29: used to, would, get used to -----------------------------------
+  lesson(
+    "Used to: past habits (used to)",
+    "used to + פועל מדבר על הרגל או מצב שהיה בעבר ולא קיים היום: I used to play soccer every day. She used to be shy.",
+    [
+      gap("I ___ play soccer every day when I was a boy.", ["used to", "use to", "am used to", "would to"], 0, "הרגל בעבר: used to play."),
+      gap("She ___ be shy, but now she loves to talk.", ["used to", "use to", "is used to", "would to"], 0, "מצב בעבר: used to be."),
+      gap("Did you ___ to have a dog?", ["use", "used", "would", "get"], 0, "בשאלה עם did: use to."),
+    ],
+  ),
+  lesson(
+    "Would for repeated past actions (would)",
+    "would מתאים לפעולה שחזרה על עצמה בעבר: When I was small, we would visit my grandma every Sunday. לא משתמשים ב-would למצב: I would have a bike - שגוי.",
+    [
+      gap("When I was small, we ___ visit my grandma every Sunday.", ["would", "used", "are used", "will"], 0, "פעולה חוזרת בעבר: would visit."),
+      pick("Which sentence is wrong?", "איזה משפט שגוי?", ["I would have a bike when I was ten.", "I used to have a bike when I was ten.", "I had a bike when I was ten.", "We would ride bikes every day."], 0, "have הוא מצב, ולכן אי אפשר would."),
+      gap("Every morning he ___ get up at five and go for a run.", ["would", "used", "is used", "will to"], 0, "would get up."),
+    ],
+  ),
+  lesson(
+    "Be used to: it is normal for me (be used to)",
+    "be used to + ing אומר שאני רגיל למשהו: I am used to getting up early. He is used to the noise.",
+    [
+      gap("I am used to ___ up early.", ["getting", "get", "got", "gets"], 0, "be used to + ing."),
+      gap("He ___ to the noise now. He doesn't mind it.", ["is used", "used", "gets use", "would be"], 0, "is used to the noise."),
+      gap("They are used to ___ in a big city.", ["living", "live", "lived", "lives"], 0, "be used to + ing."),
+    ],
+  ),
+  lesson(
+    "Get used to: becoming normal (get used to)",
+    "get used to + ing אומר שאני מתרגל: It was hard at first, but now I am getting used to living here. בעבר: I got used to it.",
+    [
+      gap("It was hard at first, but now I am getting used to ___ here.", ["living", "live", "to live", "lived"], 0, "get used to + ing."),
+      gap("You will soon get used to ___ the bus.", ["taking", "take", "took", "takes"], 0, "get used to + ing."),
+      gap("After a week she ___ used to the cold.", ["got", "get", "gets", "getting"], 0, "אחרי a week: got used to."),
+    ],
+  ),
+  lesson(
+    "Review: used to, would, be used to (חזרה)",
+    "used to + פועל = הרגל או מצב בעבר. would + פועל = פעולה חוזרת בעבר. be/get used to + ing = להיות רגיל או להתרגל.",
+    [
+      pick("Which sentence means I am now comfortable with it?", "איזה משפט אומר שאני רגיל לזה עכשיו?", ["I am used to the cold.", "I used to cold.", "I would the cold.", "I use to the cold."], 0, "be used to = רגיל."),
+      pick("Which sentence is about a past habit that stopped?", "איזה משפט הוא על הרגל מהעבר שנפסק?", ["I used to swim every day.", "I am used to swim every day.", "I am getting swim every day.", "I used to swimming."], 0, "used to + פועל בסיסי."),
+      gap("We ___ to live near the sea, but now we live in the city.", ["used", "use", "are used", "would"], 0, "used to live."),
+    ],
+  ),
 ];
