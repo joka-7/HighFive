@@ -168,7 +168,11 @@ HighFive/
 │   │   ├── a2-order.mjs
 │   │   ├── a2-speaking.mjs
 │   │   ├── a2-speaking.test.mjs
+│   │   ├── b1-grammar.mjs
+│   │   ├── b1-grammar.test.mjs
 │   │   ├── b1-order.mjs
+│   │   ├── b1-speaking.mjs
+│   │   ├── b1-speaking.test.mjs
 │   │   ├── banks.mjs
 │   │   ├── example-he.mjs
 │   │   ├── exercises-2026.mjs                    # 2026 B2–C1 grammar items and A1–B2 skill quiz questions (second meanings,…
@@ -182,7 +186,13 @@ HighFive/
 │   │   ├── passages-extra14.mjs
 │   │   ├── passages-extra15.mjs
 │   │   ├── passages-extra16.mjs
+│   │   ├── passages-extra17.mjs
+│   │   ├── passages-extra18.mjs
+│   │   ├── passages-extra19.mjs
 │   │   ├── passages-extra2.mjs
+│   │   ├── passages-extra20.mjs
+│   │   ├── passages-extra21.mjs
+│   │   ├── passages-extra22.mjs
 │   │   ├── passages-extra3.mjs
 │   │   ├── passages-extra4.mjs
 │   │   ├── passages-extra5.mjs
