@@ -1061,4 +1061,239 @@ export const C1_GRAMMAR = [
       gap("I have two brothers, both of ___ are doctors.", ["whom", "who", "which", "them"], 0, "both of whom."),
     ],
   ),
+
+  // --- Week 22: sentence relatives and non-defining clauses -------------------
+  lesson(
+    "Non-defining relative clauses (משפטי זיקה לא מגדירים)",
+    "משפט לא מגדיר מוסיף מידע נוסף ומופרד בפסיקים: My brother, who lives abroad, is a doctor. אי אפשר להשתמש ב-that ואי אפשר להשמיט את הכינוי. בלי פסיקים המשמעות משתנה.",
+    [
+      gap("My brother, ___ lives abroad, is a doctor.", ["who", "that", "what", "whose he"], 0, "לא מגדיר: who ולא that."),
+      gap("The tower, ___ was built in 1900, is closed today.", ["which", "that", "what", "who"], 0, "לא מגדיר: which."),
+      pick("In which sentence is the clause needed to know who is meant?", "באיזה משפט הפסוקית הכרחית?", ["The man who called is my uncle.", "My uncle, who called, is a doctor.", "The city, which I love, is big.", "My son, who is tall, is here."], 0, "מגדיר: בלי פסיקים."),
+    ],
+  ),
+  lesson(
+    "Sentence relatives with which (which על כל המשפט)",
+    "which יכול להתייחס לכל המשפט הקודם: He passed the exam, which surprised everyone. The train was late, which made us miss the meeting. לפניו תמיד פסיק.",
+    [
+      gap("He passed the exam, ___ surprised everyone.", ["which", "that", "what", "who"], 0, "which על כל המשפט."),
+      gap("The train was late, ___ made us miss the meeting.", ["which", "what", "that", "it"], 0, "which על כל המשפט."),
+      gap("She never complains, ___ I admire.", ["which", "what", "that", "who"], 0, "which = העובדה שהיא לא מתלוננת."),
+    ],
+  ),
+  lesson(
+    "What, whatever and whoever (what, whatever ו-whoever)",
+    "what = הדבר ש: I don't understand what you mean. whatever = כל דבר ש: Do whatever you like. whoever = מי ש: Whoever finishes first wins. wherever, whenever, however דומים.",
+    [
+      gap("I don't understand ___ you mean.", ["what", "that", "which", "who"], 0, "what = הדבר ש."),
+      gap("Do ___ you like; I don't mind.", ["whatever", "whoever", "whenever", "however"], 0, "whatever = כל דבר."),
+      gap("___ finishes first wins the prize.", ["Whoever", "Whatever", "Whichever of", "However"], 0, "whoever = מי ש."),
+    ],
+  ),
+  lesson(
+    "Wherever, whenever and however (wherever ועוד)",
+    "wherever = בכל מקום ש: Sit wherever you like. whenever = בכל פעם ש. however + תואר: However hard I try, I fail.",
+    [
+      gap("Call me ___ you need help.", ["whenever", "whoever", "whatever of", "wherever"], 0, "whenever = בכל פעם ש."),
+      gap("Sit ___ you like.", ["wherever", "whatever", "whoever", "however"], 0, "wherever = בכל מקום."),
+      gap("___ hard I try, I can't open it.", ["However", "Whenever", "Whoever", "Wherever"], 0, "However hard = גם אם."),
+    ],
+  ),
+  lesson(
+    "Review: relative clauses (חזרה: משפטי זיקה)",
+    "סיכום: מגדיר בלי פסיקים, לא מגדיר עם פסיקים, which על כל המשפט, what ו-whatever לדברים כלליים. ב-who ו-which בחרו לפי הסוג וההקשר.",
+    [
+      gap("She won the race, ___ made her proud.", ["which", "what", "that", "who"], 0, "which על כל המשפט."),
+      gap("I'll go ___ you go.", ["wherever", "whoever", "whatever", "however"], 0, "wherever."),
+      gap("This is exactly ___ I wanted.", ["what", "which", "who", "whom"], 0, "what I wanted."),
+    ],
+  ),
+
+  // --- Week 23: nominalization ------------------------------------------------
+  lesson(
+    "From verbs to nouns (מפועל לשם עצם)",
+    "בכתיבה רשמית הופכים פעולה לשם עצם: decide → decision, arrive → arrival, develop → development, fail → failure. כך המשפט נשמע מקצועי: The decision surprised us, ולא We decided suddenly and it surprised us.",
+    [
+      gap("The ___ of the new manager surprised us.", ["arrival", "arrive", "arriving", "arrived"], 0, "arrival = שם עצם."),
+      gap("Their ___ to act caused the problem.", ["failure", "fail", "failing", "failed"], 0, "failure to act."),
+      gap("This ___ will help the whole country.", ["development", "develop", "developing", "developed"], 0, "development."),
+    ],
+  ),
+  lesson(
+    "From adjectives to nouns (מתואר לשם עצם)",
+    "תארים הופכים לשמות עצם: important → importance, able → ability, safe → safety, strong → strength. We understand the importance of sleep.",
+    [
+      gap("We understand the ___ of good sleep.", ["importance", "important", "importantly", "import"], 0, "importance."),
+      gap("The ___ of the bridge worries me.", ["safety", "safe", "safely", "saves"], 0, "safety."),
+      gap("She was admired for her ___ and courage.", ["strength", "strong", "strongly", "stronger"], 0, "strength."),
+    ],
+  ),
+  lesson(
+    "Noun phrases that replace clauses (צירוף שם במקום פסוקית)",
+    "במקום פסוקית אפשר לכתוב צירוף שם: Because prices rose, people bought less → The rise in prices made people buy less. הצורה קצרה ואקדמית.",
+    [
+      gap("The ___ in prices made people buy less.", ["rise", "rising", "rose", "raise"], 0, "The rise in prices."),
+      gap("The ___ of the road caused delays.", ["closure", "closing it", "closed", "close"], 0, "closure."),
+      pick("Which sentence is more formal?", "איזה משפט רשמי יותר?", ["The increase in demand caused higher prices.", "Demand went up so prices went up.", "People wanted more so it cost more.", "It cost more as they wanted it."], 0, "שם עצם = סגנון רשמי."),
+    ],
+  ),
+  lesson(
+    "Verb + noun collocations from nominalization (פועל + שם)",
+    "עם שמות עצם אלה משתמשים בפעלים: make a decision, reach an agreement, give an explanation, take action, show improvement. הם חלק מהסגנון הרשמי.",
+    [
+      gap("The committee will ___ a decision tomorrow.", ["make", "do", "take", "put"], 0, "make a decision."),
+      gap("They finally ___ an agreement.", ["reached", "made up", "did", "took"], 0, "reach an agreement."),
+      gap("We must ___ action now.", ["take", "make", "do", "give"], 0, "take action."),
+    ],
+  ),
+  lesson(
+    "Review: nominalization (חזרה: שמות עצם)",
+    "הפיכה לשם עצם נותנת סגנון רשמי וקצר. אל תפריזו: שני שמות עצם רצופים עלולים להיות כבדים. תמיד בדקו שהמשפט עדיין ברור.",
+    [
+      gap("The ___ of the project was a surprise.", ["success", "succeed", "successful", "successfully"], 0, "success = שם עצם."),
+      gap("There was a sharp ___ in sales.", ["increase", "increasing", "increased", "increases"], 0, "an increase."),
+      gap("Their ___ with the plan was clear.", ["disagreement", "disagree", "disagreeing", "disagreed"], 0, "disagreement."),
+    ],
+  ),
+
+  // --- Week 24: complex noun phrases ------------------------------------------
+  lesson(
+    "Order of adjectives (סדר התארים)",
+    "סדר רגיל: דעה, גודל, גיל, צורה, צבע, מוצא, חומר, מטרה + שם: a beautiful small old round red wooden table. בדרך כלל לא משתמשים ביותר משלושה.",
+    [
+      pick("Which phrase is in the correct order?", "איזה צירוף בסדר נכון?", ["a lovely old wooden house", "a wooden old lovely house", "an old lovely wooden house", "a wooden lovely old house"], 0, "דעה, גיל, חומר."),
+      pick("Which phrase is correct? (car)", "איזה צירוף נכון?", ["a small red car", "a red small car", "a car small red", "a red car small"], 0, "גודל לפני צבע."),
+      pick("Which phrase is correct? (table)", "איזה צירוף נכון?", ["a large round table", "a round large table", "a table large round", "a round table large"], 0, "גודל לפני צורה."),
+    ],
+  ),
+  lesson(
+    "Noun + noun and compound nouns (צירופי שם עם שם)",
+    "שם עצם יכול לתאר שם אחר: a car park, a bus driver, a stone wall, a three-hour meeting. אחרי מספר כצירוף המילה בלי s: a ten-minute walk, ולא a ten-minutes walk.",
+    [
+      gap("It was a three-___ meeting.", ["hour", "hours", "hour's", "houring"], 0, "three-hour: בלי s."),
+      gap("We took a ten-___ walk.", ["minute", "minutes", "minute's", "minuting"], 0, "ten-minute walk."),
+      gap("He is a bus ___.", ["driver", "drive", "driving", "drove"], 0, "bus driver."),
+    ],
+  ),
+  lesson(
+    "Post-modification: prepositional phrases and clauses (תיאור אחרי שם)",
+    "אפשר להוסיף מידע אחרי שם עצם: the woman in the red coat, the books on the table, the people waiting outside, the plan agreed last week. כך מתארים בלי משפט שלם.",
+    [
+      gap("The woman ___ the red coat is my aunt.", ["in", "at", "of", "with in"], 0, "in the red coat."),
+      gap("The people ___ outside look tired.", ["waiting", "wait", "waited", "to waiting"], 0, "waiting outside."),
+      gap("The plan ___ last week was changed.", ["agreed", "agreeing", "agree", "to agree"], 0, "agreed last week."),
+    ],
+  ),
+  lesson(
+    "Showing ownership (שייכות)",
+    "'s לאדם או בעל חיים: my friend's car. of לדברים: the door of the room. אפשר גם: a friend of mine. Sunday's meeting לזמן ו-the company's profits לארגון.",
+    [
+      gap("A friend ___ mine called yesterday.", ["of", "from", "to", "with"], 0, "a friend of mine."),
+      gap("The ___ report was clear.", ["company's", "company", "companies", "of company"], 0, "the company's report."),
+      gap("I forgot the name of the street ___.", ["of the hotel", "hotel's", "hotels", "of hotel"], 0, "of לדבר."),
+    ],
+  ),
+  lesson(
+    "Review: noun phrases (חזרה: צירופי שם)",
+    "בנו צירוף בהדרגה: מגדיר, תיאור לפני, שם, תיאור אחרי. אל תוסיפו יותר מדי: משפט ברור עדיף על צירוף ארוך מאוד.",
+    [
+      pick("Which phrase is correct?", "איזה צירוף נכון?", ["a beautiful old stone bridge", "a stone old beautiful bridge", "an old beautiful stone bridge", "a bridge stone old beautiful"], 0, "דעה, גיל, חומר."),
+      gap("It was a two-___ journey.", ["day", "days", "day's", "dayed"], 0, "two-day journey."),
+      gap("The students ___ the test were happy.", ["who passed", "passed it were", "pass the", "passing that"], 0, "who passed the test."),
+    ],
+  ),
+
+  // --- Week 25: articles and determiners: finer points ------------------------
+  lesson(
+    "A, an and the: first and second mention (a ו-the)",
+    "a / an כשמזכירים לראשונה, the כשמזכירים שוב או כשהדבר ידוע: I saw a man. The man was carrying a bag. the גם כשיש רק אחד: the sun, the moon, the government.",
+    [
+      gap("I saw a man. ___ man was carrying a bag.", ["The", "A", "An", "Some"], 0, "הזכרה שנייה: the."),
+      gap("___ sun rises in the east.", ["The", "A", "An", "Some"], 0, "יחיד בעולם: the."),
+      gap("She bought ___ umbrella and a hat.", ["an", "a", "the", "some of"], 0, "an לפני תנועה."),
+    ],
+  ),
+  lesson(
+    "No article: general ideas (בלי תווית)",
+    "בלי תווית מדברים בכלל: Life is hard. Children need love. I like music. עם תווית מדברים על דבר מסוים: The music at the party was loud. בלי the גם בשמות מקומות רבים ובארוחות.",
+    [
+      gap("___ children need love and attention.", ["", "The", "A", "An"], 0, "כלל: בלי תווית."),
+      gap("___ music at the party was too loud.", ["The", "A", "An", ""], 0, "מסוים: the."),
+      gap("We had ___ dinner at eight.", ["", "the", "a", "an"], 0, "ארוחות: בלי תווית."),
+    ],
+  ),
+  lesson(
+    "The with groups and unique things (the עם קבוצות)",
+    "the עם דברים יחידים בעולם וקבוצות: the sun, the moon, the rich, the elderly, the police. בלי the עם רוב השמות הכלליים: Life is hard. I like cats.",
+    [
+      gap("___ moon is very bright tonight.", ["The", "A", "An", ""], 0, "יחיד בעולם: the moon."),
+      gap("___ rich should help the poor.", ["The", "A", "", "An"], 0, "the + תואר = קבוצה."),
+      gap("She works with ___ elderly.", ["the", "a", "an", ""], 0, "the elderly = קבוצה."),
+    ],
+  ),
+  lesson(
+    "Determiners: this, that, such and what (מגדירים)",
+    "this / that / these / those מצביעים. such + שם: such a good idea. what + שם: What a surprise! quite a / rather a: quite a long way. such מדגיש: She is such a kind person.",
+    [
+      gap("She is ___ a kind person.", ["such", "so", "very", "too"], 0, "such a kind person."),
+      gap("___ a surprise to see you here!", ["What", "How", "Such of", "So"], 0, "What a surprise!"),
+      gap("It was quite ___ long way.", ["a", "an", "the", "some"], 0, "quite a long way."),
+    ],
+  ),
+  lesson(
+    "Review: articles and determiners (חזרה)",
+    "בדקו: האם הדבר ידוע לשומע? האם מדובר בכלל או במסוים? האם שם הוא יחיד בעולם? לפי זה בחרו a, the או כלום.",
+    [
+      gap("I'd like ___ glass of water, please.", ["a", "the", "an", "some of"], 0, "הזכרה ראשונה."),
+      gap("He plays ___ guitar very well.", ["the", "a", "an", ""], 0, "נגינה: the guitar."),
+      gap("___ life is full of surprises.", ["", "The", "A", "An"], 0, "כללי: בלי תווית."),
+    ],
+  ),
+
+  // --- Week 26: quantifiers and agreement -------------------------------------
+  lesson(
+    "Much, many, a lot of and plenty of (הרבה)",
+    "much עם שם בלתי ניתן לספירה (בשאלות ושלילה), many עם ניתן לספירה, a lot of ו-plenty of בשניהם. a great deal of ו-a large number of רשמיים: a great deal of money, a large number of people.",
+    [
+      gap("There isn't ___ time left.", ["much", "many", "a few", "few"], 0, "time: לא ניתן לספירה."),
+      gap("A large ___ of people attended.", ["number", "amount", "deal", "piece"], 0, "a large number of."),
+      gap("She spent a great ___ of money.", ["deal", "number", "piece", "many"], 0, "a great deal of money."),
+    ],
+  ),
+  lesson(
+    "Few, little, a few and a little (מעט)",
+    "a few / a little = יש מעט (חיובי): I have a few friends. few / little = כמעט אין (שלילי): Few people came. little time. fewer עם ניתן לספירה, less עם לא ניתן לספירה.",
+    [
+      gap("I have ___ friends here, so I'm happy.", ["a few", "few", "little", "a little"], 0, "a few = יש מעט."),
+      gap("___ people came to the show; it was nearly empty.", ["Few", "A few", "A little", "Many"], 0, "few = כמעט אין."),
+      gap("We need ___ time to finish.", ["less", "fewer", "a few", "many"], 0, "less + לא ניתן לספירה."),
+    ],
+  ),
+  lesson(
+    "Agreement with collective nouns (התאמה עם שמות קבוצה)",
+    "שמות כמו team, family, government, committee מקבלים פועל יחיד (הקבוצה כיחידה) או רבים (חברים בנפרד, בעיקר בבריטית): The team is ready. The team are arguing. מותר לשניהם.",
+    [
+      gap("The committee ___ made its decision.", ["has", "have to", "having", "are having"], 0, "יחיד: has."),
+      gap("The police ___ looking for him.", ["are", "is", "was", "has"], 0, "police = רבים."),
+      gap("The news ___ good.", ["is", "are", "were", "have"], 0, "news = יחיד."),
+    ],
+  ),
+  lesson(
+    "Agreement with either, neither and each (either, neither ו-each)",
+    "each, every, either, neither + פועל יחיד: Each student has a book. Neither of them was late. either … or / either … or: הפועל מתאים לקרוב: Either the teacher or the students were ready.",
+    [
+      gap("Each student ___ a book.", ["has", "have", "are having", "having"], 0, "each + יחיד."),
+      gap("Neither of them ___ late.", ["was", "were", "are", "have been"], 0, "neither of + יחיד."),
+      gap("Either the teacher or the students ___ ready.", ["were", "was", "is", "has been"], 0, "הפועל מתאים לקרוב."),
+    ],
+  ),
+  lesson(
+    "Review: quantifiers and agreement (חזרה)",
+    "הרבה, מעט, חלק: בחרו לפי סוג השם (ספירה או לא). בהתאמה בדקו את הנושא האמיתי, לא את המילה שלידו: The box of apples is heavy.",
+    [
+      gap("The box of apples ___ heavy.", ["is", "are", "were", "have"], 0, "הנושא box."),
+      gap("There are ___ people here than I expected.", ["fewer", "less", "little", "much"], 0, "fewer people."),
+      gap("Everyone ___ to leave early.", ["wants", "want", "wanting", "are wanting"], 0, "everyone + יחיד."),
+    ],
+  ),
 ];
