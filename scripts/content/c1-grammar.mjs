@@ -1087,7 +1087,7 @@ export const C1_GRAMMAR = [
     [
       gap("I don't understand ___ you mean.", ["what", "that", "which", "who"], 0, "what = הדבר ש."),
       gap("Do ___ you like; I don't mind.", ["whatever", "whoever", "whenever", "however"], 0, "whatever = כל דבר."),
-      gap("___ finishes first wins the prize.", ["Whoever", "Whatever", "Whichever of", "However"], 0, "whoever = מי ש."),
+      gap("___ finishes first wins the prize.", ["Whoever", "Whatever", "Whenever", "However"], 0, "whoever = מי ש."),
     ],
   ),
   lesson(
@@ -1294,6 +1294,241 @@ export const C1_GRAMMAR = [
       gap("The box of apples ___ heavy.", ["is", "are", "were", "have"], 0, "הנושא box."),
       gap("There are ___ people here than I expected.", ["fewer", "less", "little", "much"], 0, "fewer people."),
       gap("Everyone ___ to leave early.", ["wants", "want", "wanting", "are wanting"], 0, "everyone + יחיד."),
+    ],
+  ),
+
+  // --- Week 27: comparisons and correlatives ----------------------------------
+  lesson(
+    "Comparatives with modifiers (השוואה עם מילות חיזוק)",
+    "אפשר לחזק או להחליש השוואה: much / far / a lot bigger, slightly / a bit smaller, nowhere near as good. כך מדגישים את גודל ההבדל.",
+    [
+      gap("This phone is ___ better than the old one.", ["much", "very", "more", "most"], 0, "much better."),
+      gap("The new road is only ___ shorter.", ["slightly", "very much", "far", "a lot of"], 0, "slightly shorter: הבדל קטן."),
+      gap("Her second film was nowhere ___ as good as her first.", ["near", "close", "like", "same"], 0, "nowhere near as good as."),
+    ],
+  ),
+  lesson(
+    "The more … the more (ככל ש… כך)",
+    "ככל ש… כך: The more you practice, the better you get. The sooner, the better. The harder he worked, the more tired he felt. בשני החלקים באה צורת ההשוואה.",
+    [
+      gap("The more you practice, the ___ you get.", ["better", "best", "good", "more good"], 0, "the more …, the better."),
+      gap("The sooner we leave, the ___ we arrive.", ["earlier", "early", "soonest", "more early"], 0, "the sooner …, the earlier."),
+      gap("The harder he worked, the ___ tired he felt.", ["more", "most", "much", "very"], 0, "the harder …, the more tired."),
+    ],
+  ),
+  lesson(
+    "As … as and the same as (as … as ו-the same as)",
+    "as + תואר + as מבטא שוויון: She is as tall as her brother. not as … as = פחות. the same as, similar to, different from: Your bag is the same as mine. twice as much as: He earns twice as much as I do.",
+    [
+      gap("She is as tall ___ her brother.", ["as", "than", "like", "that"], 0, "as … as."),
+      gap("Your bag is the same ___ mine.", ["as", "than", "like", "that"], 0, "the same as."),
+      gap("He earns twice as ___ as I do.", ["much", "more", "many", "most"], 0, "twice as much as."),
+    ],
+  ),
+  lesson(
+    "Superlatives and by far (הכי)",
+    "superlative עם the: the most important. אפשר לחזק: by far the best, easily the biggest, one of the best. the second / third + superlative: the second largest city.",
+    [
+      gap("This is by far ___ best restaurant in town.", ["the", "a", "an", "most"], 0, "by far the best."),
+      gap("It is one of the ___ films I have ever seen.", ["best", "better", "good", "most good"], 0, "one of the best."),
+      gap("It is the second ___ city in the country.", ["largest", "larger", "large", "most large"], 0, "the second largest."),
+    ],
+  ),
+  lesson(
+    "Review: comparisons (חזרה: השוואות)",
+    "סיכום: much / slightly עם השוואה, the more … the more, as … as, the same as, by far the best. בדקו שהצורה מתאימה: השוואה לשני דברים, ו-the + צורת שיא לכמה.",
+    [
+      gap("This test was ___ worse than the last one.", ["much", "very", "most", "more of"], 0, "much worse."),
+      gap("The longer I wait, the ___ I feel.", ["worse", "worst", "bad", "more bad"], 0, "the longer …, the worse."),
+      gap("He is not as old ___ he looks.", ["as", "than", "like", "so"], 0, "not as old as."),
+    ],
+  ),
+
+  // --- Week 28: adverbs, position and meaning ---------------------------------
+  lesson(
+    "Adverbs of frequency and their position (תארי תדירות)",
+    "תארי תדירות באים לפני הפועל הראשי ואחרי be: She always arrives early. He is never late. I have often seen him. באנגלית רשמית אפשר: Occasionally, we meet for lunch.",
+    [
+      gap("She ___ arrives early.", ["always", "always is", "is always", "are always"], 0, "לפני הפועל הראשי."),
+      gap("He is ___ late.", ["never", "never is", "does never", "no"], 0, "אחרי be."),
+      gap("I have ___ seen him there.", ["often", "seen often", "been often", "often to"], 0, "after have: often seen."),
+    ],
+  ),
+  lesson(
+    "Adverbs that change meaning with position (מיקום משנה משמעות)",
+    "only, just, even, almost ממוקמים ליד המילה שהם מתארים: I only ate bread (לא עשיתי דבר אחר). I ate only bread (לא אכלתי דבר אחר). Even he was surprised. Almost everyone came.",
+    [
+      pick("Which sentence means: only one person came?", "איזה משפט: רק אדם אחד הגיע?", ["Only I came.", "I only came.", "I came only.", "Came only I."], 0, "only לפני I."),
+      gap("___ everyone came to the party.", ["Almost", "Most of", "Nearly of", "Mostly of"], 0, "almost everyone."),
+      gap("___ the teacher was surprised by the result.", ["Even", "Ever", "Else", "Yet"], 0, "even = אפילו."),
+    ],
+  ),
+  lesson(
+    "Adverbs of degree: quite, rather, fairly and pretty (מידה)",
+    "fairly = די (חיובי), quite = די / ממש, rather = יותר מהצפוי (לרוב שלילי), pretty = די (לא רשמי). The film was rather long. It was a fairly good book. אחרי quite אפשר a: quite a long way.",
+    [
+      gap("The film was ___ long; I got bored.", ["rather", "fairly", "slightly", "a little of"], 0, "rather = יותר מהצפוי."),
+      gap("It was a ___ good book, but not great.", ["fairly", "rather of", "much", "very of"], 0, "fairly = די."),
+      gap("We walked ___ a long way.", ["quite", "fairly", "pretty", "rather of"], 0, "quite a long way."),
+    ],
+  ),
+  lesson(
+    "Sentence adverbs (תארי פועל למשפט)",
+    "unfortunately, fortunately, obviously, apparently, surprisingly, clearly מתייחסים לכל המשפט ובאים בתחילתו, עם פסיק: Unfortunately, the flight was cancelled. Apparently, he left early.",
+    [
+      gap("___, the flight was cancelled.", ["Unfortunately", "Unfortunate", "Unhappy", "Unfairly"], 0, "תואר פועל למשפט."),
+      gap("___, he left early; nobody saw him go.", ["Apparently", "Apparent", "Appears", "Appearing"], 0, "apparently = כנראה."),
+      gap("___, nobody was hurt in the accident.", ["Fortunately", "Fortunate", "Fortune", "Fortunes"], 0, "fortunately."),
+    ],
+  ),
+  lesson(
+    "Review: adverbs (חזרה: תארי פועל)",
+    "סיכום: מיקום תדירות, only / even ליד המילה, מידה, ותארי פועל למשפט. מיקום שונה יכול לשנות את המשמעות.",
+    [
+      gap("He is ___ on time; he is very reliable.", ["always", "always to", "never of", "ever"], 0, "always."),
+      gap("It was ___ a difficult exam.", ["quite", "very of", "much", "too of"], 0, "quite a difficult exam."),
+      gap("___, the road was closed, so we turned back.", ["Obviously", "Obvious", "Clear", "Clearer"], 0, "obviously."),
+    ],
+  ),
+
+  // --- Week 29: contrast and concession ---------------------------------------
+  lesson(
+    "Although, though and even though (למרות ש)",
+    "although / though / even though + משפט: Although it rained, we went out. even though חזק יותר. though גם בסוף משפט: It was cheap. I didn't buy it, though. אחריהם לא באה but.",
+    [
+      gap("___ it rained, we went out.", ["Although", "Despite", "However", "But"], 0, "although + משפט."),
+      gap("___ though he was tired, he kept working.", ["Even", "Ever", "Else", "Yet"], 0, "even though."),
+      gap("It was cheap. I didn't buy it, ___.", ["though", "despite", "although", "yet"], 0, "though בסוף משפט."),
+    ],
+  ),
+  lesson(
+    "Despite and in spite of (למרות)",
+    "despite / in spite of + שם עצם או ing: Despite the rain, we went out. In spite of being tired, he kept going. אפשר גם despite the fact that + משפט.",
+    [
+      gap("___ the rain, we went out.", ["Despite", "Although", "However", "Even though"], 0, "despite + שם."),
+      gap("In ___ of being tired, he kept going.", ["spite", "despite", "case", "fact"], 0, "in spite of."),
+      gap("Despite the ___ that he was ill, he came.", ["fact", "case", "point", "thing"], 0, "despite the fact that."),
+    ],
+  ),
+  lesson(
+    "However, nevertheless and on the other hand (אולם)",
+    "however, nevertheless, nonetheless, yet, on the other hand פותחים משפט ומבטאים ניגוד: The plan is risky. However, it could work. הם באים אחרי נקודה או נקודה פסיק, עם פסיק אחריהם.",
+    [
+      gap("The plan is risky. ___, it could work.", ["However", "Although", "Despite", "Because"], 0, "However = אולם."),
+      gap("It was expensive. ___, we bought it.", ["Nevertheless", "Because", "Although", "Despite"], 0, "nevertheless."),
+      gap("The job pays well. On the other ___, it is stressful.", ["hand", "side", "way", "time"], 0, "on the other hand."),
+    ],
+  ),
+  lesson(
+    "While, whereas and but (בעוד ש)",
+    "while / whereas מנגידים שני דברים: Some people prefer cities, whereas others like villages. He is quiet, while his sister is loud. but ו-yet פשוטים יותר. as + תואר + as: Tired as he was, he kept going.",
+    [
+      gap("Some people like cities, ___ others like villages.", ["whereas", "despite", "so", "because"], 0, "whereas = בעוד ש."),
+      gap("He is quiet, ___ his sister is very loud.", ["while", "because", "so", "since"], 0, "while = בעוד ש."),
+      gap("Tired ___ he was, he kept going.", ["as", "so", "than", "like"], 0, "Tired as he was."),
+    ],
+  ),
+  lesson(
+    "Review: contrast (חזרה: ניגוד)",
+    "סיכום: although + משפט, despite + שם / ing, however בתחילת משפט, whereas / while להשוואה. אל תשלבו although ו-but באותו משפט.",
+    [
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["Although it was late, we kept working.", "Although it was late, but we kept working.", "Despite it was late, we kept working.", "In spite it was late, we kept working."], 0, "although בלי but."),
+      gap("___ his age, he runs every day.", ["Despite", "Although", "Even though", "While"], 0, "despite + שם."),
+      gap("The first test was easy; ___, the second was hard.", ["however", "although", "despite", "because"], 0, "however."),
+    ],
+  ),
+
+  // --- Week 30: cause, result and purpose -------------------------------------
+  lesson(
+    "Because, since, as and for (כי)",
+    "because הכי נפוץ, since / as כשהסיבה ידועה: Since it was late, we left. for רשמי וספרותי: He was tired, for he had worked all day. because of / due to / + שם.",
+    [
+      gap("___ it was late, we left.", ["Since", "Despite", "Although", "While"], 0, "since = מכיוון ש."),
+      gap("The match was cancelled ___ of the weather.", ["because", "due", "since", "as"], 0, "because of."),
+      gap("He was tired, ___ he had worked all day.", ["for", "of", "so", "about"], 0, "for = כי (רשמי)."),
+    ],
+  ),
+  lesson(
+    "Therefore, consequently and as a result (לכן)",
+    "therefore, consequently, as a result, thus, hence מציינים תוצאה: Prices rose. As a result, fewer people bought cars. Therefore, the company lost money. הם באים בתחילת משפט, עם פסיק.",
+    [
+      gap("Prices rose. As a ___, fewer people bought cars.", ["result", "reason", "cause", "result of"], 0, "as a result."),
+      gap("He did not train. ___, he lost the race.", ["Consequently", "Although", "Despite", "Since"], 0, "consequently = כתוצאה."),
+      gap("The shop was closed; ___, we went home.", ["therefore", "although", "because", "despite"], 0, "therefore = לכן."),
+    ],
+  ),
+  lesson(
+    "So … that and such … that (כל כך ש)",
+    "so + תואר + that: The film was so long that I fell asleep. such + (תואר) + שם + that: It was such a long film that I fell asleep. so much / so many + that.",
+    [
+      gap("The film was ___ long that I fell asleep.", ["so", "such", "too", "very of"], 0, "so + תואר."),
+      gap("It was ___ a long film that I fell asleep.", ["such", "so", "too", "very"], 0, "such a + שם."),
+      gap("There were so ___ people that we could not move.", ["many", "much", "more", "most"], 0, "so many people."),
+    ],
+  ),
+  lesson(
+    "Purpose: in order to, so that and lest (מטרה)",
+    "to / in order to / so as to + פועל; so that + משפט: I left early so that I wouldn't be late. אחרי so that מודל: can / could / will / would. for + ing לתפקיד כללי: This tool is for cutting.",
+    [
+      gap("I left early so ___ I wouldn't be late.", ["that", "to", "for", "as"], 0, "so that + משפט."),
+      gap("She spoke slowly ___ order to be understood.", ["in", "for", "of", "at"], 0, "in order to."),
+      gap("This tool is ___ cutting wood.", ["for", "to", "so", "in"], 0, "for + ing."),
+    ],
+  ),
+  lesson(
+    "Review: cause, result and purpose (חזרה)",
+    "סיכום: because / since / as לסיבה; therefore / as a result לתוצאה; so … that / such … that לדרגה; to / so that למטרה. התאימו את הרישום לסגנון.",
+    [
+      gap("___ the heavy rain, the match was cancelled.", ["Because of", "Because", "Although", "As"], 0, "because of + שם."),
+      gap("It was ___ a hot day that we stayed inside.", ["such", "so", "too", "very"], 0, "such a hot day."),
+      gap("We saved money so ___ we could travel.", ["that", "to", "for", "in"], 0, "so that we could."),
+    ],
+  ),
+
+  // --- Week 31: addition, sequence and summary --------------------------------
+  lesson(
+    "Addition: moreover, furthermore and besides (בנוסף)",
+    "moreover, in addition, besides, what is more מוסיפים נקודה חזקה: The plan is cheap. Moreover, it is fast. in addition to + שם / ing.",
+    [
+      gap("The plan is cheap. ___, it is fast.", ["Moreover", "Despite", "Although", "Unless"], 0, "Moreover = יתרה מזו."),
+      gap("In ___ to his salary, he gets a bonus.", ["addition", "adding", "add", "added"], 0, "in addition to."),
+      gap("I'm too tired. ___, it is late.", ["Besides", "Despite", "Although", "Whereas"], 0, "besides = חוץ מזה."),
+    ],
+  ),
+  lesson(
+    "Sequence: first, then and finally (רצף)",
+    "firstly, secondly, next, then, after that, finally, lastly מסדרים רעיונות או שלבים: First, open the box. Next, check the parts. Finally, press the button. at first = בהתחלה.",
+    [
+      gap("___, open the box. Next, check the parts.", ["First", "Finally", "Lastly", "Next"], 0, "First."),
+      gap("___, press the button and wait.", ["Finally", "Firstly", "At first", "In first"], 0, "Finally."),
+      gap("At ___, I did not like the job; now I love it.", ["first", "end", "last of", "once of"], 0, "at first."),
+    ],
+  ),
+  lesson(
+    "Giving examples (לתת דוגמאות)",
+    "for example, for instance, such as, like, in particular, namely: Many animals, such as dogs, are friendly. Some fruits, for example apples, are cheap. in particular = במיוחד.",
+    [
+      gap("Many fruits, ___ apples, are cheap.", ["such as", "so as", "as such", "like of"], 0, "such as."),
+      gap("I like sports, in ___ swimming.", ["particular", "special", "single", "mind"], 0, "in particular."),
+      gap("Some jobs, for ___, need a degree.", ["example", "idea", "case", "cases"], 0, "for example."),
+    ],
+  ),
+  lesson(
+    "Summing up (לסכם)",
+    "in conclusion, to sum up, in short, in general, all in all מסכמים: In short, the plan failed. In general, the results were good. כך מסיימים חיבור או מצגת.",
+    [
+      gap("___ sum up, the plan was a success.", ["To", "For", "In", "At"], 0, "to sum up."),
+      gap("___, the results were good.", ["In general", "In generally", "Generals", "Generally of"], 0, "in general = בסך הכול."),
+      gap("In ___, the idea is simple and cheap.", ["short", "long", "small", "end of"], 0, "in short."),
+    ],
+  ),
+  lesson(
+    "Review: linking words (חזרה: מילות קישור)",
+    "סיכום: תוספת, רצף, דוגמאות וסיכום. מילות קישור טובות עוזרות לקורא לעקוב אחרי הרעיונות, אבל אל תכתבו יותר מדי מהן.",
+    [
+      gap("___, the plan has one problem.", ["However", "Moreover", "Besides", "For example"], 0, "ניגוד."),
+      gap("Finally, ___ the end of the test, hand in your paper.", ["at", "on", "to", "by of"], 0, "at the end of."),
+      gap("Some animals, ___ cats, like water.", ["such as", "so as", "like of", "for"], 0, "such as."),
     ],
   ),
 ];
