@@ -8,8 +8,7 @@
 // shown in order.
 //
 // Each lesson: a Hebrew explanation with English examples, then 3 questions.
-// The 43 weekly foci are listed below; their lessons are written week by week, and
-// days after the written ones keep the generated rotation.
+// The 43 weekly foci are listed below, and every week has its five lessons.
 
 const gap = (sentence, options, correctIndex, explanation) => ({
   question: sentence,
@@ -1132,9 +1131,9 @@ export const B1_GRAMMAR = [
     "I wonder if... (I wonder if...)",
     "I wonder, I don't know, I'm not sure, Do you know + if/whether כשאין מילת שאלה: I wonder if he will come. I'm not sure whether it is open.",
     [
-      gap("I wonder ___ he will come.", ["if", "what", "who", "that"], 0, "אין מילת שאלה: if."),
-      gap("I'm not sure ___ the shop is open.", ["whether", "that", "what", "who"], 0, "whether."),
-      gap("Do you know ___ it is raining?", ["if", "that", "what", "who"], 0, "שאלת כן/לא בתוך שאלה: if."),
+      gap("I wonder ___ he will come.", ["if", "what", "who", "how many"], 0, "אין מילת שאלה: if."),
+      gap("I'm not sure ___ the shop is open.", ["whether", "what", "who", "how many"], 0, "whether."),
+      gap("Do you know ___ it is raining?", ["if", "what", "who", "how many"], 0, "שאלת כן/לא בתוך שאלה: if."),
     ],
   ),
   lesson(
@@ -1151,7 +1150,7 @@ export const B1_GRAMMAR = [
     "פותחים בביטוי מנומס ואחריו סדר רגיל: Could you tell me…, Do you know…, I wonder if… אף פעם לא אחרי מילת השאלה do/does/did.",
     [
       gap("Do you know where she ___?", ["lives", "does live", "does she live", "live she"], 0, "where she lives."),
-      gap("I wonder ___ it will rain tomorrow.", ["if", "that", "what", "who"], 0, "I wonder if."),
+      gap("I wonder ___ it will rain tomorrow.", ["if", "what", "who", "how many"], 0, "I wonder if."),
       pick("Which is the most polite?", "מה הכי מנומס?", ["Could you tell me where the post office is?", "Where is the post office?", "Tell me where is the post office.", "Where the post office is?"], 0, "Could you tell me… הוא הנימוסי."),
     ],
   ),
@@ -1179,8 +1178,8 @@ export const B1_GRAMMAR = [
     "Verbs followed by either (פעלים עם שתי האפשרויות)",
     "אחרי love, like, hate, start, begin אפשר גם to וגם ing, כמעט בלי הבדל: I like swimming. I like to swim. It started raining. It started to rain.",
     [
-      gap("It started ___.", ["raining", "to rain", "rained", "rain"], 0, "אחרי started אפשר ing (וגם to)."),
-      gap("I love ___ books.", ["reading", "to read", "read", "reads"], 0, "love + ing."),
+      gap("It started ___ at noon.", ["raining", "rain", "rained", "rains"], 0, "אחרי started בא ing (או to + פועל)."),
+      gap("I love ___ books.", ["reading", "read", "reads", "are read"], 0, "love + ing."),
       pick("Which sentence is wrong?", "איזה משפט שגוי?", ["I started to raining.", "I started to read.", "I started reading.", "I like reading."], 0, "אחרי started to בא פועל בסיסי, לא ing."),
     ],
   ),
@@ -1668,6 +1667,427 @@ export const B1_GRAMMAR = [
       pick("Which sentence is correct? (afraid)", "איזה משפט נכון?", ["She is afraid of spiders.", "She is afraid at spiders.", "She is afraid in spiders.", "She is afraid to spiders."], 0, "afraid of."),
       pick("Which sentence is correct? (listen)", "איזה משפט נכון?", ["We listened to the teacher.", "We listened the teacher.", "We listened at the teacher.", "We listened for to the teacher."], 0, "listen to."),
       gap("I'm tired ___ waiting. Let's go.", ["of", "at", "to", "on"], 0, "tired of + ing."),
+    ],
+  ),
+  // --- Week 35: phrasal verbs 1 -----------------------------------------------
+  lesson(
+    "Phrasal verbs with an object (פעלים מורכבים עם מושא)",
+    "בחלק מהפעלים המורכבים אפשר להפריד: Turn the light off. Turn it off. כשהמושא הוא it, him, her, them חייבים להפריד: Turn it off. (לא Turn off it.)",
+    [
+      pick("Which sentence is correct? (it)", "איזה משפט נכון?", ["Turn it off.", "Turn off it.", "Turn off it off.", "Off turn it."], 0, "עם it חייבים להפריד: Turn it off."),
+      pick("Which sentence is correct? (the light)", "איזה משפט נכון?", ["Turn off the light.", "Turn the light off it.", "Off turn the light.", "Turn off the it light."], 0, "אפשר Turn off the light וגם Turn the light off."),
+      pick("Which sentence is correct? (them)", "איזה משפט נכון?", ["Pick them up.", "Pick up them.", "Up pick them.", "Pick up them up."], 0, "עם them חייבים להפריד: Pick them up."),
+    ],
+  ),
+  lesson(
+    "Phrasal verbs that stay together (פעלים שלא מפרידים)",
+    "בפעלים כמו look after, look for, get on, run into אי אפשר להפריד: She looks after her sister. I'm looking for my keys.",
+    [
+      gap("Who will look ___ the baby? (take care of)", ["after", "up", "on", "off"], 0, "look after = לטפל."),
+      gap("I'm looking ___ my keys. I can't find them.", ["for", "after", "up", "out"], 0, "look for = לחפש."),
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["I look after my dog.", "I look my dog after.", "I look after it my dog.", "I after look my dog."], 0, "look after לא מופרד."),
+    ],
+  ),
+  lesson(
+    "Give up, find out, work out (give up, find out)",
+    "give up = להפסיק או לוותר: Don't give up! find out = לגלות: I want to find out the answer. work out = לפתור או להתאמן.",
+    [
+      gap("Don't give ___. Try again!", ["up", "out", "at", "by"], 0, "give up = לוותר."),
+      gap("I want to find ___ the answer.", ["out", "up", "off", "on"], 0, "find out = לגלות."),
+      gap("He gave ___ eating candy. (he stopped)", ["up", "out", "at", "by"], 0, "give up = להפסיק."),
+    ],
+  ),
+  lesson(
+    "Look up, put on, take off (look up, put on, take off)",
+    "look up = לחפש מידע במילון: Look up the word. put on = ללבוש: Put on your coat. take off = להוריד (בגד) או להמריא: Take off your shoes.",
+    [
+      gap("Can you help me ___ this word? (find it in a dictionary)", ["look up", "look at", "look after", "look like"], 0, "look up = לחפש מידע."),
+      gap("It's cold. ___ on your coat.", ["Put", "Take", "Give", "Look"], 0, "put on = ללבוש."),
+      gap("Please ___ off your shoes at the door.", ["take", "put", "turn", "find"], 0, "take off = להוריד."),
+    ],
+  ),
+  lesson(
+    "Review: phrasal verbs 1 (חזרה)",
+    "פעלים מורכבים הם פועל + מילה קטנה, והמשמעות משתנה: give up, find out, look after, look for, put on, take off, turn on.",
+    [
+      pick("Which means to stop trying?", "איזה אומר להפסיק לנסות?", ["give up", "give in to it", "give out", "give it"], 0, "give up = לוותר."),
+      pick("Which means to take care of?", "איזה אומר לטפל ב?", ["look after", "look for", "look up", "look at"], 0, "look after = לטפל."),
+      gap("Please turn the TV ___. I want to sleep.", ["off", "on", "up", "in"], 0, "turn off = לכבות."),
+    ],
+  ),
+
+  // --- Week 36: phrasal verbs 2 -----------------------------------------------
+  lesson(
+    "Run out of (run out of)",
+    "run out of = שנגמר לנו משהו: We have run out of milk. The car ran out of gas.",
+    [
+      gap("We have run ___ of milk.", ["out", "off", "up", "away"], 0, "run out of = שנגמר."),
+      gap("The car ran ___ of gas.", ["out", "off", "up", "away"], 0, "run out of."),
+      gap("I'm sorry, we ran ___ of time.", ["out", "off", "up", "away"], 0, "run out of."),
+    ],
+  ),
+  lesson(
+    "Get along with, get on with (get along with)",
+    "get along with = להסתדר עם אדם: I get along with my cousin. get on with = להמשיך: Let's get on with the work.",
+    [
+      gap("I get along ___ my cousin.", ["with", "to", "at", "by"], 0, "get along with."),
+      gap("Do you get ___ with your new teacher?", ["along", "away", "off", "out"], 0, "get along with."),
+      gap("We must get ___ with the work.", ["on", "out", "off", "away"], 0, "get on with = להמשיך."),
+    ],
+  ),
+  lesson(
+    "Put off, carry on (put off, carry on)",
+    "put off = לדחות: Don't put off your homework. carry on = להמשיך: Please carry on with your work.",
+    [
+      gap("Don't put ___ your homework until tomorrow.", ["off", "on", "out", "away"], 0, "put off = לדחות."),
+      gap("Please carry ___ with your work.", ["on", "off", "up", "in"], 0, "carry on = להמשיך."),
+      gap("The meeting was put ___ until Monday.", ["off", "on", "out", "away"], 0, "put off."),
+    ],
+  ),
+  lesson(
+    "Break down, turn up, come across (break down, turn up)",
+    "break down = להתקלקל: My car broke down. turn up = להופיע: He didn't turn up. come across = למצוא במקרה: I came across an old photo.",
+    [
+      gap("My car broke ___ on the way.", ["down", "up", "off", "in"], 0, "break down = להתקלקל."),
+      gap("He didn't turn ___ at the party. (he didn't come)", ["up", "on", "off", "over"], 0, "turn up = להופיע."),
+      gap("I came ___ an old photo in a box.", ["across", "over", "through", "along"], 0, "come across = למצוא במקרה."),
+    ],
+  ),
+  lesson(
+    "Review: phrasal verbs 2 (חזרה)",
+    "run out of = שנגמר, get along with = להסתדר, put off = לדחות, carry on = להמשיך, break down = להתקלקל, turn up = להופיע.",
+    [
+      pick("Which means to make a later plan?", "איזה אומר לדחות?", ["put off", "put on", "put away", "put in"], 0, "put off = לדחות."),
+      pick("Which means to stop working? (a machine)", "איזה אומר להתקלקל?", ["break down", "break up", "break in", "break off"], 0, "break down = להתקלקל."),
+      gap("We have no sugar. We ran ___ of it.", ["out", "off", "up", "away"], 0, "run out of."),
+    ],
+  ),
+
+  // --- Week 37: linking: contrast and reason ----------------------------------
+  lesson(
+    "Although and though (although, though)",
+    "although ו-though פותחים משפט שמראה ניגוד: Although it was raining, we went out. אחרי although בא משפט שלם, ואין but במשפט השני.",
+    [
+      gap("___ it was raining, we went out.", ["Although", "Because", "So", "Despite"], 0, "ניגוד עם משפט שלם: Although."),
+      gap("___ he was tired, he kept working.", ["Although", "Because", "So", "Despite"], 0, "Although + משפט."),
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["Although I was hungry, I didn't eat.", "Although I was hungry, but I didn't eat.", "Although hungry I was, but I didn't eat.", "Although I hungry, I didn't eat."], 0, "בלי but אחרי although."),
+    ],
+  ),
+  lesson(
+    "Despite (despite)",
+    "despite אומר אותו דבר כמו although, אבל אחריהם בא שם עצם או ing: Despite the rain, we played soccer. She went to work despite being sick.",
+    [
+      gap("___ the rain, we played soccer.", ["Despite", "Although", "Because", "However"], 0, "Despite + שם עצם."),
+      gap("She went to work despite ___ sick.", ["being", "be", "she", "to be"], 0, "despite + ing."),
+      gap("___ it was cold, we played soccer.", ["Although", "Despite", "Because of", "During"], 0, "אחרי it was בא Although."),
+    ],
+  ),
+  lesson(
+    "However and whereas (however, whereas)",
+    "However מתחיל משפט חדש ומראה ניגוד: It was cold. However, we went swimming. whereas מחבר שני משפטים שונים: She is rich, whereas he is poor.",
+    [
+      gap("It was cold. ___, we went swimming.", ["However", "Because", "So", "Despite"], 0, "משפט חדש עם ניגוד: However."),
+      gap("She is rich, ___ he is poor.", ["whereas", "because", "so", "despite"], 0, "ניגוד בין שניים: whereas."),
+      gap("I like tea, ___ my brother likes coffee.", ["whereas", "because", "so", "despite"], 0, "whereas."),
+    ],
+  ),
+  lesson(
+    "Because, since, as, because of (because, since, as)",
+    "because, since ו-as + משפט: Since it was late, we went home. because of + שם עצם: We stayed home because of the rain.",
+    [
+      gap("We stayed home ___ the rain.", ["because of", "because", "although", "so"], 0, "because of + שם עצם."),
+      gap("___ it was late, we went home.", ["Since", "Although", "Despite", "However"], 0, "סיבה: Since."),
+      gap("He was late ___ he missed the bus.", ["because", "because of", "despite", "so"], 0, "because + משפט."),
+    ],
+  ),
+  lesson(
+    "Review: contrast and reason (חזרה)",
+    "ניגוד: although, though, despite, however, whereas. סיבה: because, since, as, because of.",
+    [
+      pick("Which word shows contrast?", "איזו מילה מראה ניגוד?", ["although", "because", "since", "so"], 0, "although = ניגוד."),
+      pick("Which word shows a reason?", "איזו מילה מראה סיבה?", ["because", "although", "however", "whereas"], 0, "because = סיבה."),
+      gap("___ the cold, he went out without a coat.", ["Despite", "Because", "Since", "So"], 0, "Despite + שם עצם."),
+    ],
+  ),
+
+  // --- Week 38: linking: result, purpose and time -----------------------------
+  lesson(
+    "So, therefore, as a result (so, therefore)",
+    "so, therefore ו-as a result מראים תוצאה: It was late. Therefore, we went home. He studied hard, so he did well.",
+    [
+      gap("It was late. ___, we went home.", ["Therefore", "Because", "Although", "Despite"], 0, "תוצאה: Therefore."),
+      gap("He studied hard, ___ he did well.", ["so", "because", "although", "despite"], 0, "תוצאה: so."),
+      gap("It rained all day. As a ___, the match was stopped.", ["result", "reason", "cause", "because"], 0, "As a result = כתוצאה מכך."),
+    ],
+  ),
+  lesson(
+    "Purpose: to, in order to, so that (to, in order to, so that)",
+    "מטרה: to + פועל: I went to the shop to buy bread. in order to + פועל: He saved money in order to buy a bike. so that + משפט: She spoke slowly so that everyone could understand.",
+    [
+      gap("I went to the shop ___ buy bread.", ["to", "for", "so", "that"], 0, "מטרה: to + פועל."),
+      gap("She spoke slowly so ___ everyone could understand.", ["that", "to", "for", "as"], 0, "so that + משפט."),
+      gap("He saved money in order ___ buy a bike.", ["to", "for", "that", "so"], 0, "in order to."),
+    ],
+  ),
+  lesson(
+    "Time: when, while, as soon as (when, while, as soon as)",
+    "when = כאשר, while = בזמן ש, as soon as = ברגע ש, until = עד ש: Call me as soon as you arrive. I will wait until you come back. אחרי מילות זמן עתיד בא הווה: when I arrive.",
+    [
+      gap("Call me ___ you arrive.", ["as soon as", "until", "while", "since"], 0, "ברגע ש: as soon as."),
+      gap("I will wait ___ you come back.", ["until", "by", "since", "for"], 0, "עד ש: until."),
+      gap("I read a book ___ I was waiting.", ["while", "during", "for", "since"], 0, "בזמן ש: while + משפט."),
+    ],
+  ),
+  lesson(
+    "During, while, before, after (during, while)",
+    "during + שם עצם: During the movie, we ate popcorn. while + משפט: While we watched the movie, we ate popcorn. before/after + ing: After eating, we left.",
+    [
+      gap("___ the movie, we ate popcorn.", ["During", "While", "Since", "Until"], 0, "during + שם עצם."),
+      gap("___ eating, we went out.", ["After", "During", "While", "Since"], 0, "after + ing."),
+      gap("Wash your hands ___ eating.", ["before", "during", "since", "until"], 0, "before + ing."),
+    ],
+  ),
+  lesson(
+    "Review: result, purpose and time (חזרה)",
+    "תוצאה: so, therefore. מטרה: to, in order to, so that. זמן: when, while, as soon as, until, during, before, after.",
+    [
+      pick("Which word shows purpose?", "איזו מילה מראה מטרה?", ["in order to", "therefore", "although", "since"], 0, "in order to = כדי."),
+      pick("Which word shows result?", "איזו מילה מראה תוצאה?", ["therefore", "in order to", "during", "while"], 0, "therefore = לכן."),
+      gap("I will call you ___ I get home.", ["as soon as", "during", "although", "because of"], 0, "ברגע ש: as soon as."),
+    ],
+  ),
+
+  // --- Week 39: writing and linking ideas -------------------------------------
+  lesson(
+    "First, next, after that, finally (first, next, finally)",
+    "כשמספרים סדר פעולות משתמשים ב-first (קודם), next או then (אחר כך), after that (אחרי זה) ו-finally (לבסוף).",
+    [
+      pick("Which word starts a list?", "איזו מילה פותחת רשימה?", ["First", "Finally", "In conclusion", "Then"], 0, "First פותח."),
+      pick("Which word ends a list?", "איזו מילה סוגרת רשימה?", ["Finally", "First", "Next", "Also"], 0, "Finally סוגר."),
+      gap("First, mix the eggs. ___, add the milk.", ["Next", "Finally", "However", "Because"], 0, "השלב הבא: Next."),
+    ],
+  ),
+  lesson(
+    "Adding ideas: also, in addition (also, in addition)",
+    "כדי להוסיף רעיון: also, as well, in addition, moreover. The hotel is cheap. In addition, it is near the beach.",
+    [
+      gap("I like swimming. ___, I like running.", ["Also", "However", "Because", "Although"], 0, "להוסיף: Also."),
+      gap("The hotel is cheap. In ___, it is near the beach.", ["addition", "conclusion", "short", "opinion"], 0, "In addition."),
+      gap("She sings, and she plays the piano ___.", ["as well", "so", "because", "although"], 0, "as well בסוף משפט."),
+    ],
+  ),
+  lesson(
+    "Giving an opinion (להביע דעה)",
+    "כדי להגיד מה אני חושב: In my opinion, I think, I believe. In my opinion, this is a good idea.",
+    [
+      gap("___ my opinion, this is a good idea.", ["In", "On", "At", "By"], 0, "In my opinion."),
+      gap("I ___ that exercise is important.", ["believe", "tell", "ask", "speak"], 0, "I believe that."),
+      gap("I ___ we should go now.", ["think", "tell", "ask", "speak"], 0, "I think we should."),
+    ],
+  ),
+  lesson(
+    "Contrast and conclusion (ניגוד וסיכום)",
+    "כדי להראות צד שני: on the other hand. כדי לסיים: in conclusion, to sum up. On the one hand it is cheap. On the other hand it is far.",
+    [
+      gap("It is cheap. On the other ___, it is far.", ["hand", "side", "way", "part"], 0, "On the other hand."),
+      gap("In ___, I think the trip was great.", ["conclusion", "addition", "opinion", "hand"], 0, "In conclusion = לסיכום."),
+      pick("Which words end a text?", "אילו מילים מסיימות טקסט?", ["In conclusion", "First of all", "For example", "On the other hand"], 0, "In conclusion מסיים."),
+    ],
+  ),
+  lesson(
+    "Review: writing and linking (חזרה)",
+    "טקסט טוב מחבר רעיונות: first, next, finally (סדר); also, in addition (להוסיף); however, on the other hand (ניגוד); because, so (סיבה ותוצאה); in conclusion (סיכום).",
+    [
+      pick("Which word adds an idea?", "איזו מילה מוסיפה רעיון?", ["In addition", "However", "Finally", "Although"], 0, "In addition = בנוסף."),
+      pick("Which word shows a different idea?", "איזו מילה מראה רעיון שונה?", ["However", "Also", "First", "In addition"], 0, "However = ניגוד."),
+      gap("The food was good. ___, the service was slow.", ["However", "Also", "Because", "So"], 0, "ניגוד: However."),
+    ],
+  ),
+  // --- Week 40: emphasis and word order ---------------------------------------
+  lesson(
+    "Do for emphasis (do להדגשה)",
+    "כדי להדגיש משתמשים ב-do/does/did לפני הפועל: I do want to come, but I can't. She does look tired today. He did say sorry. I heard him.",
+    [
+      gap("I ___ want to come, but I can't.", ["do", "does", "did to", "am"], 0, "do להדגשה."),
+      gap("She ___ look tired today.", ["does", "do", "is", "did to"], 0, "she → does."),
+      gap("He ___ say sorry. I heard him.", ["did", "does", "do", "was"], 0, "עבר: did."),
+    ],
+  ),
+  lesson(
+    "It was ... that (It was ... who)",
+    "כדי להדגיש חלק מהמשפט: It was my brother who broke the window. It was yesterday that we met. It is the music that I love.",
+    [
+      gap("It was my brother ___ broke the window.", ["who", "which", "where", "whose"], 0, "מדגישים אדם: who."),
+      gap("It was yesterday ___ we met.", ["that", "who", "where", "whose"], 0, "מדגישים זמן: that."),
+      gap("It is the music ___ I love.", ["that", "who", "where", "whose"], 0, "מדגישים דבר: that."),
+    ],
+  ),
+  lesson(
+    "Word order in statements (סדר מילים במשפט)",
+    "הסדר הרגיל: נושא, פועל, מושא, מקום, זמן: I went to the park yesterday. מקום בא לפני זמן.",
+    [
+      pick("Which sentence is correct? (place and time)", "איזה משפט נכון?", ["I went to the park yesterday.", "I went yesterday to the park.", "Yesterday I to the park went.", "I yesterday went to the park."], 0, "מקום לפני זמן."),
+      pick("Which sentence is correct? (object)", "איזה משפט נכון?", ["She eats an apple every day.", "She eats every day an apple.", "She every day eats an apple.", "She an apple eats every day."], 0, "מושא לפני זמן."),
+      pick("Which sentence is correct? (place)", "איזה משפט נכון?", ["We live in a small town.", "We in a small town live.", "We live a small town in.", "In a small town we live in."], 0, "נושא + פועל + מקום."),
+    ],
+  ),
+  lesson(
+    "Word order in questions (סדר מילים בשאלה)",
+    "בשאלה: מילת שאלה, עזר, נושא, פועל: What did you do? Where does she live? כשמילת השאלה היא הנושא אין עזר: Who called you?",
+    [
+      pick("Which question is correct? (do)", "איזו שאלה נכונה?", ["What did you do?", "What you did?", "What did you did?", "What do you did?"], 0, "What did you do?"),
+      pick("Which question is correct? (live)", "איזו שאלה נכונה?", ["Where does she live?", "Where she lives?", "Where does she lives?", "Where lives she?"], 0, "Where does she live?"),
+      pick("Which question is correct? (who)", "איזו שאלה נכונה?", ["Who called you?", "Who did call you?", "Who does called you?", "Who you called?"], 0, "who הוא הנושא, בלי עזר."),
+    ],
+  ),
+  lesson(
+    "Review: emphasis and word order (חזרה)",
+    "do להדגשה: I do like it. It was ... who/that להדגשה. סדר: נושא, פועל, מושא, מקום, זמן. בשאלה: מילת שאלה, עזר, נושא, פועל.",
+    [
+      gap("I ___ like this song! It's my favorite.", ["do", "does", "am", "did to"], 0, "do להדגשה."),
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["They play soccer in the park on Sundays.", "They play on Sundays soccer in the park.", "They on Sundays play soccer in the park.", "They play in the park soccer on Sundays."], 0, "מקום לפני זמן."),
+      gap("It was my sister ___ called me.", ["who", "which", "where", "whose"], 0, "who מדגיש אדם."),
+    ],
+  ),
+
+  // --- Week 41: question tags and short answers -------------------------------
+  lesson(
+    "Positive sentence, negative tag (משפט חיובי, זנב שלילי)",
+    "אחרי משפט חיובי מוסיפים זנב שלילי: It's cold, isn't it? You like pizza, don't you? הזנב משתמש באותו פועל עזר.",
+    [
+      gap("You like pizza, ___?", ["don't you", "do you", "aren't you", "isn't it"], 0, "like → don't you."),
+      gap("It's cold today, ___?", ["isn't it", "is it", "doesn't it", "don't it"], 0, "is → isn't it."),
+      gap("They are late, ___?", ["aren't they", "are they", "don't they", "isn't it"], 0, "are → aren't they."),
+    ],
+  ),
+  lesson(
+    "Negative sentence, positive tag (משפט שלילי, זנב חיובי)",
+    "אחרי משפט שלילי מוסיפים זנב חיובי: She isn't here, is she? You don't eat meat, do you? בסוף השאלה הקול עולה.",
+    [
+      gap("She isn't here, ___?", ["is she", "isn't she", "does she", "is it"], 0, "isn't → is she."),
+      gap("You don't like fish, ___?", ["do you", "don't you", "are you", "did you"], 0, "don't → do you."),
+      gap("They can't swim, ___?", ["can they", "can't they", "do they", "are they"], 0, "can't → can they."),
+    ],
+  ),
+  lesson(
+    "Tags with modals and past (זנב עם מודלים ועבר)",
+    "הזנב חוזר על הפועל העזר: You can swim, can't you? He went home, didn't he? She has finished, hasn't she? I am right, aren't I?",
+    [
+      gap("You can swim, ___?", ["can't you", "don't you", "aren't you", "couldn't you"], 0, "can → can't you."),
+      gap("He went home, ___?", ["didn't he", "wasn't he", "hasn't he", "doesn't he"], 0, "went → didn't he."),
+      gap("She has finished, ___?", ["hasn't she", "doesn't she", "didn't she", "isn't she"], 0, "has → hasn't she."),
+    ],
+  ),
+  lesson(
+    "Short answers (תשובות קצרות)",
+    "עונים עם פועל העזר: Have you finished? Yes, I have. Is she at home? No, she isn't. Can he swim? Yes, he can. Do you like tea? Yes, I do.",
+    [
+      gap("Have you finished? Yes, I ___.", ["have", "do", "am", "did"], 0, "have → Yes, I have."),
+      gap("Is she at home? No, she ___.", ["isn't", "doesn't", "hasn't", "didn't"], 0, "is → No, she isn't."),
+      gap("Can he swim? Yes, he ___.", ["can", "does", "is", "do"], 0, "can → Yes, he can."),
+    ],
+  ),
+  lesson(
+    "So do I, neither do I (גם אני)",
+    "כדי להגיד גם אני: So + עזר + I אחרי משפט חיובי: I like tea. So do I. Neither + עזר + I אחרי משפט שלילי: I don't like cold weather. Neither do I.",
+    [
+      gap("I like tea. — So ___ I.", ["do", "am", "did", "have"], 0, "like → So do I."),
+      gap("I don't like cold weather. — Neither ___ I.", ["do", "am", "did", "have"], 0, "don't → Neither do I."),
+      gap("I am tired. — So ___ I.", ["am", "do", "did", "have"], 0, "am → So am I."),
+    ],
+  ),
+
+  // --- Week 42: review: tenses and modals -------------------------------------
+  lesson(
+    "Review: past tenses (חזרה: זמני עבר)",
+    "עבר פשוט: פעולה שנגמרה. עבר ממושך: פעולה שהייתה באמצע. עבר מושלם: פעולה שקרתה לפני פעולה אחרת בעבר.",
+    [
+      gap("I was cooking when the phone ___.", ["rang", "was ringing", "has rung", "rings"], 0, "פעולה קצרה שהפריעה: rang."),
+      gap("She had already left when I ___.", ["arrived", "was arriving", "have arrived", "arrive"], 0, "עבר פשוט אחרי עבר מושלם: arrived."),
+      gap("While we ___ TV, the lights went out.", ["were watching", "watched", "have watched", "watch"], 0, "פעולה באמצע: were watching."),
+    ],
+  ),
+  lesson(
+    "Review: present perfect (חזרה: הווה מושלם)",
+    "הווה מושלם: have/has + צורה שלישית, לחוויה, לתוצאה ולזמן שנמשך: I have lived here for ten years. I have just finished.",
+    [
+      gap("I ___ here for ten years, and I still like it.", ["have lived", "lived", "am living", "live"], 0, "תקופה עד עכשיו: have lived."),
+      gap("She has ___ finished her homework.", ["just", "yesterday", "ago", "last"], 0, "just עם הווה מושלם."),
+      gap("Have you ___ been to the sea?", ["ever", "ago", "yesterday", "last"], 0, "ever עם הווה מושלם."),
+    ],
+  ),
+  lesson(
+    "Review: the future (חזרה: עתיד)",
+    "will: החלטה ברגע או דעה. going to: תוכנית או משהו שרואים. הווה ממושך: תוכנית קבועה. Look at the clouds! It is going to rain.",
+    [
+      gap("Look at the clouds! It ___ rain.", ["is going to", "will", "would", "did"], 0, "רואים סימנים: is going to."),
+      gap("I ___ meet my friend at six. We planned it.", ["am meeting", "meet", "will meet", "would"], 0, "תוכנית קבועה: am meeting."),
+      gap("I think it ___ be a good day tomorrow.", ["will", "is going", "did", "has"], 0, "דעה: will."),
+    ],
+  ),
+  lesson(
+    "Review: conditionals (חזרה: תנאים)",
+    "אפס: If you heat ice, it melts. ראשון: If it rains, we will stay. שני: If I were rich, I would travel. שלישי: If I had known, I would have come.",
+    [
+      gap("If I ___ rich, I would travel around the world.", ["were", "am", "will be", "would be"], 0, "תנאי שני: were."),
+      gap("If you heat ice, it ___.", ["melts", "melted", "will melting", "would melt"], 0, "תנאי אפס: melts."),
+      gap("If I had known, I ___ come.", ["would have", "would", "will have", "had"], 0, "תנאי שלישי: would have come."),
+    ],
+  ),
+  lesson(
+    "Review: modals (חזרה: מודלים)",
+    "must: חובה. needn't: לא צריך. might: אולי. should: עצה. must have + צורה שלישית: בטוח שקרה. should have: היה צריך.",
+    [
+      gap("You ___ wear a seat belt. It's the law.", ["must", "might", "needn't", "may"], 0, "חוק: must."),
+      gap("It's not far. You ___ take a taxi.", ["needn't", "mustn't", "can't", "don't to"], 0, "לא צריך: needn't."),
+      gap("He isn't answering. He ___ be sleeping.", ["might", "should", "has", "does"], 0, "אולי: might be sleeping."),
+    ],
+  ),
+
+  // --- Week 43: review: everything together -----------------------------------
+  lesson(
+    "Final review: verb forms (חזרה: צורות פועל)",
+    "ing אחרי enjoy, finish, avoid ומילת יחס. to אחרי want, decide, hope. stop to = לעצור כדי. stop + ing = להפסיק.",
+    [
+      gap("I enjoy ___ to music.", ["listening", "to listen", "listen", "listened"], 0, "enjoy + ing."),
+      gap("She decided ___ a new job.", ["to find", "finding", "find", "found"], 0, "decide + to."),
+      gap("We stopped ___ some bread at the shop.", ["to buy", "buying", "buy", "bought"], 0, "עצרנו כדי לקנות: stop to buy."),
+    ],
+  ),
+  lesson(
+    "Final review: relative clauses (חזרה: משפטי זיקה)",
+    "who לאדם, which או that לחפץ, whose לבעלות, where למקום. עם פסיקים: מידע נוסף.",
+    [
+      gap("The girl ___ sits next to me is my cousin.", ["who", "which", "where", "whose"], 0, "אדם: who."),
+      gap("That is the man ___ car was stolen.", ["whose", "who", "which", "where"], 0, "בעלות: whose."),
+      gap("This is the town ___ I grew up.", ["where", "when", "who", "whose"], 0, "מקום: where."),
+    ],
+  ),
+  lesson(
+    "Final review: linking (חזרה: קישור)",
+    "although, despite: ניגוד. because, since, because of: סיבה. so, therefore: תוצאה. to, in order to: מטרה.",
+    [
+      gap("___ he was tired, he went to the party.", ["Although", "Because", "So", "Despite"], 0, "ניגוד עם משפט: Although."),
+      gap("I studied hard, ___ I got a good grade.", ["so", "because", "although", "despite"], 0, "תוצאה: so."),
+      gap("We went home early ___ the rain.", ["because of", "because", "although", "so"], 0, "because of + שם עצם."),
+    ],
+  ),
+  lesson(
+    "Final review: quantity and comparing (חזרה: כמות והשוואה)",
+    "enough, too, so, such. as ... as, bigger than, the biggest, the best I have ever seen.",
+    [
+      gap("There aren't ___ chairs. Let's bring more.", ["enough", "too", "so", "much"], 0, "לא מספיק: enough chairs."),
+      gap("This is the ___ movie I have ever seen.", ["best", "better", "good", "most good"], 0, "superlative: the best."),
+      gap("She is as tall ___ her brother.", ["as", "than", "like", "that"], 0, "as tall as."),
+    ],
+  ),
+  lesson(
+    "Final challenge (אתגר סיום)",
+    "כל מה שלמדת בקורס הזה: זמנים, סביל, דיבור עקיף, תנאים, מודלים, משפטי זיקה, קישור והדגשה. כל הכבוד!",
+    [
+      gap("The window ___ broken yesterday.", ["was", "is", "has", "did"], 0, "סביל בעבר: was broken."),
+      gap("You haven't seen it, ___?", ["have you", "haven't you", "do you", "did you"], 0, "שלילי → חיובי: have you."),
+      gap("He said he ___ come tomorrow.", ["would", "will", "can", "did"], 0, "will → would בדיבור עקיף."),
     ],
   ),
 ];
