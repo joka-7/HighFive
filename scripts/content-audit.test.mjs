@@ -326,6 +326,8 @@ describe("translationsShareMeaning", () => {
     ["שלום/היי", "היי", true],
     ["ילד", "ילד", true],
     ["אבא", "אמא", false],
+    ["להזמין (אורח)", "להזמין", true],
+    ["כיתה; ציון", "ציון", true],
   ])("compares %s with %s", (a, b, expected) => {
     expect(translationsShareMeaning(a, b)).toBe(expected);
   });

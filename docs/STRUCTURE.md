@@ -238,7 +238,7 @@ HighFive/
 │   ├── content-questions.test.mjs
 │   ├── content-schedule.mjs                      # Which bank words each day teaches (wordIndicesForDay), so day sets don't…
 │   ├── content-schedule.test.mjs
-│   ├── content-text.mjs                          # Finds a taught word or phrase inside its example sentence, for quiz blanks
+│   ├── content-text.mjs                          # Finds a taught word inside its example for quiz blanks, and inflects distractors to match
 │   ├── content-text.test.mjs
 │   ├── gen-android-icons.mjs                     # Renders the Android launcher icons and splash screens from public/icon-512.png
 │   └── generate-content.mjs

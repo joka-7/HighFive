@@ -50,7 +50,8 @@ import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
 import { GRAMMAR_2026, GRAMMAR_2026_RULES, SKILL_QUIZ_2026 } from "./content/exercises-2026.mjs";
-import { blankWordInText, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, wordFormInText } from "./content-text.mjs";
+import { translationsShareMeaning } from "./content-audit.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
@@ -304,24 +305,6 @@ function inflectionKind(lemma, form) {
   return kinds.find(([, text]) => text === f)?.[0] ?? (new RegExp(`^${base}(.)\\1(ed|ing)$`).exec(f)?.[2] ?? null);
 }
 
-/** `word` with the inflection `kind` and the usual spelling rules; null kind (irregular) leaves it as it is. */
-function applyInflection(kind, word) {
-  const consonantY = /[^aeiou]y$/.test(word);
-  if (kind === null || kind === "") return word;
-  if (kind === "s" || kind === "es" || kind === "ies") {
-    const irregular = IRREGULAR_PLURALS.find((p) => p.sg === word);
-    if (irregular) return irregular.pl;
-    if (consonantY) return `${word.slice(0, -1)}ies`;
-    return /(s|x|z|ch|sh)$/.test(word) ? `${word}es` : `${word}s`;
-  }
-  if (kind === "ed" || kind === "ied" || kind === "d") {
-    if (consonantY) return `${word.slice(0, -1)}ied`;
-    return word.endsWith("e") ? `${word}d` : `${word}ed`;
-  }
-  if (word.endsWith("ie")) return `${word.slice(0, -2)}ying`;
-  return word.endsWith("e") && !word.endsWith("ee") ? `${word.slice(0, -1)}ing` : `${word}ing`;
-}
-
 /** Ask which English word fits a real sentence — not a circular "which word is X". */
 function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, templateIndex = 0,
                           hint = "") {
@@ -335,14 +318,14 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
       : contextNote
         ? contextNote
         : null;
-  const distinct = distractorPool.filter((d) => !translationsOverlap(wordTranslation(d, today, bank), w.translation));
+  const distinct = distractorPool.filter((d) => !translationsShareMeaning(wordTranslation(d, today, bank), w.translation));
   const samePos = distinct.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
   const pool = samePos.length >= 3 ? samePos : distinct;
   const kind = inflectionKind(w.word, form);
   const lemmaOf = new Map([[form, w.word]]);
   const picked = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 3);
   const distractors = picked.map((d) => {
-    const shown = applyInflection(kind, d);
+    const shown = applyInflection(kind, d, IRREGULAR_PLURALS);
     lemmaOf.set(shown, d);
     return shown;
   });
@@ -412,13 +395,6 @@ function wordTranslation(opt, today, bank) {
   return hit ? hit.translation : opt;
 }
 
-/** Whether two Hebrew translations share a comma- or slash-separated meaning ("להתראות" in "ביי, להתראות"). */
-function translationsOverlap(a, b) {
-  const tokens = (t) => new Set(String(t).split(/[,/]/).map((x) => x.trim()).filter(Boolean));
-  const bTokens = tokens(b);
-  return [...tokens(a)].some((t) => bTokens.has(t));
-}
-
 /** The words a skill question tests: the quoted ones in its text, and those it names itself. */
 function skillRequirements(item) {
   const quoted = [...item.question.matchAll(/"([^"]+)"/g)].flatMap((m) => m[1].toLowerCase().split(/\s+/));
@@ -458,7 +434,7 @@ function pickDistinctlyTranslated(words, translationOf, answerTranslation, count
   const used = [answerTranslation];
   for (const word of words) {
     const t = translationOf(word);
-    if (used.some((u) => translationsOverlap(t, u))) continue;
+    if (used.some((u) => translationsShareMeaning(t, u))) continue;
     kept.push(word);
     used.push(t);
     if (kept.length === count) break;
@@ -468,7 +444,7 @@ function pickDistinctlyTranslated(words, translationOf, answerTranslation, count
 
 /** "What does X mean?" — the options are Hebrew translations of other bank words, of the same part of speech when possible. */
 function buildMeaningMcq(rng, w, bank) {
-  const candidates = bank.filter((b) => b.word !== w.word && b.translation && !translationsOverlap(b.translation, w.translation));
+  const candidates = bank.filter((b) => b.word !== w.word && b.translation && !translationsShareMeaning(b.translation, w.translation));
   const samePos = candidates.filter((b) => b.partOfSpeech === w.partOfSpeech);
   const others = shuffle(rng, samePos.length >= 3 ? samePos : candidates);
   const distractors = [...new Set(others.map((b) => b.translation))].slice(0, 3);
@@ -752,7 +728,7 @@ const GEN = {
     const w = pick(rng, ctx.words);
     const others = shuffle(
       rng,
-      ctx.words.filter((x) => !translationsOverlap(x.translation, w.translation)),
+      ctx.words.filter((x) => !translationsShareMeaning(x.translation, w.translation)),
     )
       .slice(0, 5)
       .map((x) => x.translation);

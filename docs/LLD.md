@@ -485,7 +485,7 @@ plus a quarter-local index) and only the current quarter is downloaded.
   divides by five, each later pass starts one word further on, so a year still
   gets min(365, bank size) distinct day sets. Quizzes blank the word out of its
   example with `scripts/content-text.mjs`, which also finds phrases ("waiting
-  for", "can't stand").
+  for", "can't stand") and inflects the wrong options to match the answer's form.
 - **2026 curriculum:** `scripts/content/wordbank-2026.mjs` adds the Band I,
   Band II and Band III Core I words (`WORDS_2026`) and tags words earlier rounds
   already teach (`TAGS_2026`, applied by the generator's `enrichWord`; a word's

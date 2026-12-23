@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { blankWordInText, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, wordFormInText } from "./content-text.mjs";
 
 describe("content-text", () => {
   describe("wordFormInText", () => {
@@ -28,5 +28,26 @@ describe("content-text", () => {
     ])("blanks $word in “$text”", ({ text, word, blanked }) => {
       expect(blankWordInText(text, word)).toBe(blanked);
     });
+  });
+});
+
+describe("applyInflection", () => {
+  it.each([
+    ["ed", "drive", "drove"],
+    ["ed", "drop", "dropped"],
+    ["ed", "permit", "permitted"],
+    ["ed", "open", "opened"],
+    ["ed", "raining", "raining"],
+    ["ed", "study", "studied"],
+    ["s", "undergo", "undergoes"],
+    ["s", "glasses", "glasses"],
+    ["s", "businesswoman", "businesswomen"],
+    ["s", "child", "children"],
+    ["s", "box", "boxes"],
+    ["ing", "jog", "jogging"],
+    ["ing", "make", "making"],
+    [null, "go", "go"],
+  ])("applies %s to %s", (kind, word, expected) => {
+    expect(applyInflection(kind, word, [{ sg: "child", pl: "children" }])).toBe(expected);
   });
 });

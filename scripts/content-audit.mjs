@@ -306,9 +306,9 @@ export function clozeMisfits(questions, irregulars) {
   });
 }
 
-/** Whether two Hebrew translations share a comma- or slash-separated meaning. */
+/** Whether two Hebrew translations share a meaning; a note in brackets doesn't make it a different one. */
 export function translationsShareMeaning(a, b) {
-  const parts = (t) => new Set(String(t).split(/[,/]/).map((x) => x.trim()).filter(Boolean));
+  const parts = (t) => new Set(String(t).replace(/\(.*?\)/g, "").split(/[,;/]/).map((x) => x.trim()).filter(Boolean));
   const other = parts(b);
   return [...parts(a)].some((p) => other.has(p));
 }
