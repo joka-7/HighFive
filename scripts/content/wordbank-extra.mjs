@@ -48,7 +48,7 @@ export const MORE_WORDS = {
   A2: [
     { word: "arrive", partOfSpeech: "verb", definition: "להגיע ליעד", example: "We arrived at noon.", translation: "להגיע" },
     { word: "airport", partOfSpeech: "noun", definition: "מקום שבו ממריאים מטוסים", example: "The airport is far.", translation: "שדה תעופה" },
-    { word: "holiday", partOfSpeech: "noun", definition: "ימי חופש מהעבודה או מהלימודים", example: "We're on holiday in Spain.", translation: "חופשה" },
+    { word: "holiday", partOfSpeech: "noun", definition: "ימי חופש מהעבודה או מהלימודים", example: "Tomorrow is a holiday, so we have no work.", translation: "חופשה" },
     { word: "restaurant", partOfSpeech: "noun", definition: "מקום שבו אוכלים בתשלום", example: "Let's go to a restaurant.", translation: "מסעדה" },
     { word: "menu", partOfSpeech: "noun", definition: "רשימת המאכלים במסעדה", example: "Can I see the menu?", translation: "תפריט" },
     { word: "order", partOfSpeech: "verb", definition: "לבקש אוכל או מוצר", example: "I'd like to order a pizza.", translation: "להזמין" },
@@ -68,7 +68,7 @@ export const MORE_WORDS = {
     { word: "careful", partOfSpeech: "adjective", definition: "זהיר; שם לב לסכנות", example: "Be careful on the stairs.", translation: "זהיר" },
     { word: "polite", partOfSpeech: "adjective", definition: "מנומס; מתנהג יפה", example: "She is always polite.", translation: "מנומס" },
     { word: "friendly", partOfSpeech: "adjective", definition: "ידידותי; נחמד לאחרים", example: "The staff is very friendly.", translation: "ידידותי" },
-    { word: "boring", partOfSpeech: "adjective", definition: "משעמם; לא מעניין", example: "The film was boring.", translation: "משעמם" },
+    { word: "boring", partOfSpeech: "adjective", definition: "משעמם; לא מעניין", example: "The movie was boring.", translation: "משעמם" },
     { word: "exciting", partOfSpeech: "adjective", definition: "מרגש; גורם להתרגשות", example: "It was an exciting game.", translation: "מרגש" },
     { word: "surprised", partOfSpeech: "adjective", definition: "מופתע; חש פליאה", example: "I was surprised to see her.", translation: "מופתע" },
     { word: "worried", partOfSpeech: "adjective", definition: "מודאג; חושש שמשהו רע יקרה", example: "She looked worried.", translation: "מודאג" },

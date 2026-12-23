@@ -94,7 +94,7 @@ export const MORE_WORDS4 = {
     { word: "consolidate", partOfSpeech: "verb", definition: "לאחד ולחזק", example: "Consolidate the debts.", translation: "לאחד/לבסס" },
     { word: "counteract", partOfSpeech: "verb", definition: "לפעול נגד, לנטרל", example: "Steps to counteract the effect.", translation: "לפעול נגד/לנטרל" },
     { word: "deem", partOfSpeech: "verb", definition: "לראות כ-, להחשיב", example: "It was deemed unsafe.", translation: "להחשיב/לראות כ-" },
-    { word: "depict", partOfSpeech: "verb", definition: "לתאר או להציג בתמונה/מילים", example: "The film depicts war.", translation: "לתאר/להציג" },
+    { word: "depict", partOfSpeech: "verb", definition: "לתאר או להציג בתמונה/מילים", example: "The movie depicts war.", translation: "לתאר/להציג" },
     { word: "devise", partOfSpeech: "verb", definition: "להמציא, לתכנן", example: "They devised a plan.", translation: "להמציא/לתכנן" },
     { word: "differentiate", partOfSpeech: "verb", definition: "להבחין, להבדיל בין", example: "Differentiate fact from opinion.", translation: "להבחין/להבדיל" },
     { word: "disregard", partOfSpeech: "verb", definition: "להתעלם, לא להתחשב ב-", example: "Disregard the previous email.", translation: "להתעלם מ-" },

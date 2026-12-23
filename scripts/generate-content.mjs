@@ -474,8 +474,9 @@ function buildMeaningMcq(rng, w, bank) {
 /** "Which word means <Hebrew>?" — the options are English words of the same part of speech when possible. */
 function buildReverseMcq(rng, w, today, bank, distractorPool) {
   const samePos = distractorPool.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
-  const pool = samePos.length >= 3 ? samePos : distractorPool;
-  const distractors = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 6);
+  const pick = (pool) => pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 6);
+  const samePosPicked = samePos.length >= 3 ? pick(samePos) : [];
+  const distractors = samePosPicked.length >= 3 ? samePosPicked : pick(distractorPool);
   return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors, formatExplanation(w), [], {
     questionHe: `איזו מילה פירושה "${w.translation}"?`,
     optionHe: (opt) => wordTranslation(opt, today, bank),

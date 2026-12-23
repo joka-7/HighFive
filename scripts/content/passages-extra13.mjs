@@ -280,11 +280,11 @@ export const MORE_READINGS13 = {
     ),
     R(
       "The Long Wednesday (יום רביעי הארוך)",
-      "Wednesday is the longest day of my week. I have six lessons and a football practice. When I get home, I do my homework and eat dinner. At nine o'clock I sleep on the sofa.",
+      "Wednesday is the longest day of my week. I have six lessons and a soccer practice. When I get home, I do my homework and eat dinner. At nine o'clock I sleep on the sofa.",
       "יום רביעי הוא היום הארוך ביותר בשבוע שלי. יש לי שישה שיעורים ואימון כדורגל. כשאני מגיע הביתה, אני עושה שיעורי בית ואוכל ארוחת ערב. בתשע אני ישן על הספה.",
       [
         g("longest", "adjective", "הכי ארוך", "Wednesday is the longest day.", "הארוך ביותר"),
-        g("practice", "noun", "אימון", "I have football practice.", "אימון"),
+        g("practice", "noun", "אימון", "I have soccer practice.", "אימון"),
         g("sofa", "noun", "כיסא רך וגדול", "I sleep on the sofa.", "ספה"),
       ],
       [
@@ -415,7 +415,7 @@ export const MORE_READINGS13 = {
       ],
       [
         q("Where does the writer sit?", "איפה הכותב יושב?", ["By the window", "At the door", "In the garden", "On the stairs"], ["ליד החלון", "ליד הדלת", "בגינה", "על המדרגות"], 0, "כתוב 'I sit by the window'."),
-        q("What does the writer watch?", "מה הכותב צופה בו?", ["The drops of rain", "The birds", "A film", "The street"], ["בטיפות הגשם", "בציפורים", "בסרט", "ברחוב"], 0, "כתוב 'I watch the drops'."),
+        q("What does the writer watch?", "מה הכותב צופה בו?", ["The drops of rain", "The birds", "A movie", "The street"], ["בטיפות הגשם", "בציפורים", "בסרט", "ברחוב"], 0, "כתוב 'I watch the drops'."),
       ],
     ),
     R(
@@ -448,7 +448,7 @@ export const MORE_READINGS13 = {
     ),
     R(
       "The Boy Across the Street (הילד מהצד השני של הרחוב)",
-      "A new boy lives in the house across the street. He is eight years old, like me. We meet at the park and play football. Now he is my new best friend, and we walk to school together.",
+      "A new boy lives in the house across the street. He is eight years old, like me. We meet at the park and play soccer. Now he is my new best friend, and we walk to school together.",
       "ילד חדש גר בבית מעבר לרחוב. הוא בן שמונה, כמוני. אנחנו נפגשים בפארק ומשחקים כדורגל. עכשיו הוא החבר הכי טוב החדש שלי, ואנחנו הולכים לבית הספר ביחד.",
       [
         g("across", "preposition", "בצד השני", "He lives across the street.", "מעבר ל"),
@@ -457,7 +457,7 @@ export const MORE_READINGS13 = {
       ],
       [
         q("How old is the new boy?", "בן כמה הילד החדש?", ["Eight", "Six", "Ten", "Twelve"], ["שמונה", "שש", "עשר", "שתים עשרה"], 0, "כתוב 'eight years old'."),
-        q("What do they do together?", "מה הם עושים ביחד?", ["Play football and walk to school", "Cook", "Read", "Swim"], ["משחקים כדורגל והולכים לבית הספר", "מבשלים", "קוראים", "שוחים"], 0, "כתוב 'play football' ו-'walk to school together'."),
+        q("What do they do together?", "מה הם עושים ביחד?", ["Play soccer and walk to school", "Cook", "Read", "Swim"], ["משחקים כדורגל והולכים לבית הספר", "מבשלים", "קוראים", "שוחים"], 0, "כתוב 'play soccer' ו-'walk to school together'."),
       ],
     ),
     R(
@@ -569,7 +569,7 @@ export const MORE_READINGS13 = {
       ],
       [
         q("Where do they have the lesson?", "איפה הם לומדים?", ["Outside under a tree", "In the library", "In the yard near the door", "At home"], ["בחוץ מתחת לעץ", "בספרייה", "בחצר ליד הדלת", "בבית"], 0, "כתוב 'outside under the big tree'."),
-        q("What do they do a lot?", "מה הם עושים הרבה?", ["Drink water", "Play football", "Sing", "Sleep"], ["שותים מים", "משחקים כדורגל", "שרים", "ישנים"], 0, "כתוב 'drink a lot of water'."),
+        q("What do they do a lot?", "מה הם עושים הרבה?", ["Drink water", "Play soccer", "Sing", "Sleep"], ["שותים מים", "משחקים כדורגל", "שרים", "ישנים"], 0, "כתוב 'drink a lot of water'."),
       ],
     ),
     R(
@@ -658,10 +658,10 @@ export const MORE_READINGS13 = {
     ),
     R(
       "Goodbye, Summer (להתראות, קיץ)",
-      "The summer holiday ends and school starts again. I pack my bag with new books and pencils. I am a little sad, but I want to see my friends. On the first morning I wear my new shoes and run to the bus.",
+      "The summer vacation ends and school starts again. I pack my bag with new books and pencils. I am a little sad, but I want to see my friends. On the first morning I wear my new shoes and run to the bus.",
       "חופשת הקיץ נגמרת ובית הספר מתחיל שוב. אני אורזת את התיק עם ספרים ועפרונות חדשים. אני קצת עצובה, אבל אני רוצה לראות את החברים שלי. בבוקר הראשון אני נועלת את הנעליים החדשות שלי ורצה לאוטובוס.",
       [
-        g("holiday", "noun", "זמן בלי לימודים", "The summer holiday ends.", "חופשה"),
+        g("holiday", "noun", "זמן בלי לימודים", "The summer vacation ends.", "חופשה"),
         g("pack", "verb", "לארוז", "I pack my bag.", "לארוז"),
         g("shoe", "noun", "מה שנועלים על הרגליים", "I wear my new shoes.", "נעל"),
       ],
@@ -771,7 +771,7 @@ export const MORE_LISTENINGS13 = {
       "שלום. בבקשה פתח את הפה והסתכל עליי. טוב. אתה בסדר. שתה תה חם עם דבש והישאר היום בבית. חזור אם עדיין כואב.",
       [
         q("What must the child drink?", "מה הילד צריך לשתות?", ["Warm tea with honey", "Cold water", "Milk", "Juice"], ["תה חם עם דבש", "מים קרים", "חלב", "מיץ"], 0, "נאמר 'warm tea with honey'."),
-        q("What must he do today?", "מה הוא צריך לעשות היום?", ["Stay at home", "Go to school", "Play football", "Go out"], ["להישאר בבית", "ללכת לבית הספר", "לשחק כדורגל", "לצאת"], 0, "נאמר 'stay at home today'."),
+        q("What must he do today?", "מה הוא צריך לעשות היום?", ["Stay at home", "Go to school", "Play soccer", "Go out"], ["להישאר בבית", "ללכת לבית הספר", "לשחק כדורגל", "לצאת"], 0, "נאמר 'stay at home today'."),
       ],
     ),
     L(
@@ -791,11 +791,11 @@ export const MORE_LISTENINGS13 = {
       ],
     ),
     L(
-      "My best day is Saturday. In the morning I play football with my friends. In the afternoon I visit my grandmother and eat her cake. In the evening we all watch a film together.",
+      "My best day is Saturday. In the morning I play soccer with my friends. In the afternoon I visit my grandmother and eat her cake. In the evening we all watch a movie together.",
       "היום הכי טוב שלי הוא שבת. בבוקר אני משחק כדורגל עם החברים. אחר הצהריים אני מבקר את סבתא ואוכל את העוגה שלה. בערב כולנו רואים סרט ביחד.",
       [
-        q("What does he do in the morning?", "מה הוא עושה בבוקר?", ["Plays football", "Visits Grandma", "Watches a film", "Sleeps"], ["משחק כדורגל", "מבקר את סבתא", "רואה סרט", "ישן"], 0, "נאמר 'I play football with my friends'."),
-        q("What does he do in the evening?", "מה הוא עושה בערב?", ["Watches a film", "Plays football", "Eats cake", "Goes to school"], ["רואה סרט", "משחק כדורגל", "אוכל עוגה", "הולך לבית הספר"], 0, "נאמר 'we all watch a film together'."),
+        q("What does he do in the morning?", "מה הוא עושה בבוקר?", ["Plays soccer", "Visits Grandma", "Watches a movie", "Sleeps"], ["משחק כדורגל", "מבקר את סבתא", "רואה סרט", "ישן"], 0, "נאמר 'I play soccer with my friends'."),
+        q("What does he do in the evening?", "מה הוא עושה בערב?", ["Watches a movie", "Plays soccer", "Eats cake", "Goes to school"], ["רואה סרט", "משחק כדורגל", "אוכל עוגה", "הולך לבית הספר"], 0, "נאמר 'we all watch a movie together'."),
       ],
     ),
     L(
@@ -983,10 +983,10 @@ export const MORE_LISTENINGS13 = {
       ],
     ),
     L(
-      "Hello, everyone. The film starts in five minutes. Please take your seats. Put your phones away and be quiet. If you have food, please eat it before the film. Have a good time.",
+      "Hello, everyone. The movie starts in five minutes. Please take your seats. Put your phones away and be quiet. If you have food, please eat it before the movie. Have a good time.",
       "שלום לכולם. הסרט מתחיל בעוד חמש דקות. בבקשה שבו במקומות. הניחו את הטלפונים ושמרו על שקט. אם יש לכם אוכל, בבקשה אכלו אותו לפני הסרט. שיהיה לכם זמן טוב.",
       [
-        q("When does the film start?", "מתי הסרט מתחיל?", ["In five minutes", "In one hour", "Tomorrow", "In ten minutes"], ["בעוד חמש דקות", "בעוד שעה", "מחר", "בעוד עשר דקות"], 0, "נאמר 'starts in five minutes'."),
+        q("When does the movie start?", "מתי הסרט מתחיל?", ["In five minutes", "In one hour", "Tomorrow", "In ten minutes"], ["בעוד חמש דקות", "בעוד שעה", "מחר", "בעוד עשר דקות"], 0, "נאמר 'starts in five minutes'."),
         q("What must people do with their phones?", "מה אנשים צריכים לעשות עם הטלפונים?", ["Put them away", "Use them", "Give them to the teacher", "Take photos"], ["להניח אותם", "להשתמש בהם", "לתת למורה", "לצלם"], 0, "נאמר 'Put your phones away'."),
       ],
     ),
@@ -1115,7 +1115,7 @@ export const MORE_LISTENINGS13 = {
       "הגיע הזמן ללכת הביתה, ילדים. בבקשה שימו את הספרים בתיקים ודחפו את הכיסאות מתחת לשולחנות. תגידו להתראות לחברים. שיהיה לכם ערב טוב ועשו שיעורי בית. נתראה מחר בבוקר!",
       [
         q("What must the children put in their bags?", "מה הילדים צריכים לשים בתיקים?", ["Their books", "Their shoes", "Their lunch", "Their coats"], ["את הספרים", "את הנעליים", "את האוכל", "את המעילים"], 0, "נאמר 'put your books in your bags'."),
-        q("What must they do in the evening?", "מה הם צריכים לעשות בערב?", ["Their homework", "Play football", "Go shopping", "Watch a film"], ["שיעורי בית", "לשחק כדורגל", "לקנות", "לראות סרט"], 0, "נאמר 'do your homework'."),
+        q("What must they do in the evening?", "מה הם צריכים לעשות בערב?", ["Their homework", "Play soccer", "Go shopping", "Watch a movie"], ["שיעורי בית", "לשחק כדורגל", "לקנות", "לראות סרט"], 0, "נאמר 'do your homework'."),
       ],
     ),
   ],

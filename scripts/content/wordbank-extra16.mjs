@@ -56,7 +56,6 @@ export const MORE_WORDS16 = {
     { word: "CD", partOfSpeech: "noun", definition: "דיסק עם מוזיקה", example: "I have a CD of my favorite songs.", exampleHe: "יש לי דיסק עם השירים האהובים עליי.", translation: "דיסק" },
     { word: "DVD", partOfSpeech: "noun", definition: "דיסק עם סרט", example: "We watch a DVD on Friday night.", exampleHe: "אנחנו רואים דיסק עם סרט בליל שישי.", translation: "די.וי.די" },
     { word: "CD player", partOfSpeech: "noun", definition: "מכשיר שמנגן דיסקים", example: "The CD player is on the shelf.", exampleHe: "נגן הדיסקים על המדף.", translation: "נגן דיסקים" },
-    { word: "mobile", partOfSpeech: "adjective", definition: "נייד, אפשר לקחת אותו איתך", example: "I have a mobile phone.", exampleHe: "יש לי טלפון נייד.", translation: "נייד" },
     { word: "card", partOfSpeech: "noun", definition: "נייר קשה עם ברכה או שם", example: "I give my mother a birthday card.", exampleHe: "אני נותן לאמא כרטיס ברכה ליום הולדת.", translation: "כרטיס" },
     { word: "post", partOfSpeech: "noun", definition: "דואר, מכתבים שנשלחים", example: "I get a letter in the post.", exampleHe: "אני מקבל מכתב בדואר.", translation: "דואר" },
     { word: "news", partOfSpeech: "noun", definition: "מידע על דברים שקרו", example: "I read the news every morning.", exampleHe: "אני קורא את החדשות כל בוקר.", translation: "חדשות" },
@@ -109,7 +108,6 @@ export const MORE_WORDS16 = {
     { word: "judge", partOfSpeech: "noun", definition: "אדם שמחליט מי ניצח בתחרות", example: "The judge picks the best singer.", exampleHe: "השופט בוחר את הזמר הכי טוב.", translation: "שופט" },
     // other
     { word: "jet", partOfSpeech: "noun", definition: "מטוס מהיר מאוד", example: "A jet is a fast airplane.", exampleHe: "סילון הוא מטוס מהיר.", translation: "מטוס סילון" },
-    { word: "tube", partOfSpeech: "noun", definition: "רכבת תחתית בלונדון", example: "I go to school by tube in London.", exampleHe: "אני נוסע לבית הספר ברכבת התחתית בלונדון.", translation: "רכבת תחתית (בלונדון)" },
     { word: "sight", partOfSpeech: "noun", definition: "משהו יפה לראות", example: "The sea is a beautiful sight.", exampleHe: "הים הוא מראה יפה.", translation: "מראה" },
     { word: "spot", partOfSpeech: "noun", definition: "נקודה קטנה", example: "I see a black spot on the ball.", exampleHe: "אני רואה נקודה שחורה על הכדור.", translation: "נקודה" },
   ],

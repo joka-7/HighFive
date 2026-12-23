@@ -349,8 +349,8 @@ export function tautologicalWords(entries) {
   return entries.filter((e) => normalizeEntryText(e.definition ?? "") === normalizeEntryText(e.translation ?? "")).map((e) => e.word);
 }
 
-// British spellings the app doesn't use; every text is American English.
-const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?)\b/gi;
+// British spellings and vocabulary the app doesn't use; every text is American English.
+const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?|films?|cinemas?|biscuits?|trousers|lorr(?:y|ies)|queues?|rubbish|mobile phones?|petrol|sweets|chemists?|by tube|flats?)\b/gi;
 
 /** British spellings in a text, lowercased and without repeats. */
 export function britishSpellings(text) {

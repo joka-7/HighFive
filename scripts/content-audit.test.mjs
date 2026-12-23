@@ -358,6 +358,8 @@ describe("britishSpellings", () => {
   it.each([
     ["My favourite colour is grey.", ["favourite", "colour", "grey"]],
     ["She realised the neighbours were travelling.", ["realised", "neighbours", "travelling"]],
+    ["We watched a film at the cinema in a flat.", ["film", "cinema", "flat"]],
+    ["We watched a movie at the movie theater in an apartment.", []],
     ["My favorite color is gray.", []],
     ["She realized the neighbors were traveling and practiced math.", []],
     ["That is realistic and an analysis.", []],

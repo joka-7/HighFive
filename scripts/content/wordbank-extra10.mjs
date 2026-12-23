@@ -34,7 +34,6 @@ export const MORE_WORDS10 = {
     { word: "adventure", partOfSpeech: "noun", definition: "חוויה מרגשת ולא רגילה", example: "The trip was a real adventure.", exampleHe: "הטיול היה הרפתקה אמיתית.", translation: "הרפתקה" },
     { word: "allergy", partOfSpeech: "noun", definition: "תגובה של הגוף למשהו מסוים", example: "I have an allergy to cats.", exampleHe: "יש לי אלרגיה לחתולים.", translation: "אלרגיה" },
     { word: "ambulance", partOfSpeech: "noun", definition: "רכב שמסיע חולים לבית חולים", example: "The ambulance arrived quickly.", exampleHe: "האמבולנס הגיע מהר.", translation: "אמבולנס" },
-    { word: "apartment", partOfSpeech: "noun", definition: "דירה בתוך בניין", example: "They rent a small apartment.", exampleHe: "הם שוכרים דירה קטנה.", translation: "דירה" },
     { word: "battery", partOfSpeech: "noun", definition: "מה שנותן חשמל למכשיר", example: "My phone battery is empty.", exampleHe: "הסוללה של הטלפון שלי ריקה.", translation: "סוללה" },
     { word: "bench", partOfSpeech: "noun", definition: "ספסל לישיבה בחוץ", example: "We sat on a bench in the park.", exampleHe: "ישבנו על ספסל בפארק.", translation: "ספסל" },
     { word: "breathe", partOfSpeech: "verb", definition: "להכניס ולהוציא אוויר", example: "Breathe slowly and relax.", exampleHe: "נשום לאט ותירגע.", translation: "לנשום" },
@@ -110,7 +109,7 @@ export const MORE_WORDS10 = {
     { word: "iterate", partOfSpeech: "verb", definition: "לחזור על תהליך ולשפר בכל סבב", example: "We iterate until the design works.", exampleHe: "אנחנו חוזרים על התהליך עד שהעיצוב עובד.", translation: "לחזור ולשפר" },
   ],
   C1: [
-    { word: "accolade", partOfSpeech: "noun", definition: "שבח או פרס על הישג", example: "The film received every accolade.", exampleHe: "הסרט זכה בכל שבח אפשרי.", translation: "שבח/עיטור" },
+    { word: "accolade", partOfSpeech: "noun", definition: "שבח או פרס על הישג", example: "The movie received every accolade.", exampleHe: "הסרט זכה בכל שבח אפשרי.", translation: "שבח/עיטור" },
     { word: "amass", partOfSpeech: "verb", definition: "לצבור בכמות גדולה", example: "He managed to amass a fortune.", exampleHe: "הוא הצליח לצבור הון.", translation: "לצבור" },
     { word: "anecdote", partOfSpeech: "noun", definition: "סיפור קצר מהחיים", example: "She opened with a short anecdote.", exampleHe: "היא פתחה באנקדוטה קצרה.", translation: "אנקדוטה" },
     { word: "apex", partOfSpeech: "noun", definition: "הנקודה הגבוהה ביותר", example: "He was at the apex of his career.", exampleHe: "הוא היה בשיא הקריירה שלו.", translation: "שיא/פסגה" },

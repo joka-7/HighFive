@@ -99,9 +99,9 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 875 | 2.1× | 182 | 1827 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1075 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
-| B1 | 1073 | 1.7× | 6 | 1880 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
+| A1 | 868 | 2.1× | 182 | 1831 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| B1 | 1069 | 1.7× | 6 | 1878 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -114,9 +114,9 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 | Level | Same level | One level off | 2+ harder | 2+ easier | In neither list |
 |---|---|---|---|---|---|
-| A1 | 805 | 46 | 0 | 0 | 24 |
-| A2 | 828 | 227 | 0 | 0 | 20 |
-| B1 | 827 | 197 | 0 | 21 | 28 |
+| A1 | 797 | 46 | 0 | 0 | 25 |
+| A2 | 827 | 227 | 0 | 0 | 20 |
+| B1 | 823 | 197 | 0 | 21 | 28 |
 | B2 | 103 | 83 | 0 | 8 | 70 |
 | C1 | 34 | 80 | 0 | 8 | 136 |
 | C2 | 27 | 9 | 0 | 1 | 200 |
@@ -125,7 +125,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** none
-- **In neither list:** goodbye, excuse me, lace, snowman, wake up, blow out, pick up, of course, a bit, at all, at least, by the wall, cross the street, find out, go on a trip, in fact, in front of, in the end, interested in, lie down, on my own, the same, wait for, teddy bear
+- **In neither list:** goodbye, excuse me, cell phone, lace, snowman, wake up, blow out, pick up, of course, a bit, at all, at least, by the wall, cross the street, find out, go on a trip, in fact, in front of, in the end, interested in, lie down, on my own, the same, wait for, teddy bear
 
 ### A2
 
@@ -177,24 +177,24 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 
 | Level | Part of the app | Items | Items with a word above level | Most common such words |
 |---|---|---|---|---|
-| A1 | word example | 875 | 0 | none |
+| A1 | word example | 868 | 0 | none |
 | A1 | daily quiz | 2015 | 0 | none |
 | A1 | grammar question | 1052 | 0 | none |
 | A1 | reading | 625 | 0 | none |
 | A1 | listening | 625 | 0 | none |
-| A1 | speaking | 1517 | 0 | none |
-| A2 | word example | 1075 | 0 | none |
+| A1 | speaking | 1511 | 0 | none |
+| A2 | word example | 1074 | 0 | none |
 | A2 | daily quiz | 2016 | 0 | none |
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
 | A2 | listening | 580 | 0 | none |
-| A2 | speaking | 1872 | 0 | none |
-| B1 | word example | 1073 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
-| B1 | daily quiz | 2017 | 9 | cables (1), calmly (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1) |
+| A2 | speaking | 1871 | 0 | none |
+| B1 | word example | 1069 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
+| B1 | daily quiz | 2017 | 7 | cables (1), calmly (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1), project (1) |
 | B1 | grammar question | 817 | 0 | none |
-| B1 | reading | 402 | 17 | calmly (2), cables (1), concrete (1), decades (1), enforce (1), erupted (1), expectation (1), faith (1) |
-| B1 | listening | 401 | 26 | reminder (3), calmly (2), client (2), media (2), ramp (2), cables (1), donate (1), erupted (1) |
-| B1 | speaking | 1050 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
+| B1 | reading | 402 | 16 | cables (2), calmly (1), concrete (1), decades (1), enforce (1), erupted (1), expectation (1), faith (1) |
+| B1 | listening | 401 | 27 | reminder (3), calmly (2), client (2), erupted (2), media (2), peaches (2), ramp (2), donate (1) |
+| B1 | speaking | 1048 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B2 | word example | 264 | 0 | none |
 | B2 | daily quiz | 2014 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
@@ -281,7 +281,7 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 
 | Level | Definition repeats translation |
 |---|---|
-| A1 | 193 |
+| A1 | 190 |
 | A2 | 414 |
 | B1 | 115 |
 | B2 | 23 |

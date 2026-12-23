@@ -51,7 +51,7 @@ export const MORE_WORDS17 = {
     { word: "drawing", partOfSpeech: "noun", definition: "ציור (בעיפרון), או אמנות הציור", example: "Look at my drawing of a horse!", exampleHe: "הסתכל על הציור שלי של סוס!", translation: "ציור, רישום" },
     { word: "singing", partOfSpeech: "noun", definition: "שירה", example: "She is very good at singing.", exampleHe: "היא מאוד טובה בשירה.", translation: "שירה" },
     { word: "writing", partOfSpeech: "noun", definition: "כתיבה, או כתב יד", example: "I can't read your writing.", exampleHe: "אני לא מצליח לקרוא את כתב היד שלך.", translation: "כתיבה, כתב יד" },
-    { word: "training", partOfSpeech: "noun", definition: "אימון, או הכשרה", example: "We have football training on Monday.", exampleHe: "יש לנו אימון כדורגל ביום שני.", translation: "אימון, הכשרה" },
+    { word: "training", partOfSpeech: "noun", definition: "אימון, או הכשרה", example: "We have soccer training on Monday.", exampleHe: "יש לנו אימון כדורגל ביום שני.", translation: "אימון, הכשרה" },
     { word: "cooking", partOfSpeech: "noun", definition: "בישול", example: "My dad does all the cooking at home.", exampleHe: "אבא שלי עושה את כל הבישול בבית.", translation: "בישול" },
     { word: "camping", partOfSpeech: "noun", definition: "קמפינג, לינה באוהל בטבע", example: "We go camping near the lake every summer.", exampleHe: "אנחנו יוצאים לקמפינג ליד האגם כל קיץ.", translation: "קמפינג" },
     { word: "climbing", partOfSpeech: "noun", definition: "טיפוס (ספורט)", example: "We went climbing in the mountains.", exampleHe: "יצאנו לטפס בהרים.", translation: "טיפוס" },

@@ -24,7 +24,7 @@ export const MORE_WORDS12 = {
     { word: "amused", partOfSpeech: "adjective", definition: "משועשע, חושב שמשהו מצחיק", example: "The teacher looked amused.", exampleHe: "המורה נראתה משועשעת.", translation: "משועשע" },
     { word: "amusement", partOfSpeech: "noun", definition: "שעשוע, הנאה", example: "We went to an amusement park.", exampleHe: "הלכנו ללונה פארק.", translation: "שעשוע" },
     { word: "angrily", partOfSpeech: "adverb", definition: "בכעס", example: "He shouted angrily.", exampleHe: "הוא צעק בכעס.", translation: "בכעס" },
-    { word: "ankle", partOfSpeech: "noun", definition: "המפרק בין הרגל לכף הרגל", example: "I hurt my ankle playing football.", exampleHe: "נפגעתי בקרסול כששיחקתי כדורגל.", translation: "קרסול" },
+    { word: "ankle", partOfSpeech: "noun", definition: "המפרק בין הרגל לכף הרגל", example: "I hurt my ankle playing soccer.", exampleHe: "נפגעתי בקרסול כששיחקתי כדורגל.", translation: "קרסול" },
     { word: "anniversary", partOfSpeech: "noun", definition: "יום שבו זוכרים משהו שקרה באותו יום בשנים קודמות", example: "Today is my parents' wedding anniversary.", exampleHe: "היום יום הנישואים של ההורים שלי.", translation: "יום שנה" },
     { word: "annoy", partOfSpeech: "verb", definition: "להרגיז, להציק", example: "Loud music annoys my neighbor.", exampleHe: "מוזיקה רועשת מרגיזה את השכן שלי.", translation: "להרגיז" },
     { word: "annoying", partOfSpeech: "adjective", definition: "מעצבן, מרגיז", example: "That noise is very annoying.", exampleHe: "הרעש הזה מאוד מעצבן.", translation: "מעצבן" },
