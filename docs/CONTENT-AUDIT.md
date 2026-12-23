@@ -101,7 +101,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 |---|---|---|---|---|---|---|---|---|
 | A1 | 868 | 2.1× | 182 | 1831 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
-| B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 67 / 67 | 64 / 64 | 40 / 42 |
+| B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 96 / 96 | 95 / 95 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -166,7 +166,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
 | A2 | 430 | 10 | 1.2% | 1.6% |
-| B1 | 131 | 11.8 | 1.4% | 1.7% |
+| B1 | 191 | 12.2 | 1.2% | 1.9% |
 | B2 | 61 | 15.1 | 0.8% | 3.8% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
@@ -192,8 +192,8 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B1 | word example | 1069 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B1 | daily quiz | 2017 | 7 | cables (1), calmly (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1), project (1) |
 | B1 | grammar question | 1038 | 5 | whereas (3), neither (2) |
-| B1 | reading | 432 | 19 | cables (2), calmly (1), concrete (1), decades (1), enforce (1), erupted (1), expectation (1), faith (1) |
-| B1 | listening | 429 | 34 | reminder (3), calmly (2), client (2), erupted (2), media (2), peaches (2), project (2), ramp (2) |
+| B1 | reading | 461 | 22 | cables (2), lower (2), calmly (1), concrete (1), decades (1), enforce (1), erupted (1), expectation (1) |
+| B1 | listening | 460 | 38 | calmly (3), reminder (3), client (2), erupted (2), media (2), peaches (2), project (2), ramp (2) |
 | B1 | speaking | 1854 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
 | B2 | word example | 264 | 0 | none |
 | B2 | daily quiz | 2014 | 0 | none |
