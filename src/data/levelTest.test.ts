@@ -25,7 +25,8 @@ describe("levelTest", () => {
     { level: "A2", has: true },
     { level: "B1", has: true },
     { level: "B2", has: true },
-    { level: "C1", has: false },
+    { level: "C1", has: true },
+    { level: "C2", has: false },
   ] as const)("hasLevelTest($level) is $has", ({ level, has }) => {
     expect(hasLevelTest(level)).toBe(has);
   });
@@ -36,6 +37,6 @@ describe("levelTest", () => {
       expect(questions?.length).toBe(20);
       expect(new Set(questions?.map((q) => q.question)).size).toBe(20);
     }
-    expect(await loadLevelTest("C1")).toBeNull();
+    expect(await loadLevelTest("C2")).toBeNull();
   });
 });
