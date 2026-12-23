@@ -127,7 +127,7 @@ export const MORE_READINGS14 = {
       ],
     ),
     R(
-      "The elevator in Our Building (המעלית בבניין שלנו)",
+      "The Elevator in Our Building (המעלית בבניין שלנו)",
       "We live on floor six, so we take the elevator. It is small and old and it makes a funny noise. My little brother loves the button for our floor. When the door opens, he says, \"We are home!\"",
       "אנחנו גרים בקומה שש, ולכן אנחנו לוקחים את המעלית. היא קטנה וישנה והיא משמיעה רעש מצחיק. אחי הקטן אוהב את הכפתור של הקומה שלנו. כשהדלת נפתחת, הוא אומר: \"הגענו הביתה!\"",
       [

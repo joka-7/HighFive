@@ -102,7 +102,7 @@ export const MORE_READINGS15 = {
       ],
     ),
     R(
-      "The soccer Final (גמר הכדורגל)",
+      "The Soccer Final (גמר הכדורגל)",
       "Last Saturday our school team played in the final. We were losing one-nil until the last five minutes. Then my friend scored a beautiful goal, and a minute later I scored another. We won two-one, and everyone ran to the field.",
       "בשבת שעברה קבוצת בית הספר שלנו שיחקה בגמר. היינו בפיגור אחד-אפס עד חמש הדקות האחרונות. אז החבר שלי הבקיע שער יפה, ודקה אחר כך אני הבקעתי עוד אחד. ניצחנו שתיים-אחד, וכולם רצו אל המגרש.",
       [
