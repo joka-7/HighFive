@@ -1436,4 +1436,238 @@ export const B1_GRAMMAR = [
       gap("We ___ to live near the sea, but now we live in the city.", ["used", "use", "are used", "would"], 0, "used to live."),
     ],
   ),
+  // --- Week 30: quantifiers ---------------------------------------------------
+  lesson(
+    "Much, many, a lot of (much, many, a lot of)",
+    "many עם דברים שסופרים, much עם דברים שלא סופרים, a lot of עם שניהם. בדרך כלל much ו-many בשאלות ובשלילה: There isn't much milk. How many people came?",
+    [
+      gap("There isn't ___ milk left.", ["much", "many", "a few", "few"], 0, "milk לא סופרים: much."),
+      gap("How ___ people came to the party?", ["many", "much", "a little", "little"], 0, "people סופרים: many."),
+      gap("We have ___ time. Let's go slowly.", ["a lot of", "many", "a few", "few"], 0, "a lot of מתאים לכל סוג."),
+    ],
+  ),
+  lesson(
+    "Few, a few, little, a little (few, a few, little, a little)",
+    "a few ו-a little = יש קצת (חיובי). few ו-little בלי a = כמעט אין (שלילי). few וגם a few עם דברים שסופרים, little וגם a little עם דברים שלא סופרים.",
+    [
+      gap("I have ___ friends here. I feel lonely.", ["few", "a few", "a little", "little"], 0, "כמעט אין: few."),
+      gap("I have ___ friends here, so I am happy.", ["a few", "few", "a little", "little"], 0, "יש כמה: a few."),
+      gap("There is ___ milk in the fridge. Let's buy more.", ["little", "a little", "few", "a few"], 0, "כמעט אין חלב: little."),
+    ],
+  ),
+  lesson(
+    "Some, any, no, none (some, any, no, none)",
+    "some בחיוב, any בשאלה ובשלילה, no לפני שם עצם = אין, none לבד = אף אחד: I have no money. How many books do you have? None.",
+    [
+      gap("I have ___ money, so I can't buy it.", ["no", "any", "none", "not"], 0, "no + שם עצם: no money."),
+      gap("How many books do you have? ___.", ["None", "No", "Any", "Not"], 0, "תשובה לבד: None."),
+      gap("There aren't ___ eggs.", ["any", "no", "none", "some"], 0, "בשלילה: any."),
+    ],
+  ),
+  lesson(
+    "All, most, some, none of (all of, most of)",
+    "all of = כולם, most of = רובם, some of = חלקם, none of = אף אחד: All of the students came. Most of the kids like pizza.",
+    [
+      gap("___ of the students came. (100%)", ["All", "None", "Few", "Little"], 0, "כולם: All of."),
+      gap("Most of the kids ___ pizza.", ["like", "likes", "is liking", "liking"], 0, "kids ברבים: like."),
+      gap("___ of my friends came. They all stayed home.", ["None", "All", "Most", "Some"], 0, "אף אחד: None of."),
+    ],
+  ),
+  lesson(
+    "Each, every, both, neither (each, every, both, neither)",
+    "every ו-each + יחיד: Every student has a book. both + רבים: Both of my brothers are tall. neither of = אף אחד משניים: Neither of the bags is red.",
+    [
+      gap("Both of my brothers ___ tall.", ["are", "is", "be", "am"], 0, "both + רבים: are."),
+      gap("___ student has a book.", ["Every", "Both", "All", "Many"], 0, "every + יחיד."),
+      gap("___ of the two bags is red. They are both blue.", ["Neither", "Both", "All", "Each"], 0, "אף אחד משניים: Neither of."),
+    ],
+  ),
+
+  // --- Week 31: too, enough, so, such -----------------------------------------
+  lesson(
+    "Too + adjective (too + תואר)",
+    "too אומר יותר מדי, ובדרך כלל זה בעיה: The soup is too hot to eat. He is too young to drive. too + תואר + to + פועל.",
+    [
+      gap("The soup is ___ hot to eat.", ["too", "enough", "a lot", "much"], 0, "יותר מדי חם: too hot."),
+      gap("He is ___ young to drive.", ["too", "enough", "a lot", "much"], 0, "too young."),
+      gap("She is ___ tired to walk.", ["too", "enough", "a lot", "much"], 0, "too tired."),
+    ],
+  ),
+  lesson(
+    "Enough (enough)",
+    "אחרי תואר: He isn't old enough to drive. לפני שם עצם: We have enough chairs. enough = מספיק.",
+    [
+      gap("He isn't old ___ to drive.", ["enough", "too", "so", "very"], 0, "אחרי תואר: old enough."),
+      gap("We have ___ chairs for everyone.", ["enough", "too", "so", "very"], 0, "לפני שם עצם: enough chairs."),
+      gap("Is the water warm ___?", ["enough", "too", "so", "much"], 0, "אחרי תואר: warm enough."),
+    ],
+  ),
+  lesson(
+    "Too much, too many (too much, too many)",
+    "too many עם דברים שסופרים, too much עם דברים שלא סופרים: There are too many cars on the road. I ate too much food.",
+    [
+      gap("There are ___ cars on the road today.", ["too many", "too much", "much too", "very much"], 0, "cars סופרים: too many."),
+      gap("I ate ___ food and now I feel sick.", ["too much", "too many", "many too", "very"], 0, "food לא סופרים: too much."),
+      gap("We have ___ homework this week.", ["too much", "too many", "too", "very"], 0, "homework לא סופרים: too much."),
+    ],
+  ),
+  lesson(
+    "So and such (so ו-such)",
+    "so + תואר: The movie was so funny. such a + תואר + שם עצם: It was such a funny movie. such + תואר + רבים: They are such nice people.",
+    [
+      gap("The movie was ___ funny that we laughed.", ["so", "such", "too", "enough"], 0, "so + תואר."),
+      gap("It was ___ a funny movie.", ["such", "so", "too", "enough"], 0, "such a + שם עצם."),
+      gap("They are ___ nice people.", ["such", "so", "too", "enough"], 0, "such + רבים."),
+    ],
+  ),
+  lesson(
+    "So and such ... that (so ... that, such ... that)",
+    "משתמשים בהם כדי להראות תוצאה: It was so hot that we stayed inside. It was such a hot day that we stayed inside.",
+    [
+      gap("It was ___ hot that we stayed inside.", ["so", "such", "too", "enough"], 0, "so + תואר + that."),
+      gap("It was ___ a hot day that we stayed inside.", ["such", "so", "too", "enough"], 0, "such a + שם עצם + that."),
+      gap("She speaks ___ fast that I can't follow.", ["so", "such", "too", "enough"], 0, "so + תואר פועל + that."),
+    ],
+  ),
+
+  // --- Week 32: comparing -----------------------------------------------------
+  lesson(
+    "As ... as (as ... as)",
+    "as + תואר + as אומר שהשניים דומים: My bag is as big as yours. בשלילה not as ... as: She is not as tall as her sister.",
+    [
+      gap("My bag is as big ___ yours.", ["as", "than", "like", "that"], 0, "as big as."),
+      gap("She is not as tall ___ her sister.", ["as", "than", "like", "so"], 0, "not as tall as."),
+      gap("Tea is as ___ as coffee here.", ["expensive", "more expensive", "most expensive", "expensively"], 0, "בין as ל-as בא התואר הרגיל."),
+    ],
+  ),
+  lesson(
+    "Much, a bit, far with comparatives (much, a bit, far)",
+    "כדי להגיד כמה יותר: much bigger, far bigger = הרבה יותר. a bit bigger = קצת יותר. לא אומרים very bigger.",
+    [
+      gap("This room is ___ bigger than the old one.", ["much", "very", "most", "more"], 0, "הרבה יותר: much bigger."),
+      gap("My bag is a bit ___ than yours.", ["bigger", "big", "biggest", "more big"], 0, "a bit + השוואה."),
+      gap("Her house is far ___ than ours.", ["bigger", "big", "biggest", "more big"], 0, "far + השוואה."),
+    ],
+  ),
+  lesson(
+    "The more, the better (the ... the ...)",
+    "כשדבר אחד משתנה ומשפיע על אחר: The more you practice, the better you get. The more you sleep, the better you feel.",
+    [
+      gap("The more you practice, the ___ you get.", ["better", "best", "good", "well"], 0, "the more ..., the better."),
+      gap("The more you sleep, the ___ you feel.", ["better", "best", "good", "well"], 0, "the more ..., the better."),
+      gap("The ___ the weather is, the better I feel.", ["warmer", "warm", "warmest", "more warm"], 0, "the warmer ..., the better."),
+    ],
+  ),
+  lesson(
+    "Superlatives: ever, in, of (ever, in, of)",
+    "אחרי superlative אומרים in + מקום או קבוצה: the tallest girl in the class. of + רבים: the most expensive of all the shops. ever: the best movie I have ever seen.",
+    [
+      gap("It is the best movie I have ___ seen.", ["ever", "never", "yet", "already"], 0, "the best ... I have ever seen."),
+      gap("She is the tallest girl ___ the class.", ["in", "of", "from", "at"], 0, "in + קבוצה: in the class."),
+      gap("This is the most expensive of ___ the shops.", ["all", "every", "each", "any"], 0, "of all the shops."),
+    ],
+  ),
+  lesson(
+    "Same, different, similar, like (same, different, similar)",
+    "the same as, different from, similar to, like: My shoes are the same as yours. She is different from her sister. Your bag is similar to mine.",
+    [
+      gap("My shoes are the same ___ yours.", ["as", "like", "than", "to"], 0, "the same as."),
+      gap("She is different ___ her sister.", ["from", "with", "like", "as"], 0, "different from."),
+      gap("Your bag is similar ___ mine.", ["to", "as", "than", "from"], 0, "similar to."),
+    ],
+  ),
+
+  // --- Week 33: adjectives and adverbs ----------------------------------------
+  lesson(
+    "Order of adjectives (סדר התארים)",
+    "כשיש כמה תארים, בדרך כלל הסדר: דעה, גודל, גיל, צבע. a nice big old brown house. two big brown dogs.",
+    [
+      pick("Which phrase is correct? (car)", "איזו צורה נכונה?", ["a small red car", "a red small car", "red a small car", "a car small red"], 0, "גודל לפני צבע."),
+      pick("Which phrase is correct? (house)", "איזו צורה נכונה?", ["a nice old house", "an old nice house", "a house old nice", "old a nice house"], 0, "דעה לפני גיל."),
+      pick("Which phrase is correct? (dogs)", "איזו צורה נכונה?", ["two big brown dogs", "two brown big dogs", "big two brown dogs", "two dogs big brown"], 0, "גודל לפני צבע."),
+    ],
+  ),
+  lesson(
+    "Feelings and causes (תארי רגש)",
+    "-ed מתאר איך אני מרגיש: I was surprised. -ing מתאר את הדבר שגורם לרגש: The news was surprising. The movie was boring, so I was bored.",
+    [
+      gap("I was ___ by the news.", ["surprised", "surprising", "surprise", "surprises"], 0, "רגש שלי: surprised."),
+      gap("The movie was very ___.", ["boring", "bored", "bore", "bores"], 0, "הסרט גורם לשעמום: boring."),
+      gap("She is ___ in music.", ["interested", "interesting", "interest", "interests"], 0, "רגש שלה: interested."),
+    ],
+  ),
+  lesson(
+    "Adverbs of manner (תוארי פועל של אופן)",
+    "תואר פועל מתאר איך עושים משהו: carefully, quickly, slowly. well הוא התואר פועל של good: She sings well. fast ו-hard נשארים כמו שהם.",
+    [
+      gap("He drives very ___.", ["carefully", "careful", "care", "more care"], 0, "איך הוא נוהג: carefully."),
+      gap("She sings ___.", ["well", "good", "goodly", "best"], 0, "well."),
+      gap("My brother runs very ___.", ["fast", "fastly", "faster", "fasting"], 0, "fast לא משתנה."),
+    ],
+  ),
+  lesson(
+    "Adverbs of degree (very, quite, extremely)",
+    "אלה מילים שאומרות עד כמה: very, quite, really, fairly, extremely. The soup is extremely hot. I'm really tired.",
+    [
+      gap("The soup is ___ hot, so be careful.", ["extremely", "enough", "a lot", "much"], 0, "extremely hot."),
+      gap("I'm ___ tired. I need to sleep.", ["really", "real", "realize", "enough"], 0, "really tired."),
+      gap("The test was ___ easy, so everyone finished early.", ["quite", "much", "a lot", "enough"], 0, "quite easy."),
+    ],
+  ),
+  lesson(
+    "Where does the adverb go? (מיקום תואר הפועל)",
+    "תואר פועל של אופן בא בסוף אחרי המושא: He reads the book quickly. תדירות (often, always) בא לפני הפועל הראשי: She often goes to the beach.",
+    [
+      pick("Which sentence is correct? (quickly)", "איזה משפט נכון?", ["He reads the book quickly.", "He reads quickly the book.", "He quickly reads the book.", "Quickly he the book reads."], 0, "אופן בא אחרי המושא."),
+      pick("Which sentence is correct? (often)", "איזה משפט נכון?", ["She often goes to the beach.", "She goes often to the beach.", "Often she to the beach goes.", "She goes to often the beach."], 0, "often לפני הפועל."),
+      pick("Which sentence is correct? (always)", "איזה משפט נכון?", ["They always eat lunch together.", "They eat always lunch together.", "They eat lunch always together.", "Always they lunch eat together."], 0, "always לפני הפועל."),
+    ],
+  ),
+
+  // --- Week 34: prepositions after words --------------------------------------
+  lesson(
+    "Adjective + preposition (תואר + מילת יחס)",
+    "לתארים יש מילת יחס קבועה: afraid of, good at, interested in, tired of, angry with, proud of.",
+    [
+      gap("She is afraid ___ dogs.", ["of", "at", "in", "to"], 0, "afraid of."),
+      gap("He is good ___ math.", ["at", "of", "in", "for"], 0, "good at."),
+      gap("We are interested ___ art.", ["in", "at", "of", "on"], 0, "interested in."),
+    ],
+  ),
+  lesson(
+    "Verb + preposition (פועל + מילת יחס)",
+    "לפעלים רבים יש מילת יחס קבועה: wait for, listen to, look at, ask for, depend on, think about.",
+    [
+      gap("Please wait ___ me.", ["for", "to", "at", "of"], 0, "wait for."),
+      gap("I listen ___ music every day.", ["to", "at", "for", "in"], 0, "listen to."),
+      gap("It depends ___ the weather.", ["on", "of", "in", "at"], 0, "depend on."),
+    ],
+  ),
+  lesson(
+    "Noun + preposition (שם עצם + מילת יחס)",
+    "גם לשמות עצם יש מילת יחס קבועה: the answer to a question, a picture of my family, a reason for this, the key to the door.",
+    [
+      gap("What is the answer ___ this question?", ["to", "of", "for", "at"], 0, "the answer to."),
+      gap("She has a picture ___ her family.", ["of", "to", "for", "at"], 0, "a picture of."),
+      gap("There is no reason ___ this.", ["for", "of", "to", "in"], 0, "a reason for."),
+    ],
+  ),
+  lesson(
+    "Preposition + -ing (מילת יחס + ing)",
+    "אחרי מילת יחס בא פועל + ing: I'm thinking about buying a new bike. She is good at drawing pictures. He apologized for being late.",
+    [
+      gap("I'm thinking ___ buying a new bike.", ["about", "for", "at", "to"], 0, "think about + ing."),
+      gap("She is good at ___ pictures.", ["drawing", "draw", "to draw", "draws"], 0, "at + ing."),
+      gap("He apologized for ___ late.", ["being", "be", "to be", "been"], 0, "for + ing."),
+    ],
+  ),
+  lesson(
+    "Review: prepositions after words (חזרה)",
+    "כדאי ללמוד את המילה יחד עם מילת היחס שלה: afraid of, good at, wait for, listen to, answer to, think about.",
+    [
+      pick("Which sentence is correct? (afraid)", "איזה משפט נכון?", ["She is afraid of spiders.", "She is afraid at spiders.", "She is afraid in spiders.", "She is afraid to spiders."], 0, "afraid of."),
+      pick("Which sentence is correct? (listen)", "איזה משפט נכון?", ["We listened to the teacher.", "We listened the teacher.", "We listened at the teacher.", "We listened for to the teacher."], 0, "listen to."),
+      gap("I'm tired ___ waiting. Let's go.", ["of", "at", "to", "on"], 0, "tired of + ing."),
+    ],
+  ),
 ];
