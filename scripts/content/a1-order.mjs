@@ -33,12 +33,12 @@ export const A1_ORDER = [
   {
     theme: "Things in the house",
     themeHe: "חפצים בבית",
-    words: ["phone","letter","picture","spoon","fork","cup","plate","bowl","radio","towel","soap","blanket","basket","bottle","glass","watch","camera","computer","television","map","knife","paper","wheel","bell","bucket","button","garbage","machine","mobile phone","poster","telephone","tool","CD","DVD","CD player","mobile"],
+    words: ["phone","letter","picture","spoon","fork","cup","plate","bowl","radio","towel","soap","blanket","basket","bottle","glass","watch","camera","computer","television","map","knife","paper","wheel","bell","bucket","button","garbage","machine","cell phone","poster","telephone","tool","CD","DVD","CD player"],
   },
   {
     theme: "Food I eat",
     themeHe: "אוכל",
-    words: ["food","milk","bread","egg","fish","rice","chicken","meat","sugar","salt","cheese","butter","soup","cake","salad","fruit","vegetable","chocolate","ice","pizza","sandwich","candy","honey","eggs","corn","snack","breakfast","lunch","dinner","bean","beef","biscuit","cookie","hamburger","ice cream","meal","yogurt","burger","turkey","coke"],
+    words: ["food","milk","bread","egg","fish","rice","chicken","meat","sugar","salt","cheese","butter","soup","cake","salad","fruit","vegetable","chocolate","ice","pizza","sandwich","candy","honey","eggs","corn","snack","breakfast","lunch","dinner","bean","beef","cookie","hamburger","ice cream","meal","yogurt","burger","turkey","coke"],
   },
   {
     theme: "Fruit & vegetables",
@@ -58,7 +58,7 @@ export const A1_ORDER = [
   {
     theme: "Clothes",
     themeHe: "בגדים",
-    words: ["shoe","shirt","hat","dress","coat","sock","trousers","jacket","skirt","glove","scarf","sweater","belt","shorts","shoes","lace","clothes","apron","cap","cloth","jeans","jewelry","pants","pocket","ribbon","T-shirt","glasses"],
+    words: ["shoe","shirt","hat","dress","coat","sock","jacket","skirt","glove","scarf","sweater","belt","shorts","shoes","lace","clothes","apron","cap","cloth","jeans","jewelry","pants","pocket","ribbon","T-shirt","glasses"],
   },
   {
     theme: "Colors & shapes",
@@ -98,7 +98,7 @@ export const A1_ORDER = [
   {
     theme: "Places in town",
     themeHe: "מקומות בעיר",
-    words: ["city","street","shop","park","zoo","farm","town","village","road","station","airport","hotel","restaurant","cafe","hospital","library","museum","cinema","market","office","bookstore","building","church","palace","store","subway","supermarket","temple","theater","tower","café","site"],
+    words: ["city","street","shop","park","zoo","farm","town","village","road","station","airport","hotel","restaurant","cafe","hospital","library","museum","market","office","bookstore","building","church","palace","store","subway","supermarket","temple","theater","tower","café","site"],
   },
   {
     theme: "Transport & travel",
@@ -118,12 +118,12 @@ export const A1_ORDER = [
   {
     theme: "Describing things",
     themeHe: "תיאור דברים",
-    words: ["big","small","good","new","old","slow","tall","young","heavy","great","little","best","cheap","free","easy","thin","bad","better","broken","difficult","excellent","fast","fat","flat","hard","high","important","interesting","large","long","same","short","straight","strange","thick","tight","closed","ideal","super","merry"],
+    words: ["big","small","good","new","old","slow","tall","young","heavy","great","little","best","cheap","free","easy","thin","bad","better","broken","difficult","excellent","fast","fat","apartment","hard","high","important","interesting","large","long","same","short","straight","strange","thick","tight","closed","ideal","super","merry"],
   },
   {
     theme: "Sports & fun",
     themeHe: "ספורט ופנאי",
-    words: ["ball","game","song","toy","doll","football","film","sport","team","match","win","lose","guitar","band","baseball","basketball","cartoon","celebration","drum","festival","fun","kite","movie","party","piano","player","soccer","tennis","video","volleyball","surf","fishing","dancing","painting","swimming","bat","pop","opera","Olympics","fight"],
+    words: ["ball","game","song","toy","doll","sport","team","match","win","lose","guitar","band","baseball","basketball","cartoon","celebration","drum","festival","fun","kite","movie","party","piano","player","soccer","tennis","video","volleyball","surf","fishing","dancing","painting","swimming","bat","pop","opera","Olympics","fight"],
   },
   {
     theme: "Holidays & special days",
@@ -163,6 +163,6 @@ export const A1_ORDER = [
   {
     theme: "More useful words",
     themeHe: "עוד מילים שימושיות",
-    words: ["work","together","favorite","about","action","activity","address","awake","block","both","care","carefully","character","collection","design","everywhere","fairy","false","fan","feeling","file","form","get","habit","haircut","hometown","item","king","left","life","list","live","luck","memory","noise","peace","pleasure","point","pretty","prince","princess","program","review","role","rose","rule","show","sign","size","stage","step","sum","surprise","thing","TV","type","way","wrong","matter","bar","sight","spot","tube","smell","copy","personal"],
+    words: ["work","together","favorite","about","action","activity","address","awake","block","both","care","carefully","character","collection","design","everywhere","fairy","false","fan","feeling","file","form","get","habit","haircut","hometown","item","king","left","life","list","live","luck","memory","noise","peace","pleasure","point","pretty","prince","princess","program","review","role","rose","rule","show","sign","size","stage","step","sum","surprise","thing","TV","type","way","wrong","matter","bar","sight","spot","smell","copy","personal"],
   },
 ];

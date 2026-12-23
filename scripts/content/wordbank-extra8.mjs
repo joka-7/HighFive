@@ -230,7 +230,7 @@ export const MORE_WORDS8 = {
     { word: "abrogate", partOfSpeech: "verb", definition: "לבטל רשמית חוק או הסכם", example: "Abrogate the treaty.", translation: "לבטל (חוק/הסכם)" },
     { word: "adumbrate", partOfSpeech: "verb", definition: "לשרטט בקווים כלליים, לרמז מראש", example: "The report adumbrates a plan.", translation: "לשרטט בכלליות/לרמז" },
     { word: "arrogate", partOfSpeech: "verb", definition: "לנכס לעצמו שלא כדין", example: "He arrogated power to himself.", translation: "לנכס לעצמו שלא כדין" },
-    { word: "castigate", partOfSpeech: "verb", definition: "לגנות בחריפות", example: "Critics castigated the film.", translation: "לגנות בחריפות" },
+    { word: "castigate", partOfSpeech: "verb", definition: "לגנות בחריפות", example: "Critics castigated the movie.", translation: "לגנות בחריפות" },
     { word: "coalesce", partOfSpeech: "verb", definition: "להתאחד ולהתמזג לכדי אחד", example: "The groups coalesced.", translation: "להתאחד/להתמזג" },
     { word: "excoriate", partOfSpeech: "verb", definition: "למתוח ביקורת קטלנית", example: "The press excoriated him.", translation: "למתוח ביקורת חריפה" },
     { word: "expiate", partOfSpeech: "verb", definition: "לכפר על חטא", example: "Expiate one's guilt.", translation: "לכפר" },
@@ -270,7 +270,7 @@ export const MORE_WORDS8 = {
     { word: "rectitude", partOfSpeech: "noun", definition: "יושרה והגינות מוסרית", example: "Moral rectitude.", translation: "יושרה/הגינות" },
     { word: "sagacity", partOfSpeech: "noun", definition: "תבונה וחוכמת שיפוט", example: "Political sagacity.", translation: "תבונה/חוכמה" },
     { word: "veracity", partOfSpeech: "noun", definition: "אמינות, דבקות באמת", example: "Doubt the veracity of the report.", translation: "אמינות/דבקות באמת" },
-    { word: "verisimilitude", partOfSpeech: "noun", definition: "מראית של אמת, אמינות סבירה", example: "The film has great verisimilitude.", translation: "מראית של אמת/אמינות" },
+    { word: "verisimilitude", partOfSpeech: "noun", definition: "מראית של אמת, אמינות סבירה", example: "The movie has great verisimilitude.", translation: "מראית של אמת/אמינות" },
     { word: "zeal", partOfSpeech: "noun", definition: "התלהבות עזה, מסירות", example: "Reformist zeal.", translation: "התלהבות/קנאות" },
   ],
 };

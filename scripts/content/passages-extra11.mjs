@@ -295,15 +295,15 @@ export const MORE_READINGS11 = {
     ),
     R(
       "Visiting My Aunt (מבקרים אצל דודה)",
-      "On Friday we visit my aunt. She lives in a small flat near the market. She has a big white cat. I play with the cat and my aunt makes us lunch.",
+      "On Friday we visit my aunt. She lives in a small apartment near the market. She has a big white cat. I play with the cat and my aunt makes us lunch.",
       "ביום שישי אנחנו מבקרים אצל דודה שלי. היא גרה בדירה קטנה ליד השוק. יש לה חתול לבן גדול. אני משחק עם החתול ודודה מכינה לנו ארוחת צהריים.",
       [
         g("visit", "verb", "ללכת לראות מישהו", "We visit my aunt.", "לבקר"),
-        g("flat", "noun", "דירה בבניין", "She lives in a small flat.", "דירה"),
-        g("market", "noun", "מקום מכירה של אוכל", "The flat is near the market.", "שוק"),
+        g("apartment", "noun", "דירה בבניין", "She lives in a small apartment.", "דירה"),
+        g("market", "noun", "מקום מכירה של אוכל", "The apartment is near the market.", "שוק"),
       ],
       [
-        q("Where does the aunt live?", "איפה הדודה גרה?", ["In a small flat near the market", "In a big house", "On a farm", "Near the sea"], ["בדירה קטנה ליד השוק", "בבית גדול", "בחווה", "ליד הים"], 0, "כתוב 'a small flat near the market'."),
+        q("Where does the aunt live?", "איפה הדודה גרה?", ["In a small apartment near the market", "In a big house", "On a farm", "Near the sea"], ["בדירה קטנה ליד השוק", "בבית גדול", "בחווה", "ליד הים"], 0, "כתוב 'a small apartment near the market'."),
         q("What does the aunt have?", "מה יש לדודה?", ["A big white cat", "A black dog", "A bird", "A fish"], ["חתול לבן גדול", "כלב שחור", "ציפור", "דג"], 0, "כתוב 'a big white cat'."),
       ],
     ),
@@ -435,7 +435,7 @@ export const MORE_READINGS11 = {
     ),
     R(
       "Watching the Game on TV (רואים את המשחק בטלוויזיה)",
-      "Tonight there is a big football game on TV. My father, my brother and I sit on the sofa. We eat pizza and we shout. At the end our team wins, and we are very happy.",
+      "Tonight there is a big soccer game on TV. My father, my brother and I sit on the sofa. We eat pizza and we shout. At the end our team wins, and we are very happy.",
       "הערב יש משחק כדורגל גדול בטלוויזיה. אבא שלי, אחי ואני יושבים על הספה. אנחנו אוכלים פיצה וצועקים. בסוף הקבוצה שלנו מנצחת, ואנחנו שמחים מאוד.",
       [
         g("game", "noun", "משחק", "There is a game on TV.", "משחק"),
@@ -477,11 +477,11 @@ export const MORE_READINGS11 = {
     ),
     R(
       "Buying a Ticket (קונים כרטיס)",
-      "We want to go to the cinema. At the door I say, \"Two tickets, please.\" The woman says, \"That is ten dollars.\" I give her the money and she gives me the tickets.",
+      "We want to go to the movie theater. At the door I say, \"Two tickets, please.\" The woman says, \"That is ten dollars.\" I give her the money and she gives me the tickets.",
       "אנחנו רוצים ללכת לקולנוע. ליד הדלת אני אומר: \"שני כרטיסים, בבקשה.\" האישה אומרת: \"זה עשרה דולרים.\" אני נותן לה את הכסף והיא נותנת לי את הכרטיסים.",
       [
         g("ticket", "noun", "נייר שנותן כניסה", "I buy two tickets.", "כרטיס"),
-        g("cinema", "noun", "מקום לראות סרטים", "We go to the cinema.", "קולנוע"),
+        g("movie theater", "noun", "מקום לראות סרטים", "We go to the movie theater.", "קולנוע"),
         g("dollar", "noun", "כסף של ארצות הברית", "It is ten dollars.", "דולר"),
       ],
       [
@@ -617,12 +617,12 @@ export const MORE_READINGS11 = {
     ),
     R(
       "A Sunday at Home (יום ראשון בבית)",
-      "On Sunday we stay at home. In the morning my father reads the newspaper. My mother cooks lunch and my brother plays the piano. In the afternoon we all watch a film.",
+      "On Sunday we stay at home. In the morning my father reads the newspaper. My mother cooks lunch and my brother plays the piano. In the afternoon we all watch a movie.",
       "ביום ראשון אנחנו נשארים בבית. בבוקר אבא שלי קורא עיתון. אמא שלי מבשלת ארוחת צהריים ואחי מנגן בפסנתר. אחר הצהריים כולנו צופים בסרט.",
       [
         g("newspaper", "noun", "דפים עם חדשות", "My father reads the newspaper.", "עיתון"),
         g("piano", "noun", "כלי נגינה עם קלידים", "My brother plays the piano.", "פסנתר"),
-        g("film", "noun", "סרט", "We watch a film.", "סרט"),
+        g("movie", "noun", "סרט", "We watch a movie.", "סרט"),
       ],
       [
         q("What does the father do in the morning?", "מה האבא עושה בבוקר?", ["He reads the newspaper", "He cooks", "He plays", "He sleeps"], ["הוא קורא עיתון", "הוא מבשל", "הוא משחק", "הוא ישן"], 0, "כתוב 'my father reads the newspaper'."),
@@ -639,7 +639,7 @@ export const MORE_READINGS11 = {
         g("month", "noun", "שלושים יום", "After a month we have tomatoes.", "חודש"),
       ],
       [
-        q("What does the writer do every day?", "מה הכותב עושה בכל יום?", ["He gives the plants water", "He plays football", "He cooks", "He reads"], ["הוא משקה את השתילים", "הוא משחק כדורגל", "הוא מבשל", "הוא קורא"], 0, "כתוב 'I give them water every day'."),
+        q("What does the writer do every day?", "מה הכותב עושה בכל יום?", ["He gives the plants water", "He plays soccer", "He cooks", "He reads"], ["הוא משקה את השתילים", "הוא משחק כדורגל", "הוא מבשל", "הוא קורא"], 0, "כתוב 'I give them water every day'."),
         q("What do they have after a month?", "מה יש להם אחרי חודש?", ["Red tomatoes and green onions", "Apples", "Flowers", "Oranges"], ["עגבניות אדומות ובצלים ירוקים", "תפוחים", "פרחים", "תפוזים"], 0, "כתוב 'red tomatoes and green onions'."),
       ],
     ),
@@ -736,11 +736,11 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "This is my best friend. He is tall and he has short black hair. He likes football and he is very funny. We sit together in class and we eat lunch together.",
+      "This is my best friend. He is tall and he has short black hair. He likes soccer and he is very funny. We sit together in class and we eat lunch together.",
       "זה החבר הכי טוב שלי. הוא גבוה ויש לו שיער שחור קצר. הוא אוהב כדורגל והוא מצחיק מאוד. אנחנו יושבים יחד בכיתה ואוכלים ארוחת צהריים יחד.",
       [
         q("What does the friend look like?", "איך החבר נראה?", ["Tall with short black hair", "Short with long hair", "Fat with brown hair", "Old with white hair"], ["גבוה עם שיער שחור קצר", "נמוך עם שיער ארוך", "שמן עם שיער חום", "זקן עם שיער לבן"], 0, "נאמר 'tall and he has short black hair'."),
-        q("What does he like?", "מה הוא אוהב?", ["Football", "Swimming", "Music", "Reading"], ["כדורגל", "שחייה", "מוזיקה", "קריאה"], 0, "נאמר 'He likes football'."),
+        q("What does he like?", "מה הוא אוהב?", ["soccer", "Swimming", "Music", "Reading"], ["כדורגל", "שחייה", "מוזיקה", "קריאה"], 0, "נאמר 'He likes soccer'."),
       ],
     ),
     L(
@@ -792,7 +792,7 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "Hello! Do you want to play football with us? We play at four o'clock on the big field. Bring your shoes and a bottle of water. We need one more player.",
+      "Hello! Do you want to play soccer with us? We play at four o'clock on the big field. Bring your shoes and a bottle of water. We need one more player.",
       "שלום! אתה רוצה לשחק איתנו כדורגל? אנחנו משחקים בארבע במגרש הגדול. תביא נעליים ובקבוק מים. אנחנו צריכים שחקן אחד נוסף.",
       [
         q("What time do they play?", "באיזו שעה הם משחקים?", ["At four o'clock", "At two o'clock", "At six o'clock", "At nine o'clock"], ["בארבע", "בשתיים", "בשש", "בתשע"], 0, "נאמר 'at four o'clock'."),
@@ -928,7 +928,7 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "Welcome to Sports Day! Running is at ten o'clock. The football game is at eleven. There is free water and fruit for everyone. Please sit near the field and have fun.",
+      "Welcome to Sports Day! Running is at ten o'clock. The soccer game is at eleven. There is free water and fruit for everyone. Please sit near the field and have fun.",
       "ברוכים הבאים ליום הספורט! הריצה בעשר. משחק הכדורגל באחת עשרה. יש מים ופירות בחינם לכולם. בבקשה שבו ליד המגרש ותיהנו.",
       [
         q("When is the running?", "מתי הריצה?", ["At ten o'clock", "At eleven o'clock", "At nine o'clock", "At eight o'clock"], ["בעשר", "באחת עשרה", "בתשע", "בשמונה"], 0, "נאמר 'Running is at ten o'clock'."),
@@ -968,10 +968,10 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "Now at the cinema: a funny film about a little dog and a big cat. It starts every day at five and at seven. Tickets are eight dollars. Come with your family!",
+      "Now at the movie theater: a funny movie about a little dog and a big cat. It starts every day at five and at seven. Tickets are eight dollars. Come with your family!",
       "עכשיו בקולנוע: סרט מצחיק על כלב קטן וחתול גדול. הוא מתחיל כל יום בחמש ובשבע. כרטיסים עולים שמונה דולרים. בואו עם המשפחה!",
       [
-        q("What is the film about?", "על מה הסרט?", ["A little dog and a big cat", "A bird", "A boy and a girl", "A school"], ["כלב קטן וחתול גדול", "ציפור", "ילד וילדה", "בית ספר"], 0, "נאמר 'a little dog and a big cat'."),
+        q("What is the movie about?", "על מה הסרט?", ["A little dog and a big cat", "A bird", "A boy and a girl", "A school"], ["כלב קטן וחתול גדול", "ציפור", "ילד וילדה", "בית ספר"], 0, "נאמר 'a little dog and a big cat'."),
         q("When does it start?", "מתי הוא מתחיל?", ["At five and at seven", "At two and at four", "At nine", "At ten"], ["בחמש ובשבע", "בשתיים ובארבע", "בתשע", "בעשר"], 0, "נאמר 'at five and at seven'."),
       ],
     ),
@@ -1008,11 +1008,11 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "At the weekend I like to sleep late. Then I eat breakfast with my family. In the afternoon I play football with my friends. In the evening I watch a film.",
+      "At the weekend I like to sleep late. Then I eat breakfast with my family. In the afternoon I play soccer with my friends. In the evening I watch a movie.",
       "בסוף השבוע אני אוהב לישון עד מאוחר. אחר כך אני אוכל ארוחת בוקר עם המשפחה. אחר הצהריים אני משחק כדורגל עם החברים. בערב אני רואה סרט.",
       [
-        q("What does the speaker do in the afternoon?", "מה הדובר עושה אחר הצהריים?", ["He plays football", "He sleeps", "He watches a film", "He cooks"], ["הוא משחק כדורגל", "הוא ישן", "הוא רואה סרט", "הוא מבשל"], 0, "נאמר 'I play football with my friends'."),
-        q("What does he do in the evening?", "מה הוא עושה בערב?", ["He watches a film", "He reads", "He goes out", "He plays music"], ["הוא רואה סרט", "הוא קורא", "הוא יוצא", "הוא מנגן"], 0, "נאמר 'I watch a film'."),
+        q("What does the speaker do in the afternoon?", "מה הדובר עושה אחר הצהריים?", ["He plays soccer", "He sleeps", "He watches a movie", "He cooks"], ["הוא משחק כדורגל", "הוא ישן", "הוא רואה סרט", "הוא מבשל"], 0, "נאמר 'I play soccer with my friends'."),
+        q("What does he do in the evening?", "מה הוא עושה בערב?", ["He watches a movie", "He reads", "He goes out", "He plays music"], ["הוא רואה סרט", "הוא קורא", "הוא יוצא", "הוא מנגן"], 0, "נאמר 'I watch a movie'."),
       ],
     ),
     L(
@@ -1064,7 +1064,7 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "My friend sleeps at my house tonight. We eat pizza and watch a film. Then we play cards on the floor. My mother says we must go to bed at ten o'clock. We are very excited!",
+      "My friend sleeps at my house tonight. We eat pizza and watch a movie. Then we play cards on the floor. My mother says we must go to bed at ten o'clock. We are very excited!",
       "החבר שלי ישן אצלי הלילה. אנחנו אוכלים פיצה ורואים סרט. אחר כך אנחנו משחקים קלפים על הרצפה. אמא שלי אומרת שאנחנו צריכים ללכת לישון בעשר. אנחנו מתרגשים מאוד!",
       [
         q("What do they eat?", "מה הם אוכלים?", ["Pizza", "Soup", "Cake", "Rice"], ["פיצה", "מרק", "עוגה", "אורז"], 0, "נאמר 'We eat pizza'."),

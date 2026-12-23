@@ -19,7 +19,7 @@ export const GRAMMAR_2026 = {
     { before: "Seldom ", after: " late for a meeting.", correct: "is she", wrong: ["she is", "she being", "does she is"] },
     { before: "No sooner ", after: " the lights than the music started.", correct: "had they turned off", wrong: ["they had turned off", "they turned off", "did they turned off"] },
     { before: "Only after the storm ", after: " how much damage it had caused.", correct: "did we realize", wrong: ["we realized", "we did realize", "realized we"] },
-    { before: "Not until the end of the film ", after: " the truth.", correct: "did I understand", wrong: ["I understood", "I did understand", "understood I"] },
+    { before: "Not until the end of the movie ", after: " the truth.", correct: "did I understand", wrong: ["I understood", "I did understand", "understood I"] },
   ],
   participleClauses: [
     { before: "", after: " her homework, she went out to play.", correct: "Having finished", wrong: ["Finished", "Having finish", "To have finish"] },
@@ -63,7 +63,7 @@ export const GRAMMAR_2026 = {
   ],
   modalsDeduction: [
     { before: "They ", after: " missed the announcement; otherwise they would have arrived on time.", correct: "must have", wrong: ["must", "should", "can have"] },
-    { before: "She ", after: " at home yesterday; I saw her at the cinema.", correct: "can't have been", wrong: ["must have been", "must be", "might be"] },
+    { before: "She ", after: " at home yesterday; I saw her at the movie theater.", correct: "can't have been", wrong: ["must have been", "must be", "might be"] },
     { before: "You ", after: " told me earlier! Now it's too late.", correct: "should have", wrong: ["must have", "might", "can"] },
     { before: "The ground is wet. It ", after: " during the night.", correct: "must have rained", wrong: ["must rain", "should rain", "can't rain"] },
     { before: "I'm not sure where my keys are. I ", after: " them at work.", correct: "might have left", wrong: ["must leave", "should leave", "can have left"] },
@@ -122,7 +122,7 @@ export const SKILL_QUIZ_2026 = {
     q('Which phrase completes the sentence: "The doctors will ___ the test today."', 'איזה צירוף משלים את המשפט: "The doctors will ___ the test today."?', ["carry away", "look after", "carry out", "break down"], 2, "carry out = לבצע; carry on = להמשיך."),
     q('Choose the right word: "I\'m looking forward ___ the holiday."', 'איזו מילה משלימה את המשפט: "I\'m looking forward ___ the holiday."?', ["for", "after", "at", "to"], 3, "look forward to = לצפות ל-, תמיד עם to."),
     q('In which sentence does "case" mean "מזוודה"?', 'באיזה משפט "case" פירושו "מזוודה"?', ["In that case, let's go.", "He carried a heavy case to the train.", "It was a strange case.", "In any case, call me."], 1, "carry a heavy case = לסחוב מזוודה כבדה. בשאר case = מקרה."),
-    q('In which sentence does "coach" mean "אוטובוס"?', 'באיזה משפט "coach" פירושו "אוטובוס"?', ["We went to Eilat by coach.", "Our coach shouted at the team.", "The coach trains us every day.", "She is a good tennis coach."], 0, "by coach = באוטובוס בין-עירוני. בשאר coach = מאמן."),
+    q('In which sentence does "coach" mean "אוטובוס"?', 'באיזה משפט "coach" פירושו "אוטובוס"?', ["We went to Eilat by bus.", "Our coach shouted at the team.", "The coach trains us every day.", "She is a good tennis coach."], 0, "by bus = באוטובוס בין-עירוני. בשאר coach = מאמן."),
     q('Choose the right word: "She is a great ___ and sings every day."', 'איזו מילה משלימה את המשפט: "She is a great ___ and sings every day."?', ["sing", "song", "singer", "sang"], 2, "singer = זמר (אדם). sing (v) → singer (n); song = שיר."),
     q('Which sentence means "זה לא משנה"?', 'איזה משפט פירושו "זה לא משנה"?', ["It doesn't mind.", "It doesn't matter.", "It isn't matter.", "It doesn't care."], 1, "It doesn't matter = זה לא משנה."),
     q("Which word is spelled correctly?", "איזו מילה כתובה נכון?", ["pronounciation", "pronuncation", "pronunciation", "prononciation"], 2, "pronounce נכתב עם ou (pro-NOUNCE), אבל pronunciation בלי o (pro-NUN-ciation)."),

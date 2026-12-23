@@ -31,8 +31,8 @@ export const MORE_READINGS10 = {
       ],
     ),
     R(
-      "The Football Game (משחק הכדורגל)",
-      "Today we play football at school. There are two teams. I am in the red team. My friend is in the blue team. We play for one hour and we are very hot after the game.",
+      "The soccer Game (משחק הכדורגל)",
+      "Today we play soccer at school. There are two teams. I am in the red team. My friend is in the blue team. We play for one hour and we are very hot after the game.",
       "היום אנחנו משחקים כדורגל בבית הספר. יש שתי קבוצות. אני בקבוצה האדומה. החבר שלי בקבוצה הכחולה. אנחנו משחקים שעה אחת ואחרי המשחק חם לנו מאוד.",
       [
         g("team", "noun", "קבוצה של שחקנים", "My team is good.", "קבוצה"),
@@ -69,7 +69,7 @@ export const MORE_READINGS10 = {
       ],
       [
         q("What is in the water?", "מה יש במים?", ["A lot of salt", "A lot of fish", "A lot of ice", "A lot of leaves"], ["הרבה מלח", "הרבה דגים", "הרבה קרח", "הרבה עלים"], 0, "כתוב 'The water has a lot of salt'."),
-        q("What does the writer do in the water?", "מה הכותב עושה במים?", ["Eats lunch", "Reads a book", "Sleeps", "Plays football"], ["אוכל ארוחת צהריים", "קורא ספר", "ישן", "משחק כדורגל"], 1, "כתוב 'I read a book'."),
+        q("What does the writer do in the water?", "מה הכותב עושה במים?", ["Eats lunch", "Reads a book", "Sleeps", "Plays soccer"], ["אוכל ארוחת צהריים", "קורא ספר", "ישן", "משחק כדורגל"], 1, "כתוב 'I read a book'."),
       ],
     ),
     R(
@@ -153,7 +153,7 @@ export const MORE_READINGS10 = {
       ],
       [
         q("Who goes to the library with the writer?", "מי הולך עם הכותב לספרייה?", ["A friend", "His sister", "His father", "His teacher"], ["חבר", "אחותו", "אביו", "המורה שלו"], 1, "כתוב 'with my sister'."),
-        q("What are the writer's books about?", "על מה הספרים של הכותב?", ["Cars", "Animals", "Food", "Football"], ["מכוניות", "חיות", "אוכל", "כדורגל"], 1, "כתוב 'two books about animals'."),
+        q("What are the writer's books about?", "על מה הספרים של הכותב?", ["Cars", "Animals", "Food", "soccer"], ["מכוניות", "חיות", "אוכל", "כדורגל"], 1, "כתוב 'two books about animals'."),
       ],
     ),
     R(
@@ -606,7 +606,7 @@ export const MORE_READINGS10 = {
     ),
     R(
       "My Cousin's Visit (הביקור של בת הדודה)",
-      "My cousin Yael comes to stay for the weekend. She sleeps in my room on a small bed. We play games and we watch a film. On Sunday she goes home and I am sad.",
+      "My cousin Yael comes to stay for the weekend. She sleeps in my room on a small bed. We play games and we watch a movie. On Sunday she goes home and I am sad.",
       "בת הדודה שלי יעל באה להישאר לסוף השבוע. היא ישנה בחדר שלי על מיטה קטנה. אנחנו משחקות משחקים וצופות בסרט. ביום ראשון היא חוזרת הביתה ואני עצובה.",
       [
         g("stay", "verb", "להישאר במקום", "She comes to stay.", "להישאר"),
@@ -810,10 +810,10 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "Hello, team! Football practice is on Thursday at five o'clock. Please bring your shoes and a bottle of water. We play on the big field behind the school. Do not be late!",
+      "Hello, team! soccer practice is on Thursday at five o'clock. Please bring your shoes and a bottle of water. We play on the big field behind the school. Do not be late!",
       "שלום, קבוצה! אימון כדורגל ביום חמישי בחמש. בבקשה הביאו נעליים ובקבוק מים. אנחנו משחקים במגרש הגדול מאחורי בית הספר. אל תאחרו!",
       [
-        q("When is the football practice?", "מתי אימון הכדורגל?", ["On Thursday at five", "On Monday at four", "On Friday at six", "On Sunday at nine"], ["ביום חמישי בחמש", "ביום שני בארבע", "ביום שישי בשש", "ביום ראשון בתשע"], 0, "נאמר 'on Thursday at five o'clock'."),
+        q("When is the soccer practice?", "מתי אימון הכדורגל?", ["On Thursday at five", "On Monday at four", "On Friday at six", "On Sunday at nine"], ["ביום חמישי בחמש", "ביום שני בארבע", "ביום שישי בשש", "ביום ראשון בתשע"], 0, "נאמר 'on Thursday at five o'clock'."),
         q("What must the players bring?", "מה השחקנים צריכים להביא?", ["Shoes and water", "A hat and a coat", "A book and a pen", "Food and a chair"], ["נעליים ומים", "כובע ומעיל", "ספר ועט", "אוכל וכיסא"], 0, "נאמר 'bring your shoes and a bottle of water'."),
       ],
     ),
@@ -870,7 +870,7 @@ export const MORE_LISTENINGS10 = {
       "שלום! קוראים לי נועה. אני בת תשע. אני גרה בבית קטן ליד הים. אני אוהבת לשחות ולצייר. החברה הכי טובה שלי היא בת הדודה שלי.",
       [
         q("How old is Noa?", "בת כמה נועה?", ["Seven", "Eight", "Nine", "Ten"], ["שבע", "שמונה", "תשע", "עשר"], 2, "נאמר 'I am nine years old'."),
-        q("What does Noa like?", "מה נועה אוהבת?", ["Swimming and drawing", "Football and music", "Cooking and reading", "Dancing and singing"], ["לשחות ולצייר", "כדורגל ומוזיקה", "לבשל ולקרוא", "לרקוד ולשיר"], 0, "נאמר 'I like swimming and drawing'."),
+        q("What does Noa like?", "מה נועה אוהבת?", ["Swimming and drawing", "soccer and music", "Cooking and reading", "Dancing and singing"], ["לשחות ולצייר", "כדורגל ומוזיקה", "לבשל ולקרוא", "לרקוד ולשיר"], 0, "נאמר 'I like swimming and drawing'."),
       ],
     ),
     L(
@@ -954,7 +954,7 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "Hi! Can you sleep at my house on Friday? My mother says yes. We can watch a film and eat pizza. Bring a blanket. It is cold at night.",
+      "Hi! Can you sleep at my house on Friday? My mother says yes. We can watch a movie and eat pizza. Bring a blanket. It is cold at night.",
       "היי! את יכולה לישון אצלי בבית ביום שישי? אמא שלי אומרת כן. אנחנו יכולות לראות סרט ולאכול פיצה. תביאי שמיכה. קר בלילה.",
       [
         q("Where will the friend sleep?", "איפה החברה תישן?", ["At the speaker's house", "At school", "At a hotel", "At the beach"], ["בבית של הדוברת", "בבית הספר", "במלון", "בים"], 0, "נאמר 'sleep at my house on Friday'."),
@@ -1074,11 +1074,11 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "It is raining, so we stay at home today. Let's play cards and make hot chocolate. Then we can watch a film. I like rainy days with my family.",
+      "It is raining, so we stay at home today. Let's play cards and make hot chocolate. Then we can watch a movie. I like rainy days with my family.",
       "יורד גשם, ולכן אנחנו נשארים היום בבית. בואו נשחק קלפים ונכין שוקו חם. אחר כך נוכל לראות סרט. אני אוהב ימים גשומים עם המשפחה שלי.",
       [
         q("Why do they stay at home?", "למה הם נשארים בבית?", ["It is raining", "It is hot", "They are sick", "It is Friday"], ["יורד גשם", "חם", "הם חולים", "זה יום שישי"], 0, "נאמר 'It is raining, so we stay at home'."),
-        q("What do they play?", "במה הם משחקים?", ["Cards", "Football", "Basketball", "Music"], ["קלפים", "כדורגל", "כדורסל", "מוזיקה"], 0, "נאמר 'play cards'."),
+        q("What do they play?", "במה הם משחקים?", ["Cards", "soccer", "Basketball", "Music"], ["קלפים", "כדורגל", "כדורסל", "מוזיקה"], 0, "נאמר 'play cards'."),
       ],
     ),
     L(
@@ -1102,7 +1102,7 @@ export const MORE_LISTENINGS10 = {
       "בסוף השבוע הזה יש לנו הרבה תוכניות. בשבת אנחנו הולכים לים. ביום ראשון אנחנו מבקרים את סבתא שלי. אני מתרגש מאוד!",
       [
         q("What do they do on Saturday?", "מה הם עושים בשבת?", ["They go to the beach", "They visit Grandma", "They go to school", "They stay home"], ["הם הולכים לים", "הם מבקרים את סבתא", "הם הולכים לבית הספר", "הם נשארים בבית"], 0, "נאמר 'On Saturday we go to the beach'."),
-        q("What do they do on Sunday?", "מה הם עושים ביום ראשון?", ["They visit Grandma", "They go to the zoo", "They play football", "They work"], ["הם מבקרים את סבתא", "הם הולכים לגן החיות", "הם משחקים כדורגל", "הם עובדים"], 0, "נאמר 'On Sunday we visit my grandmother'."),
+        q("What do they do on Sunday?", "מה הם עושים ביום ראשון?", ["They visit Grandma", "They go to the zoo", "They play soccer", "They work"], ["הם מבקרים את סבתא", "הם הולכים לגן החיות", "הם משחקים כדורגל", "הם עובדים"], 0, "נאמר 'On Sunday we visit my grandmother'."),
       ],
     ),
     L(

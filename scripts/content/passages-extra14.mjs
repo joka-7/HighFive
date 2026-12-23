@@ -81,7 +81,7 @@ export const MORE_READINGS14 = {
       ],
       [
         q("Where is the uncle's garden?", "איפה הגינה של הדוד?", ["On the roof", "Behind the house", "Near the sea", "At school"], ["על הגג", "מאחורי הבית", "ליד הים", "בבית הספר"], 0, "כתוב 'on the roof of his house'."),
-        q("What do they do on warm evenings?", "מה הם עושים בערבים חמים?", ["Eat dinner there", "Sleep", "Play football", "Go shopping"], ["אוכלים שם ארוחת ערב", "ישנים", "משחקים כדורגל", "הולכים לקניות"], 0, "כתוב 'sit there and eat dinner'."),
+        q("What do they do on warm evenings?", "מה הם עושים בערבים חמים?", ["Eat dinner there", "Sleep", "Play soccer", "Go shopping"], ["אוכלים שם ארוחת ערב", "ישנים", "משחקים כדורגל", "הולכים לקניות"], 0, "כתוב 'sit there and eat dinner'."),
       ],
     ),
     R(
@@ -127,11 +127,11 @@ export const MORE_READINGS14 = {
       ],
     ),
     R(
-      "The Lift in Our Building (המעלית בבניין שלנו)",
-      "We live on floor six, so we take the lift. It is small and old and it makes a funny noise. My little brother loves the button for our floor. When the door opens, he says, \"We are home!\"",
+      "The elevator in Our Building (המעלית בבניין שלנו)",
+      "We live on floor six, so we take the elevator. It is small and old and it makes a funny noise. My little brother loves the button for our floor. When the door opens, he says, \"We are home!\"",
       "אנחנו גרים בקומה שש, ולכן אנחנו לוקחים את המעלית. היא קטנה וישנה והיא משמיעה רעש מצחיק. אחי הקטן אוהב את הכפתור של הקומה שלנו. כשהדלת נפתחת, הוא אומר: \"הגענו הביתה!\"",
       [
-        g("lift", "noun", "מכונה שמעלה לקומות", "We take the lift.", "מעלית"),
+        g("elevator", "noun", "מכונה שמעלה לקומות", "We take the elevator.", "מעלית"),
         g("button", "noun", "דבר שלוחצים עליו", "He loves the button.", "כפתור"),
         g("floor", "noun", "קומה בבניין", "We live on floor six.", "קומה"),
       ],
@@ -240,7 +240,7 @@ export const MORE_READINGS14 = {
     ),
     R(
       "The Candy Shop (חנות הממתקים)",
-      "Next to the bus stop there is a small candy shop. The window is full of sweets in many colors. I have two dollars, so I buy one chocolate and some sweets. I share them with my friends on the bus.",
+      "Next to the bus stop there is a small candy shop. The window is full of candy in many colors. I have two dollars, so I buy one chocolate and some candy. I share them with my friends on the bus.",
       "ליד תחנת האוטובוס יש חנות ממתקים קטנה. החלון מלא בממתקים בצבעים רבים. יש לי שני דולרים, ולכן אני קונה שוקולד אחד וכמה ממתקים. אני חולק אותם עם החברים באוטובוס.",
       [
         g("candy", "noun", "ממתק", "I buy candy.", "ממתק"),
@@ -249,7 +249,7 @@ export const MORE_READINGS14 = {
       ],
       [
         q("How much money does the writer have?", "כמה כסף יש לכותב?", ["Two dollars", "Five dollars", "One dollar", "Ten dollars"], ["שני דולרים", "חמישה דולרים", "דולר אחד", "עשרה דולרים"], 0, "כתוב 'two dollars'."),
-        q("What does the writer do with the sweets?", "מה הכותב עושה עם הממתקים?", ["He shares them with friends", "He eats them alone", "He loses them", "He gives them to his mother"], ["הוא חולק אותם עם החברים", "הוא אוכל אותם לבד", "הוא מאבד אותם", "הוא נותן אותם לאמא"], 0, "כתוב 'share them with my friends'."),
+        q("What does the writer do with the candy?", "מה הכותב עושה עם הממתקים?", ["He shares them with friends", "He eats them alone", "He loses them", "He gives them to his mother"], ["הוא חולק אותם עם החברים", "הוא אוכל אותם לבד", "הוא מאבד אותם", "הוא נותן אותם לאמא"], 0, "כתוב 'share them with my friends'."),
       ],
     ),
     R(
@@ -361,7 +361,7 @@ export const MORE_LISTENINGS14 = {
       "היי, זה אבא. אני בתחנה. הרכבת שלי מאחרת, ולכן אני בבית בשבע, לא בשש. בבקשה התחל את שיעורי הבית. אמא בבית, אז תבקש ממנה עזרה. נתראה בקרוב, יקירי!",
       [
         q("When is Dad home?", "מתי אבא בבית?", ["At seven", "At six", "At eight", "At nine"], ["בשבע", "בשש", "בשמונה", "בתשע"], 0, "נאמר 'home at seven, not six'."),
-        q("What must the child start?", "מה הילד צריך להתחיל?", ["His homework", "His dinner", "A game", "A film"], ["שיעורי בית", "ארוחת ערב", "משחק", "סרט"], 0, "נאמר 'start your homework'."),
+        q("What must the child start?", "מה הילד צריך להתחיל?", ["His homework", "His dinner", "A game", "A movie"], ["שיעורי בית", "ארוחת ערב", "משחק", "סרט"], 0, "נאמר 'start your homework'."),
       ],
     ),
     L(
@@ -429,10 +429,10 @@ export const MORE_LISTENINGS14 = {
       ],
     ),
     L(
-      "Hello. I want to buy sweets for my friends. Do you have chocolate? Yes? Good. Three chocolates and ten sweets, please. How much is it? Four dollars. Here you are. Thank you!",
+      "Hello. I want to buy candy for my friends. Do you have chocolate? Yes? Good. Three chocolates and ten candy, please. How much is it? Four dollars. Here you are. Thank you!",
       "שלום. אני רוצה לקנות ממתקים לחברים שלי. יש לכם שוקולד? כן? טוב. שלושה שוקולדים ועשרה ממתקים, בבקשה. כמה זה עולה? ארבעה דולרים. הנה. תודה!",
       [
-        q("What does the person buy?", "מה האדם קונה?", ["Chocolates and sweets", "Cakes", "Fruit", "Ice cream"], ["שוקולדים וממתקים", "עוגות", "פירות", "גלידה"], 0, "נאמר 'Three chocolates and ten sweets'."),
+        q("What does the person buy?", "מה האדם קונה?", ["Chocolates and candy", "Cakes", "Fruit", "Ice cream"], ["שוקולדים וממתקים", "עוגות", "פירות", "גלידה"], 0, "נאמר 'Three chocolates and ten candy'."),
         q("How much is it?", "כמה זה עולה?", ["Four dollars", "Two dollars", "Ten dollars", "One dollar"], ["ארבעה דולרים", "שני דולרים", "עשרה דולרים", "דולר אחד"], 0, "נאמר 'Four dollars'."),
       ],
     ),
@@ -488,7 +488,7 @@ export const MORE_LISTENINGS14 = {
       "I love the rain. When it rains, I put on my coat and walk in the street. It is cold. At home my mother gives me a towel and hot tea. I feel warm and happy.",
       "אני אוהב את הגשם. כשיורד גשם, אני לובש מעיל והולך ברחוב. קר. בבית אמא שלי נותנת לי מגבת ותה חם. אני מרגיש חם ושמח.",
       [
-        q("What does the speaker do when it rains?", "מה הדובר עושה כשיורד גשם?", ["He walks in the street", "He sleeps", "He plays football", "He cooks"], ["הוא הולך ברחוב", "הוא ישן", "הוא משחק כדורגל", "הוא מבשל"], 0, "נאמר 'walk in the street'."),
+        q("What does the speaker do when it rains?", "מה הדובר עושה כשיורד גשם?", ["He walks in the street", "He sleeps", "He plays soccer", "He cooks"], ["הוא הולך ברחוב", "הוא ישן", "הוא משחק כדורגל", "הוא מבשל"], 0, "נאמר 'walk in the street'."),
         q("What does his mother give him?", "מה אמא שלו נותנת לו?", ["A towel and hot tea", "A book", "A cake", "A hat"], ["מגבת ותה חם", "ספר", "עוגה", "כובע"], 0, "נאמר 'a towel and hot tea'."),
       ],
     ),

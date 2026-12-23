@@ -4,7 +4,6 @@
 
 export const MORE_WORDS6 = {
   A1: [
-    { word: "trousers", partOfSpeech: "noun", definition: "בגד לרגליים", example: "He wore black trousers.", translation: "מכנסיים" },
     { word: "jacket", partOfSpeech: "noun", definition: "מעיל קצר", example: "Put on your jacket.", translation: "ז'קט/מעיל" },
     { word: "skirt", partOfSpeech: "noun", definition: "בגד לנשים מהמותניים ומטה", example: "She has a long skirt.", translation: "חצאית" },
     { word: "glove", partOfSpeech: "noun", definition: "כיסוי ליד", example: "Wear warm gloves.", translation: "כפפה" },

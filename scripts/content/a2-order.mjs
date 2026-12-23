@@ -50,7 +50,7 @@ export const A2_ORDER = [
   {
     theme: "Rooms & furniture",
     themeHe: "חדרים ורהיטים",
-    words: ["apartment","basement","balcony","armchair","bookcase","bookshelf","cupboard","curtain","drawer","furniture","garage","upstairs","downstairs","fence","gate","corner","elevator","escalator","stove","oven","refrigerator","pillow","bulb","heating","pot","pan","mug","napkin","dust","rent","clean","cleaner","tidy","messy","washing machine","alarm clock","tap","stair","screw","pile"],
+    words: ["basement","balcony","armchair","bookcase","bookshelf","cupboard","curtain","drawer","furniture","garage","upstairs","downstairs","fence","gate","corner","elevator","escalator","stove","oven","refrigerator","pillow","bulb","heating","pot","pan","mug","napkin","dust","rent","clean","cleaner","tidy","messy","washing machine","alarm clock","tap","stair","screw","pile"],
   },
   {
     theme: "Cooking",

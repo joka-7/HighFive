@@ -163,9 +163,9 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Yes, I did / No, I didn't (תשובות קצרות)",
-    "על שאלה עם Did עונים בקצרה עם did או didn't, בלי לחזור על הפועל: Did you see the film? Yes, I did. Did they feel sick? No, they didn't. גם מילת שאלה באה לפני did: What did he tell you?",
+    "על שאלה עם Did עונים בקצרה עם did או didn't, בלי לחזור על הפועל: Did you see the movie? Yes, I did. Did they feel sick? No, they didn't. גם מילת שאלה באה לפני did: What did he tell you?",
     [
-      gap("Did you see the film? Yes, I ___.", ["saw", "did", "was", "do"], 1, "עונים עם did: Yes, I did."),
+      gap("Did you see the movie? Yes, I ___.", ["saw", "did", "was", "do"], 1, "עונים עם did: Yes, I did."),
       gap("Did they feel sick? No, they ___.", ["didn't", "weren't", "don't", "not"], 0, "עונים עם didn't: No, they didn't."),
       gap("What ___ he tell you? He told me a secret.", ["does", "was", "did", "told"], 2, "שאלה בעבר: What did he tell you?"),
     ],
@@ -299,7 +299,7 @@ export const A2_GRAMMAR = [
     [
       gap("Yesterday I ___ to the beach with my cousin.", ["used to go", "went", "use to go", "was used to go"], 1, "פעם אחת, אתמול: Yesterday I went to the beach with my cousin."),
       gap("When I was small, I ___ to the beach every summer.", ["used to go", "use to going", "used to going", "was used to go"], 0, "הרגל בעבר: When I was small, I used to go to the beach every summer."),
-      pick("Which sentence is right?", "איזה משפט נכון?", ["Last night I used to watch a film.", "Last night I use to watch a film.", "Last night I watched a film.", "Last night I was used to watch a film."], 2, "פעם אחת, אתמול בלילה: Last night I watched a film."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["Last night I used to watch a movie.", "Last night I use to watch a movie.", "Last night I watched a movie.", "Last night I was used to watch a movie."], 2, "פעם אחת, אתמול בלילה: Last night I watched a movie."),
     ],
   ),
   lesson(
@@ -456,9 +456,9 @@ export const A2_GRAMMAR = [
   // --- Week 9: Present perfect: experience -----------------------------------
   lesson(
     "I have seen (have וצורה שלישית)",
-    "הווה מושלם בנוי מ-have או has ואחריו הצורה השלישית של הפועל: I have seen this film. משתמשים בו לניסיון בחיים, בלי לומר מתי. בעברית אין זמן כזה ואומרים “ראיתי”, ולכן קל לשכוח את have.",
+    "הווה מושלם בנוי מ-have או has ואחריו הצורה השלישית של הפועל: I have seen this movie. משתמשים בו לניסיון בחיים, בלי לומר מתי. בעברית אין זמן כזה ואומרים “ראיתי”, ולכן קל לשכוח את have.",
     [
-      gap("I ___ seen this film before.", ["has", "have", "am", "did"], 1, "עם I אומרים have: I have seen this film before."),
+      gap("I ___ seen this movie before.", ["has", "have", "am", "did"], 1, "עם I אומרים have: I have seen this movie before."),
       gap("She ___ visited many countries.", ["have", "is", "has", "did"], 2, "עם she אומרים has: She has visited many countries."),
       gap("We have ___ this song many times.", ["hear", "hearing", "hears", "heard"], 3, "הצורה השלישית של hear היא heard: We have heard this song many times."),
     ],
@@ -487,7 +487,7 @@ export const A2_GRAMMAR = [
     [
       gap("I have never ___ a letter by hand.", ["wrote", "written", "write", "writed"], 1, "הצורה השלישית של write: I have never written a letter by hand."),
       gap("I have never ___ this kind of bread.", ["ate", "eat", "eaten", "eated"], 2, "הצורה השלישית של eat: I have never eaten this kind of bread."),
-      gap("She has ___ this film many times.", ["see", "saw", "seed", "seen"], 3, "הצורה השלישית של see: She has seen this film many times."),
+      gap("She has ___ this movie many times.", ["see", "saw", "seed", "seen"], 3, "הצורה השלישית של see: She has seen this movie many times."),
     ],
   ),
   lesson(
@@ -512,10 +512,10 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Already (כבר)",
-    "already אומר “כבר”, מוקדם ממה שחשבו. גם הוא בא בין have לבין הצורה השלישית: I have already bought the bread. The film has already started.",
+    "already אומר “כבר”, מוקדם ממה שחשבו. גם הוא בא בין have לבין הצורה השלישית: I have already bought the bread. The movie has already started.",
     [
       gap("You don't need to buy bread. I have ___ bought some.", ["yet", "already", "ever", "ago"], 1, "כבר קניתי: I have already bought some."),
-      gap("The film started at eight. It's nine now, so the film has ___ started.", ["never", "yet", "ago", "already"], 3, "כבר התחיל: The film has already started."),
+      gap("The movie started at eight. It's nine now, so the movie has ___ started.", ["never", "yet", "ago", "already"], 3, "כבר התחיל: The movie has already started."),
       gap("We have already ___ the tickets.", ["buy", "bought", "buyed", "buying"], 1, "הצורה השלישית של buy: We have already bought the tickets."),
     ],
   ),
@@ -525,7 +525,7 @@ export const A2_GRAMMAR = [
     [
       gap("Have you finished your homework ___?", ["yet", "just", "ever", "ago"], 0, "בשאלה בסוף המשפט: Have you finished your homework yet?"),
       gap("I haven't read that book ___.", ["already", "yet", "just", "ago"], 1, "בשלילה, עדיין לא: I haven't read that book yet."),
-      gap("Has the film started yet? No, it ___.", ["didn't", "isn't", "hasn't", "doesn't"], 2, "עונים עם אותו פועל, has, בשלילה: No, it hasn't."),
+      gap("Has the movie started yet? No, it ___.", ["didn't", "isn't", "hasn't", "doesn't"], 2, "עונים עם אותו פועל, has, בשלילה: No, it hasn't."),
     ],
   ),
   lesson(
@@ -1318,10 +1318,10 @@ export const A2_GRAMMAR = [
     ],
   ),
   lesson(
-    "The film made me cry (make: גורם ל…)",
-    "make + אדם + פועל אומר “גורם למישהו לעשות משהו” או “מכריח אותו”: The film made me cry. She made us wait. גם כאן בא פועל בסיס בלי to. טעות נפוצה: made me to cry או made me crying.",
+    "The movie made me cry (make: גורם ל…)",
+    "make + אדם + פועל אומר “גורם למישהו לעשות משהו” או “מכריח אותו”: The movie made me cry. She made us wait. גם כאן בא פועל בסיס בלי to. טעות נפוצה: made me to cry או made me crying.",
     [
-      gap("The sad film made me ___.", ["to cry", "cry", "crying", "cried"], 1, "אחרי made me בא פועל בסיס: The sad film made me cry."),
+      gap("The sad movie made me ___.", ["to cry", "cry", "crying", "cried"], 1, "אחרי made me בא פועל בסיס: The sad movie made me cry."),
       gap("That joke always makes my dad ___.", ["laughing", "to laugh", "laughs", "laugh"], 3, "אחרי makes my dad בא פועל בסיס: That joke always makes my dad laugh."),
       pick(
         "Which sentence is right?",
@@ -1379,7 +1379,7 @@ export const A2_GRAMMAR = [
     [
       gap("I went to the shop ___ milk.", ["for buy", "to buy", "for to buy", "buy"], 1, "מטרה עם to: I went to the shop to buy milk."),
       gap("She called me ___ hello.", ["for say", "say", "to say", "for to say"], 2, "מטרה עם to: She called me to say hello."),
-      gap("We went to the park ___ football.", ["for play", "play", "for to play", "to play"], 3, "מטרה עם to: We went to the park to play football."),
+      gap("We went to the park ___ soccer.", ["for play", "play", "for to play", "to play"], 3, "מטרה עם to: We went to the park to play soccer."),
     ],
   ),
   lesson(
@@ -1597,10 +1597,10 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "As soon as (ברגע ש…)",
-    "as soon as אומר “ברגע ש…”, כלומר מיד: I will call you as soon as I arrive. As soon as the film ends, we will go home. גם כאן אחרי as soon as בא הווה פשוט.",
+    "as soon as אומר “ברגע ש…”, כלומר מיד: I will call you as soon as I arrive. As soon as the movie ends, we will go home. גם כאן אחרי as soon as בא הווה פשוט.",
     [
       gap("I will call you as soon as I ___.", ["will arrive", "arrived", "arrive", "arriving"], 2, "אחרי as soon as בא הווה פשוט: as soon as I arrive."),
-      gap("___ the film ends, we will go home.", ["As soon as", "As soon", "Soon as", "As soon that"], 0, "הצירוף המלא: As soon as the film ends, we will go home."),
+      gap("___ the movie ends, we will go home.", ["As soon as", "As soon", "Soon as", "As soon that"], 0, "הצירוף המלא: As soon as the movie ends, we will go home."),
       pick(
         "Which sentence is right?",
         "איזה משפט נכון?",
@@ -1638,10 +1638,10 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "The bag which I bought (which לדברים)",
-    "which מחבר בין דבר או חיה למידע עליו: This is the bag which I bought yesterday. I like films which are funny. לא משתמשים ב-who לדברים: the bag who — לא נכון.",
+    "which מחבר בין דבר או חיה למידע עליו: This is the bag which I bought yesterday. I like movies which are funny. לא משתמשים ב-who לדברים: the bag who — לא נכון.",
     [
       gap("This is the bag ___ I bought yesterday.", ["who", "where", "which", "what"], 2, "לדבר משתמשים ב-which: the bag which I bought yesterday."),
-      gap("I like films ___ are funny.", ["which", "who", "where", "what"], 0, "לדברים משתמשים ב-which: films which are funny."),
+      gap("I like movies ___ are funny.", ["which", "who", "where", "what"], 0, "לדברים משתמשים ב-which: movies which are funny."),
       pick(
         "Which sentence is right?",
         "איזה משפט נכון?",
@@ -1672,7 +1672,7 @@ export const A2_GRAMMAR = [
     [
       gap("This is the town ___ my grandparents live.", ["which", "who", "where", "what"], 2, "למקום משתמשים ב-where: the town where my grandparents live."),
       gap("I know a restaurant ___ the cakes are delicious.", ["where", "who", "which", "what"], 0, "למקום משתמשים ב-where: a restaurant where the cakes are delicious."),
-      gap("That's the park ___ we play football.", ["who", "which", "what", "where"], 3, "למקום משתמשים ב-where: the park where we play football."),
+      gap("That's the park ___ we play soccer.", ["who", "which", "what", "where"], 3, "למקום משתמשים ב-where: the park where we play soccer."),
     ],
   ),
   lesson(
@@ -1875,7 +1875,7 @@ export const A2_GRAMMAR = [
     [
       gap("Cheese ___ made from milk.", ["is", "are", "be", "does"], 0, "cheese ביחיד: Cheese is made from milk."),
       gap("These shoes ___ made of leather.", ["is", "are", "am", "does"], 1, "shoes ברבים: These shoes are made of leather."),
-      gap("Football is ___ in many countries.", ["play", "plays", "played", "playing"], 2, "אחרי is בסביל באה הצורה השלישית: Football is played in many countries."),
+      gap("soccer is ___ in many countries.", ["play", "plays", "played", "playing"], 2, "אחרי is בסביל באה הצורה השלישית: soccer is played in many countries."),
     ],
   ),
   lesson(
@@ -2019,7 +2019,7 @@ export const A2_GRAMMAR = [
         1,
         "בשאלה עקיפה הנושא לפני הפועל: Can you tell me where the hospital is?",
       ),
-      gap("Can you tell me what time ___?", ["does the film start", "the film starts", "starts the film", "the film start"], 1, "סדר רגיל ובלי does: what time the film starts."),
+      gap("Can you tell me what time ___?", ["does the movie start", "the movie starts", "starts the movie", "the movie start"], 1, "סדר רגיל ובלי does: what time the movie starts."),
       gap("Do you know where ___?", ["she lives", "does she live", "lives she", "she live"], 0, "סדר רגיל ובלי does: Do you know where she lives?"),
     ],
   ),
@@ -2044,7 +2044,7 @@ export const A2_GRAMMAR = [
     "Although (למרות ש)",
     "although היא ״למרות ש״ ומחברת שני רעיונות מנוגדים: Although it was cold, we went to the beach. טעות נפוצה של דוברי עברית היא להוסיף גם but: לא אומרים Although it was cold, but we went.",
     [
-      gap("___ it was raining, we played football.", ["Because", "Although", "So", "But"], 1, "שני רעיונות מנוגדים: Although it was raining, we played football."),
+      gap("___ it was raining, we played soccer.", ["Because", "Although", "So", "But"], 1, "שני רעיונות מנוגדים: Although it was raining, we played soccer."),
       gap("He didn't win the game ___ he played very well.", ["so", "because", "although", "if"], 2, "למרות ששיחק טוב: He didn't win the game although he played very well."),
       pick(
         "Which sentence is correct?",
@@ -2059,7 +2059,7 @@ export const A2_GRAMMAR = [
     "However (עם זאת)",
     "however היא ״עם זאת״ או ״אולם״. היא באה בדרך כלל בתחילת משפט חדש, ואחריה פסיק: The hotel was nice. However, it was expensive. but מחברת בתוך אותו משפט: The hotel was nice, but it was expensive.",
     [
-      gap("The film was long. ___, it was very interesting.", ["However", "Because", "So", "Although"], 0, "משפט חדש עם ניגוד: However, it was very interesting."),
+      gap("The movie was long. ___, it was very interesting.", ["However", "Because", "So", "Although"], 0, "משפט חדש עם ניגוד: However, it was very interesting."),
       gap("I like this phone, ___ it's too expensive for me.", ["however", "but", "because", "so"], 1, "בתוך אותו משפט: I like this phone, but it's too expensive."),
       gap("The test was hard. ___, I got a good grade.", ["So", "Because", "Or", "However"], 3, "ניגוד במשפט חדש: However, I got a good grade."),
     ],
@@ -2101,10 +2101,10 @@ export const A2_GRAMMAR = [
   // --- Week 38: -ed or -ing adjectives; so and such --------------------------
   lesson(
     "Bored or boring? (משועמם או משעמם)",
-    "תואר כמו bored מתאר איך אדם מרגיש: I am bored (אני משועמם). תואר כמו boring מתאר את הדבר שגורם להרגשה: The film is boring (הסרט משעמם). טעות נפוצה: I am boring פירושו ״אני משעמם את אחרים״!",
+    "תואר כמו bored מתאר איך אדם מרגיש: I am bored (אני משועמם). תואר כמו boring מתאר את הדבר שגורם להרגשה: The movie is boring (הסרט משעמם). טעות נפוצה: I am boring פירושו ״אני משעמם את אחרים״!",
     [
       gap("This lesson is very long. I'm ___.", ["boring", "bored", "boringly", "boredly"], 1, "איך אני מרגיש: I'm bored."),
-      gap("The film was so ___ that I fell asleep.", ["bored", "boredly", "boring", "boringly"], 2, "הסרט גורם לשעמום: The film was so boring."),
+      gap("The movie was so ___ that I fell asleep.", ["bored", "boredly", "boring", "boringly"], 2, "הסרט גורם לשעמום: The movie was so boring."),
       gap("Are you ___? Let's play a game.", ["boringly", "boring", "boredly", "bored"], 3, "שואלים איך אתה מרגיש: Are you bored?"),
     ],
   ),
@@ -2113,7 +2113,7 @@ export const A2_GRAMMAR = [
     "interested מתאר אדם שמתעניין, ואחריה באה in: I'm interested in history. interesting מתאר דבר מעניין: History is interesting. אותו דבר עם excited (נרגש) ו-exciting (מרגש).",
     [
       gap("I'm very ___ in animals.", ["interesting", "interested", "interest", "interests"], 1, "אדם שמתעניין: I'm very interested in animals."),
-      gap("The football game was really ___. We shouted all the time!", ["exciting", "excited", "excitings", "excitingly"], 0, "המשחק גורם להתרגשות: The game was really exciting."),
+      gap("The soccer game was really ___. We shouted all the time!", ["exciting", "excited", "excitings", "excitingly"], 0, "המשחק גורם להתרגשות: The game was really exciting."),
       gap("She is interested ___ music.", ["on", "at", "in", "for"], 2, "אחרי interested באה in: She is interested in music."),
     ],
   ),
@@ -2122,13 +2122,13 @@ export const A2_GRAMMAR = [
     "גם כאן זוגות של תארים: worried (מודאג) לאדם ו-worrying (מדאיג) לדבר: The news was worrying, so we were worried. כך גם frightened (מפוחד) ו-frightening (מפחיד). לפני שבוחרים בודקים: מי מרגיש, ומה גורם להרגשה?",
     [
       gap("I feel ___ because my dad is late.", ["worrying", "worried", "worry", "worries"], 1, "איך אני מרגיש: I feel worried."),
-      gap("The film was very ___, and my little sister cried.", ["frightened", "frighten", "frightening", "frightens"], 2, "הסרט גורם לפחד: The film was very frightening."),
+      gap("The movie was very ___, and my little sister cried.", ["frightened", "frighten", "frightening", "frightens"], 2, "הסרט גורם לפחד: The movie was very frightening."),
       gap("We were ___ to see snow in the desert.", ["surprised", "surprising", "surprise", "surprises"], 0, "איך הרגשנו: We were surprised."),
     ],
   ),
   lesson(
     "So + adjective (כל כך)",
-    "so היא ״כל כך״ ובאה לפני תואר שאין אחריו שם עצם: It's so hot today! The film was so funny. אפשר להוסיף that ואחריה התוצאה: I was so tired that I slept for twelve hours.",
+    "so היא ״כל כך״ ובאה לפני תואר שאין אחריו שם עצם: It's so hot today! The movie was so funny. אפשר להוסיף that ואחריה התוצאה: I was so tired that I slept for twelve hours.",
     [
       gap("It's ___ hot today!", ["such", "so", "such a", "too much"], 1, "לפני תואר לבד: It's so hot today!"),
       gap("She was so happy ___ she cried.", ["that", "because", "so", "than"], 0, "so + תואר + that + תוצאה: She was so happy that she cried."),
@@ -2197,7 +2197,7 @@ export const A2_GRAMMAR = [
     [
       gap("Yesterday she said: “I am hungry.” She said she ___ hungry.", ["was", "be", "am", "were"], 0, "am זז אחורה ל-was: She said she was hungry."),
       gap("Last year they said: “We are happy here.” They said they ___ happy there.", ["was", "is", "were", "am"], 2, "are זז אחורה ל-were: They said they were happy there."),
-      gap("Yesterday he said: “I like the film.” He said he ___ the film.", ["liking", "liked", "like", "is like"], 1, "like זז אחורה ל-liked: He said he liked the film."),
+      gap("Yesterday he said: “I like the movie.” He said he ___ the movie.", ["liking", "liked", "like", "is like"], 1, "like זז אחורה ל-liked: He said he liked the movie."),
     ],
   ),
   lesson(
@@ -2267,7 +2267,7 @@ export const A2_GRAMMAR = [
     "How about או What about הם עוד דרך להציע: How about going to the zoo? What about pizza? אחריהם בא פועל עם סיומת אינג׳ (going) או שם עצם, ולא פועל בסיס. טעות נפוצה: How about go? או How about to go?",
     [
       gap("We need a present for Grandma. How about ___ her some flowers?", ["buy", "buying", "to buy", "bought"], 1, "אחרי how about בא פועל עם סיומת אינג׳: How about buying her some flowers?"),
-      gap("___ about watching a film tonight?", ["Why", "Who", "How", "Which"], 2, "הצעה: How about watching a film tonight?"),
+      gap("___ about watching a movie tonight?", ["Why", "Who", "How", "Which"], 2, "הצעה: How about watching a movie tonight?"),
       pick(
         "Which sentence is right?",
         "איזה משפט נכון?",
@@ -2300,7 +2300,7 @@ export const A2_GRAMMAR = [
     [
       gap("It's cold today, ___?", ["doesn't it", "isn't it", "isn't she", "wasn't it"], 1, "is הופך ל-isn't it: It's cold today, isn't it?"),
       gap("You're hungry, ___?", ["aren't you", "don't you", "isn't it", "aren't they"], 0, "are you הופך ל-aren't you: You're hungry, aren't you?"),
-      gap("The film was great, ___?", ["isn't it", "didn't it", "weren't it", "wasn't it"], 3, "was הופך ל-wasn't: The film was great, wasn't it?"),
+      gap("The movie was great, ___?", ["isn't it", "didn't it", "weren't it", "wasn't it"], 3, "was הופך ל-wasn't: The movie was great, wasn't it?"),
     ],
   ),
   lesson(

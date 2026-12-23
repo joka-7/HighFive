@@ -100,7 +100,7 @@ export const B1_ORDER = [
   {
     theme: "The body and health",
     themeHe: "הגוף והבריאות",
-    words: ["ache","aspirin","beard","blush","elbow","forehead","muscle","nail","skin","thumb","tongue","vein","cancer","flu","disease","illness","infection","injury","sickness","sneeze","tablet","treatment","surgery","surgeon","clinic","chemist","remedy","prescription","hearing","disability","pregnancy"],
+    words: ["ache","aspirin","beard","blush","elbow","forehead","muscle","nail","skin","thumb","tongue","vein","cancer","flu","disease","illness","infection","injury","sickness","sneeze","tablet","treatment","surgery","surgeon","clinic","remedy","prescription","hearing","disability","pregnancy"],
   },
   {
     theme: "Clothes and things we carry",
@@ -115,7 +115,7 @@ export const B1_ORDER = [
   {
     theme: "Places and travel",
     themeHe: "מקומות ונסיעות",
-    words: ["airline","arrival","border","campsite","canal","cliff","crossing","departure","jungle","lorry","motorcycle","railway","reception","sidewalk","submarine","summit","tent","van","transport"],
+    words: ["airline","arrival","border","campsite","canal","cliff","crossing","departure","jungle","motorcycle","railway","reception","sidewalk","submarine","summit","tent","van","transport"],
   },
   {
     theme: "Nature and animals",
@@ -150,7 +150,7 @@ export const B1_ORDER = [
   {
     theme: "Everyday ideas 2",
     themeHe: "רעיונות יומיומיים 2",
-    words: ["option","origin","password","penny","preference","president","principle","privacy","prize","protection","proverb","quantity","queue","recycling","reduction","registration","religion","rubbish","safety","season","selection","session","signature","skyscraper","slope","smoker","sponsor","stall","sticker","storage","surface","teamwork","temper","tin","toothpaste","tourism","tragedy","warning","wire","workplace","yoga","cell","comparison","designer","electricity","possibility","volume"],
+    words: ["option","origin","password","penny","preference","president","principle","privacy","prize","protection","proverb","quantity","recycling","reduction","registration","religion","safety","season","selection","session","signature","skyscraper","slope","smoker","sponsor","stall","sticker","storage","surface","teamwork","temper","tin","toothpaste","tourism","tragedy","warning","wire","workplace","yoga","cell","comparison","designer","electricity","possibility","volume"],
   },
   {
     theme: "Big ideas 1",

@@ -339,9 +339,9 @@ export const A1_GRAMMAR = [
   // --- Week 6: present simple, I / you / we / they -------------------------
   lesson(
     "I play, you play (הווה פשוט)",
-    "הווה פשוט מתאר הרגלים, שגרה ודברים שתמיד נכונים: I play football on Sunday. You eat at home. עם I ו-you הפועל נשאר בצורה הבסיסית, בלי סיומת.",
+    "הווה פשוט מתאר הרגלים, שגרה ודברים שתמיד נכונים: I play soccer on Sunday. You eat at home. עם I ו-you הפועל נשאר בצורה הבסיסית, בלי סיומת.",
     [
-      gap("I ___ football on Sunday.", ["play", "plays", "playing", "am play"], 0, "עם I הפועל נשאר בצורה הבסיסית: I play."),
+      gap("I ___ soccer on Sunday.", ["play", "plays", "playing", "am play"], 0, "עם I הפועל נשאר בצורה הבסיסית: I play."),
       gap("You ___ milk in the morning.", ["drinks", "drink", "drinking", "is drink"], 1, "עם you הפועל נשאר בצורה הבסיסית: You drink."),
       gap("I ___ at school.", ["study", "studies", "studying", "am study"], 0, "עם I אין סיומת: I study."),
     ],
@@ -377,7 +377,7 @@ export const A1_GRAMMAR = [
     "I, you, we, they together (חזרה)",
     "חזרה: עם I, you, we ו-they הפועל בצורה הבסיסית. אין am, is או are לפני פועל רגיל, ואין סיומת של פעולה מתמשכת בהווה פשוט.",
     [
-      pick("Which sentence is right?", "איזה משפט נכון?", ["I plays football.", "I play football.", "I am play football.", "I playing football."], 1, "עם I: I play football."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["I plays soccer.", "I play soccer.", "I am play soccer.", "I playing soccer."], 1, "עם I: I play soccer."),
       gap("You ___ to school.", ["go", "goes", "going", "is go"], 0, "עם you: You go."),
       gap("They ___ a book at night.", ["reads", "reading", "read", "is read"], 2, "עם they: They read."),
     ],
@@ -386,9 +386,9 @@ export const A1_GRAMMAR = [
   // --- Week 7: present simple, he / she / it ---------------------------------
   lesson(
     "She plays, he plays (s בגוף שלישי)",
-    "עם he, she ו-it מוסיפים s לפועל: She plays football. He speaks to me. The cat drinks milk. זה הכלל הכי חשוב בהווה פשוט.",
+    "עם he, she ו-it מוסיפים s לפועל: She plays soccer. He speaks to me. The cat drinks milk. זה הכלל הכי חשוב בהווה פשוט.",
     [
-      gap("She ___ football.", ["play", "plays", "playing", "is play"], 1, "עם she מוסיפים s: She plays."),
+      gap("She ___ soccer.", ["play", "plays", "playing", "is play"], 1, "עם she מוסיפים s: She plays."),
       gap("He ___ to me.", ["speak", "speaking", "speaks", "is speak"], 2, "עם he מוסיפים s: He speaks."),
       gap("The cat ___ milk.", ["drinks", "drink", "drinking", "is drink"], 0, "the cat הוא it, לכן מוסיפים s: drinks."),
     ],
@@ -399,15 +399,15 @@ export const A1_GRAMMAR = [
     [
       gap("He ___ TV at night.", ["watch", "watchs", "watches", "watching"], 2, "אחרי watch מוסיפים עוד הברה: watches."),
       gap("She ___ to school.", ["go", "gos", "goes", "going"], 2, "go הופך ל-goes."),
-      gap("My brother ___ football on Sunday.", ["play", "plays", "playing", "is play"], 1, "בפועל רגיל מוסיפים רק s: plays."),
+      gap("My brother ___ soccer on Sunday.", ["play", "plays", "playing", "is play"], 1, "בפועל רגיל מוסיפים רק s: plays."),
     ],
   ),
   lesson(
     "Study becomes studies (שינוי סוף הפועל)",
-    "בפועל שנגמר ב-y אחרי עיצור (כמו study) מוחקים את y ומוסיפים ies: study → studies. בפועל שנגמר ב-y אחרי תנועה (כמו play) רק מוסיפים s: play → plays. She studies at school. He plays football.",
+    "בפועל שנגמר ב-y אחרי עיצור (כמו study) מוחקים את y ומוסיפים ies: study → studies. בפועל שנגמר ב-y אחרי תנועה (כמו play) רק מוסיפים s: play → plays. She studies at school. He plays soccer.",
     [
       gap("She ___ at school.", ["study", "studys", "studies", "studying"], 2, "study הופך ל-studies."),
-      gap("She ___ football.", ["plays", "plaies", "playes", "play"], 0, "אחרי תנועה רק מוסיפים s: plays."),
+      gap("She ___ soccer.", ["plays", "plaies", "playes", "play"], 0, "אחרי תנועה רק מוסיפים s: plays."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["He studys at school.", "He studies at school.", "He study at school.", "He is studies at school."], 1, "study הופך ל-studies עם he."),
     ],
   ),
@@ -422,10 +422,10 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Who gets the s? (מי מקבל s)",
-    "יחיד: he, she, it ושם עצם ביחיד מקבלים s. רבים, I ו-you לא. My sister lives here. My brothers play football. The dog sleeps in the garden.",
+    "יחיד: he, she, it ושם עצם ביחיד מקבלים s. רבים, I ו-you לא. My sister lives here. My brothers play soccer. The dog sleeps in the garden.",
     [
       gap("My sister ___ in a big house.", ["live", "lives", "living", "are live"], 1, "my sister הוא she: lives."),
-      gap("My brothers ___ football.", ["plays", "playing", "is play", "play"], 3, "my brothers הם they: play."),
+      gap("My brothers ___ soccer.", ["plays", "playing", "is play", "play"], 3, "my brothers הם they: play."),
       gap("The dog ___ in the garden.", ["sleep", "sleeping", "sleeps", "are sleep"], 2, "the dog הוא it: sleeps."),
     ],
   ),
@@ -451,10 +451,10 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "We don't, they don't (שלילה ברבים)",
-    "עם we, they ושמות עצם ברבים שוללים עם don't: We don't live in a big house. They don't play football. My friends don't like milk.",
+    "עם we, they ושמות עצם ברבים שוללים עם don't: We don't live in a big house. They don't play soccer. My friends don't like milk.",
     [
       gap("We ___ live in a big house.", ["doesn't", "don't", "isn't", "not"], 1, "עם we שוללים עם don't."),
-      gap("They ___ play football.", ["don't", "doesn't", "aren't", "isn't"], 0, "עם they שוללים עם don't."),
+      gap("They ___ play soccer.", ["don't", "doesn't", "aren't", "isn't"], 0, "עם they שוללים עם don't."),
       gap("My friends ___ like milk.", ["doesn't", "don't", "aren't", "isn't"], 1, "my friends הם they: don't."),
     ],
   ),
@@ -480,10 +480,10 @@ export const A1_GRAMMAR = [
   // --- Week 9: present simple questions --------------------------------------
   lesson(
     "Do you...? (שאלות)",
-    "כדי לשאול בהווה פשוט מתחילים ב-do לפני הנושא: Do you like milk? Do they play football? אחרי הנושא בא פועל בצורה הבסיסית.",
+    "כדי לשאול בהווה פשוט מתחילים ב-do לפני הנושא: Do you like milk? Do they play soccer? אחרי הנושא בא פועל בצורה הבסיסית.",
     [
       gap("___ you like rice?", ["Do", "Does", "Are", "Is"], 0, "שאלה עם you מתחילה ב-Do."),
-      gap("___ they play football?", ["Do", "Does", "Are", "Is"], 0, "שאלה עם they מתחילה ב-Do."),
+      gap("___ they play soccer?", ["Do", "Does", "Are", "Is"], 0, "שאלה עם they מתחילה ב-Do."),
       gap("Do you ___ to him?", ["speak", "speaks", "speaking", "to speak"], 0, "אחרי Do you בא פועל בצורה הבסיסית."),
     ],
   ),
@@ -507,10 +507,10 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Word order in questions (סדר המילים)",
-    "הסדר בשאלה הוא: Do או Does, אחריו הנושא, ואחריו הפועל בצורה הבסיסית. Do you like milk? Does she play football? לא אומרים Does she plays.",
+    "הסדר בשאלה הוא: Do או Does, אחריו הנושא, ואחריו הפועל בצורה הבסיסית. Do you like milk? Does she play soccer? לא אומרים Does she plays.",
     [
       pick("Which question is right? (milk)", "איזו שאלה נכונה? (חלב)", ["Do you like milk?", "Do you milk like?", "Like you milk?", "Do like you milk?"], 0, "הסדר: Do + נושא + פועל."),
-      pick("Which question is right? (football)", "איזו שאלה נכונה? (כדורגל)", ["Does she plays football?", "Does she play football?", "Do she play football?", "She does plays football?"], 1, "אחרי Does she בא פועל בלי s."),
+      pick("Which question is right? (soccer)", "איזו שאלה נכונה? (כדורגל)", ["Does she plays soccer?", "Does she play soccer?", "Do she play soccer?", "She does plays soccer?"], 1, "אחרי Does she בא פועל בלי s."),
       gap("___ your friends live here?", ["Do", "Does", "Is", "Are"], 0, "your friends הם they: Do."),
     ],
   ),
@@ -531,7 +531,7 @@ export const A1_GRAMMAR = [
     [
       gap("___ do you eat? I eat bread.", ["What", "Where", "Who", "When"], 0, "התשובה היא דבר, לכן what."),
       gap("What ___ she drink? She drinks milk.", ["do", "does", "is", "are"], 1, "עם she: does."),
-      gap("What ___ you do on Sunday? I play football.", ["do", "does", "are", "is"], 0, "עם you: do."),
+      gap("What ___ you do on Sunday? I play soccer.", ["do", "does", "are", "is"], 0, "עם you: do."),
     ],
   ),
   lesson(
@@ -583,9 +583,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Before the verb (מקום המילה)",
-    "מילת התדירות באה לפני הפועל הרגיל: I always play football. He never watches TV. They sometimes go to school by bus.",
+    "מילת התדירות באה לפני הפועל הרגיל: I always play soccer. He never watches TV. They sometimes go to school by bus.",
     [
-      pick("Which sentence is right? (always)", "איזה משפט נכון? (always)", ["I always play football.", "I play always football.", "I play football always is.", "I always am play football."], 0, "מילת התדירות לפני הפועל: I always play."),
+      pick("Which sentence is right? (always)", "איזה משפט נכון? (always)", ["I always play soccer.", "I play always soccer.", "I play soccer always is.", "I always am play soccer."], 0, "מילת התדירות לפני הפועל: I always play."),
       pick("Which sentence is right? (never)", "איזה משפט נכון? (never)", ["He never watches TV.", "He watches never TV.", "He never watch TV.", "He is never watches TV."], 0, "He never watches TV."),
       gap("They ___ go to school by bus.", ["sometimes", "are sometimes", "is sometimes", "am sometimes"], 0, "sometimes לפני הפועל."),
     ],
@@ -601,9 +601,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "How often? (כל כמה זמן)",
-    "How often...? שואל על תדירות: How often do you play football? Sometimes. How often does she go to school? Always. עונים עם מילת תדירות.",
+    "How often...? שואל על תדירות: How often do you play soccer? Sometimes. How often does she go to school? Always. עונים עם מילת תדירות.",
     [
-      gap("___ do you play football? Sometimes.", ["How often", "How old", "What time", "Where"], 0, "התשובה היא תדירות: How often."),
+      gap("___ do you play soccer? Sometimes.", ["How often", "How old", "What time", "Where"], 0, "התשובה היא תדירות: How often."),
       gap("How often ___ she go to school? Always.", ["do", "does", "is", "are"], 1, "עם she: does."),
       gap("How often do you eat fish? ___.", ["Never", "Yes, I do", "At home", "By bus"], 0, "תשובה על תדירות: Never."),
     ],
@@ -789,9 +789,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Let's play! (בואו)",
-    "Let's הוא let us ופירושו “בואו”: Let's play football. Let's go to the park. אחרי Let's פועל בצורה הבסיסית.",
+    "Let's הוא let us ופירושו “בואו”: Let's play soccer. Let's go to the park. אחרי Let's פועל בצורה הבסיסית.",
     [
-      gap("Let's ___ football.", ["play", "plays", "playing", "to play"], 0, "אחרי Let's: play."),
+      gap("Let's ___ soccer.", ["play", "plays", "playing", "to play"], 0, "אחרי Let's: play."),
       gap("It is hot. ___ go to the park!", ["Let's", "Does", "Is", "Am"], 0, "הצעה משותפת: Let's."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["Let's to go home.", "Let's go home.", "Lets goes home.", "Let's going home."], 1, "Let's + פועל בצורה הבסיסית."),
     ],
@@ -912,29 +912,29 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Love (אוהב מאוד)",
-    "love חזק מ-like וזה “אוהב מאוד”: I love football. She loves her dog. גם כאן he, she, it מקבלים s.",
+    "love חזק מ-like וזה “אוהב מאוד”: I love soccer. She loves her dog. גם כאן he, she, it מקבלים s.",
     [
-      gap("I ___ football. (I like it very much)", ["love", "loves", "am love", "loving"], 0, "עם I: love."),
+      gap("I ___ soccer. (I like it very much)", ["love", "loves", "am love", "loving"], 0, "עם I: love."),
       gap("She ___ her dog. (she likes it very much)", ["loves", "love", "is love", "loving"], 0, "עם she: loves."),
       gap("We ___ our teacher.", ["love", "loves", "loving", "are love"], 0, "עם we: love."),
     ],
   ),
   lesson(
     "Like playing (אוהב לעשות)",
-    "אחרי like ו-love אפשר לשים פועל עם סיומת ממושכת, ובעברית זה “אוהב לעשות”: I like playing football. She likes reading books.",
+    "אחרי like ו-love אפשר לשים פועל עם סיומת ממושכת, ובעברית זה “אוהב לעשות”: I like playing soccer. She likes reading books.",
     [
-      gap("I like ___ football.", ["playing", "play", "plays", "played"], 0, "like + פועל עם סיומת: playing."),
+      gap("I like ___ soccer.", ["playing", "play", "plays", "played"], 0, "like + פועל עם סיומת: playing."),
       gap("She likes ___ books.", ["reading", "read", "reads", "is read"], 0, "likes + reading."),
       gap("They love ___ in the park.", ["running", "run", "runs", "is run"], 0, "love + running."),
     ],
   ),
   lesson(
     "Do you like...? (שאלות ושלילה)",
-    "שואלים עם do או does ושוללים עם don't או doesn't: Do you like rice? She doesn't like fish. Does he like football? Yes, he does.",
+    "שואלים עם do או does ושוללים עם don't או doesn't: Do you like rice? She doesn't like fish. Does he like soccer? Yes, he does.",
     [
       gap("___ you like rice?", ["Do", "Does", "Are", "Is"], 0, "שאלה עם you: Do."),
       gap("She ___ like fish.", ["doesn't", "don't", "isn't", "aren't"], 0, "עם she: doesn't."),
-      gap("Does he like football? Yes, he ___.", ["does", "do", "likes", "is"], 0, "עונים: Yes, he does."),
+      gap("Does he like soccer? Yes, he ___.", ["does", "do", "likes", "is"], 0, "עונים: Yes, he does."),
     ],
   ),
   lesson(
@@ -950,9 +950,9 @@ export const A1_GRAMMAR = [
   // --- Week 19: present continuous -------------------------------------------------------
   lesson(
     "I am playing (עכשיו)",
-    "הווה ממושך מתאר מה קורה עכשיו: am, is או are ואז הפועל עם סיומת ממושכת. I am playing football now. She is reading a book. They are watching TV.",
+    "הווה ממושך מתאר מה קורה עכשיו: am, is או are ואז הפועל עם סיומת ממושכת. I am playing soccer now. She is reading a book. They are watching TV.",
     [
-      gap("I am ___ football now.", ["playing", "play", "plays", "played"], 0, "am + playing."),
+      gap("I am ___ soccer now.", ["playing", "play", "plays", "played"], 0, "am + playing."),
       gap("She is ___ a book.", ["reading", "read", "reads", "is read"], 0, "is + reading."),
       gap("They are ___ TV.", ["watching", "watch", "watches", "watched"], 0, "are + watching."),
     ],
@@ -997,9 +997,9 @@ export const A1_GRAMMAR = [
   // --- Week 20: simple or continuous ------------------------------------------------------------
   lesson(
     "Every day or now? (שגרה או עכשיו)",
-    "הווה פשוט הוא לשגרה: I play football every Sunday. הווה ממושך הוא למה שקורה עכשיו: Now I am watching TV.",
+    "הווה פשוט הוא לשגרה: I play soccer every Sunday. הווה ממושך הוא למה שקורה עכשיו: Now I am watching TV.",
     [
-      gap("I play football every Sunday. Now I ___ TV.", ["am watching", "watch", "watches", "watched"], 0, "עכשיו: am watching."),
+      gap("I play soccer every Sunday. Now I ___ TV.", ["am watching", "watch", "watches", "watched"], 0, "עכשיו: am watching."),
       gap("She ___ milk every morning.", ["drinks", "is drinking", "drinking", "am drinking"], 0, "שגרה: drinks."),
       gap("Now the dog ___.", ["is running", "runs", "run", "running"], 0, "עכשיו: is running."),
     ],
@@ -1009,7 +1009,7 @@ export const A1_GRAMMAR = [
     "now ו-at the moment מצביעים על עכשיו (ממושך), ו-every day, always ו-on Sundays מצביעים על שגרה (פשוט).",
     [
       gap("___, I am at home. (this moment)", ["Now", "Every day", "Always", "Never"], 0, "now מתאים לעכשיו."),
-      gap("They ___ football on Sundays.", ["play", "are playing", "is playing", "playing"], 0, "on Sundays הוא שגרה: play."),
+      gap("They ___ soccer on Sundays.", ["play", "are playing", "is playing", "playing"], 0, "on Sundays הוא שגרה: play."),
       gap("I ___ at school every day.", ["am", "is", "are", "be"], 0, "עם I: am."),
     ],
   ),
@@ -1326,9 +1326,9 @@ export const A1_GRAMMAR = [
   // --- Week 27: past simple, regular verbs ----------------------------------------------------
   lesson(
     "Played (עבר פשוט)",
-    "בעבר פשוט פועל רגיל מקבל סיומת: play → played, watch → watched, walk → walked. Yesterday I played football.",
+    "בעבר פשוט פועל רגיל מקבל סיומת: play → played, watch → watched, walk → walked. Yesterday I played soccer.",
     [
-      gap("Yesterday I ___ football.", ["played", "play", "plays", "playing"], 0, "בעבר: played."),
+      gap("Yesterday I ___ soccer.", ["played", "play", "plays", "playing"], 0, "בעבר: played."),
       gap("Yesterday she ___ TV.", ["watched", "watch", "watches", "watching"], 0, "בעבר: watched."),
       gap("Yesterday we ___ in the park.", ["walked", "walk", "walks", "walking"], 0, "בעבר: walked."),
     ],
@@ -1353,9 +1353,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Yesterday, last night (מילות זמן)",
-    "בעבר פשוט משתמשים במילות זמן כמו yesterday, last night, last week: I played football yesterday. We watched TV last night.",
+    "בעבר פשוט משתמשים במילות זמן כמו yesterday, last night, last week: I played soccer yesterday. We watched TV last night.",
     [
-      gap("I played football ___.", ["yesterday", "tomorrow", "now", "next"], 0, "עבר: yesterday."),
+      gap("I played soccer ___.", ["yesterday", "tomorrow", "now", "next"], 0, "עבר: yesterday."),
       gap("We watched TV ___ night.", ["last", "next", "now", "tomorrow"], 0, "עבר: last night."),
       gap("She cooked rice ___ week.", ["last", "next", "now", "tomorrow"], 0, "עבר: last week."),
     ],
@@ -1373,9 +1373,9 @@ export const A1_GRAMMAR = [
   // --- Week 28: past simple, questions and no ----------------------------------------------------
   lesson(
     "Didn't (שלילה בעבר)",
-    "שוללים בעבר עם didn't לפני הפועל: I didn't play football. She didn't watch TV. אחרי didn't הפועל בצורה הבסיסית.",
+    "שוללים בעבר עם didn't לפני הפועל: I didn't play soccer. She didn't watch TV. אחרי didn't הפועל בצורה הבסיסית.",
     [
-      gap("Yesterday I ___ play football.", ["didn't", "don't", "doesn't", "wasn't"], 0, "בעבר: didn't."),
+      gap("Yesterday I ___ play soccer.", ["didn't", "don't", "doesn't", "wasn't"], 0, "בעבר: didn't."),
       gap("She didn't ___ TV.", ["watch", "watched", "watches", "watching"], 0, "אחרי didn't: watch."),
       gap("Yesterday they ___ cook rice.", ["didn't", "don't", "doesn't", "weren't"], 0, "בעבר: didn't."),
     ],
@@ -1391,9 +1391,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Did you...? (שאלה בעבר)",
-    "שואלים בעבר עם did לפני הנושא: Did you play football yesterday? Did she watch TV? אחרי הנושא הפועל בצורה הבסיסית.",
+    "שואלים בעבר עם did לפני הנושא: Did you play soccer yesterday? Did she watch TV? אחרי הנושא הפועל בצורה הבסיסית.",
     [
-      gap("___ you play football yesterday?", ["Did", "Do", "Does", "Were"], 0, "בעבר: Did."),
+      gap("___ you play soccer yesterday?", ["Did", "Do", "Does", "Were"], 0, "בעבר: Did."),
       gap("___ she watch TV yesterday?", ["Did", "Does", "Do", "Was"], 0, "בעבר: Did."),
       gap("Did you ___ the door?", ["open", "opened", "opens", "opening"], 0, "אחרי Did you: open."),
     ],
@@ -1423,15 +1423,15 @@ export const A1_GRAMMAR = [
     "אפשר לחבר את yesterday לחלק מהיום: yesterday morning, yesterday afternoon, yesterday evening. I watched TV yesterday evening.",
     [
       gap("I watched TV ___ evening.", ["yesterday", "tomorrow", "next", "soon"], 0, "עבר: yesterday evening."),
-      gap("We played football yesterday ___.", ["morning", "tomorrow", "next", "soon"], 0, "yesterday morning."),
+      gap("We played soccer yesterday ___.", ["morning", "tomorrow", "next", "soon"], 0, "yesterday morning."),
       gap("She cooked rice yesterday ___.", ["afternoon", "tomorrow", "next", "soon"], 0, "yesterday afternoon."),
     ],
   ),
   lesson(
     "Last week, last Sunday (בשבוע שעבר)",
-    "last אומר “שעבר”: last week, last month, last year, last Sunday. We played football last Sunday.",
+    "last אומר “שעבר”: last week, last month, last year, last Sunday. We played soccer last Sunday.",
     [
-      gap("We played football ___ Sunday.", ["last", "next", "tomorrow", "now"], 0, "עבר: last Sunday."),
+      gap("We played soccer ___ Sunday.", ["last", "next", "tomorrow", "now"], 0, "עבר: last Sunday."),
       gap("I was at school ___ week.", ["last", "next", "tomorrow", "now"], 0, "עבר: last week."),
       gap("They lived here ___ year.", ["last", "next", "tomorrow", "now"], 0, "עבר: last year."),
     ],
@@ -1442,7 +1442,7 @@ export const A1_GRAMMAR = [
     [
       gap("I was at school ___ Monday.", ["on", "in", "at", "to"], 0, "עם יום: on."),
       gap("It was cold ___ winter.", ["in", "on", "at", "to"], 0, "עם עונה: in."),
-      gap("We played football ___ ten.", ["at", "on", "in", "to"], 0, "עם שעה: at."),
+      gap("We played soccer ___ ten.", ["at", "on", "in", "to"], 0, "עם שעה: at."),
     ],
   ),
   lesson(
@@ -1458,8 +1458,8 @@ export const A1_GRAMMAR = [
     "Past or now? (עבר או עכשיו)",
     "חזרה: yesterday ו-last הם עבר, now ו-every day הם הווה. התאימו את הפועל למילת הזמן.",
     [
-      gap("I ___ football yesterday.", ["played", "play", "plays", "playing"], 0, "yesterday: עבר."),
-      gap("I ___ football every day.", ["play", "played", "playing", "was play"], 0, "every day: הווה פשוט."),
+      gap("I ___ soccer yesterday.", ["played", "play", "plays", "playing"], 0, "yesterday: עבר."),
+      gap("I ___ soccer every day.", ["play", "played", "playing", "was play"], 0, "every day: הווה פשוט."),
       gap("Last week she ___ at home.", ["was", "is", "are", "am"], 0, "last week: עבר."),
     ],
   ),
@@ -1467,9 +1467,9 @@ export const A1_GRAMMAR = [
   // --- Week 30: going to -----------------------------------------------------------------------------
   lesson(
     "I am going to play (אני עומד ל...)",
-    "כדי לדבר על תוכניות לעתיד אומרים am / is / are going to ואחריהם פועל בצורה הבסיסית: Tomorrow I am going to play football.",
+    "כדי לדבר על תוכניות לעתיד אומרים am / is / are going to ואחריהם פועל בצורה הבסיסית: Tomorrow I am going to play soccer.",
     [
-      gap("Tomorrow I am going ___ play football.", ["to", "for", "at", "of"], 0, "going to + פועל."),
+      gap("Tomorrow I am going ___ play soccer.", ["to", "for", "at", "of"], 0, "going to + פועל."),
       gap("She is going to ___ TV.", ["watch", "watches", "watching", "watched"], 0, "אחרי going to: watch."),
       gap("We are going to ___ in the park.", ["walk", "walked", "walks", "walking"], 0, "אחרי going to: walk."),
     ],
@@ -1503,9 +1503,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Tomorrow, next week (מילות זמן לעתיד)",
-    "מילות זמן לעתיד: tomorrow, next week, next month. I am going to play football tomorrow. We are going to walk next week.",
+    "מילות זמן לעתיד: tomorrow, next week, next month. I am going to play soccer tomorrow. We are going to walk next week.",
     [
-      gap("I am going to play football ___.", ["tomorrow", "yesterday", "last week", "now"], 0, "עתיד: tomorrow."),
+      gap("I am going to play soccer ___.", ["tomorrow", "yesterday", "last week", "now"], 0, "עתיד: tomorrow."),
       gap("We are going to walk ___ week.", ["next", "last", "yesterday", "now"], 0, "עתיד: next week."),
       gap("She is going to cook ___ night.", ["tomorrow", "last", "yesterday", "now"], 0, "עתיד: tomorrow night."),
     ],
@@ -1518,7 +1518,7 @@ export const A1_GRAMMAR = [
     [
       gap("I have a cat ___ a dog. (I have both)", ["and", "but", "or", "so"], 0, "שניהם יחד: and."),
       gap("She likes milk ___ rice. (she likes both)", ["and", "but", "or", "so"], 0, "שניהם יחד: and."),
-      gap("We play football ___ we read books. (we do both)", ["and", "but", "or", "so"], 0, "שניהם יחד: and."),
+      gap("We play soccer ___ we read books. (we do both)", ["and", "but", "or", "so"], 0, "שניהם יחד: and."),
     ],
   ),
   lesson(
@@ -1536,7 +1536,7 @@ export const A1_GRAMMAR = [
     [
       gap("Do you want milk ___ water? (one, not both)", ["or", "and", "but", "so"], 0, "בחירה: or."),
       gap("Is it a cat ___ a dog?", ["or", "and", "but", "so"], 0, "בחירה: or."),
-      gap("Do you play football ___ read a book? (one, not both)", ["or", "and", "but", "so"], 0, "בחירה: or."),
+      gap("Do you play soccer ___ read a book? (one, not both)", ["or", "and", "but", "so"], 0, "בחירה: or."),
     ],
   ),
   lesson(
@@ -1550,9 +1550,9 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Joining sentences (חיבור משפטים)",
-    "לפני and, but ו-or אפשר לשים פסיק כשמחברים שני משפטים שלמים: I play football, and she reads. I am small, but I am strong.",
+    "לפני and, but ו-or אפשר לשים פסיק כשמחברים שני משפטים שלמים: I play soccer, and she reads. I am small, but I am strong.",
     [
-      pick("Which sentence is right? (and)", "איזה משפט נכון? (and)", ["I play football, and she reads.", "I play football, and she read.", "I play football and, she reads.", "I play football, and, she reads."], 0, "פסיק לפני and."),
+      pick("Which sentence is right? (and)", "איזה משפט נכון? (and)", ["I play soccer, and she reads.", "I play soccer, and she read.", "I play soccer and, she reads.", "I play soccer, and, she reads."], 0, "פסיק לפני and."),
       pick("Which sentence is right? (but)", "איזה משפט נכון? (but)", ["I am small, but I am strong.", "I am small but, I am strong.", "I am small, but, I am strong.", "I am small, but I strong."], 0, "פסיק לפני but."),
       gap("Do you want to play ___ read? (one, not both)", ["or", "and", "but", "so"], 0, "בחירה: or."),
     ],
@@ -1667,7 +1667,7 @@ export const A1_GRAMMAR = [
     "do בהווה עם I, you, we, they. does עם he, she, it. did בעבר, לכל הנושאים.",
     [
       gap("___ you like milk every day?", ["Do", "Does", "Did", "Are"], 0, "הווה עם you: Do."),
-      gap("___ she play football yesterday?", ["Did", "Does", "Do", "Was"], 0, "yesterday: Did."),
+      gap("___ she play soccer yesterday?", ["Did", "Does", "Do", "Was"], 0, "yesterday: Did."),
       gap("___ he live here now?", ["Does", "Did", "Do", "Is"], 0, "now עם he: Does."),
     ],
   ),
@@ -1693,7 +1693,7 @@ export const A1_GRAMMAR = [
     "Questions: practice (חזרה)",
     "חזרה על כל סוגי השאלות: to be, do / does / did, can ומילות שאלה.",
     [
-      pick("Which question is right? (past)", "איזו שאלה נכונה? (עבר)", ["Did you play football yesterday?", "Do you played football yesterday?", "Did you played football yesterday?", "Were you play football yesterday?"], 0, "Did + פועל בצורה הבסיסית."),
+      pick("Which question is right? (past)", "איזו שאלה נכונה? (עבר)", ["Did you play soccer yesterday?", "Do you played soccer yesterday?", "Did you played soccer yesterday?", "Were you play soccer yesterday?"], 0, "Did + פועל בצורה הבסיסית."),
       pick("Which question is right? (can)", "איזו שאלה נכונה? (can)", ["Can she swim?", "Does she can swim?", "Can she swims?", "Can she to swim?"], 0, "Can + נושא + פועל."),
       pick("Which question is right? (going to)", "איזו שאלה נכונה? (going to)", ["Are you going to play?", "Do you going to play?", "Is you going to play?", "Are you go to play?"], 0, "Are you going to + פועל."),
     ],
@@ -1713,7 +1713,7 @@ export const A1_GRAMMAR = [
     "Present: simple or continuous? (חזרה)",
     "חזרה: שגרה היא הווה פשוט, ומה שקורה עכשיו הוא הווה ממושך.",
     [
-      gap("I ___ football every Sunday.", ["play", "am playing", "plays", "playing"], 0, "שגרה: play."),
+      gap("I ___ soccer every Sunday.", ["play", "am playing", "plays", "playing"], 0, "שגרה: play."),
       gap("Now she ___ a book.", ["is reading", "reads", "read", "reading"], 0, "עכשיו: is reading."),
       gap("My brother ___ rice every day.", ["cooks", "is cooking", "cook", "cooking"], 0, "שגרה עם he: cooks."),
     ],
@@ -1723,7 +1723,7 @@ export const A1_GRAMMAR = [
     "חזרה: עבר עם הפועל + סיומת או didn't, עתיד עם going to.",
     [
       gap("Yesterday I ___ TV.", ["watched", "watch", "am going to watch", "watching"], 0, "yesterday: watched."),
-      gap("Tomorrow I ___ going to play football.", ["am", "was", "go", "do"], 0, "tomorrow: am going to."),
+      gap("Tomorrow I ___ going to play soccer.", ["am", "was", "go", "do"], 0, "tomorrow: am going to."),
       gap("Last night we ___ cook.", ["didn't", "don't", "aren't", "weren't"], 0, "last night: didn't."),
     ],
   ),
@@ -1742,7 +1742,7 @@ export const A1_GRAMMAR = [
     [
       gap("Yesterday she ___ at home.", ["was", "were", "is", "are"], 0, "אתמול עם she: was."),
       gap("I ___ like cold milk, so I drink hot milk.", ["don't", "doesn't", "am not", "isn't"], 0, "הווה עם I: don't."),
-      pick("Which sentence is right?", "איזה משפט נכון?", ["Tomorrow we are going to play football.", "Tomorrow we going to play football.", "Tomorrow we are go to play football.", "Tomorrow we goes to play football."], 0, "are going to + פועל."),
+      pick("Which sentence is right?", "איזה משפט נכון?", ["Tomorrow we are going to play soccer.", "Tomorrow we going to play soccer.", "Tomorrow we are go to play soccer.", "Tomorrow we goes to play soccer."], 0, "are going to + פועל."),
     ],
   ),
 ];
