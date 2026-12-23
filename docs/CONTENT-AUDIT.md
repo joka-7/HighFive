@@ -292,5 +292,5 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 
 Every word entry has a word, part of speech, definition, example and translation, and its example uses the word. At A1 and A2, every word card example, quiz, grammar question, reading, listening and speaking sentence uses only words at or below the level, words already taught at or below it, or (in a reading) words in its glossary.
 
-All pass.
+- A2 British spelling: flat
 <!-- END GENERATED -->
