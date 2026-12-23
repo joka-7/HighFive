@@ -968,4 +968,238 @@ export const B1_GRAMMAR = [
       gap("My dog, ___ is two years old, loves swimming.", ["which", "that", "who", "whose"], 0, "עם פסיקים לא משתמשים ב-that."),
     ],
   ),
+  // --- Week 20: reported speech: statements -----------------------------------
+  lesson(
+    "Said that: one step back (said that)",
+    "כשמדווחים על מה שמישהו אמר בעבר, זמן הפועל חוזר צעד אחורה: 'I am tired' → He said he was tired. am/is → was, are → were.",
+    [
+      gap("She said, “I am hungry.” = She said she ___ hungry.", ["was", "is", "be", "were"], 0, "הווה של to be הופך לעבר: was."),
+      gap("They said, “We are late.” = They said they ___ late.", ["were", "are", "was", "be"], 0, "are → were."),
+      gap("He said, “I am ready.” = He said he ___ ready.", ["was", "is", "were", "be"], 0, "am → was."),
+    ],
+  ),
+  lesson(
+    "Present simple to past simple (הווה פשוט לעבר פשוט)",
+    "הווה פשוט בדיבור ישיר הופך לעבר פשוט בדיבור עקיף: “I like pizza.” → He said he liked pizza. “We live here.” → They said they lived there.",
+    [
+      gap("“I like pizza.” = He said he ___ pizza.", ["liked", "likes", "like", "liking"], 0, "like → liked."),
+      gap("“We work here.” = They said they ___ there.", ["worked", "work", "works", "working"], 0, "work → worked."),
+      gap("“She plays the piano.” = He said she ___ the piano.", ["played", "plays", "play", "playing"], 0, "plays → played."),
+    ],
+  ),
+  lesson(
+    "Past simple to past perfect (עבר פשוט לעבר מושלם)",
+    "עבר פשוט בדיבור ישיר הופך לעבר מושלם: “I lost my key.” → He said he had lost his key. “We saw a movie.” → They said they had seen a movie.",
+    [
+      gap("“I lost my key.” = He said he ___ his key.", ["had lost", "has lost", "loses", "is losing"], 0, "עבר → had + צורה שלישית."),
+      gap("“We saw a movie.” = They said they ___ a movie.", ["had seen", "have seen", "see", "saw have"], 0, "saw → had seen."),
+      gap("“I called you.” = She said she ___ me.", ["had called", "has called", "calls", "will call"], 0, "called → had called."),
+    ],
+  ),
+  lesson(
+    "Will, can, must in reported speech (will, can, must)",
+    "will הופך ל-would, can הופך ל-could: “I will help you.” → She said she would help me. “I can swim.” → He said he could swim.",
+    [
+      gap("“I will help you.” = She said she ___ help me.", ["would", "will", "can", "did"], 0, "will → would."),
+      gap("“I can swim.” = He said he ___ swim.", ["could", "can", "would", "did"], 0, "can → could."),
+      gap("“We will come.” = They said they ___ come.", ["would", "will", "could", "did"], 0, "will → would."),
+    ],
+  ),
+  lesson(
+    "Time and place words (מילות זמן ומקום)",
+    "מילות זמן ומקום משתנות: today → that day, tomorrow → the next day, yesterday → the day before, now → then, here → there.",
+    [
+      gap("“I will come tomorrow.” = He said he would come ___.", ["the next day", "tomorrow", "yesterday", "now"], 0, "tomorrow → the next day."),
+      gap("“I am here now.” = She said she was ___ then.", ["there", "here", "now", "this"], 0, "here → there."),
+      gap("“I saw him yesterday.” = He said he had seen him ___.", ["the day before", "yesterday", "tomorrow", "today"], 0, "yesterday → the day before."),
+    ],
+  ),
+
+  // --- Week 21: reported speech: questions and orders -------------------------
+  lesson(
+    "Yes/no questions: if (שאלות כן/לא)",
+    "שאלת כן/לא בדיבור עקיף מתחילה ב-if או whether, וסדר המילים כמו במשפט רגיל: “Are you tired?” → He asked if I was tired.",
+    [
+      gap("“Are you tired?” = He asked ___ I was tired.", ["if", "that", "what", "do"], 0, "שאלת כן/לא: if."),
+      gap("“Do you like tea?” = She asked ___ I liked tea.", ["if", "that", "what", "did"], 0, "if + סדר רגיל."),
+      gap("“Can you swim?” = He asked me ___ I could swim.", ["whether", "that", "what", "do"], 0, "whether כמו if."),
+    ],
+  ),
+  lesson(
+    "Question words in reported speech (מילות שאלה)",
+    "עם מילת שאלה משאירים את המילה ומחזירים סדר רגיל, בלי do/does/did: “Where do you live?” → She asked where I lived.",
+    [
+      gap("“Where do you live?” = She asked where I ___.", ["lived", "did I live", "do I live", "I lived"], 0, "בלי do: where I lived."),
+      gap("“What is your name?” = He asked what my name ___.", ["was", "is it", "did", "were"], 0, "סדר רגיל: what my name was."),
+      gap("“When does the bus leave?” = She asked when the bus ___.", ["left", "did leave", "does leave", "leaves it"], 0, "בלי does: when the bus left."),
+    ],
+  ),
+  lesson(
+    "Orders: told me to (פקודות)",
+    "פקודה בדיבור עקיף: told + אדם + to + פועל. “Be quiet!” → The teacher told us to be quiet. “Open the door.” → She told me to open the door.",
+    [
+      gap("The teacher told us ___ quiet.", ["to be", "be", "being", "that be"], 0, "told us to be."),
+      gap("My mother told me ___ my room.", ["to clean", "clean", "cleaning", "cleaned"], 0, "told me to clean."),
+      gap("He told them ___ the door.", ["to open", "open", "opening", "opened"], 0, "told them to open."),
+    ],
+  ),
+  lesson(
+    "Negative orders: told me not to (פקודות שליליות)",
+    "פקודה שלילית: told + אדם + not to + פועל. “Don't run!” → She told him not to run. “Don't touch it.” → He told me not to touch it.",
+    [
+      gap("She told him ___ run.", ["not to", "don't", "no", "to not"], 0, "told him not to run."),
+      gap("The doctor told me ___ eat sugar.", ["not to", "don't", "no", "to not"], 0, "told me not to eat."),
+      gap("“Don't open the window.” = He told us ___ open the window.", ["not to", "don't", "no", "to not"], 0, "told us not to open."),
+    ],
+  ),
+  lesson(
+    "Say, tell or ask? (say, tell או ask)",
+    "say בלי אדם: He said that he was tired. tell עם אדם: He told me that he was tired. ask לשאלות: He asked me where I lived.",
+    [
+      gap("She ___ me that she was busy.", ["told", "said", "asked", "spoke"], 0, "אחרי me אומרים told."),
+      gap("He ___ that he was busy.", ["said", "told", "asked me", "spoke me"], 0, "בלי אדם: said."),
+      gap("They ___ me where I lived.", ["asked", "said", "told", "spoke"], 0, "שאלה: asked."),
+    ],
+  ),
+
+  // --- Week 22: reporting verbs -----------------------------------------------
+  lesson(
+    "Promise, offer, refuse + to (promise, offer, refuse)",
+    "אחרי promise, offer, refuse, agree בא to + פועל: He promised to call me. She offered to help. They refused to leave.",
+    [
+      gap("He promised ___ me tomorrow.", ["to call", "calling", "call", "that call"], 0, "promise to call."),
+      gap("She offered ___ me with my bag.", ["to help", "helping", "help", "helped"], 0, "offer to help."),
+      gap("They refused ___ the room.", ["to leave", "leaving", "leave", "left"], 0, "refuse to leave."),
+    ],
+  ),
+  lesson(
+    "Suggest + -ing (suggest)",
+    "אחרי suggest בא פועל + ing: She suggested going to the beach. אחרי suggest לא משתמשים ב-to.",
+    [
+      gap("She suggested ___ to the beach.", ["going", "to go", "go", "went"], 0, "suggest + ing."),
+      gap("He suggested ___ a movie.", ["watching", "to watch", "watch", "watched"], 0, "suggest + ing."),
+      gap("They suggested ___ early.", ["leaving", "to leave", "leave", "left"], 0, "suggest + ing."),
+    ],
+  ),
+  lesson(
+    "Advise, warn, remind + person + to (advise, warn, remind)",
+    "אחרי advise, warn, remind, invite בא אדם ואז to + פועל: The doctor advised me to drink more water. She reminded him to call.",
+    [
+      gap("The doctor advised me ___ more water.", ["to drink", "drink", "drinking", "drank"], 0, "advise + אדם + to."),
+      gap("She reminded him ___ his mother.", ["to call", "calling", "call", "called"], 0, "remind + אדם + to."),
+      gap("They warned us ___ the water.", ["not to touch", "don't touch", "no touch", "to not touching"], 0, "warn + אדם + not to."),
+    ],
+  ),
+  lesson(
+    "Admit, deny + -ing (admit, deny)",
+    "אחרי admit ו-deny בא פועל + ing: He admitted breaking the window. She denied taking the money.",
+    [
+      gap("He denied ___ the window.", ["breaking", "to break", "break", "broke"], 0, "deny + ing."),
+      gap("She admitted ___ the cake.", ["eating", "to eat", "eat", "ate"], 0, "admit + ing."),
+      gap("They denied ___ late.", ["being", "to be", "be", "were"], 0, "deny + ing."),
+    ],
+  ),
+  lesson(
+    "Review: reporting verbs (חזרה)",
+    "to + פועל: promise, offer, refuse. פועל + ing: suggest, admit, deny. אדם + to: advise, warn, remind, tell, ask.",
+    [
+      gap("He refused ___ me the answer.", ["to give", "giving", "give", "gave"], 0, "refuse to."),
+      gap("She suggested ___ a taxi.", ["taking", "to take", "take", "took"], 0, "suggest + ing."),
+      gap("My dad told me ___ careful.", ["to be", "be", "being", "that be"], 0, "told me to be."),
+    ],
+  ),
+
+  // --- Week 23: indirect and complex questions --------------------------------
+  lesson(
+    "Do you know where...? (Do you know where...)",
+    "שאלה מנומסת בתוך שאלה: Do you know where the station is? אחרי where בא סדר רגיל של משפט, לא סדר של שאלה.",
+    [
+      gap("Do you know where the station ___?", ["is", "does", "is it", "it is"], 0, "סדר רגיל: where the station is."),
+      gap("Can you tell me where the bank ___?", ["is", "is it", "does", "are it"], 0, "where the bank is."),
+      gap("Do you know who ___ the window?", ["broke", "did broke", "does break", "breaks it"], 0, "who הוא הנושא, לכן אין do."),
+    ],
+  ),
+  lesson(
+    "Could you tell me...? (Could you tell me...)",
+    "כדי להיות מנומס אומרים Could you tell me…? אחרי what time, how much, how far בא סדר רגיל: Could you tell me what time the bank opens?",
+    [
+      gap("Could you tell me what time the bank ___?", ["opens", "does open", "open does", "it opens"], 0, "בלי does: the bank opens."),
+      gap("Could you tell me how much this ___?", ["costs", "does cost", "cost does", "it costs"], 0, "this costs."),
+      gap("Could you tell me how far the beach ___?", ["is", "is it", "does", "it is"], 0, "the beach is."),
+    ],
+  ),
+  lesson(
+    "I wonder if... (I wonder if...)",
+    "I wonder, I don't know, I'm not sure, Do you know + if/whether כשאין מילת שאלה: I wonder if he will come. I'm not sure whether it is open.",
+    [
+      gap("I wonder ___ he will come.", ["if", "what", "who", "that"], 0, "אין מילת שאלה: if."),
+      gap("I'm not sure ___ the shop is open.", ["whether", "that", "what", "who"], 0, "whether."),
+      gap("Do you know ___ it is raining?", ["if", "that", "what", "who"], 0, "שאלת כן/לא בתוך שאלה: if."),
+    ],
+  ),
+  lesson(
+    "No do, does or did (בלי do, does, did)",
+    "בשאלה עקיפה אין do/does/did: Where does he live? → Do you know where he lives? When did she go? → I don't know when she went.",
+    [
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["Do you know where he lives?", "Do you know where does he live?", "Do you know where he does live?", "Do you know where lives he?"], 0, "אחרי where בא סדר רגיל, בלי does."),
+      pick("Which sentence about the past is correct?", "איזה משפט על העבר נכון?", ["I don't know when she went.", "I don't know when did she go.", "I don't know when she did go.", "I don't know when went she."], 0, "אחרי when בא סדר רגיל, בלי did."),
+      gap("Can you tell me what he ___?", ["wants", "does want", "wants he", "he does want"], 0, "what he wants."),
+    ],
+  ),
+  lesson(
+    "Review: indirect questions (חזרה)",
+    "פותחים בביטוי מנומס ואחריו סדר רגיל: Could you tell me…, Do you know…, I wonder if… אף פעם לא אחרי מילת השאלה do/does/did.",
+    [
+      gap("Do you know where she ___?", ["lives", "does live", "does she live", "live she"], 0, "where she lives."),
+      gap("I wonder ___ it will rain tomorrow.", ["if", "that", "what", "who"], 0, "I wonder if."),
+      pick("Which is the most polite?", "מה הכי מנומס?", ["Could you tell me where the post office is?", "Where is the post office?", "Tell me where is the post office.", "Where the post office is?"], 0, "Could you tell me… הוא הנימוסי."),
+    ],
+  ),
+
+  // --- Week 24: gerund and infinitive 1 ---------------------------------------
+  lesson(
+    "Verbs followed by -ing (פעלים + ing)",
+    "אחרי enjoy, finish, mind, avoid, keep בא פועל + ing: I enjoy reading. She finished cleaning. Do you mind waiting?",
+    [
+      gap("I enjoy ___ in the sea.", ["swimming", "to swim", "swim", "swam"], 0, "enjoy + ing."),
+      gap("She finished ___ at six.", ["cleaning", "to clean", "clean", "cleaned"], 0, "finish + ing."),
+      gap("Do you mind ___ for a minute?", ["waiting", "to wait", "wait", "waited"], 0, "mind + ing."),
+    ],
+  ),
+  lesson(
+    "Verbs followed by to (פעלים + to)",
+    "אחרי want, decide, hope, plan, agree, learn בא to + פועל: I want to go. They decided to stay. We hope to see you.",
+    [
+      gap("They decided ___ at home.", ["to stay", "staying", "stay", "stayed"], 0, "decide + to."),
+      gap("We hope ___ you soon.", ["to see", "seeing", "see", "saw"], 0, "hope + to."),
+      gap("She plans ___ a new bike.", ["to buy", "buying", "buy", "bought"], 0, "plan + to."),
+    ],
+  ),
+  lesson(
+    "Verbs followed by either (פעלים עם שתי האפשרויות)",
+    "אחרי love, like, hate, start, begin אפשר גם to וגם ing, כמעט בלי הבדל: I like swimming. I like to swim. It started raining. It started to rain.",
+    [
+      gap("It started ___.", ["raining", "to rain", "rained", "rain"], 0, "אחרי started אפשר ing (וגם to)."),
+      gap("I love ___ books.", ["reading", "to read", "read", "reads"], 0, "love + ing."),
+      pick("Which sentence is wrong?", "איזה משפט שגוי?", ["I started to raining.", "I started to read.", "I started reading.", "I like reading."], 0, "אחרי started to בא פועל בסיסי, לא ing."),
+    ],
+  ),
+  lesson(
+    "Prepositions + -ing (מילת יחס + ing)",
+    "אחרי מילת יחס תמיד בא ing: He is good at playing chess. She is interested in learning new words. Thank you for helping me.",
+    [
+      gap("He is good at ___ chess.", ["playing", "to play", "play", "played"], 0, "at + ing."),
+      gap("She is interested in ___ new words.", ["learning", "to learn", "learn", "learned"], 0, "in + ing."),
+      gap("Thank you for ___ me.", ["helping", "to help", "help", "helped"], 0, "for + ing."),
+    ],
+  ),
+  lesson(
+    "Review: gerund or infinitive? (חזרה)",
+    "ing אחרי enjoy, finish, mind, avoid ואחרי מילת יחס. to אחרי want, decide, hope, plan, agree. אחרי love, like, start שניהם בסדר.",
+    [
+      gap("We decided ___ early.", ["to leave", "leaving", "leave", "left"], 0, "decide + to."),
+      gap("I avoid ___ late at night.", ["eating", "to eat", "eat", "ate"], 0, "avoid + ing."),
+      gap("She is tired of ___ the same song.", ["hearing", "to hear", "hear", "heard"], 0, "of + ing."),
+    ],
+  ),
 ];
