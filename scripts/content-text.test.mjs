@@ -9,6 +9,8 @@ describe("content-text", () => {
       { name: "an abbreviation with dots", text: "School starts at eight a.m.", word: "a.m.", form: "a.m." },
       { name: "an accented word", text: "We have tea at the café.", word: "café", form: "café" },
       { name: "a past tense of a word ending in e", text: "The balloon exploded.", word: "explode", form: "exploded" },
+      { name: "a past tense with a doubled consonant", text: "The audience clapped.", word: "clap", form: "clapped" },
+      { name: "an irregular past tense", text: "I withdrew fifty dollars.", word: "withdraw", form: "withdrew" },
       { name: "a phrase as written", text: "I wake up at seven.", word: "wake up", form: "wake up" },
       { name: "a phrase with an inflected first word", text: "They are still waiting for the bus.", word: "wait for", form: "waiting for" },
       { name: "a phrase starting a sentence", text: "Strangely enough, it was open.", word: "strangely enough", form: "Strangely enough" },

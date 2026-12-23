@@ -102,7 +102,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A1 | 868 | 2.1× | 182 | 1830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1074 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
-| B2 | 1049 | 1.7× | 212 | 1876 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
+| B2 | 1049 | 1.7× | 212 | 1879 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 696 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
@@ -200,7 +200,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B2 | grammar question | 1041 | 0 | none |
 | B2 | reading | 572 | 8 | conditional (1), crumb (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 571 | 15 | carpenter (2), unplug (2), blisters (1), descent (1), enormously (1), expire (1), gadgets (1), norms (1) |
-| B2 | speaking | 1805 | 2 | carpenter (1), conditional (1) |
+| B2 | speaking | 1800 | 2 | carpenter (1), conditional (1) |
 | C1 | word example | 258 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
 | C1 | grammar question | 923 | 0 | none |
