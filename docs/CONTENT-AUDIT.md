@@ -102,7 +102,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A1 | 868 | 2.1× | 182 | 1831 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
-| B2 | 1049 | 1.7× | 212 | 1874 | 365 / 365 | 155 / 155 | 149 / 149 | 40 / 42 |
+| B2 | 1049 | 1.7× | 212 | 1874 | 365 / 365 | 181 / 181 | 176 / 176 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
@@ -167,7 +167,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
 | A2 | 430 | 10 | 1.2% | 1.6% |
 | B1 | 432 | 12.8 | 1% | 1.9% |
-| B2 | 304 | 14 | 0.2% | 2.4% |
+| B2 | 357 | 13.9 | 0.2% | 2.4% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 
@@ -198,8 +198,8 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B2 | word example | 1049 | 1 | carpenter (1) |
 | B2 | daily quiz | 2015 | 0 | none |
 | B2 | grammar question | 1041 | 0 | none |
-| B2 | reading | 520 | 8 | conditional (1), crumb (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
-| B2 | listening | 514 | 10 | carpenter (2), enormously (1), expire (1), norms (1), notable (1), patchy (1), posture (1), scrutiny (1) |
+| B2 | reading | 546 | 8 | conditional (1), crumb (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
+| B2 | listening | 541 | 13 | carpenter (2), blisters (1), descent (1), enormously (1), expire (1), norms (1), notable (1), patchy (1) |
 | B2 | speaking | 1810 | 2 | carpenter (1), conditional (1) |
 | C1 | word example | 258 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
