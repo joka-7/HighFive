@@ -3,7 +3,7 @@ import { useLingo } from "../store/useLingo";
 import { speak } from "../services/tts";
 import type { SavedWord } from "../types";
 
-type Filter = "all" | "due" | "mastered" | "active";
+type Filter = "all" | "due" | "mastered" | "active" | "exam";
 type Sort = "alpha" | "recent" | "review";
 
 function isDue(w: SavedWord, now: number): boolean {
@@ -24,6 +24,7 @@ export default function SavedWords() {
       if (filter === "due" && !isDue(w, now)) return false;
       if (filter === "mastered" && !w.isMastered) return false;
       if (filter === "active" && w.isMastered) return false;
+      if (filter === "exam" && !w.isExam) return false;
       if (!q) return true;
       return (
         w.word.toLowerCase().includes(q) ||
@@ -75,6 +76,7 @@ export default function SavedWords() {
               ["due", "לחזרה"],
               ["active", "פעילות"],
               ["mastered", "נלמדו"],
+              ["exam", "למבחן"],
             ] as const
           ).map(([id, label]) => (
             <button
