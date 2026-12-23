@@ -685,4 +685,380 @@ export const C1_GRAMMAR = [
       gap("Don't go yet! The show is ___ to begin.", ["about", "due", "likely", "going"], 0, "be about to."),
     ],
   ),
+
+  // --- Week 14: narrative tenses and style -----------------------------------
+  lesson(
+    "Building a story with past tenses (בניית סיפור)",
+    "בסיפור משלבים עבר פשוט לאירועים, עבר ממושך לרקע, ועבר מושלם למה שקרה קודם: It was raining when I arrived. I had forgotten my keys, so I waited outside. המעבר בין הזמנים מוביל את הקורא.",
+    [
+      gap("It ___ hard when I arrived.", ["was raining", "rained", "has rained", "rains"], 0, "רקע: עבר ממושך."),
+      gap("I ___ my keys, so I waited outside.", ["had forgotten", "forgot to", "have forgotten", "was forgetting"], 0, "פעולה קודמת: עבר מושלם."),
+      gap("While she was cooking, the phone ___.", ["rang", "was ringing to", "has rung", "rings"], 0, "אירוע שקטע את הרקע: עבר פשוט."),
+    ],
+  ),
+  lesson(
+    "Past perfect continuous in stories (עבר מושלם ממושך)",
+    "had been + ing מתאר פעולה ממושכת שהתרחשה לפני אירוע בעבר ולעיתים מסבירה אותו: She was exhausted: she had been working since morning. When he arrived, we had been waiting for an hour.",
+    [
+      gap("She was exhausted: she ___ since morning.", ["had been working", "was work", "has worked", "worked to"], 0, "משך לפני מצב בעבר."),
+      gap("When he arrived, we ___ for an hour.", ["had been waiting", "have waited", "were wait", "waited to"], 0, "had been waiting."),
+      gap("The ground was wet because it ___ all night.", ["had been raining", "rained to", "was rain", "has rained"], 0, "הסבר למצב בעבר."),
+    ],
+  ),
+  lesson(
+    "Used to, would and be used to (used to ו-would)",
+    "used to ו-would מתארים הרגלים בעבר (would רק לפעולות). be used to + ing / שם עצם = רגיל ל: I am used to getting up early. get used to = להתרגל: She got used to the noise.",
+    [
+      gap("I am used to ___ up early.", ["getting", "get", "got", "to get"], 0, "be used to + ing."),
+      gap("She soon got used ___ the noise.", ["to", "for", "with", "at"], 0, "get used to."),
+      gap("We ___ spend every summer at the beach.", ["would", "are used", "got used", "have"], 0, "הרגל חוזר בעבר."),
+    ],
+  ),
+  lesson(
+    "Present tenses for storytelling (הווה בסיפור)",
+    "בבדיחות ובהסברים מספרים לפעמים בהווה: So this man walks into a shop and asks for a hammer. הווה מושלם ממושך מוסיף זווית: I have been thinking about it. הצורה מקרבת את האירוע לשומע.",
+    [
+      gap("So this man ___ into a shop and asks for a hammer.", ["walks", "walked", "has walked", "was walk"], 0, "סיפור בהווה."),
+      gap("I ___ about your offer all week.", ["have been thinking", "think", "thought", "am think"], 0, "משך עד עכשיו."),
+      gap("In the film, a young girl ___ her home and sets off.", ["leaves", "left", "has left", "leaving"], 0, "תיאור עלילה בהווה."),
+    ],
+  ),
+  lesson(
+    "Review: telling stories (חזרה: סיפור)",
+    "סיכום: עבר פשוט לאירועים, עבר ממושך לרקע, עבר מושלם לפעולה קודמת, would ו-used to להרגלים. היזהרו מערבוב שגוי בין עבר להווה באותה פסקה.",
+    [
+      gap("When I got home, my sister ___ dinner.", ["had cooked", "cooks", "has cooked", "cooking"], 0, "פעולה קודמת."),
+      gap("He ___ to smoke, but he gave it up.", ["used", "would", "was", "has"], 0, "used to."),
+      gap("They ___ walking for hours when it began to snow.", ["had been", "have been", "were been", "are"], 0, "had been walking."),
+    ],
+  ),
+
+  // --- Week 15: reporting verbs and structures -------------------------------
+  lesson(
+    "Reporting verbs + that (פעלי דיווח עם that)",
+    "פעלים כמו admit, claim, explain, insist, point out ו-warn באים עם that: She admitted that she had made a mistake. He claimed that he had not seen it. אחרי הפועל משנים זמן אחורה לפי הצורך.",
+    [
+      gap("She admitted that she ___ a mistake.", ["had made", "makes", "will make", "makes to"], 0, "עבר מושלם בדיווח."),
+      gap("He claimed ___ he had not seen the letter.", ["that", "to", "of", "for"], 0, "claim + that."),
+      gap("The teacher pointed ___ that the answer was wrong.", ["out", "up", "at", "in"], 0, "point out that."),
+    ],
+  ),
+  lesson(
+    "Reporting verbs + person + infinitive (פועל + אדם + to)",
+    "פעלים כמו advise, warn, remind, persuade, invite באים עם אדם ו-to: She advised him to rest. They warned us not to go. He reminded me to call her. שלילה: not to.",
+    [
+      gap("She advised him ___ rest for a few days.", ["to", "that", "for", "of"], 0, "advise + אדם + to."),
+      gap("They warned us ___ to go near the river.", ["not", "no", "don't", "never to"], 0, "warn + אדם + not to."),
+      gap("He reminded me ___ call her back.", ["to", "of", "that", "for"], 0, "remind + אדם + to."),
+    ],
+  ),
+  lesson(
+    "Reporting verbs + gerund (פועל + ing)",
+    "פעלים כמו admit, deny, suggest, recommend, regret ו-mention באים עם ing: He denied taking the money. She suggested going by train. He admitted breaking the window.",
+    [
+      gap("He denied ___ the money.", ["taking", "to take", "take", "took"], 0, "deny + ing."),
+      gap("She suggested ___ by train.", ["going", "to go", "go", "went"], 0, "suggest + ing."),
+      gap("He admitted ___ the window.", ["breaking", "to break", "break", "broke"], 0, "admit + ing."),
+    ],
+  ),
+  lesson(
+    "Reporting verbs + preposition + gerund (פועל + מילית + ing)",
+    "יש פעלים שדורשים מילית: She apologized for being late. He accused her of cheating. They congratulated him on winning. She insisted on paying. אחרי מילית תמיד ing.",
+    [
+      gap("She apologized ___ being late.", ["for", "of", "to", "about to"], 0, "apologize for."),
+      gap("He accused her ___ cheating.", ["of", "for", "to", "about"], 0, "accuse someone of."),
+      gap("They congratulated him ___ winning the prize.", ["on", "for of", "about of", "at"], 0, "congratulate on."),
+    ],
+  ),
+  lesson(
+    "Review: reporting verbs (חזרה: פעלי דיווח)",
+    "בחרו את המבנה לפי הפועל: that + משפט, אדם + to, ing, או מילית + ing. הפעלים suggest ו-recommend לא באים עם אדם ו-to: She suggested that I leave, ולא She suggested me to leave.",
+    [
+      gap("She ___ going out for dinner.", ["suggested", "persuaded", "reminded", "warned"], 0, "suggest + ing."),
+      gap("He persuaded me ___ the offer.", ["to accept", "accepting", "that accept", "of accept"], 0, "persuade + אדם + to."),
+      gap("They accused him ___ the money.", ["of stealing", "for stealing", "to steal", "stealing of"], 0, "accuse of + ing."),
+    ],
+  ),
+
+  // --- Week 16: reporting with the passive ------------------------------------
+  lesson(
+    "It is said that … (נאמר ש)",
+    "אפשר לדווח בצורה נטולת מקור: It is said that the house is very old. It is believed that he left the country. It is reported that prices will rise. הצורה נפוצה בעיתונים.",
+    [
+      gap("It is ___ that the house is very old.", ["said", "say", "saying", "to say"], 0, "It is said that."),
+      gap("It is ___ that he left the country.", ["believed", "believe", "believing", "to believe"], 0, "It is believed that."),
+      gap("It is ___ that prices will rise.", ["reported", "report", "reporting", "to report"], 0, "It is reported that."),
+    ],
+  ),
+  lesson(
+    "He is said to … (הנושא + to)",
+    "אפשר לעבור לנושא האדם: He is said to be very rich. She is believed to have left. They are thought to be in danger. עם perfect: to have + צורה שלישית לעבר.",
+    [
+      gap("He is said ___ be very rich.", ["to", "that", "for", "of"], 0, "is said to be."),
+      gap("She is believed ___ left the country.", ["to have", "to has", "have", "that have"], 0, "to have left: עבר."),
+      gap("They are thought ___ in danger.", ["to be", "being to", "to being", "that be"], 0, "is thought to be."),
+    ],
+  ),
+  lesson(
+    "Be supposed to and be expected to (be supposed to)",
+    "be supposed to מתאר ציפייה או חובה: You are supposed to arrive at nine. be expected to: The new law is expected to pass. be supposed to לעבר אומר שזה לא קרה: He was supposed to call me.",
+    [
+      gap("You are ___ to arrive at nine.", ["supposed", "suppose", "supposing", "supposes"], 0, "be supposed to."),
+      gap("The new law is ___ to pass soon.", ["expected", "expect", "expecting", "expects"], 0, "be expected to."),
+      gap("He was supposed ___ call me, but he didn't.", ["to", "for", "that", "of"], 0, "was supposed to."),
+    ],
+  ),
+  lesson(
+    "Passive reporting in the news (דיווח בעיתון)",
+    "בעיתונות משתמשים הרבה ב-is said / is reported / is thought: Two people are reported to have been injured. The suspect is believed to be abroad. הם מסתירים את המקור.",
+    [
+      gap("Two people are ___ to have been injured.", ["reported", "report", "reporting", "reports"], 0, "are reported to have been."),
+      gap("The suspect is ___ to be abroad.", ["believed", "believe", "believes", "believing"], 0, "is believed to be."),
+      gap("The mayor is ___ to resign soon.", ["expected", "expect", "expecting", "expects"], 0, "is expected to resign."),
+    ],
+  ),
+  lesson(
+    "Review: passive reporting (חזרה: דיווח בסביל)",
+    "סיכום: It is said that …, He is said to …, be supposed to, be expected to. חשוב: to be לאותו זמן, to have + צורה שלישית לעבר. אלה צורות רשמיות ונפוצות מאוד בחדשות.",
+    [
+      gap("It is ___ that the company will close.", ["reported", "report", "reporting", "reports"], 0, "It is reported that."),
+      gap("The old man is ___ to have lived there for years.", ["said", "say", "says", "saying"], 0, "is said to have lived."),
+      gap("We are ___ to meet at noon.", ["supposed", "suppose", "supposing", "supposes"], 0, "be supposed to."),
+    ],
+  ),
+
+  // --- Week 17: gerund or infinitive, a change of meaning --------------------
+  lesson(
+    "Remember, forget and regret (זוכר, שוכח ומצטער)",
+    "remember + ing: זוכר שעשה (I remember locking the door). remember + to: זוכר לעשות (Remember to lock the door). forget ו-regret דומים: I regret to say that you failed (לדווח), I regret saying that (לעשות).",
+    [
+      gap("I remember ___ the door, so it is safe.", ["locking", "to lock", "lock", "locked to"], 0, "זוכר שעשה: ing."),
+      gap("Remember ___ the door when you leave.", ["to lock", "locking", "lock", "locked"], 0, "זוכר לעשות: to."),
+      gap("I regret ___ you that the flight is cancelled.", ["to tell", "telling", "tell", "told"], 0, "מצטער לבשר: to."),
+    ],
+  ),
+  lesson(
+    "Stop, try and go on (עוצר, מנסה וממשיך)",
+    "stop + ing: מפסיק (He stopped smoking). stop + to: עוצר כדי (He stopped to smoke). try + ing: מנסה כניסוי (Try adding salt). try + to: משתדל (I tried to open it). go on + ing: ממשיך; go on + to: עובר לדבר אחר.",
+    [
+      gap("He stopped ___ ten years ago.", ["smoking", "to smoke", "smoke", "smoked"], 0, "הפסיק: ing."),
+      gap("We stopped ___ some coffee on the way.", ["to buy", "buying", "buy", "bought"], 0, "עצרנו כדי: to."),
+      gap("If it tastes weak, try ___ some salt.", ["adding", "to add", "add", "added"], 0, "ניסוי: ing."),
+    ],
+  ),
+  lesson(
+    "Like, love, hate and prefer (אוהב, שונא ומעדיף)",
+    "like / love / hate / prefer עם ing מתארים העדפה כללית: I like swimming. עם to מתארים בחירה או הרגל מסוים: I like to swim early. would like / would prefer תמיד עם to: I would like to go.",
+    [
+      gap("I would like ___ home now.", ["to go", "going", "go", "went"], 0, "would like + to."),
+      gap("She hates ___ in crowded places.", ["being", "be", "been", "to being"], 0, "העדפה כללית: ing."),
+      gap("I would prefer ___ here.", ["to stay", "staying", "stay", "stayed"], 0, "would prefer + to."),
+    ],
+  ),
+  lesson(
+    "Need, want and require (צריך ודורש)",
+    "need + ing משמעותו סביל: The car needs washing (= to be washed). need to + פועל: צריך לעשות. require / deserve באים גם עם ing סבילי: The room requires cleaning. The plan deserves attention.",
+    [
+      gap("The car needs ___.", ["washing", "wash", "to washing", "washed to"], 0, "need + ing = סביל."),
+      gap("I need ___ the report by Friday.", ["to finish", "finishing", "finish", "finished"], 0, "need to + פועל."),
+      gap("The old house requires ___.", ["repairing", "repair to", "to repairing", "repaired"], 0, "require + ing."),
+    ],
+  ),
+  lesson(
+    "Review: gerund or infinitive (חזרה: ing או to)",
+    "סיכום: זיכרון והפסקה משנים משמעות לפי המבנה, ו-would like תמיד עם to. כשאין כלל, חפשו את הרמז: מטרה או כוונה (to) מול פעולה שקרתה או כללית (ing).",
+    [
+      gap("I forgot ___ the letter, so it is still on my desk.", ["to send", "sending", "send", "sent"], 0, "שכחתי לשלוח: to."),
+      gap("She avoids ___ in public.", ["speaking", "to speak", "speak", "spoke"], 0, "avoid + ing."),
+      gap("They decided ___ the plan.", ["to change", "changing", "change", "changed"], 0, "decide + to."),
+    ],
+  ),
+
+  // --- Week 18: verbs and prepositions ----------------------------------------
+  lesson(
+    "Verbs with to and for (פעלים עם to ו-for)",
+    "יש פעלים שדורשים מילית קבועה: apply for a job, look for a solution, wait for a reply, pay for a meal, but belong to a club, object to a plan, lead to a problem. לומדים את הצירוף כיחידה.",
+    [
+      gap("She applied ___ a job at the bank.", ["for", "to", "at", "with"], 0, "apply for."),
+      gap("This road leads ___ the old town.", ["to", "for", "at", "in"], 0, "lead to."),
+      gap("I object ___ the new plan.", ["to", "for", "at", "of"], 0, "object to."),
+    ],
+  ),
+  lesson(
+    "Verbs with of, on and in (פעלים עם of, on ו-in)",
+    "consist of, think of, approve of, depend on, rely on, insist on, concentrate on, succeed in, believe in, result in. אחרי המילית בא שם עצם או ing: She succeeded in finishing the test.",
+    [
+      gap("The team consists ___ ten players.", ["of", "on", "in", "from"], 0, "consist of."),
+      gap("It depends ___ the weather.", ["on", "of", "from", "at"], 0, "depend on."),
+      gap("She succeeded ___ finishing the test.", ["in", "on", "at", "to"], 0, "succeed in."),
+    ],
+  ),
+  lesson(
+    "Verbs with from, with and about (פעלים עם from, with ו-about)",
+    "suffer from, protect from, deal with, agree with, cope with, argue about, worry about, complain about. הפרש: agree with a person, agree to a plan, agree on a price.",
+    [
+      gap("He suffers ___ headaches.", ["from", "of", "at", "to"], 0, "suffer from."),
+      gap("We must deal ___ this problem now.", ["with", "of", "on", "to"], 0, "deal with."),
+      gap("They argued ___ money all evening.", ["about", "on of", "from", "at"], 0, "argue about."),
+    ],
+  ),
+  lesson(
+    "Adjectives with prepositions (תארים עם מילית)",
+    "תארים רבים באים עם מילית: be afraid of, be proud of, be keen on, be good at, be interested in, be responsible for, be aware of, be similar to, be different from. אחרי המילית בא שם עצם או ing.",
+    [
+      gap("She is very proud ___ her daughter.", ["of", "for", "on", "with"], 0, "proud of."),
+      gap("He is not aware ___ the danger.", ["of", "for", "to", "on"], 0, "aware of."),
+      gap("Our method is different ___ yours.", ["from", "of", "at", "in"], 0, "different from."),
+    ],
+  ),
+  lesson(
+    "Review: verbs and prepositions (חזרה: פעלים ומילות יחס)",
+    "המילית היא חלק מהצירוף. כשאתם לומדים פועל חדש, למדו גם את המילית שלו ואת מה שבא אחריה (שם עצם, ing). טעות נפוצה היא להשתמש ב-to במקום for או of.",
+    [
+      gap("He is responsible ___ the whole project.", ["for", "of", "to", "at"], 0, "responsible for."),
+      gap("I look forward ___ seeing you.", ["to", "for", "at", "of"], 0, "look forward to + ing."),
+      gap("They insisted ___ paying for the meal.", ["on", "of", "to", "for"], 0, "insist on."),
+    ],
+  ),
+
+  // --- Week 19: phrasal verbs 1 -----------------------------------------------
+  lesson(
+    "Separable phrasal verbs (פעלים עם מילית: ניתנים להפרדה)",
+    "בפעלים כמו turn off, pick up, put off, look up, אפשר לשים מושא באמצע או אחרי: turn off the light / turn the light off. כשהמושא כינוי חייבים באמצע: turn it off, לא turn off it.",
+    [
+      gap("Please ___ the light off.", ["turn", "make", "do", "get"], 0, "turn the light off."),
+      gap("I need to look it ___.", ["up", "to", "for", "at"], 0, "look it up."),
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["She picked it up.", "She picked up it.", "She up picked it.", "She picked up to it."], 0, "כינוי באמצע."),
+    ],
+  ),
+  lesson(
+    "Inseparable phrasal verbs (פעלים שלא מפרידים)",
+    "בפעלים כמו look after, run into, get over, come across, deal with המושא תמיד אחרי המילית: She looks after her grandmother. I ran into an old friend. אי אפשר: look her after.",
+    [
+      gap("She ___ after her grandmother.", ["looks", "puts", "turns", "gets up"], 0, "look after."),
+      gap("I ran ___ an old friend yesterday.", ["into", "off", "away", "to up"], 0, "run into: פגשתי במקרה."),
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["She looks after him.", "She looks him after.", "She after looks him.", "She looks after to him."], 0, "המושא אחרי המילית."),
+    ],
+  ),
+  lesson(
+    "Phrasal verbs for work and study (עבודה ולימודים)",
+    "פעלים שימושיים: carry out a study, set up a company, take on a task, hand in an essay, fill in a form, catch up with work, drop out of school, look into a problem. הם נפוצים בכתיבה ובדיבור.",
+    [
+      gap("Scientists ___ out a study on sleep.", ["carried", "turned", "made", "went"], 0, "carry out."),
+      gap("Please ___ in your essay by Friday.", ["hand", "give", "put", "bring"], 0, "hand in."),
+      gap("I must ___ up with my work.", ["catch", "keep", "come", "turn"], 0, "catch up with."),
+    ],
+  ),
+  lesson(
+    "Phrasal verbs for feelings and relationships (רגשות ויחסים)",
+    "פעלים כמו get along with, fall out with, make up, put up with, look up to, let down, cheer up, calm down, break up מתארים יחסים: We fell out last year but made up. I can't put up with this noise.",
+    [
+      gap("We fell ___ last year, but we made up.", ["out", "off", "in", "away"], 0, "fall out: להתקוטט."),
+      gap("I can't put ___ with this noise.", ["up", "on", "off", "out"], 0, "put up with: לסבול."),
+      gap("She really looks ___ to her teacher.", ["up", "over", "after", "for"], 0, "look up to: להעריץ."),
+    ],
+  ),
+  lesson(
+    "Review: phrasal verbs 1 (חזרה: פעלים עם מילית 1)",
+    "זכרו: משמעות הצירוף שונה ממשמעות הפועל לבד. בדקו אם הפועל ניתן להפרדה, ואל תשכחו כינוי באמצע: turn it off, put it on.",
+    [
+      gap("Can you ___ the music down? It's too loud.", ["turn", "take", "make", "give"], 0, "turn down."),
+      gap("They set ___ a small company last year.", ["up", "off", "on", "in"], 0, "set up."),
+      gap("I need to fill ___ this form.", ["in", "off", "up to", "at"], 0, "fill in."),
+    ],
+  ),
+
+  // --- Week 20: phrasal verbs 2 -----------------------------------------------
+  lesson(
+    "Three-part phrasal verbs (פעלים עם שתי מילים)",
+    "יש פעלים עם שתי מיליות: look forward to, get on with, put up with, come up with, run out of, catch up with, face up to. המושא בא אחרי: We ran out of milk. She came up with a great idea.",
+    [
+      gap("We have run ___ of milk.", ["out", "up", "off", "away"], 0, "run out of."),
+      gap("She came ___ with a great idea.", ["up", "out", "off", "over"], 0, "come up with."),
+      gap("Let's get on ___ the work.", ["with", "to", "for", "of"], 0, "get on with."),
+    ],
+  ),
+  lesson(
+    "Phrasal verbs for travel and daily life (נסיעות ויומיום)",
+    "פעלים: set off, check in, check out, take off, get on, get off, pick up, drop off, turn up, show up, see off. The plane took off on time. We set off early. She dropped me off at school.",
+    [
+      gap("The plane took ___ on time.", ["off", "up", "away", "over"], 0, "take off."),
+      gap("We set ___ at six in the morning.", ["off", "away", "over", "down"], 0, "set off: יצאנו."),
+      gap("She dropped me ___ at the station.", ["off", "away", "out", "in"], 0, "drop off."),
+    ],
+  ),
+  lesson(
+    "Phrasal verbs about change and progress (שינוי והתקדמות)",
+    "פעלים: bring about change, carry on working, give up smoking, go on, turn out well, work out, point out, sort out, set back, break down, speed up, slow down, cut down on. Things turned out well in the end.",
+    [
+      gap("Things ___ out well in the end.", ["turned", "went", "made", "took"], 0, "turn out: התברר."),
+      gap("He gave ___ smoking last year.", ["up", "over", "away", "out"], 0, "give up."),
+      gap("Please carry ___ working while I'm away.", ["on", "off", "to", "away"], 0, "carry on."),
+    ],
+  ),
+  lesson(
+    "Phrasal verbs with several meanings (כמה משמעויות)",
+    "לחלק מהפעלים כמה משמעויות: take off (להמריא, להוריד בגד), pick up (להרים, ללמוד, לאסוף), come across (למצוא במקרה, להיראות), get over (להתגבר, לעבור מעל). ההקשר מראה את המשמעות.",
+    [
+      gap("She picked ___ some words while traveling.", ["up", "off", "out", "away"], 0, "pick up: ללמוד."),
+      gap("I came ___ an old photo in a drawer.", ["across", "up", "off", "away"], 0, "come across: למצוא במקרה."),
+      gap("It took him a month to get ___ the flu.", ["over", "up", "off", "away"], 0, "get over: להתאושש."),
+    ],
+  ),
+  lesson(
+    "Review: phrasal verbs 2 (חזרה: פעלים עם מילית 2)",
+    "לצירוף בעל כמה מילים אותו כלל: לומדים אותו כיחידה עם דוגמה. חזרה על פעלים בהקשר עוזרת יותר מרשימות.",
+    [
+      gap("We are running ___ of time.", ["out", "up", "off", "away"], 0, "run out of."),
+      gap("The meeting turned ___ to be useful.", ["out", "up", "off", "in"], 0, "turn out to be."),
+      gap("I'm looking forward ___ the holiday.", ["to", "for", "at", "on"], 0, "look forward to."),
+    ],
+  ),
+
+  // --- Week 21: advanced relative clauses -------------------------------------
+  lesson(
+    "Defining relative clauses: review (חזרה: משפטי זיקה מגדירים)",
+    "who לאדם, which לדבר, that לשניהם, whose לבעלות. אפשר להשמיט את הכינוי כשהוא מושא: The book (that) I read was long. אי אפשר כשהוא נושא: The man who called is here.",
+    [
+      gap("The book ___ I read last week was very long.", ["that", "who", "whose", "what"], 0, "that אפשר להשמיט כשהוא מושא."),
+      gap("The man ___ called yesterday is here.", ["who", "whose", "which", "what"], 0, "אדם נושא: who."),
+      gap("She is the woman ___ car was stolen.", ["whose", "who", "which", "that"], 0, "בעלות: whose."),
+    ],
+  ),
+  lesson(
+    "Prepositions in relative clauses (מילית במשפט זיקה)",
+    "מילית יכולה לבוא לפני הכינוי (רשמי) או בסוף (לא רשמי): The house in which we live is old. The house which we live in is old. אחרי מילית לפני הכינוי אי אפשר להשתמש ב-that.",
+    [
+      gap("The house in ___ we live is old.", ["which", "that", "what", "who"], 0, "מילית + which."),
+      gap("The man to ___ I spoke was polite.", ["whom", "who", "which", "that"], 0, "to whom."),
+      gap("The girl I was talking ___ is my cousin.", ["to", "for", "with of", "at"], 0, "מילית בסוף: talking to."),
+    ],
+  ),
+  lesson(
+    "Where, when and why in relative clauses (where, when ו-why)",
+    "where למקום, when לזמן, why לסיבה: This is the town where I grew up. I remember the day when we met. The reason why he left is clear. אפשר להשמיט את הכינוי כשהמשפט ברור.",
+    [
+      gap("This is the town ___ I grew up.", ["where", "which", "when", "who"], 0, "מקום: where."),
+      gap("I remember the day ___ we first met.", ["when", "where", "why", "which"], 0, "זמן: when."),
+      gap("The reason ___ he left is clear.", ["why", "which", "when", "where"], 0, "סיבה: why."),
+    ],
+  ),
+  lesson(
+    "Relative clauses with quantifiers (עם מילות כמות)",
+    "אפשר לשלב מילת כמות עם of + whom / which: She has three sons, all of whom live abroad. There were many books, some of which were old. Many of the guests, most of whom I knew, had left.",
+    [
+      gap("She has three sons, all of ___ live abroad.", ["whom", "who", "which", "them"], 0, "all of whom."),
+      gap("There were many books, some of ___ were very old.", ["which", "whom", "what", "that"], 0, "some of which."),
+      gap("The guests, most of ___ I knew, had left.", ["whom", "who", "which", "them"], 0, "most of whom."),
+    ],
+  ),
+  lesson(
+    "Review: advanced relative clauses (חזרה: זיקה מתקדמת)",
+    "סיכום: בחרו who, which, that, whose, where, when או why לפי המילה שהיא מתארת. מילית אפשר לפני הכינוי ברשמי. מילות כמות עם of whom / of which מוסיפות פרטים.",
+    [
+      gap("The company, ___ founder lives abroad, is growing.", ["whose", "who", "which", "that"], 0, "בעלות: whose."),
+      gap("The room in ___ we met was cold.", ["which", "that", "what", "where"], 0, "in which."),
+      gap("I have two brothers, both of ___ are doctors.", ["whom", "who", "which", "them"], 0, "both of whom."),
+    ],
+  ),
 ];
