@@ -27,7 +27,7 @@ export const MORE_READINGS33 = {
       "Many people check their phones in bed, and research shows that this habit makes it harder to fall asleep. The bright screen delays the body's natural signal that night has arrived, and exciting messages keep the mind alert. Sleep specialists recommend leaving the phone outside the bedroom and using an old-fashioned alarm clock instead.",
       "אנשים רבים בודקים את הטלפון במיטה, ומחקרים מראים שהרגל זה מקשה על ההירדמות. המסך הבהיר מעכב את האות הטבעי של הגוף שהלילה הגיע, והודעות מרגשות שומרות על ערנות המוח. מומחי שינה ממליצים להשאיר את הטלפון מחוץ לחדר השינה ולהשתמש במקומו בשעון מעורר ישן.",
       [["alert", "adjective", "ער ומוכן", "Stay alert.", "ער"], ["specialists", "noun", "מומחים", "Specialists advise rest.", "מומחים"]],
-      [["What makes it harder to fall asleep?", "מה מקשה על הירדמות?", ["Checking the phone in bed", "Reading a book", "A warm drink", "A short walk"], ["לבדוק טלפון במיטה", "לקרוא ספר", "משקה חם", "הליכה קצרה"], "כתוב 'checking their phones in bed'."], ["What do specialists recommend?", "מה מומחים ממליצים?", ["Leave the phone outside the bedroom", "Use two phones", "Sleep late", "Drink coffee"], ["להשאיר את הטלפון מחוץ לחדר", "להשתמש בשני טלפונים", "לישון מאוחר", "לשתות קפה"], "כתוב 'outside the bedroom'."]],
+      [["What makes it harder to fall asleep?", "מה מקשה על הירדמות?", ["Checking the phone in bed", "Reading a book", "A warm drink", "A short walk"], ["לבדוק טלפון במיטה", "לקרוא ספר", "משקה חם", "הליכה קצרה"], "כתוב 'check their phones in bed'."], ["What do specialists recommend?", "מה מומחים ממליצים?", ["Leave the phone outside the bedroom", "Use two phones", "Sleep late", "Drink coffee"], ["להשאיר את הטלפון מחוץ לחדר", "להשתמש בשני טלפונים", "לישון מאוחר", "לשתות קפה"], "כתוב 'outside the bedroom'."]],
     ),
     R(
       "Self-Driving Cars (מכוניות אוטונומיות)",
@@ -74,14 +74,14 @@ export const MORE_READINGS33 = {
     R(
       "Renewable Energy and the Grid (אנרגיה מתחדשת והרשת)",
       "Solar and wind power are growing fast, but they depend on the weather. When the sun does not shine and the wind does not blow, other sources must fill the gap. Engineers are therefore developing large batteries that can store electricity for later use, and smarter networks that move power to where it is needed.",
-      "אנרגיית שמש ורוח גדלה מהר, אבל היא תלויה במזג האוויר. כשהשמש לא זורחת והרוח לא נושבת, מקורות אחרים צריכים למלא את החסר. מהנדסים מפתחים לכן סוללות גדולות שיכולות לאגור חשמל לשימוש מאוחר, ורשתות חכמות יותר שמעבירות כוח למקום שבו צריך אותו.",
+      "אנרגיית שמש ורוח גדלה מהר, אבל היא תלויה במזג האוויר. כשהשמש לא זורחת והרוח לא נושבת, מקורות אחרים צריכים למלא את החסר. מהנדסים מפתחים לכן סוללות גדולות שיכולות לאגור חשמל לשימוש בהמשך, ורשתות חכמות יותר שמעבירות חשמל למקום שבו צריך אותו.",
       [["batteries", "noun", "מכשירים שאוגרים חשמל", "The batteries are low.", "סוללות"], ["store", "verb", "לשמור לשימוש עתידי", "Store the food.", "לאגור"]],
       [["What do solar and wind depend on?", "על מה שמש ורוח תלויות?", ["The weather", "Oil", "Coal", "Water pipes"], ["מזג האוויר", "נפט", "פחם", "צינורות"], "כתוב 'depend on the weather'."], ["What can large batteries do?", "מה סוללות גדולות יכולות?", ["Store electricity", "Make wind", "Light the sun", "Cool the air"], ["לאגור חשמל", "ליצור רוח", "להאיר שמש", "לקרר אוויר"], "כתוב 'store electricity'."]],
     ),
     R(
       "Why Spreadsheets Changed Business (איך גיליונות אלקטרוניים שינו עסקים)",
       "Before spreadsheets, a change in one number meant recalculating a whole table by hand, often taking days. Once software could update every figure instantly, managers could test many what-if questions in a few minutes. The tool did not simply save time; it changed the kind of decisions that people felt able to make.",
-      "לפני גיליונות אלקטרוניים, שינוי במספר אחד פירושו חישוב מחדש של טבלה שלמה ביד, לעיתים לוקח ימים. ברגע שתוכנה יכלה לעדכן כל נתון מיד, מנהלים יכלו לבדוק שאלות 'מה אם' רבות בכמה דקות. הכלי לא רק חסך זמן; הוא שינה את סוג ההחלטות שאנשים הרגישו מסוגלים לקבל.",
+      "לפני גיליונות אלקטרוניים, שינוי במספר אחד פירושו חישוב מחדש של טבלה שלמה ביד, ולעיתים זה לקח ימים. ברגע שתוכנה יכלה לעדכן כל נתון מיד, מנהלים יכלו לבדוק שאלות 'מה אם' רבות בכמה דקות. הכלי לא רק חסך זמן; הוא שינה את סוג ההחלטות שאנשים הרגישו מסוגלים לקבל.",
       [["recalculating", "verb", "מחשב שוב", "He is recalculating the cost.", "מחשב מחדש"], ["instantly", "adverb", "ברגע", "It happened instantly.", "מיד"]],
       [["What did a change in a number mean before?", "מה שינוי במספר אחד פירושו קודם?", ["Recalculating by hand", "Using a phone", "Stopping work", "Selling"], ["חישוב מחדש ביד", "שימוש בטלפון", "הפסקת עבודה", "מכירה"], "כתוב 'recalculating a whole table by hand'."], ["What did the tool change?", "מה הכלי שינה?", ["The kind of decisions", "The color of tables", "The size of offices", "The price of paper"], ["סוג ההחלטות", "צבע טבלאות", "גודל משרדים", "מחיר נייר"], "כתוב 'the kind of decisions'."]],
     ),
@@ -191,9 +191,9 @@ export const MORE_LISTENINGS33 = {
       [["What is excellent on tablets?", "במה טאבלטים מצוינים?", ["Research and creative projects", "Sleeping", "Cooking", "Sports"], ["מחקר ופרויקטים יצירתיים", "שינה", "בישול", "ספורט"], "נאמר 'research and creative projects'."], ["What still helps memory?", "מה עדיין עוזר לזיכרון?", ["Handwritten notes", "Videos", "Music", "Games"], ["הערות בכתב יד", "סרטונים", "מוזיקה", "משחקים"], "נאמר 'handwritten notes'."]],
     ),
     L(
-      "In this talk, I want to describe how a small team built an app to help farmers. The app uses photographs of leaves to identify plant diseases, then suggests treatments. In a trial, farmers who used it saved a significant part of their harvest. What impressed the team most was how quickly the farmers taught them improvements.",
-      "בהרצאה הזאת אני רוצה לתאר איך צוות קטן בנה אפליקציה שעוזרת לחקלאים. האפליקציה משתמשת בתצלומי עלים כדי לזהות מחלות צמחים, ואז מציעה טיפולים. בניסוי חקלאים שהשתמשו בה הצילו חלק משמעותי מהיבול שלהם. מה שהרשים את הצוות יותר מכול היה כמה מהר החקלאים לימדו אותם שיפורים.",
-      [["What does the app identify?", "מה האפליקציה מזהה?", ["Plant diseases", "Weather", "Insects", "Prices"], ["מחלות צמחים", "מזג אוויר", "חרקים", "מחירים"], "נאמר 'identify plant diseases'."], ["What impressed the team?", "מה הרשים את הצוות?", ["Farmers taught improvements quickly", "The price", "The size", "The speed of trains"], ["חקלאים לימדו שיפורים מהר", "המחיר", "הגודל", "מהירות רכבות"], "נאמר 'how quickly the farmers taught them'."]],
+      "In this talk, I want to describe how a small team built an app to help farmers. The app uses photographs of leaves to identify plant diseases, then suggests treatments. In a trial, farmers who used it saved a significant part of their harvest. What impressed the team most was how quickly the farmers suggested improvements.",
+      "בהרצאה הזאת אני רוצה לתאר איך צוות קטן בנה אפליקציה שעוזרת לחקלאים. האפליקציה משתמשת בתצלומי עלים כדי לזהות מחלות צמחים, ואז מציעה טיפולים. בניסוי חקלאים שהשתמשו בה הצילו חלק משמעותי מהיבול שלהם. מה שהרשים את הצוות יותר מכול היה כמה מהר החקלאים הציעו להם שיפורים.",
+      [["What does the app identify?", "מה האפליקציה מזהה?", ["Plant diseases", "Weather", "Insects", "Prices"], ["מחלות צמחים", "מזג אוויר", "חרקים", "מחירים"], "נאמר 'identify plant diseases'."], ["What impressed the team?", "מה הרשים את הצוות?", ["Farmers quickly suggested improvements", "The price", "The size", "The speed of trains"], ["החקלאים הציעו שיפורים במהירות", "המחיר", "הגודל", "מהירות רכבות"], "נאמר 'how quickly the farmers suggested improvements'."]],
     ),
     L(
       "Attention, please. The library's computers will be updated this afternoon, so they will not be available between two and five o'clock. Visitors who need to print documents may use the machine on the first floor. The wireless network will remain open throughout the day for those who bring their own devices.",
@@ -237,12 +237,12 @@ export const MORE_LISTENINGS33 = {
     ),
     L(
       "Our next speaker believes that every child should learn how computers work, just as they learn how plants grow. She argues that those who understand technology are less likely to be fooled by it. Her classes teach children to build simple programs, and the students, she says, often explain their ideas more clearly than adults do.",
-      "הדוברת הבאה שלנו מאמינה שכל ילד צריך ללמוד איך מחשבים עובדים, בדיוק כמו שהם לומדים איך צמחים גדלים. היא טוענת שמי שמבין טכנולוגיה פחות סביר שיטעו אותו בעזרתה. השיעורים שלה מלמדים ילדים לבנות תוכנות פשוטות, והתלמידים, היא אומרת, מסבירים לעיתים את רעיונותיהם בצורה ברורה יותר ממבוגרים.",
+      "הדוברת הבאה שלנו מאמינה שכל ילד צריך ללמוד איך מחשבים עובדים, בדיוק כמו שהם לומדים איך צמחים גדלים. היא טוענת שמי שמבין טכנולוגיה סביר פחות שאפשר יהיה להטעות אותו בעזרתה. השיעורים שלה מלמדים ילדים לבנות תוכנות פשוטות, והתלמידים, היא אומרת, מסבירים לעיתים את רעיונותיהם בצורה ברורה יותר ממבוגרים.",
       [["What does she believe?", "במה היא מאמינה?", ["Every child should learn how computers work", "Computers are bad", "Plants are better", "Children should not study"], ["כל ילד צריך ללמוד איך מחשבים עובדים", "מחשבים רעים", "צמחים טובים יותר", "ילדים לא ילמדו"], "נאמר 'every child should learn'."], ["What do students build?", "מה התלמידים בונים?", ["Simple programs", "Houses", "Cars", "Robots only"], ["תוכנות פשוטות", "בתים", "מכוניות", "רק רובוטים"], "נאמר 'simple programs'."]],
     ),
     L(
       "When the power went out last winter, our neighborhood was dark for two days. At first, everyone was annoyed, but then something wonderful happened. People came out of their houses, shared candles and cooked together on a single stove. When the electricity returned, several families said they almost missed the evening.",
-      "כשהחשמל נפל בחורף שעבר, השכונה שלנו הייתה חשוכה יומיים. בהתחלה כולם התעצבנו, אבל אז קרה משהו נפלא. אנשים יצאו מבתיהם, חלקו נרות ובישלו יחד על כיריים אחת. כשהחשמל חזר, כמה משפחות אמרו שכמעט התגעגעו לערב ההוא.",
+      "כשהחשמל נפל בחורף שעבר, השכונה שלנו הייתה חשוכה יומיים. בהתחלה כולם התעצבנו, אבל אז קרה משהו נפלא. אנשים יצאו מבתיהם, חלקו נרות ובישלו יחד על כירה אחת. כשהחשמל חזר, כמה משפחות אמרו שכמעט התגעגעו לערב ההוא.",
       [["How long was the power out?", "כמה זמן החשמל נפל?", ["Two days", "One hour", "A week", "A month"], ["יומיים", "שעה", "שבוע", "חודש"], "נאמר 'two days'."], ["What did people do?", "מה אנשים עשו?", ["Shared candles and cooked together", "Left the city", "Slept", "Complained only"], ["חלקו נרות ובישלו יחד", "עזבו את העיר", "ישנו", "רק התלוננו"], "נאמר 'shared candles'."]],
     ),
     L(

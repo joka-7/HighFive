@@ -32,7 +32,7 @@ export const MORE_READINGS32 = {
     R(
       "Reading Aloud (קריאה בקול)",
       "Reading aloud to children has benefits that last far beyond childhood. Listening to stories builds vocabulary and teaches the rhythm of language. Perhaps more important, it creates a shared moment between adult and child. Teachers report that pupils who were read to regularly at home often become confident readers themselves.",
-      "קריאה בקול לילדים יש בה יתרונות שנמשכים הרבה מעבר לילדות. האזנה לסיפורים בונה אוצר מילים ומלמדת את קצב השפה. אולי חשוב יותר, היא יוצרת רגע משותף בין מבוגר לילד. מורים מדווחים שתלמידים שקראו להם באופן קבוע בבית נעשים לעיתים קרובות קוראים בטוחים בעצמם.",
+      "לקריאה בקול לילדים יש יתרונות שנמשכים הרבה מעבר לילדות. האזנה לסיפורים בונה אוצר מילים ומלמדת את קצב השפה. אולי חשוב יותר, היא יוצרת רגע משותף בין מבוגר לילד. מורים מדווחים שתלמידים שקראו להם באופן קבוע בבית נעשים לעיתים קרובות קוראים בטוחים בעצמם.",
       [["vocabulary", "noun", "המילים שאדם יודע", "She has a large vocabulary.", "אוצר מילים"], ["confident", "adjective", "בטוח בעצמו", "He is a confident speaker.", "בטוח"]],
       [["What does listening to stories build?", "מה האזנה לסיפורים בונה?", ["Vocabulary", "Muscles", "Money", "Houses"], ["אוצר מילים", "שרירים", "כסף", "בתים"], "כתוב 'builds vocabulary'."], ["What do pupils often become?", "מה תלמידים נעשים?", ["Confident readers", "Tired", "Bored", "Angry"], ["קוראים בטוחים", "עייפים", "משועממים", "כועסים"], "כתוב 'confident readers'."]],
     ),
@@ -48,7 +48,7 @@ export const MORE_READINGS32 = {
       "Before sound arrived in cinema, films told stories through images, gestures and short written captions. Actors had to express emotion with their faces and bodies alone, and the best of them became famous around the world. Today, many viewers are surprised by how much a silent film can communicate without a single spoken word.",
       "לפני שהצליל הגיע לקולנוע, סרטים סיפרו סיפורים באמצעות תמונות, מחוות וכתוביות כתובות קצרות. שחקנים נאלצו לבטא רגש רק בפניהם ובגופם, והטובים שבהם נעשו מפורסמים בכל העולם. כיום צופים רבים מופתעים מכמה סרט אילם יכול להעביר בלי מילה מדוברת אחת.",
       [["captions", "noun", "טקסט קצר שמופיע ליד תמונה", "The captions explain the scene.", "כתוביות"], ["gestures", "noun", "תנועות ידיים וגוף", "He used gestures.", "מחוות"]],
-      [["How did silent films tell stories?", "איך סרטים אילמים סיפרו?", ["With images, gestures and captions", "With songs", "With books", "With radio"], ["בתמונות, מחוות וכתוביות", "בשירים", "בספרים", "ברדיו"], "כתוב 'images, gestures and short captions'."], ["What surprises viewers today?", "מה מפתיע צופים היום?", ["How much can be communicated", "How long they are", "How cheap they are", "How loud they are"], ["כמה אפשר להעביר", "כמה הם ארוכים", "כמה הם זולים", "כמה הם רועשים"], "כתוב 'how much a silent film can communicate'."]],
+      [["How did silent films tell stories?", "איך סרטים אילמים סיפרו?", ["With images, gestures and captions", "With songs", "With books", "With radio"], ["בתמונות, מחוות וכתוביות", "בשירים", "בספרים", "ברדיו"], "כתוב 'images, gestures and short written captions'."], ["What surprises viewers today?", "מה מפתיע צופים היום?", ["How much can be communicated", "How long they are", "How cheap they are", "How loud they are"], ["כמה אפשר להעביר", "כמה הם ארוכים", "כמה הם זולים", "כמה הם רועשים"], "כתוב 'how much a silent film can communicate'."]],
     ),
     R(
       "Ancient Roads (דרכים עתיקות)",
@@ -74,7 +74,7 @@ export const MORE_READINGS32 = {
     R(
       "The Theater of Ancient Greece (התיאטרון ביוון העתיקה)",
       "Greek theaters were built into hillsides so that thousands of spectators could see and hear the actors. The plays explored questions that still concern us: justice, power and the limits of human control. Performers wore masks, which made their expressions visible from a distance and allowed one actor to play several roles.",
-      "תיאטראות יווניים נבנו בצלעות גבעות כדי שאלפי צופים יוכלו לראות ולשמוע את השחקנים. ההצגות בחנו שאלות שעדיין מעסיקות אותנו: צדק, כוח וגבולות השליטה האנושית. המבצעים חבשו מסכות, שהפכו את הבעותיהם לנראות מרחוק ואיפשרו לשחקן אחד לשחק כמה תפקידים.",
+      "תיאטראות יווניים נבנו בצלעות גבעות כדי שאלפי צופים יוכלו לראות ולשמוע את השחקנים. ההצגות בחנו שאלות שעדיין מעסיקות אותנו: צדק, כוח וגבולות השליטה האנושית. המבצעים חבשו מסכות, שהפכו את הבעותיהם לנראות מרחוק ואפשרו לשחקן אחד לשחק כמה תפקידים.",
       [["spectators", "noun", "אנשים שצופים", "The spectators cheered.", "צופים"], ["justice", "noun", "הגינות לפי החוק", "They want justice.", "צדק"]],
       [["Where were Greek theaters built?", "איפה נבנו תיאטראות יווניים?", ["Into hillsides", "Under the sea", "In the desert", "In forests"], ["בצלעות גבעות", "מתחת לים", "במדבר", "ביערות"], "כתוב 'built into hillsides'."], ["Why did actors wear masks?", "למה שחקנים חבשו מסכות?", ["To show expressions from afar", "To hide", "To be warm", "To be funny"], ["להראות הבעות מרחוק", "להסתתר", "להתחמם", "להצחיק"], "כתוב 'visible from a distance'."]],
     ),
@@ -130,14 +130,14 @@ export const MORE_READINGS32 = {
     R(
       "The Comedy of Everyday Life (הקומדיה של היומיום)",
       "Why do we laugh? One theory says that laughter comes from surprise: we expect one thing, and something different happens. Another suggests it is a social signal that shows we are safe. Whatever the cause, shared laughter builds closeness, which may explain why couples and friends often remember best the moments when they laughed together.",
-      "למה אנחנו צוחקים? תיאוריה אחת אומרת שצחוק בא מהפתעה: אנחנו מצפים לדבר אחד, ומשהו אחר קורה. אחרת מציעה שזה אות חברתי שמראה שאנחנו בטוחים. מה שלא הסיבה, צחוק משותף בונה קרבה, מה שאולי מסביר למה זוגות וחברים זוכרים לעיתים קרובות הכי טוב את הרגעים שבהם צחקו יחד.",
+      "למה אנחנו צוחקים? תיאוריה אחת אומרת שצחוק בא מהפתעה: אנחנו מצפים לדבר אחד, ומשהו אחר קורה. אחרת מציעה שזה אות חברתי שמראה שאנחנו בטוחים. תהא הסיבה אשר תהא, צחוק משותף בונה קרבה, מה שאולי מסביר למה זוגות וחברים זוכרים לעיתים קרובות הכי טוב את הרגעים שבהם צחקו יחד.",
       [["theory", "noun", "הסבר לא מוכח", "A new theory.", "תיאוריה"], ["closeness", "noun", "היות קרוב", "They feel closeness.", "קרבה"]],
       [["What does one theory say about laughter?", "מה תיאוריה אחת אומרת?", ["It comes from surprise", "It comes from fear", "It comes from pain", "It comes from sleep"], ["בא מהפתעה", "בא מפחד", "בא מכאב", "בא משינה"], "כתוב 'comes from surprise'."], ["What does shared laughter build?", "מה צחוק משותף בונה?", ["Closeness", "Noise", "Rules", "Debt"], ["קרבה", "רעש", "חוקים", "חוב"], "כתוב 'builds closeness'."]],
     ),
     R(
       "The Dictionary Makers (יוצרי המילונים)",
       "Dictionary makers do not decide what words should mean; they observe how people actually use them. Teams of editors read newspapers, books and online texts, looking for new words and changes of meaning. When a word appears often enough and in enough places, it earns an entry, which is why dictionaries must be updated again and again.",
-      "יוצרי מילונים אינם מחליטים מה מילים צריכות להיות משמעותן; הם בוחנים איך אנשים באמת משתמשים בהן. צוותים של עורכים קוראים עיתונים, ספרים וטקסטים ברשת, ומחפשים מילים חדשות ושינויי משמעות. כשמילה מופיעה מספיק פעמים ובמספיק מקומות, היא זוכה לערך, ולכן יש לעדכן מילונים שוב ושוב.",
+      "יוצרי מילונים אינם מחליטים מה צריכה להיות משמעותן של מילים; הם בוחנים איך אנשים באמת משתמשים בהן. צוותים של עורכים קוראים עיתונים, ספרים וטקסטים ברשת, ומחפשים מילים חדשות ושינויי משמעות. כשמילה מופיעה מספיק פעמים ובמספיק מקומות, היא זוכה לערך, ולכן יש לעדכן מילונים שוב ושוב.",
       [["editors", "noun", "אנשים שמכינים טקסט לפרסום", "The editors checked the text.", "עורכים"], ["entry", "noun", "מילה אחת במילון", "Look up the entry.", "ערך"]],
       [["What do dictionary makers observe?", "מה יוצרי מילונים בוחנים?", ["How people use words", "How people walk", "How people vote", "How people dress"], ["איך אנשים משתמשים במילים", "איך אנשים הולכים", "איך אנשים מצביעים", "איך אנשים מתלבשים"], "כתוב 'how people actually use them'."], ["When does a word earn an entry?", "מתי מילה זוכה לערך?", ["When it appears often enough", "When it is old", "When it is long", "When it is rare"], ["כשהיא מופיעה מספיק", "כשהיא ישנה", "כשהיא ארוכה", "כשהיא נדירה"], "כתוב 'often enough'."]],
     ),
@@ -153,7 +153,7 @@ export const MORE_LISTENINGS32 = {
     ),
     L(
       "I grew up in a house full of music. My mother played the piano every evening, and my father sang while he cooked. Although I never became a musician, those sounds taught me that music is not a performance but a way of living together. Even now, a few notes of her favorite piece can bring me back to that kitchen.",
-      "גדלתי בבית מלא מוזיקה. אמי ניגנה בפסנתר כל ערב, ואבי שר בזמן שבישל. אף שמעולם לא נעשיתי מוזיקאי, הצלילים האלה לימדו אותי שמוזיקה אינה הופעה אלא דרך לחיות יחד. גם עכשיו, כמה תווים מהיצירה האהובה עליה יכולים להחזיר אותי לאותו מטבח.",
+      "גדלתי בבית מלא מוזיקה. אמי ניגנה בפסנתר כל ערב, ואבי שר בזמן שבישל. אף שמעולם לא נעשיתי מוזיקאית, הצלילים האלה לימדו אותי שמוזיקה אינה הופעה אלא דרך לחיות יחד. גם עכשיו, כמה תווים מהיצירה האהובה עליה יכולים להחזיר אותי לאותו מטבח.",
       [["What did her mother play?", "מה אמה ניגנה?", ["The piano", "The guitar", "The drum", "The violin"], ["פסנתר", "גיטרה", "תוף", "כינור"], "נאמר 'the piano'."], ["What did music teach her?", "מה המוזיקה לימדה אותה?", ["A way of living together", "A job", "A language", "A sport"], ["דרך לחיות יחד", "מקצוע", "שפה", "ספורט"], "נאמר 'a way of living together'."]],
     ),
     L(
@@ -209,7 +209,7 @@ export const MORE_LISTENINGS32 = {
     L(
       "Dear passengers, we are now approaching the old town station. This stop is the best one for visiting the castle, the cathedral and the central market. The castle opens at ten, and guided tours are available in four languages. Please take all your belongings with you, and mind the gap when leaving the train.",
       "נוסעים יקרים, אנחנו מתקרבים לתחנת העיר העתיקה. התחנה הזאת הכי טובה לביקור בטירה, בקתדרלה ובשוק המרכזי. הטירה נפתחת בעשר, וסיורים מודרכים זמינים בארבע שפות. אנא קחו איתכם את כל חפצכם, והיזהרו מהפער כשיוצאים מהרכבת.",
-      [["Which places are near the stop?", "אילו מקומות ליד התחנה?", ["Castle, cathedral and market", "Airport", "Harbor", "School"], ["טירה, קתדרלה ושוק", "נמל תעופה", "נמל", "בית ספר"], "נאמר 'castle, cathedral and central market'."], ["When does the castle open?", "מתי הטירה נפתחת?", ["At ten", "At noon", "At six", "At midnight"], ["בעשר", "בצהריים", "בשש", "בחצות"], "נאמר 'opens at ten'."]],
+      [["Which places are near the stop?", "אילו מקומות ליד התחנה?", ["Castle, cathedral and market", "Airport", "Harbor", "School"], ["טירה, קתדרלה ושוק", "נמל תעופה", "נמל", "בית ספר"], "נאמר 'the castle, the cathedral and the central market'."], ["When does the castle open?", "מתי הטירה נפתחת?", ["At ten", "At noon", "At six", "At midnight"], ["בעשר", "בצהריים", "בשש", "בחצות"], "נאמר 'opens at ten'."]],
     ),
     L(
       "There is a saying that a house without books is like a room without windows. I think that is true. When I was young, my parents could not afford many books, so I borrowed them from the library and read in secret under the blanket. That habit shaped my whole life, and today I work as a writer.",
