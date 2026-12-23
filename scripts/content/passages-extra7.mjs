@@ -250,7 +250,7 @@ export const MORE_SPEAKING7 = {
     { text: "Let's pressure-test that assumption before we commit.", translation: "בוא נבחן את ההנחה הזו לעומק לפני שנתחייב." },
   ],
   C1: [
-    { text: "I'm wary of measuring what's easy instead of what matters.", translation: "אני חושש ממדידה של מה שקל במקום של מה שחשוב." },
+    { text: "I'm wary of measuring what's easy instead of what matters.", translation: "אני חוששת ממדידה של מה שקל במקום של מה שחשוב." },
     { text: "We may be stuck with this simply out of habit.", translation: "ייתכן שאנחנו תקועים עם זה פשוט מתוך הרגל." },
     { text: "Before we act, let's ask 'and then what?'", translation: "לפני שנפעל, בוא נשאל 'ואז מה?'" },
   ],

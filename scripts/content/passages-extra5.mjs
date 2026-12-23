@@ -153,12 +153,12 @@ export const MORE_SPEAKING5 = {
     { text: "That's a valid concern; let's factor it in.", translation: "זו נקודה מוצדקת; בוא ניקח אותה בחשבון." },
   ],
   C1: [
-    { text: "I'd be cautious about generalising from one example.", translation: "הייתי נזהר מהכללה על סמך דוגמה אחת." },
+    { text: "I'd be cautious about generalising from one example.", translation: "הייתי נזהרת מהכללה על סמך דוגמה אחת." },
     { text: "On reflection, I think we moved too quickly.", translation: "במחשבה שנייה, אני חושב שמיהרנו מדי." },
     { text: "Let's keep our options open for now.", translation: "בוא נשאיר את האפשרויות פתוחות לעת עתה." },
   ],
   C2: [
-    { text: "I'd resist drawing a firm conclusion from such thin evidence.", translation: "הייתי נמנע ממסקנה נחרצת על סמך ראיות כה דלות." },
+    { text: "I'd resist drawing a firm conclusion from such thin evidence.", translation: "הייתי נמנעת ממסקנה נחרצת על סמך ראיות כה דלות." },
     { text: "The point is well taken, though I'd qualify it slightly.", translation: "הנקודה מתקבלת, אם כי הייתי מסייג אותה מעט." },
     { text: "We risk solving the wrong problem rather elegantly.", translation: "אנחנו מסתכנים בכך שנפתור את הבעיה הלא נכונה בצורה אלגנטית." },
   ],
