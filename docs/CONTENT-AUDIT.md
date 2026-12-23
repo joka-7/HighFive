@@ -102,7 +102,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A1 | 868 | 2.1× | 182 | 1831 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
-| B2 | 1029 | 1.8× | 7 | 1880 | 365 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
+| B2 | 1049 | 1.7× | 212 | 1874 | 365 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
@@ -117,7 +117,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | A1 | 797 | 46 | 0 | 0 | 25 |
 | A2 | 827 | 227 | 0 | 0 | 20 |
 | B1 | 823 | 197 | 0 | 21 | 28 |
-| B2 | 836 | 111 | 0 | 12 | 70 |
+| B2 | 839 | 120 | 0 | 18 | 72 |
 | C1 | 34 | 80 | 0 | 8 | 136 |
 | C2 | 27 | 9 | 0 | 1 | 200 |
 
@@ -142,8 +142,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 ### B2
 
 - **Two or more levels harder:** none
-- **Two or more levels easier:** load (A2), lack (A2), trade (A2), establish (A2), indicate (A2), release (A2), reveal (A2), worldwide (A2), significant (A2), appropriate (A2), consequence (A2), context (A2)
-- **In neither list:** allocate, terminate, validate, verify, comprehend, accommodate, amend, ascertain, augment, confer, consolidate, counteract, devise, differentiate, affirm, bolster, deviate, accelerate, designate, deter, disclose, dispose, distort, incorporate, inhibit, negate, postulate, supersede, warrant, underpin, optimize, streamline, pinpoint, commence, condense, curb, deploy, equate, iterate, notably, distinct, adjacent, analogous, brisk, consecutive, contingent, discrete, accountable, optimal, rigorous, conclusive, exhaustive, framework, variable, domain, bias, ratio, autonomy, rationale, surplus, spectrum, hierarchy, infrastructure, magnitude, criterion, benchmark, breach, counterpart, inception, rub out
+- **Two or more levels easier:** load (A2), lack (A2), trade (A2), establish (A2), indicate (A2), release (A2), reveal (A2), worldwide (A2), significant (A2), appropriate (A2), consequence (A2), context (A2), pass (A2), children (A1), film (A2), shall (A2), smoke (A1), million (A2)
+- **In neither list:** allocate, terminate, validate, verify, comprehend, accommodate, amend, ascertain, augment, confer, consolidate, counteract, devise, differentiate, affirm, bolster, deviate, accelerate, designate, deter, disclose, dispose, distort, incorporate, inhibit, negate, postulate, supersede, warrant, underpin, optimize, streamline, pinpoint, commence, condense, curb, deploy, equate, iterate, notably, distinct, adjacent, analogous, brisk, consecutive, contingent, discrete, accountable, optimal, rigorous, conclusive, exhaustive, framework, variable, domain, bias, ratio, autonomy, rationale, surplus, spectrum, hierarchy, infrastructure, magnitude, criterion, benchmark, breach, counterpart, inception, rub out, earlier, ought
 
 ### C1
 
@@ -195,12 +195,12 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B1 | reading | 581 | 39 | lower (3), recipe (3), cables (2), decades (2), neither (2), calmly (1), concrete (1), conductor (1) |
 | B1 | listening | 581 | 67 | reminder (4), calmly (3), skip (3), clap (2), clapped (2), client (2), decades (2), erupted (2) |
 | B1 | speaking | 1854 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
-| B2 | word example | 1029 | 1 | carpenter (1) |
+| B2 | word example | 1049 | 1 | carpenter (1) |
 | B2 | daily quiz | 2015 | 0 | none |
-| B2 | grammar question | 856 | 0 | none |
+| B2 | grammar question | 1041 | 0 | none |
 | B2 | reading | 396 | 7 | conditional (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 395 | 7 | carpenter (2), enormously (1), norms (1), notable (1), patchy (1), scrutiny (1) |
-| B2 | speaking | 1033 | 2 | carpenter (1), cons (1) |
+| B2 | speaking | 1045 | 2 | carpenter (1), cons (1) |
 | C1 | word example | 258 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
 | C1 | grammar question | 923 | 0 | none |

@@ -112,4 +112,9 @@ export const B2_ORDER = [
     themeHe: "אירועים, תקשורת וחיי יומיום",
     words: ["kangaroo","landslide","lawsuit","marathon","nursery","outfit","recipe","stack","trailer","certificate","verse","divorce","rub out","athletics","audition","backup","bestseller","blast","blend","burglary","carnival","clothing","conference","decade","decoration","diploma","donation","faith","genre","hunting","lyrics","messenger","navigation","penalty","polish","profile","squad","vinegar","vitamin","width","wilderness","yacht"],
   },
+  {
+    theme: "Grammar lesson words",
+    themeHe: "מילים משיעורי הדקדוק",
+    words: ["pass","earlier","children","film","shall","project","ought","smoke","respect","profit","million","formal","equal","term","humor","instance","certainty","spite","infinitive","adverb"],
+  },
 ];

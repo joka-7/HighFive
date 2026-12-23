@@ -51,6 +51,7 @@ import { MORE_WORDS24 } from "./content/wordbank-extra24.mjs";
 import { MORE_WORDS25 } from "./content/wordbank-extra25.mjs";
 import { MORE_WORDS26 } from "./content/wordbank-extra26.mjs";
 import { MORE_WORDS27 } from "./content/wordbank-extra27.mjs";
+import { MORE_WORDS28 } from "./content/wordbank-extra28.mjs";
 import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
@@ -65,6 +66,7 @@ import { B2_ORDER } from "./content/b2-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
 import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { B1_GRAMMAR } from "./content/b1-grammar.mjs";
+import { B2_GRAMMAR } from "./content/b2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
 import { A2_SPEAKING } from "./content/a2-speaking.mjs";
 import { B1_SPEAKING } from "./content/b1-speaking.mjs";
@@ -94,7 +96,7 @@ import { MORE_READINGS21, MORE_LISTENINGS21 } from "./content/passages-extra21.m
 import { MORE_READINGS22, MORE_LISTENINGS22 } from "./content/passages-extra22.mjs";
 
 // All extra vocabulary rounds, merged in order. Append new rounds here.
-const WORD_ROUNDS = [MORE_WORDS, MORE_WORDS2, MORE_WORDS3, MORE_WORDS4, MORE_WORDS5, MORE_WORDS6, MORE_WORDS7, MORE_WORDS8, MORE_WORDS9, MORE_WORDS10, MORE_WORDS11, MORE_WORDS12, MORE_WORDS13, MORE_WORDS14, MORE_WORDS15, MORE_WORDS16, LEVEL_MOVES, WORDS_2026, MORE_WORDS17, MORE_WORDS18, MORE_WORDS19, MORE_WORDS20, MORE_WORDS21, MORE_WORDS22, MORE_WORDS23, MORE_WORDS24, MORE_WORDS25, MORE_WORDS26, MORE_WORDS27];
+const WORD_ROUNDS = [MORE_WORDS, MORE_WORDS2, MORE_WORDS3, MORE_WORDS4, MORE_WORDS5, MORE_WORDS6, MORE_WORDS7, MORE_WORDS8, MORE_WORDS9, MORE_WORDS10, MORE_WORDS11, MORE_WORDS12, MORE_WORDS13, MORE_WORDS14, MORE_WORDS15, MORE_WORDS16, LEVEL_MOVES, WORDS_2026, MORE_WORDS17, MORE_WORDS18, MORE_WORDS19, MORE_WORDS20, MORE_WORDS21, MORE_WORDS22, MORE_WORDS23, MORE_WORDS24, MORE_WORDS25, MORE_WORDS26, MORE_WORDS27, MORE_WORDS28];
 const READING_ROUNDS = [MORE_READINGS, MORE_READINGS2, MORE_READINGS3, MORE_READINGS4, MORE_READINGS5, MORE_READINGS6, MORE_READINGS7, MORE_READINGS8, MORE_READINGS9, MORE_READINGS10, MORE_READINGS11, MORE_READINGS12, MORE_READINGS13, MORE_READINGS14, MORE_READINGS15, MORE_READINGS16, MORE_READINGS17, MORE_READINGS18, MORE_READINGS19, MORE_READINGS20, MORE_READINGS21, MORE_READINGS22, READINGS_2026];
 const LISTENING_ROUNDS = [MORE_LISTENINGS, MORE_LISTENINGS2, MORE_LISTENINGS3, MORE_LISTENINGS4, MORE_LISTENINGS5, MORE_LISTENINGS6, MORE_LISTENINGS7, MORE_LISTENINGS8, MORE_LISTENINGS9, MORE_LISTENINGS10, MORE_LISTENINGS11, MORE_LISTENINGS12, MORE_LISTENINGS13, MORE_LISTENINGS14, MORE_LISTENINGS15, MORE_LISTENINGS16, MORE_LISTENINGS17, MORE_LISTENINGS18, MORE_LISTENINGS19, MORE_LISTENINGS20, MORE_LISTENINGS21, MORE_LISTENINGS22];
 const SPEAKING_ROUNDS = [MORE_SPEAKING, MORE_SPEAKING3, MORE_SPEAKING4, MORE_SPEAKING5, MORE_SPEAKING6, MORE_SPEAKING7, MORE_SPEAKING8, MORE_SPEAKING9];
@@ -875,9 +877,9 @@ function buildLevel(level, levelIdx) {
     const questions = genDistinct(() => GEN[topic.key](rng, ctx), 3);
     lessons.push({ title: topic.title, explanation: topic.explanation, questions });
   }
-  // The written A1, A2 and B1 syllabi take the first course days; later days keep
+  // The written A1, A2, B1 and B2 syllabi take the first course days; later days keep
   // the generated rotation until their weeks are written.
-  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR }[level] ?? [];
+  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B2_GRAMMAR }[level] ?? [];
   written.forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
