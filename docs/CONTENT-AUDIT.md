@@ -194,7 +194,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B1 | grammar question | 1038 | 5 | whereas (3), neither (2) |
 | B1 | reading | 402 | 16 | cables (2), calmly (1), concrete (1), decades (1), enforce (1), erupted (1), expectation (1), faith (1) |
 | B1 | listening | 401 | 27 | reminder (3), calmly (2), client (2), erupted (2), media (2), peaches (2), ramp (2), donate (1) |
-| B1 | speaking | 1048 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
+| B1 | speaking | 1854 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
 | B2 | word example | 264 | 0 | none |
 | B2 | daily quiz | 2014 | 0 | none |
 | B2 | grammar question | 856 | 0 | none |
