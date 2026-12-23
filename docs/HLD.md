@@ -290,7 +290,7 @@ The 215 speaking rounds (`b1-speaking.mjs`, one per grammar lesson) are written 
 passage. One older B1 reading (the old harbor, in `passages-2026.mjs`) is above the B1 vocabulary
 gate, so the app skips it for the generated text.
 
-A1 and A2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
+A1, A2 and B1 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
 `offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
 questions. 16 right answers (`LEVEL_TEST_PASS_RATIO` in `data/levelTest.ts`) move the learner
