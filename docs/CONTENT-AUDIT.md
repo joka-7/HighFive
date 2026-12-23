@@ -99,8 +99,8 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 875 | 2.1× | 182 | 1820 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1075 | 1.7× | 222 | 1880 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| A1 | 875 | 2.1× | 182 | 1827 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 1075 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1073 | 1.7× | 6 | 1880 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |

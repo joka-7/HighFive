@@ -62,7 +62,7 @@ export const MORE_WORDS19 = {
     { word: "frustrated", partOfSpeech: "adjective", definition: "כועס כי משהו לא הולך", example: "He was frustrated because the computer did not work.", exampleHe: "הוא היה מתוסכל כי המחשב לא עבד.", translation: "מתוסכל" },
     { word: "general", partOfSpeech: "adjective", definition: "לא מיוחד, של רוב האנשים", example: "The general idea is easy to understand.", exampleHe: "הרעיון הכללי קל להבנה.", translation: "כללי" },
     { word: "global", partOfSpeech: "adjective", definition: "של כל העולם", example: "Global warming is a big problem.", exampleHe: "התחממות כדור הארץ היא בעיה גדולה.", translation: "עולמי" },
-    { word: "gorgeous", partOfSpeech: "adjective", definition: "יפה מאוד", example: "Look at that gorgeous sunset!", exampleHe: "תראה את השקיעה המהממת הזאת!", translation: "מהמם" },
+    { word: "gorgeous", partOfSpeech: "adjective", definition: "יפה מאוד", example: "Look at that gorgeous sunset!", exampleHe: "הראה את השקיעה המהממת הזאת!", translation: "מהמם" },
     { word: "hidden", partOfSpeech: "adjective", definition: "שלא רואים אותו", example: "The key was hidden under a stone.", exampleHe: "המפתח היה מוסתר מתחת לאבן.", translation: "מוסתר, נסתר" },
     { word: "historic", partOfSpeech: "adjective", definition: "חשוב בהיסטוריה", example: "This is a historic building in our town.", exampleHe: "זה בניין היסטורי בעיר שלנו.", translation: "היסטורי" },
     { word: "homeless", partOfSpeech: "adjective", definition: "בלי מקום לגור", example: "Many homeless people sleep in the park.", exampleHe: "הרבה אנשים חסרי בית ישנים בפארק.", translation: "חסר בית" },

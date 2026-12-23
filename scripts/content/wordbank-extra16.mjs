@@ -45,10 +45,10 @@ export const MORE_WORDS16 = {
     { word: "pardon", partOfSpeech: "exclamation", definition: "מילה שאומרים כשלא שמעת", example: "Pardon? I did not hear you.", exampleHe: "מה? לא שמעתי אותך.", translation: "סליחה, מה?" },
     { word: "sir", partOfSpeech: "noun", definition: "מילה מנומסת לפנייה לגבר", example: "Yes, sir, I can help you.", exampleHe: "כן, אדוני, אני יכול לעזור לך.", translation: "אדוני" },
     { word: "OK", partOfSpeech: "exclamation", definition: "בסדר, מסכים", example: "OK, let's go to the park.", exampleHe: "בסדר, בואו נלך לפארק.", translation: "בסדר" },
-    { word: "Mr", partOfSpeech: "noun", definition: "תואר לפני שם של גבר", example: "Mr Cohen is my teacher.", exampleHe: "מר כהן הוא המורה שלי.", translation: "מר" },
-    { word: "Mrs", partOfSpeech: "noun", definition: "תואר לפני שם של אישה נשואה", example: "Mrs Cohen is a nurse.", exampleHe: "גברת כהן היא אחות.", translation: "גברת" },
+    { word: "Mr", partOfSpeech: "noun", definition: "תואר לפני שם של גבר", example: "Mr. Cohen is my teacher.", exampleHe: "מר כהן הוא המורה שלי.", translation: "מר" },
+    { word: "Mrs", partOfSpeech: "noun", definition: "תואר לפני שם של אישה נשואה", example: "Mrs. Cohen is a nurse.", exampleHe: "גברת כהן היא אחות.", translation: "גברת" },
     { word: "Miss", partOfSpeech: "noun", definition: "תואר לפני שם של בחורה או של מורה", example: "Miss Dana is my English teacher.", exampleHe: "העלמה דנה היא המורה שלי לאנגלית.", translation: "העלמה" },
-    { word: "Dr", partOfSpeech: "noun", definition: "תואר לפני שם של רופא", example: "Dr Levi is a good doctor.", exampleHe: "ד\"ר לוי הוא רופא טוב.", translation: "ד\"ר" },
+    { word: "Dr", partOfSpeech: "noun", definition: "תואר לפני שם של רופא", example: "Dr. Levi is a good doctor.", exampleHe: "ד\"ר לוי הוא רופא טוב.", translation: "ד\"ר" },
     // time and technology
     { word: "o'clock", partOfSpeech: "adverb", definition: "מילה שאומרים אחרי מספר כדי לומר מה השעה", example: "It is seven o'clock.", exampleHe: "השעה שבע בדיוק.", translation: "בדיוק (שעה עגולה)" },
     { word: "a.m.", partOfSpeech: "adverb", definition: "לפני הצהריים", example: "School starts at eight a.m.", exampleHe: "בית הספר מתחיל בשמונה בבוקר.", translation: "לפני הצהריים" },
@@ -62,7 +62,7 @@ export const MORE_WORDS16 = {
     { word: "news", partOfSpeech: "noun", definition: "מידע על דברים שקרו", example: "I read the news every morning.", exampleHe: "אני קורא את החדשות כל בוקר.", translation: "חדשות" },
     // clothes, food and places
     { word: "glasses", partOfSpeech: "noun", definition: "משקפיים, עוזרים לראות טוב", example: "My grandfather wears glasses.", exampleHe: "סבא שלי מרכיב משקפיים.", translation: "משקפיים" },
-        { word: "yourself", partOfSpeech: "pronoun", definition: "אתה עצמך, את עצמך", example: "Look at yourself in the mirror.", exampleHe: "תסתכל על עצמך במראה.", translation: "עצמך" },
+        { word: "yourself", partOfSpeech: "pronoun", definition: "אתה עצמך, את עצמך", example: "Look at yourself in the mirror.", exampleHe: "הסתכל על עצמך במראה.", translation: "עצמך" },
     { word: "burger", partOfSpeech: "noun", definition: "קציצה בלחמנייה", example: "I eat a burger for lunch.", exampleHe: "אני אוכל המבורגר בארוחת צהריים.", translation: "המבורגר" },
     { word: "turkey", partOfSpeech: "noun", definition: "עוף גדול שאוכלים", example: "We eat turkey for dinner.", exampleHe: "אנחנו אוכלים הודו לארוחת ערב.", translation: "הודו" },
     { word: "coke", partOfSpeech: "noun", definition: "משקה מוגז חום", example: "I drink a coke with my pizza.", exampleHe: "אני שותה קולה עם הפיצה.", translation: "קולה" },
