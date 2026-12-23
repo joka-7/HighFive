@@ -1,6 +1,6 @@
 // The A1 speaking scripts: one round of four sentences per learning day,
 // matching the grammar lesson of the same course day in a1-grammar.mjs, so the
-// learner says aloud the structure they just practised. The app shows
+// learner says aloud the structure they just practiced. The app shows
 // `speaking[courseDay]` from the curated pool (index = course day), so round N is
 // what a learner meets on their Nth finished day. Every sentence uses only A1
 // words, with at most one unknown word allowed by the app's gate
@@ -14,7 +14,7 @@ export const A1_SPEAKING = [
   day(["He is a teacher.", "הוא מורה."], ["She is my sister.", "היא אחותי."], ["It is a cat.", "זה חתול."], ["He is happy.", "הוא שמח."]),
   day(["We are friends.", "אנחנו חברים."], ["They are at school.", "הם בבית הספר."], ["We are happy.", "אנחנו שמחים."], ["They are my friends.", "הם החברים שלי."]),
   day(["I am not tired.", "אני לא עייף."], ["He is not happy.", "הוא לא שמח."], ["They are not at home.", "הם לא בבית."], ["She is not at school.", "היא לא בבית הספר."]),
-  day(["Are you a student?", "האם אתה תלמיד?"], ["Is she your sister?", "האם היא אחותך?"], ["Is he happy?", "האם הוא שמח?"], ["Yes, I am.", "כן, אני."]),
+  day(["Are you a student?", "האם אתה תלמיד?"], ["Is she your sister?", "האם היא אחותך?"], ["Is he happy?", "האם הוא שמח?"], ["Yes, I am.", "כן, אני תלמיד."]),
   // --- Week 2: to be in use ---
   day(["The book is on the table.", "הספר על השולחן."], ["My brothers are in the kitchen.", "האחים שלי במטבח."], ["Where is my bag?", "איפה התיק שלי?"], ["My bag is here.", "התיק שלי כאן."]),
   day(["The water is cold.", "המים קרים."], ["The apples are red.", "התפוחים אדומים."], ["I am hungry.", "אני רעב."], ["The cat is small.", "החתול קטן."]),
@@ -40,28 +40,28 @@ export const A1_SPEAKING = [
   day(["There isn't a school here.", "אין כאן בית ספר."], ["Is there a cat in the house?", "האם יש חתול בבית?"], ["Are there two beds?", "האם יש שתי מיטות?"], ["Yes, there are.", "כן, יש."]),
   day(["I have a book and a bag.", "יש לי ספר ותיק."], ["She has an apple.", "יש לה תפוח."], ["There are five boys in the room.", "יש חמישה ילדים בחדר."], ["This is my house.", "זה הבית שלי."]),
   // --- Week 6: present simple, I / you / we / they ---
-  day(["I play football on Sunday.", "אני משחק כדורגל ביום ראשון."], ["You drink milk in the morning.", "אתה שותה חלב בבוקר."], ["I read a book at night.", "אני קורא ספר בלילה."], ["I eat bread for breakfast.", "אני אוכל לחם בארוחת בוקר."]),
+  day(["I play soccer on Sunday.", "אני משחק כדורגל ביום ראשון."], ["You drink milk in the morning.", "אתה שותה חלב בבוקר."], ["I read a book at night.", "אני קורא ספר בלילה."], ["I eat bread for breakfast.", "אני אוכל לחם בארוחת בוקר."]),
   day(["We eat bread.", "אנחנו אוכלים לחם."], ["They live in a big house.", "הם גרים בבית גדול."], ["We play games.", "אנחנו משחקים משחקים."], ["They watch TV.", "הם צופים בטלוויזיה."]),
   day(["I wake up at seven.", "אני מתעורר בשבע."], ["We eat lunch at school.", "אנחנו אוכלים ארוחת צהריים בבית הספר."], ["They watch TV in the evening.", "הם צופים בטלוויזיה בערב."], ["You go to school.", "אתה הולך לבית הספר."]),
   day(["Dogs drink water.", "כלבים שותים מים."], ["People live in houses.", "אנשים גרים בבתים."], ["Fish swim in water.", "דגים שוחים במים."], ["Cats drink milk.", "חתולים שותים חלב."]),
-  day(["I play football.", "אני משחק כדורגל."], ["You go to school.", "אתה הולך לבית הספר."], ["They read a book.", "הם קוראים ספר."], ["We live here.", "אנחנו גרים כאן."]),
+  day(["I play soccer.", "אני משחק כדורגל."], ["You go to school.", "אתה הולך לבית הספר."], ["They read a book.", "הם קוראים ספר."], ["We live here.", "אנחנו גרים כאן."]),
   // --- Week 7: present simple, he / she / it ---
-  day(["She plays football.", "היא משחקת כדורגל."], ["He speaks to me.", "הוא מדבר אליי."], ["The cat drinks milk.", "החתול שותה חלב."], ["She likes music.", "היא אוהבת מוזיקה."]),
-  day(["He watches TV at night.", "הוא צופה בטלוויזיה בלילה."], ["She goes to school.", "היא הולכת לבית הספר."], ["My brother plays football on Sunday.", "אחי משחק כדורגל ביום ראשון."], ["He eats rice.", "הוא אוכל אורז."]),
+  day(["She plays soccer.", "היא משחקת כדורגל."], ["He speaks to me.", "הוא מדבר אליי."], ["The cat drinks milk.", "החתול שותה חלב."], ["She likes music.", "היא אוהבת מוזיקה."]),
+  day(["He watches TV at night.", "הוא צופה בטלוויזיה בלילה."], ["She goes to school.", "היא הולכת לבית הספר."], ["My brother plays soccer on Sunday.", "אחי משחק כדורגל ביום ראשון."], ["He eats rice.", "הוא אוכל אורז."]),
   day(["She studies at school.", "היא לומדת בבית הספר."], ["She plays in the garden.", "היא משחקת בגינה."], ["He studies at home.", "הוא לומד בבית."], ["My sister studies in the morning.", "אחותי לומדת בבוקר."]),
   day(["She has a dog.", "יש לה כלב."], ["He does his work at home.", "הוא עושה את העבודה שלו בבית."], ["My sister has a cat.", "לאחותי יש חתול."], ["My father does his work.", "אבא שלי עושה את העבודה שלו."]),
-  day(["My sister lives in a big house.", "אחותי גרה בבית גדול."], ["My brothers play football.", "אחיי משחקים כדורגל."], ["The dog sleeps in the garden.", "הכלב ישן בגינה."], ["My mother cooks rice.", "אמא שלי מבשלת אורז."]),
+  day(["My sister lives in a big house.", "אחותי גרה בבית גדול."], ["My brothers play soccer.", "אחיי משחקים כדורגל."], ["The dog sleeps in the garden.", "הכלב ישן בגינה."], ["My mother cooks rice.", "אמא שלי מבשלת אורז."]),
   // --- Week 8: present simple, don't / doesn't ---
   day(["I don't like milk.", "אני לא אוהב חלב."], ["You don't eat bread.", "אתה לא אוכל לחם."], ["I don't watch TV.", "אני לא צופה בטלוויזיה."], ["I don't have a bike.", "אין לי אופניים."]),
   day(["She doesn't like fish.", "היא לא אוהבת דג."], ["He doesn't speak to me.", "הוא לא מדבר אליי."], ["She doesn't like tea.", "היא לא אוהבת תה."], ["He doesn't eat rice.", "הוא לא אוכל אורז."]),
-  day(["We don't live in a big house.", "אנחנו לא גרים בבית גדול."], ["They don't play football.", "הם לא משחקים כדורגל."], ["My friends don't like milk.", "החברים שלי לא אוהבים חלב."], ["We don't have a car.", "אין לנו מכונית."]),
+  day(["We don't live in a big house.", "אנחנו לא גרים בבית גדול."], ["They don't play soccer.", "הם לא משחקים כדורגל."], ["My friends don't like milk.", "החברים שלי לא אוהבים חלב."], ["We don't have a car.", "אין לנו מכונית."]),
   day(["My mother doesn't work on Sunday.", "אמא שלי לא עובדת ביום ראשון."], ["My brother and I don't eat fish.", "אחי ואני לא אוכלים דג."], ["The cat doesn't drink water.", "החתול לא שותה מים."], ["They don't go to school.", "הם לא הולכים לבית הספר."]),
   day(["I do not like cold water.", "אני לא אוהב מים קרים."], ["She does not like tea.", "היא לא אוהבת תה."], ["We do not play here.", "אנחנו לא משחקים כאן."], ["He does not eat bread.", "הוא לא אוכל לחם."]),
   // --- Week 9: present simple questions ---
-  day(["Do you like milk?", "האם אתה אוהב חלב?"], ["Do they play football?", "האם הם משחקים כדורגל?"], ["Do you speak to him?", "האם אתה מדבר אליו?"], ["Do you like rice?", "האם אתה אוהב אורז?"]),
+  day(["Do you like milk?", "האם אתה אוהב חלב?"], ["Do they play soccer?", "האם הם משחקים כדורגל?"], ["Do you speak to him?", "האם אתה מדבר אליו?"], ["Do you like rice?", "האם אתה אוהב אורז?"]),
   day(["Does she live here?", "האם היא גרה כאן?"], ["Does he have a dog?", "האם יש לו כלב?"], ["Does your mother work at home?", "האם אמא שלך עובדת בבית?"], ["Does she like school?", "האם היא אוהבת את בית הספר?"]),
-  day(["Do you play football? Yes, I do.", "האם אתה משחק כדורגל? כן."], ["Does he like rice? No, he doesn't.", "האם הוא אוהב אורז? לא."], ["Do they live here? No, they don't.", "האם הם גרים כאן? לא."], ["Does she have a cat? Yes, she does.", "האם יש לה חתול? כן."]),
-  day(["Do you like milk? Yes, I do.", "האם אתה אוהב חלב? כן."], ["Does she play football? No, she doesn't.", "האם היא משחקת כדורגל? לא."], ["Do they live here? Yes, they do.", "האם הם גרים כאן? כן."], ["Does he have a bike? No, he doesn't.", "האם יש לו אופניים? לא."]),
+  day(["Do you play soccer? Yes, I do.", "האם אתה משחק כדורגל? כן."], ["Does he like rice? No, he doesn't.", "האם הוא אוהב אורז? לא."], ["Do they live here? No, they don't.", "האם הם גרים כאן? לא."], ["Does she have a cat? Yes, she does.", "האם יש לה חתול? כן."]),
+  day(["Do you like milk? Yes, I do.", "האם אתה אוהב חלב? כן."], ["Does she play soccer? No, she doesn't.", "האם היא משחקת כדורגל? לא."], ["Do they live here? Yes, they do.", "האם הם גרים כאן? כן."], ["Does he have a bike? No, he doesn't.", "האם יש לו אופניים? לא."]),
   day(["Is she a teacher?", "האם היא מורה?"], ["Does she like school?", "האם היא אוהבת את בית הספר?"], ["Are they at home?", "האם הם בבית?"], ["Do you like school?", "האם אתה אוהב את בית הספר?"]),
   // --- Week 10: question words ---
   day(["What do you eat?", "מה אתה אוכל?"], ["What does she drink?", "מה היא שותה?"], ["What do you do on Sunday?", "מה אתה עושה ביום ראשון?"], ["What is this?", "מה זה?"]),
@@ -70,10 +70,10 @@ export const A1_SPEAKING = [
   day(["Who lives here?", "מי גר כאן?"], ["Why do you like it?", "למה אתה אוהב את זה?"], ["Because it is big.", "כי זה גדול."], ["Who is the girl?", "מי הילדה?"]),
   day(["How do you go to school?", "איך אתה הולך לבית הספר?"], ["How old are you?", "בן כמה אתה?"], ["By bus.", "באוטובוס."], ["What do you do on Friday?", "מה אתה עושה ביום שישי?"]),
   // --- Week 11: how often ---
-  day(["I always eat bread for breakfast.", "אני תמיד אוכל לחם בארוחת בוקר."], ["She never drinks coffee.", "היא אף פעם לא שותה קפה."], ["We sometimes play football.", "לפעמים אנחנו משחקים כדורגל."], ["They usually go by bus.", "הם בדרך כלל נוסעים באוטובוס."]),
-  day(["I always play football.", "אני תמיד משחק כדורגל."], ["He never watches TV.", "הוא אף פעם לא צופה בטלוויזיה."], ["They sometimes go to school by bus.", "לפעמים הם נוסעים לבית הספר באוטובוס."], ["She often reads books.", "היא קוראת ספרים לעיתים קרובות."]),
+  day(["I always eat bread for breakfast.", "אני תמיד אוכל לחם בארוחת בוקר."], ["She never drinks coffee.", "היא אף פעם לא שותה קפה."], ["We sometimes play soccer.", "לפעמים אנחנו משחקים כדורגל."], ["They usually go by bus.", "הם בדרך כלל נוסעים באוטובוס."]),
+  day(["I always play soccer.", "אני תמיד משחק כדורגל."], ["He never watches TV.", "הוא אף פעם לא צופה בטלוויזיה."], ["They sometimes go to school by bus.", "לפעמים הם נוסעים לבית הספר באוטובוס."], ["She often reads books.", "היא קוראת ספרים לעיתים קרובות."]),
   day(["She is always happy.", "היא תמיד שמחה."], ["We are often at school.", "אנחנו בבית הספר לעיתים קרובות."], ["I am never late.", "אני אף פעם לא מאחר."], ["He is usually at home.", "הוא בדרך כלל בבית."]),
-  day(["How often do you play football?", "באיזו תדירות אתה משחק כדורגל?"], ["Sometimes.", "לפעמים."], ["How often does she go to school?", "באיזו תדירות היא הולכת לבית הספר?"], ["Always.", "תמיד."]),
+  day(["How often do you play soccer?", "באיזו תדירות אתה משחק כדורגל?"], ["Sometimes.", "לפעמים."], ["How often does she go to school?", "באיזו תדירות היא הולכת לבית הספר?"], ["Always.", "תמיד."]),
   day(["I usually wake up at seven.", "אני בדרך כלל מתעורר בשבע."], ["My father is often at home.", "אבא שלי בבית לעיתים קרובות."], ["She always drinks milk.", "היא תמיד שותה חלב."], ["We never watch TV at night.", "אנחנו אף פעם לא צופים בטלוויזיה בלילה."]),
   // --- Week 12: prepositions of place ---
   day(["The book is on the table.", "הספר על השולחן."], ["The milk is in the box.", "החלב בקופסה."], ["The cat is on the chair.", "החתול על הכיסא."], ["The bag is in the room.", "התיק בחדר."]),
@@ -83,7 +83,7 @@ export const A1_SPEAKING = [
   day(["Where is the cat?", "איפה החתול?"], ["It is under the bed.", "הוא מתחת למיטה."], ["Where are my books?", "איפה הספרים שלי?"], ["They are in the bag.", "הם בתיק."]),
   // --- Week 13: prepositions of time ---
   day(["I wake up at seven.", "אני מתעורר בשבע."], ["The lesson is at ten.", "השיעור בעשר."], ["We eat lunch at twelve.", "אנחנו אוכלים ארוחת צהריים בשתים עשרה."], ["She goes to school at eight.", "היא הולכת לבית הספר בשמונה."]),
-  day(["I play football on Sunday.", "אני משחק כדורגל ביום ראשון."], ["She works on Monday.", "היא עובדת ביום שני."], ["The shop is open on Friday.", "החנות פתוחה ביום שישי."], ["We go to school on Sunday.", "אנחנו הולכים לבית הספר ביום ראשון."]),
+  day(["I play soccer on Sunday.", "אני משחק כדורגל ביום ראשון."], ["She works on Monday.", "היא עובדת ביום שני."], ["The shop is open on Friday.", "החנות פתוחה ביום שישי."], ["We go to school on Sunday.", "אנחנו הולכים לבית הספר ביום ראשון."]),
   day(["It is cold in winter.", "קר בחורף."], ["My birthday is in January.", "יום ההולדת שלי בינואר."], ["It is hot in summer.", "חם בקיץ."], ["We go to the park in spring.", "אנחנו הולכים לפארק באביב."]),
   day(["I eat breakfast in the morning.", "אני אוכל ארוחת בוקר בבוקר."], ["I sleep at night.", "אני ישן בלילה."], ["We watch TV in the evening.", "אנחנו צופים בטלוויזיה בערב."], ["She plays in the afternoon.", "היא משחקת אחר הצהריים."]),
   day(["I get up at seven on Monday.", "אני קם בשבע ביום שני."], ["We play in the park in summer.", "אנחנו משחקים בפארק בקיץ."], ["She reads a book at night.", "היא קוראת ספר בלילה."], ["They go to school in the morning.", "הם הולכים לבית הספר בבוקר."]),
@@ -97,7 +97,7 @@ export const A1_SPEAKING = [
   day(["Open the door, please.", "פתחו את הדלת, בבקשה."], ["Read your book.", "קראו בספר שלכם."], ["Sit here.", "שבו כאן."], ["Come here.", "בואו לכאן."]),
   day(["Don't run in the school.", "אל תרוצו בבית הספר."], ["Don't sit here.", "אל תשבו כאן."], ["Don't open the door.", "אל תפתחו את הדלת."], ["Don't go.", "אל תלכו."]),
   day(["Please open the window.", "בבקשה פתחו את החלון."], ["Read your book, please.", "קראו בספר שלכם, בבקשה."], ["Stand here, please.", "עמדו כאן, בבקשה."], ["Please come here.", "בבקשה בואו לכאן."]),
-  day(["Let's play football.", "בואו נשחק כדורגל."], ["Let's go to the park.", "בואו נלך לפארק."], ["Let's go home.", "בואו נלך הביתה."], ["Let's read a book.", "בואו נקרא ספר."]),
+  day(["Let's play soccer.", "בואו נשחק כדורגל."], ["Let's go to the park.", "בואו נלך לפארק."], ["Let's go home.", "בואו נלך הביתה."], ["Let's read a book.", "בואו נקרא ספר."]),
   day(["Open your book.", "פתחו את הספר שלכם."], ["Don't run here.", "אל תרוצו כאן."], ["Let's eat lunch.", "בואו נאכל ארוחת צהריים."], ["Come to school at eight.", "בואו לבית הספר בשמונה."]),
   // --- Week 16: some / any ---
   day(["I have some apples.", "יש לי כמה תפוחים."], ["There is some milk.", "יש קצת חלב."], ["We eat some bread.", "אנחנו אוכלים קצת לחם."], ["She has some books.", "יש לה כמה ספרים."]),
@@ -113,19 +113,19 @@ export const A1_SPEAKING = [
   day(["How many apples do you want?", "כמה תפוחים אתה רוצה?"], ["How much rice do you want?", "כמה אורז אתה רוצה?"], ["How many chairs are there?", "כמה כיסאות יש?"], ["I want a lot of milk.", "אני רוצה הרבה חלב."]),
   // --- Week 18: like and love ---
   day(["I like milk.", "אני אוהב חלב."], ["She likes rice.", "היא אוהבת אורז."], ["They like music.", "הם אוהבים מוזיקה."], ["We like school.", "אנחנו אוהבים את בית הספר."]),
-  day(["I love football.", "אני אוהב מאוד כדורגל."], ["She loves her dog.", "היא אוהבת מאוד את הכלב שלה."], ["We love our teacher.", "אנחנו אוהבים מאוד את המורה שלנו."], ["He loves music.", "הוא אוהב מאוד מוזיקה."]),
-  day(["I like playing football.", "אני אוהב לשחק כדורגל."], ["She likes reading books.", "היא אוהבת לקרוא ספרים."], ["They love running in the park.", "הם אוהבים לרוץ בפארק."], ["He likes swimming.", "הוא אוהב לשחות."]),
-  day(["Do you like rice?", "האם אתה אוהב אורז?"], ["She doesn't like fish.", "היא לא אוהבת דג."], ["Does he like football?", "האם הוא אוהב כדורגל?"], ["Yes, he does.", "כן, הוא אוהב."]),
+  day(["I love soccer.", "אני אוהב מאוד כדורגל."], ["She loves her dog.", "היא אוהבת מאוד את הכלב שלה."], ["We love our teacher.", "אנחנו אוהבים מאוד את המורה שלנו."], ["He loves music.", "הוא אוהב מאוד מוזיקה."]),
+  day(["I like playing soccer.", "אני אוהב לשחק כדורגל."], ["She likes reading books.", "היא אוהבת לקרוא ספרים."], ["They love running in the park.", "הם אוהבים לרוץ בפארק."], ["He likes swimming.", "הוא אוהב לשחות."]),
+  day(["Do you like rice?", "האם אתה אוהב אורז?"], ["She doesn't like fish.", "היא לא אוהבת דג."], ["Does he like soccer?", "האם הוא אוהב כדורגל?"], ["Yes, he does.", "כן, הוא אוהב."]),
   day(["My brother likes swimming.", "אחי אוהב לשחות."], ["I don't like cold milk.", "אני לא אוהב חלב קר."], ["I like swimming.", "אני אוהב לשחות."], ["We love music.", "אנחנו אוהבים מאוד מוזיקה."]),
   // --- Week 19: present continuous ---
-  day(["I am playing football now.", "אני משחק כדורגל עכשיו."], ["She is reading a book.", "היא קוראת ספר."], ["They are watching TV.", "הם צופים בטלוויזיה."], ["He is eating bread.", "הוא אוכל לחם."]),
+  day(["I am playing soccer now.", "אני משחק כדורגל עכשיו."], ["She is reading a book.", "היא קוראת ספר."], ["They are watching TV.", "הם צופים בטלוויזיה."], ["He is eating bread.", "הוא אוכל לחם."]),
   day(["I am eating.", "אני אוכל."], ["He is sleeping.", "הוא ישן."], ["We are playing.", "אנחנו משחקים."], ["They are running.", "הם רצים."]),
   day(["She is running.", "היא רצה."], ["We are making lunch.", "אנחנו מכינים ארוחת צהריים."], ["He is swimming.", "הוא שוחה."], ["I am walking.", "אני הולך."]),
   day(["I am not playing.", "אני לא משחק."], ["He is not sleeping.", "הוא לא ישן."], ["They aren't watching TV.", "הם לא צופים בטלוויזיה."], ["She isn't eating.", "היא לא אוכלת."]),
   day(["Is she reading?", "האם היא קוראת?"], ["Are they playing?", "האם הם משחקים?"], ["What are you doing?", "מה אתה עושה?"], ["I am reading a book.", "אני קורא ספר."]),
   // --- Week 20: simple or continuous ---
-  day(["I play football every Sunday.", "אני משחק כדורגל כל יום ראשון."], ["Now I am watching TV.", "עכשיו אני צופה בטלוויזיה."], ["She drinks milk every morning.", "היא שותה חלב כל בוקר."], ["Now the dog is running.", "עכשיו הכלב רץ."]),
-  day(["Now I am at home.", "עכשיו אני בבית."], ["They play football on Sundays.", "הם משחקים כדורגל בימי ראשון."], ["I am at school every day.", "אני בבית הספר כל יום."], ["Now he is sleeping.", "עכשיו הוא ישן."]),
+  day(["I play soccer every Sunday.", "אני משחק כדורגל כל יום ראשון."], ["Now I am watching TV.", "עכשיו אני צופה בטלוויזיה."], ["She drinks milk every morning.", "היא שותה חלב כל בוקר."], ["Now the dog is running.", "עכשיו הכלב רץ."]),
+  day(["Now I am at home.", "עכשיו אני בבית."], ["They play soccer on Sundays.", "הם משחקים כדורגל בימי ראשון."], ["I am at school every day.", "אני בבית הספר כל יום."], ["Now he is sleeping.", "עכשיו הוא ישן."]),
   day(["I like rice.", "אני אוהב אורז."], ["She has a dog.", "יש לה כלב."], ["We want a new bag.", "אנחנו רוצים תיק חדש."], ["He has a bike.", "יש לו אופניים."]),
   day(["What do you do every day?", "מה אתה עושה כל יום?"], ["What are you doing?", "מה אתה עושה עכשיו?"], ["What does your father do?", "מה אבא שלך עושה?"], ["What is he doing now?", "מה הוא עושה עכשיו?"]),
   day(["My father works at home every Sunday.", "אבא שלי עובד בבית כל יום ראשון."], ["The baby is sleeping.", "התינוק ישן עכשיו."], ["I like milk.", "אני אוהב חלב."], ["We have a dog.", "יש לנו כלב."]),
@@ -166,34 +166,34 @@ export const A1_SPEAKING = [
   day(["Were you at home yesterday?", "האם היית אתמול בבית?"], ["Was she happy?", "האם היא הייתה שמחה?"], ["Yes, I was.", "כן, הייתי."], ["No, he wasn't.", "לא, הוא לא היה."]),
   day(["Now I am at home.", "עכשיו אני בבית."], ["Yesterday I was at school.", "אתמול הייתי בבית הספר."], ["Yesterday we were at the park.", "אתמול היינו בפארק."], ["Now we are at home.", "עכשיו אנחנו בבית."]),
   // --- Week 27: past simple, regular verbs ---
-  day(["Yesterday I played football.", "אתמול שיחקתי כדורגל."], ["She watched TV.", "היא צפתה בטלוויזיה."], ["We walked in the park.", "הלכנו בפארק."], ["He cooked rice.", "הוא בישל אורז."]),
+  day(["Yesterday I played soccer.", "אתמול שיחקתי כדורגל."], ["She watched TV.", "היא צפתה בטלוויזיה."], ["We walked in the park.", "הלכנו בפארק."], ["He cooked rice.", "הוא בישל אורז."]),
   day(["Yesterday he cooked rice.", "אתמול הוא בישל אורז."], ["They opened the door.", "הם פתחו את הדלת."], ["My brother opened his bag.", "אחי פתח את התיק שלו."], ["I played in the garden.", "שיחקתי בגינה."]),
   day(["I lived in a small house.", "גרתי בבית קטן."], ["She liked the game.", "היא אהבה את המשחק."], ["We loved the park.", "אהבנו מאוד את הפארק."], ["He liked music.", "הוא אהב מוזיקה."]),
-  day(["I played football yesterday.", "שיחקתי כדורגל אתמול."], ["We watched TV last night.", "צפינו בטלוויזיה אתמול בלילה."], ["She cooked rice last week.", "היא בישלה אורז בשבוע שעבר."], ["They walked to school.", "הם הלכו לבית הספר."]),
-  day(["Every day I play football.", "כל יום אני משחק כדורגל."], ["Yesterday I played football.", "אתמול שיחקתי כדורגל."], ["Last night she cooked rice.", "אתמול בלילה היא בישלה אורז."], ["Yesterday we walked in the park.", "אתמול הלכנו בפארק."]),
+  day(["I played soccer yesterday.", "שיחקתי כדורגל אתמול."], ["We watched TV last night.", "צפינו בטלוויזיה אתמול בלילה."], ["She cooked rice last week.", "היא בישלה אורז בשבוע שעבר."], ["They walked to school.", "הם הלכו לבית הספר."]),
+  day(["Every day I play soccer.", "כל יום אני משחק כדורגל."], ["Yesterday I played soccer.", "אתמול שיחקתי כדורגל."], ["Last night she cooked rice.", "אתמול בלילה היא בישלה אורז."], ["Yesterday we walked in the park.", "אתמול הלכנו בפארק."]),
   // --- Week 28: past simple, questions and no ---
-  day(["I didn't play football yesterday.", "לא שיחקתי כדורגל אתמול."], ["She didn't watch TV.", "היא לא צפתה בטלוויזיה."], ["They didn't cook rice.", "הם לא בישלו אורז."], ["We didn't walk.", "לא הלכנו."]),
+  day(["I didn't play soccer yesterday.", "לא שיחקתי כדורגל אתמול."], ["She didn't watch TV.", "היא לא צפתה בטלוויזיה."], ["They didn't cook rice.", "הם לא בישלו אורז."], ["We didn't walk.", "לא הלכנו."]),
   day(["He didn't open the door.", "הוא לא פתח את הדלת."], ["We didn't walk in the park.", "לא הלכנו בפארק."], ["I didn't play.", "לא שיחקתי."], ["She didn't cook.", "היא לא בישלה."]),
-  day(["Did you play football yesterday?", "האם שיחקת כדורגל אתמול?"], ["Did she watch TV?", "האם היא צפתה בטלוויזיה?"], ["Did you open the door?", "האם פתחת את הדלת?"], ["Did they walk?", "האם הם הלכו?"]),
+  day(["Did you play soccer yesterday?", "האם שיחקת כדורגל אתמול?"], ["Did she watch TV?", "האם היא צפתה בטלוויזיה?"], ["Did you open the door?", "האם פתחת את הדלת?"], ["Did they walk?", "האם הם הלכו?"]),
   day(["Did you cook? Yes, I did.", "האם בישלת? כן."], ["Did he play? No, he didn't.", "האם הוא שיחק? לא."], ["Did they walk? Yes, they did.", "האם הם הלכו? כן."], ["Did she watch TV? No, she didn't.", "האם היא צפתה בטלוויזיה? לא."]),
   day(["What did you eat yesterday?", "מה אכלת אתמול?"], ["Where did she play?", "איפה היא שיחקה?"], ["Why did you open the door?", "למה פתחת את הדלת?"], ["When did you play?", "מתי שיחקת?"]),
   // --- Week 29: time words for the past ---
-  day(["I watched TV yesterday evening.", "צפיתי בטלוויזיה אתמול בערב."], ["We played football yesterday morning.", "שיחקנו כדורגל אתמול בבוקר."], ["She cooked rice yesterday afternoon.", "היא בישלה אורז אתמול אחר הצהריים."], ["I walked in the park yesterday.", "הלכתי בפארק אתמול."]),
-  day(["We played football last Sunday.", "שיחקנו כדורגל ביום ראשון שעבר."], ["I was at school last week.", "הייתי בבית הספר בשבוע שעבר."], ["They lived here last year.", "הם גרו כאן בשנה שעברה."], ["She cooked rice last night.", "היא בישלה אורז אתמול בלילה."]),
-  day(["I was at school on Monday.", "הייתי בבית הספר ביום שני."], ["It was cold in winter.", "היה קר בחורף."], ["We played football at ten.", "שיחקנו כדורגל בעשר."], ["I was at home in the morning.", "הייתי בבית בבוקר."]),
+  day(["I watched TV yesterday evening.", "צפיתי בטלוויזיה אתמול בערב."], ["We played soccer yesterday morning.", "שיחקנו כדורגל אתמול בבוקר."], ["She cooked rice yesterday afternoon.", "היא בישלה אורז אתמול אחר הצהריים."], ["I walked in the park yesterday.", "הלכתי בפארק אתמול."]),
+  day(["We played soccer last Sunday.", "שיחקנו כדורגל ביום ראשון שעבר."], ["I was at school last week.", "הייתי בבית הספר בשבוע שעבר."], ["They lived here last year.", "הם גרו כאן בשנה שעברה."], ["She cooked rice last night.", "היא בישלה אורז אתמול בלילה."]),
+  day(["I was at school on Monday.", "הייתי בבית הספר ביום שני."], ["It was cold in winter.", "היה קר בחורף."], ["We played soccer at ten.", "שיחקנו כדורגל בעשר."], ["I was at home in the morning.", "הייתי בבית בבוקר."]),
   day(["When did you play?", "מתי שיחקת?"], ["Yesterday.", "אתמול."], ["When did she cook rice?", "מתי היא בישלה אורז?"], ["Last night.", "אתמול בלילה."]),
-  day(["I play football every day.", "אני משחק כדורגל כל יום."], ["Yesterday I played football.", "אתמול שיחקתי כדורגל."], ["Last week she was at home.", "בשבוע שעבר היא הייתה בבית."], ["Now I am at school.", "עכשיו אני בבית הספר."]),
+  day(["I play soccer every day.", "אני משחק כדורגל כל יום."], ["Yesterday I played soccer.", "אתמול שיחקתי כדורגל."], ["Last week she was at home.", "בשבוע שעבר היא הייתה בבית."], ["Now I am at school.", "עכשיו אני בבית הספר."]),
   // --- Week 30: going to ---
-  day(["Tomorrow I am going to play football.", "מחר אני הולך לשחק כדורגל."], ["She is going to watch TV.", "היא הולכת לצפות בטלוויזיה."], ["We are going to walk in the park.", "אנחנו הולכים לטייל בפארק."], ["He is going to cook rice.", "הוא הולך לבשל אורז."]),
+  day(["Tomorrow I am going to play soccer.", "מחר אני הולך לשחק כדורגל."], ["She is going to watch TV.", "היא הולכת לצפות בטלוויזיה."], ["We are going to walk in the park.", "אנחנו הולכים לטייל בפארק."], ["He is going to cook rice.", "הוא הולך לבשל אורז."]),
   day(["I am going to cook.", "אני הולך לבשל."], ["He is going to play.", "הוא הולך לשחק."], ["They are going to swim.", "הם הולכים לשחות."], ["We are going to read.", "אנחנו הולכים לקרוא."]),
   day(["I am not going to play.", "אני לא הולך לשחק."], ["She isn't going to cook.", "היא לא הולכת לבשל."], ["They aren't going to watch TV.", "הם לא הולכים לצפות בטלוויזיה."], ["He isn't going to run.", "הוא לא הולך לרוץ."]),
   day(["Are you going to play?", "האם אתה הולך לשחק?"], ["Is she going to cook rice?", "האם היא הולכת לבשל אורז?"], ["What are you going to do?", "מה אתה הולך לעשות?"], ["Are they going to swim?", "האם הם הולכים לשחות?"]),
-  day(["I am going to play football tomorrow.", "אני הולך לשחק כדורגל מחר."], ["We are going to walk next week.", "אנחנו הולכים לטייל בשבוע הבא."], ["She is going to cook tomorrow night.", "היא הולכת לבשל מחר בערב."], ["They are going to read tomorrow.", "הם הולכים לקרוא מחר."]),
+  day(["I am going to play soccer tomorrow.", "אני הולך לשחק כדורגל מחר."], ["We are going to walk next week.", "אנחנו הולכים לטייל בשבוע הבא."], ["She is going to cook tomorrow night.", "היא הולכת לבשל מחר בערב."], ["They are going to read tomorrow.", "הם הולכים לקרוא מחר."]),
   // --- Week 31: and, but, or ---
-  day(["I have a cat and a dog.", "יש לי חתול וכלב."], ["She likes milk and rice.", "היא אוהבת חלב ואורז."], ["We play football and we read books.", "אנחנו משחקים כדורגל וקוראים ספרים."], ["He has a bag and a book.", "יש לו תיק וספר."]),
+  day(["I have a cat and a dog.", "יש לי חתול וכלב."], ["She likes milk and rice.", "היא אוהבת חלב ואורז."], ["We play soccer and we read books.", "אנחנו משחקים כדורגל וקוראים ספרים."], ["He has a bag and a book.", "יש לו תיק וספר."]),
   day(["I like milk, but I don't like cold milk.", "אני אוהב חלב, אבל לא אוהב חלב קר."], ["It is sunny, but it is cold.", "יש שמש, אבל קר."], ["I want to play, but I am tired.", "אני רוצה לשחק, אבל אני עייף."], ["She is small, but she is strong.", "היא קטנה, אבל היא חזקה."]),
-  day(["Do you want milk or water?", "האם אתה רוצה חלב או מים?"], ["Is it a cat or a dog?", "האם זה חתול או כלב?"], ["Do you play football or read a book?", "האם אתה משחק כדורגל או קורא ספר?"], ["Is it big or small?", "האם זה גדול או קטן?"]),
-  day(["I have a bag and a book.", "יש לי תיק וספר."], ["She is happy, but she is tired.", "היא שמחה, אבל היא עייפה."], ["Is it hot or cold?", "האם זה חם או קר?"], ["I play football, and she reads.", "אני משחק כדורגל, והיא קוראת."]),
+  day(["Do you want milk or water?", "האם אתה רוצה חלב או מים?"], ["Is it a cat or a dog?", "האם זה חתול או כלב?"], ["Do you play soccer or read a book?", "האם אתה משחק כדורגל או קורא ספר?"], ["Is it big or small?", "האם זה גדול או קטן?"]),
+  day(["I have a bag and a book.", "יש לי תיק וספר."], ["She is happy, but she is tired.", "היא שמחה, אבל היא עייפה."], ["Is it hot or cold?", "האם זה חם או קר?"], ["I play soccer, and she reads.", "אני משחק כדורגל, והיא קוראת."]),
   day(["I read a book, and he plays.", "אני קורא ספר, והוא משחק."], ["I am small, but I am strong.", "אני קטן, אבל אני חזק."], ["Do you want to play or read?", "האם אתה רוצה לשחק או לקרוא?"], ["We eat bread and rice.", "אנחנו אוכלים לחם ואורז."]),
   // --- Week 32: because and so ---
   day(["I eat bread because I am hungry.", "אני אוכל לחם כי אני רעב."], ["She is happy because it is Friday.", "היא שמחה כי יום שישי."], ["We stay at home because it is cold.", "אנחנו נשארים בבית כי קר."], ["I sleep because I am tired.", "אני ישן כי אני עייף."]),
@@ -209,14 +209,14 @@ export const A1_SPEAKING = [
   day(["Can I have some cheese, please?", "אפשר לקבל קצת גבינה, בבקשה?"], ["Can you give me a bag, please?", "אתה יכול לתת לי תיק, בבקשה?"], ["Here is your rice. Thank you.", "הנה האורז שלך. תודה."], ["Excuse me, where is the bus?", "סליחה, איפה האוטובוס?"]),
   // --- Week 34: questions review ---
   day(["Is your brother at home?", "האם אחיך בבית?"], ["Am I late?", "האם אני מאחר?"], ["Are the books on the table?", "האם הספרים על השולחן?"], ["Is she at school?", "האם היא בבית הספר?"]),
-  day(["Do you like milk every day?", "האם אתה אוהב חלב כל יום?"], ["Did she play football yesterday?", "האם היא שיחקה כדורגל אתמול?"], ["Does he live here now?", "האם הוא גר כאן עכשיו?"], ["Do they play football?", "האם הם משחקים כדורגל?"]),
+  day(["Do you like milk every day?", "האם אתה אוהב חלב כל יום?"], ["Did she play soccer yesterday?", "האם היא שיחקה כדורגל אתמול?"], ["Does he live here now?", "האם הוא גר כאן עכשיו?"], ["Do they play soccer?", "האם הם משחקים כדורגל?"]),
   day(["Where were you yesterday?", "איפה היית אתמול?"], ["What does she eat every day?", "מה היא אוכלת כל יום?"], ["Who is your teacher?", "מי המורה שלך?"], ["Where do you live?", "איפה אתה גר?"]),
   day(["Where do you live? In a house.", "איפה אתה גר? בבית."], ["When did you play? Yesterday.", "מתי שיחקת? אתמול."], ["Why are you happy? Because it is Sunday.", "למה אתה שמח? כי יום שישי."], ["Who is that girl?", "מי הילדה הזאת?"]),
-  day(["Did you play football yesterday?", "האם שיחקת כדורגל אתמול?"], ["Can she swim?", "האם היא יודעת לשחות?"], ["Are you going to play?", "האם אתה הולך לשחק?"], ["What are you doing?", "מה אתה עושה?"]),
+  day(["Did you play soccer yesterday?", "האם שיחקת כדורגל אתמול?"], ["Can she swim?", "האם היא יודעת לשחות?"], ["Are you going to play?", "האם אתה הולך לשחק?"], ["What are you doing?", "מה אתה עושה?"]),
   // --- Week 35: everything together ---
   day(["My sister has a dog.", "לאחותי יש כלב."], ["Yesterday we were at the park.", "אתמול היינו בפארק."], ["They have a big house.", "יש להם בית גדול."], ["She is my friend.", "היא החברה שלי."]),
-  day(["I play football every Sunday.", "אני משחק כדורגל כל יום ראשון."], ["Now she is reading a book.", "עכשיו היא קוראת ספר."], ["My brother cooks rice every day.", "אחי מבשל אורז כל יום."], ["We like music.", "אנחנו אוהבים מוזיקה."]),
-  day(["Yesterday I watched TV.", "אתמול צפיתי בטלוויזיה."], ["Tomorrow I am going to play football.", "מחר אני הולך לשחק כדורגל."], ["Last night we didn't cook.", "אתמול בלילה לא בישלנו."], ["She can swim.", "היא יודעת לשחות."]),
+  day(["I play soccer every Sunday.", "אני משחק כדורגל כל יום ראשון."], ["Now she is reading a book.", "עכשיו היא קוראת ספר."], ["My brother cooks rice every day.", "אחי מבשל אורז כל יום."], ["We like music.", "אנחנו אוהבים מוזיקה."]),
+  day(["Yesterday I watched TV.", "אתמול צפיתי בטלוויזיה."], ["Tomorrow I am going to play soccer.", "מחר אני הולך לשחק כדורגל."], ["Last night we didn't cook.", "אתמול בלילה לא בישלנו."], ["She can swim.", "היא יודעת לשחות."]),
   day(["The dog is bigger than the cat.", "הכלב גדול מהחתול."], ["I don't have any milk.", "אין לי חלב."], ["How many apples do you want?", "כמה תפוחים אתה רוצה?"], ["My house is the biggest in the street.", "הבית שלי הוא הכי גדול ברחוב."]),
-  day(["I like to play football and read books.", "אני אוהב לשחק כדורגל ולקרוא ספרים."], ["I go to school every day.", "אני הולך לבית הספר כל יום."], ["Yesterday I was at the park.", "אתמול הייתי בפארק."], ["Tomorrow I am going to swim.", "מחר אני הולך לשחות."]),
+  day(["I like to play soccer and read books.", "אני אוהב לשחק כדורגל ולקרוא ספרים."], ["I go to school every day.", "אני הולך לבית הספר כל יום."], ["Yesterday I was at the park.", "אתמול הייתי בפארק."], ["Tomorrow I am going to swim.", "מחר אני הולך לשחות."]),
 ];

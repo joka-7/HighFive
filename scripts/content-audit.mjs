@@ -70,6 +70,8 @@ function regularForms(word) {
   const forms = [word, `${word}s`, `${word}es`, `${word}ed`, `${word}d`, `${word}ing`];
   if (/[^aeiou]y$/.test(word)) forms.push(`${word.slice(0, -1)}ies`, `${word.slice(0, -1)}ied`);
   if (word.endsWith("e")) forms.push(`${word.slice(0, -1)}ing`);
+  if (word.endsWith("fe")) forms.push(`${word.slice(0, -2)}ves`);
+  else if (word.endsWith("f")) forms.push(`${word.slice(0, -1)}ves`);
   if (/[^aeiou][aeiou][bdgklmnprt]$/.test(word)) {
     const last = word.slice(-1);
     forms.push(`${word}${last}ed`, `${word}${last}ing`);
@@ -104,26 +106,19 @@ export function tokenize(text) {
   });
 }
 
-/** Levenshtein distance, bounded: returns limit + 1 as soon as it is exceeded. */
-function editDistance(a, b, limit) {
-  if (Math.abs(a.length - b.length) > limit) return limit + 1;
-  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
-  for (let i = 1; i <= a.length; i += 1) {
-    const row = [i];
-    for (let j = 1; j <= b.length; j += 1) {
-      row[j] = Math.min((prev[j] ?? 0) + 1, (row[j - 1] ?? 0) + 1, (prev[j - 1] ?? 0) + (a[i - 1] === b[j - 1] ? 0 : 1));
-    }
-    if (Math.min(...row) > limit) return limit + 1;
-    prev = row;
-  }
-  return prev[b.length] ?? limit + 1;
+/** Whether two words of equal length differ in exactly one letter, a vowel in both ("ring" / "rang"). */
+function differsByOneVowel(a, b) {
+  if (a.length !== b.length) return false;
+  const at = [...a].flatMap((ch, i) => (ch === b[i] ? [] : [i]));
+  const [i] = at;
+  return at.length === 1 && i !== undefined && /[aeiou]/.test(a[i] ?? "") && /[aeiou]/.test(b[i] ?? "");
 }
 
 /**
  * Whether an example sentence uses its headword, in any inflection. Irregular
- * forms the tables don't list ("ring" → "rang") are accepted when a token is
- * one edit away from a word of four letters or more. A phrase or hyphenated
- * headword must appear as one run, with only its first word inflected
+ * forms the tables don't list ("ring" → "rang") are accepted when a token of a
+ * word of four letters or more differs by one vowel ("book" / "boot" do not
+ * match). A phrase or hyphenated headword must appear as one run, with only its first word inflected
  * ("waiting for", "broke down").
  */
 export function exampleHasWord(word, example, irregulars) {
@@ -132,7 +127,7 @@ export function exampleHasWord(word, example, irregulars) {
   const [first = "", ...rest] = tokenize(target);
   const firstForms = new Set([...regularForms(first), ...irregularForms(first, irregulars)]);
   const usesFirst = (token) =>
-    firstForms.has(token) || (first.length >= 4 && token[0] === first[0] && editDistance(token, first, 1) <= 1);
+    firstForms.has(token) || (first.length >= 4 && differsByOneVowel(token, first));
   return tokens.some((token, i) => usesFirst(token) && rest.every((part, j) => tokens[i + 1 + j] === part));
 }
 
@@ -143,7 +138,7 @@ export function lemmaCandidates(token, irregulars) {
   if (base) candidates.push(base);
   const strip = (suffix, add = "") =>
     token.endsWith(suffix) && token.length > suffix.length + 1 ? [token.slice(0, -suffix.length) + add] : [];
-  candidates.push(...strip("ies", "y"), ...strip("ied", "y"), ...strip("es"), ...strip("s"));
+  candidates.push(...strip("ves", "f"), ...strip("ves", "fe"), ...strip("ies", "y"), ...strip("ied", "y"), ...strip("es"), ...strip("s"));
   candidates.push(...strip("ed"), ...strip("d"), ...strip("ing"), ...strip("ing", "e"));
   if (/([bdgklmnprt])\1(ed|ing)$/.test(token)) candidates.push(token.replace(/([bdgklmnprt])\1(ed|ing)$/, "$1"));
   return candidates;
@@ -280,14 +275,128 @@ export function repetition(items) {
   return { total: items.length, unique, perItem: unique ? Math.round((10 * items.length) / unique) / 10 : 0 };
 }
 
+
+const PLURAL_CUES = new Set(["two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "many", "these", "those", "several", "few"]);
+const SINGULAR_CUES = new Set(["a", "an", "one", "this", "that", "another"]);
+
+/** Whether a word reads as plural: a regular -s or a listed irregular plural. */
+function looksPlural(word, irregulars) {
+  const w = word.toLowerCase();
+  return /s$/.test(w) && !/(ss|us|is)$/.test(w) ? true : [...irregulars.forms.values()].some((forms) => forms.has(w));
+}
+
+const CLOZE = /^Choose the right word: "([^"]*___[^"]*)"/;
+
+/**
+ * Cloze questions whose correct option doesn't fit the blank's number: a lemma
+ * after "two" or "many", or a plural after "a" or "one" (checked only when the
+ * blank ends the sentence, where no adjective can follow it).
+ */
+export function clozeMisfits(questions, irregulars) {
+  return questions.flatMap((q) => {
+    const match = CLOZE.exec(q.question);
+    const answer = q.options?.[q.correctIndex];
+    if (!match?.[1] || answer === undefined || /[\s']/.test(answer)) return [];
+    const [head = "", tail = ""] = match[1].split("___");
+    if (/^\s*[A-Za-z]/.test(tail)) return [];
+    const before = tokenize(head).at(-1) ?? "";
+    const plural = looksPlural(answer, irregulars);
+    const misfit = (PLURAL_CUES.has(before) && !plural) || (SINGULAR_CUES.has(before) && plural);
+    return misfit ? [`${match[1]} → ${answer}`] : [];
+  });
+}
+
+/** Whether two Hebrew translations share a comma- or slash-separated meaning. */
+export function translationsShareMeaning(a, b) {
+  const parts = (t) => new Set(String(t).split(/[,/]/).map((x) => x.trim()).filter(Boolean));
+  const other = parts(b);
+  return [...parts(a)].some((p) => other.has(p));
+}
+
+/** Questions where two Hebrew-labelled options share a meaning, so the answer isn't the only fit. */
+export function overlappingDistractors(questions) {
+  return questions.flatMap((q) => {
+    const labels = q.optionsHe ?? q.options;
+    if (!labels?.some((label) => /[\u0590-\u05FF]/.test(label))) return [];
+    const clash = labels.find((label, i) => labels.some((other, j) => j > i && translationsShareMeaning(label, other)));
+    return clash === undefined ? [] : [`${q.question}: "${clash}" appears twice in ${labels.join(" | ")}`];
+  });
+}
+
+const PROPER_TERMS = [
+  ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  ["January", "February", "March", "April", "June", "July", "August", "September", "October", "November", "December"],
+  ["OK", "CD", "DVD", "TV"],
+].flat();
+
+/** Days, months and acronyms written in the wrong case ("friday", "Ok", "cd player"). */
+export function capitalizationIssues(text) {
+  const tokens = String(text).match(/[A-Za-z]+/g) ?? [];
+  return PROPER_TERMS.filter((term) => tokens.some((t) => t.toLowerCase() === term.toLowerCase() && t !== term));
+}
+
+const normalizeEntryText = (t) => String(t).trim().toLowerCase().replace(/[.!?]+$/, "");
+
+/** Words whose example is too short to be a sentence (they are blanked in cloze questions). */
+export function fragmentExamples(entries) {
+  return entries
+    .filter((e) => tokenize(String(e.example ?? "")).length < 3)
+    .map((e) => `"${e.word}": example is a fragment: ${e.example}`);
+}
+
+/** Words whose definition only repeats the translation, so the explanation has nothing to add. */
+export function tautologicalWords(entries) {
+  return entries.filter((e) => normalizeEntryText(e.definition ?? "") === normalizeEntryText(e.translation ?? "")).map((e) => e.word);
+}
+
+// British spellings and vocabulary the app doesn't use; every text is American English.
+const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?|films?|cinemas?|biscuits?|trousers|lorr(?:y|ies)|queues?|rubbish|mobile phones?|petrol|sweets|chemists?|by tube|flats?)\b/gi;
+
+/** British spellings in a text, lowercased and without repeats. */
+export function britishSpellings(text) {
+  return [...new Set((String(text).match(BRITISH_SPELLINGS) ?? []).map((w) => w.toLowerCase()))];
+}
+
+const STOP_WORDS = new Set(["the", "and", "that", "this", "with", "have", "from", "they", "there", "their", "what", "were", "when", "will", "your", "about", "would", "could"]);
+
+/** Jaccard overlap of the content words of two texts, 0..1. */
+export function contentOverlap(a, b) {
+  const words = (t) => new Set(tokenize(t).filter((w) => w.length > 3 && !STOP_WORDS.has(w)));
+  const [x, y] = [words(a), words(b)];
+  const shared = [...x].filter((w) => y.has(w)).length;
+  const union = new Set([...x, ...y]).size;
+  return union ? shared / union : 0;
+}
+
+/** Days whose reading and listening are nearly the same text (their content words overlap by `threshold` or more). */
+export function overlappingDays(readings, listenings, threshold = 0.6) {
+  return readings.flatMap((r, day) => {
+    const l = listenings[day];
+    return r && l && contentOverlap(r.text, l.transcript) >= threshold ? [day + 1] : [];
+  });
+}
+
+/** The rules for A1 and A2 questions, words and passages (see the checks above). */
+function qualityViolations(level, q) {
+  return [
+    ...q.clozeMisfits.map((m) => `${level} cloze answer does not fit the blank: ${m}`),
+    ...q.overlappingDistractors.map((m) => `${level} distractor shares a meaning with the answer: ${m}`),
+    ...q.britishSpelling.map((m) => `${level} British spelling: ${m}`),
+    ...q.capitalization.map((m) => `${level} wrong capitalization: ${m}`),
+    ...q.fragments.map((m) => `${level} ${m}`),
+    ...q.overlappingDays.map((d) => `${level} day ${d}: reading and listening are nearly the same text`),
+  ];
+}
+
 /** The rules CI enforces. Anything else in the report is information, not a gate. */
 export function violations(audit) {
-  return audit.levels.flatMap(({ level, incomplete, examplesMissingWord, aboveLevel }) => [
+  return audit.levels.flatMap(({ level, incomplete, examplesMissingWord, aboveLevel, quality }) => [
     ...incomplete.map((e) => `${level} "${e.word}": missing ${e.missing.join(", ")}`),
     ...examplesMissingWord.map((e) => `${level} "${e.word}": example does not use the word: ${e.example}`),
     ...(STRICT_LEVELS.includes(level) ? aboveLevel.items : []).map(
       (i) => `${level} ${i.kind}: "${i.text}" uses words above ${level}: ${i.words.join(", ")}`,
     ),
+    ...(STRICT_LEVELS.includes(level) && quality ? qualityViolations(level, quality) : []),
   ]);
 }
 
@@ -386,6 +495,17 @@ function hiddenSection(levels) {
   return ["## Hand-written passages not shown (missing Hebrew)", "", ...(blocks.length ? blocks : ["None."])].join("\n");
 }
 
+function reviewSection(levels) {
+  const rows = levels.filter((l) => l.quality).map((l) => [l.level, l.quality.tautologies.length]);
+  return [
+    "## For review",
+    "",
+    "Words whose definition only repeats the translation. Quiz explanations leave the definition out for these, so they are information, not a gate.",
+    "",
+    table(["Level", "Definition repeats translation"], rows),
+  ].join("\n");
+}
+
 function rulesSection(found) {
   return [
     "## Rules CI enforces",
@@ -405,6 +525,7 @@ export function renderReport(audit) {
     aboveLevelSection(audit.levels),
     duplicateSection(audit.duplicates),
     hiddenSection(audit.levels),
+    reviewSection(audit.levels),
     rulesSection(violations(audit)),
   ].join("\n\n");
 }

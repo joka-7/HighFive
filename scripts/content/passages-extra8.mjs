@@ -75,9 +75,9 @@ export const MORE_READINGS8 = {
         q("What will the tree give one day?", "מה העץ ייתן יום אחד?", ["Fruit", "Shade", "Flowers", "Wood"], ["פירות", "צל", "פרחים", "עצים להסקה"], 1, "'it will give shade to other children'."),
       ]),
     R("The Wrong Bus (האוטובוס הלא נכון)",
-      "I was in a hurry and jumped on the first bus I saw. Ten minutes later I realised it was going the wrong way! I got off, crossed the road, and waited for the right one. I still made it on time.",
+      "I was in a hurry and jumped on the first bus I saw. Ten minutes later I realized it was going the wrong way! I got off, crossed the road, and waited for the right one. I still made it on time.",
       "מיהרתי וקפצתי על האוטובוס הראשון שראיתי. אחרי עשר דקות הבנתי שהוא נוסע לכיוון הלא נכון! ירדתי, חציתי את הכביש וחיכיתי לאוטובוס הנכון. ובכל זאת הגעתי בזמן.",
-      [g("hurry", "noun", "חיפזון, מהירות", "In a hurry.", "חיפזון"), g("realise", "verb", "להבין, לקלוט", "I realised my mistake.", "להבין/לקלוט"), g("cross", "verb", "לחצות", "Cross the road.", "לחצות")],
+      [g("hurry", "noun", "חיפזון, מהירות", "In a hurry.", "חיפזון"), g("realize", "verb", "להבין, לקלוט", "I realized my mistake.", "להבין/לקלוט"), g("cross", "verb", "לחצות", "Cross the road.", "לחצות")],
       [
         q("What mistake did the writer make?", "איזו טעות עשה הכותב?", ["Lost a ticket", "Took the wrong bus", "Missed the bus", "Forgot money"], ["איבד כרטיס", "עלה על האוטובוס הלא נכון", "פספס את האוטובוס", "שכח כסף"], 1, "'it was going the wrong way'."),
         q("Did the writer arrive on time?", "האם הכותב הגיע בזמן?", ["No", "Yes, still on time", "Very late", "Early"], ["לא", "כן, בכל זאת בזמן", "באיחור גדול", "מוקדם"], 1, "'I still made it on time'."),
@@ -265,10 +265,10 @@ export const MORE_LISTENINGS8 = {
         q("When does the museum close?", "מתי המוזיאון נסגר?", ["In ten minutes", "In thirty minutes", "Now", "In an hour"], ["בעוד עשר דקות", "בעוד שלושים דקות", "עכשיו", "בעוד שעה"], 1, "'closes in thirty minutes'."),
         q("When is the last entry to the dinosaur hall?", "מתי הכניסה האחרונה לאולם הדינוזאורים?", ["In thirty minutes", "In ten minutes", "Closed", "Tomorrow"], ["בעוד שלושים דקות", "בעוד עשר דקות", "סגור", "מחר"], 1, "'last entry... is in ten minutes'."),
       ]),
-    L("Hello, it's the garage. Your car is ready. We changed the tyre and checked the brakes. The total is sixty dollars. We're open till five.",
+    L("Hello, it's the garage. Your car is ready. We changed the tire and checked the brakes. The total is sixty dollars. We're open till five.",
       "שלום, כאן המוסך. הרכב שלך מוכן. החלפנו את הצמיג ובדקנו את הבלמים. הסכום הכולל הוא 60 דולר. אנחנו פתוחים עד חמש.",
       [
-        q("What did the garage do?", "מה עשה המוסך?", ["Washed the car", "Changed the tyre and checked the brakes", "Painted it", "Nothing"], ["שטף את הרכב", "החליף את הצמיג ובדק את הבלמים", "צבע אותו", "כלום"], 1, "'changed the tyre and checked the brakes'."),
+        q("What did the garage do?", "מה עשה המוסך?", ["Washed the car", "Changed the tire and checked the brakes", "Painted it", "Nothing"], ["שטף את הרכב", "החליף את הצמיג ובדק את הבלמים", "צבע אותו", "כלום"], 1, "'changed the tire and checked the brakes'."),
         q("What is the total?", "מה הסכום הכולל?", ["Fifty dollars", "Sixty dollars", "Sixteen dollars", "Free"], ["חמישים דולר", "שישים דולר", "שישה עשר דולר", "בחינם"], 1, "'The total is sixty dollars'."),
       ]),
     L("Welcome to the cooking class. Tonight we make a simple tomato soup. Aprons are by the sink, and please wash your hands before we begin.",
@@ -285,7 +285,7 @@ export const MORE_LISTENINGS8 = {
         q("Why will people work from home?", "למה האנשים יעבדו מהבית?", ["A holiday", "The lifts are being repaired", "Bad weather", "A meeting"], ["חג", "המעליות בתיקון", "מזג אוויר גרוע", "פגישה"], 1, "'while the lifts are repaired'."),
         q("What should people do tonight?", "מה האנשים צריכים לעשות הערב?", ["Stay late", "Take their charged laptop home", "Email the boss", "Nothing"], ["להישאר עד מאוחר", "לקחת הביתה את המחשב הנייד הטעון", "לשלוח מייל לבוס", "כלום"], 1, "'take it home tonight'."),
       ]),
-    L("This is a neighbourhood notice. We're starting a tool-sharing shed in the community garden. Instead of everyone buying a ladder they use once, we'll share one. Sign up at Saturday's meeting.",
+    L("This is a neighborhood notice. We're starting a tool-sharing shed in the community garden. Instead of everyone buying a ladder they use once, we'll share one. Sign up at Saturday's meeting.",
       "זוהי הודעה לתושבי השכונה. אנחנו פותחים מחסן לשיתוף כלים בגינה הקהילתית. במקום שכל אחד יקנה סולם שהוא משתמש בו פעם אחת, נחלוק סולם אחד. אפשר להירשם בפגישה של יום שבת.",
       [
         q("What is being started?", "מה פותחים?", ["A shop", "A tool-sharing shed", "A class", "A market"], ["חנות", "מחסן לשיתוף כלים", "חוג", "שוק"], 1, "'a tool-sharing shed'."),
