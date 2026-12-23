@@ -12,7 +12,7 @@ export const MORE_WORDS15 = {
     { word: "ferry", partOfSpeech: "noun", definition: "מעבורת, אונייה שמעבירה אנשים ומכוניות", example: "We took the ferry to the island.", exampleHe: "נסענו במעבורת לאי.", translation: "מעבורת" },
     { word: "outdoor", partOfSpeech: "adjective", definition: "בחוץ, לא בתוך בניין", example: "The school has an outdoor pool.", exampleHe: "לבית הספר יש בריכה פתוחה.", translation: "חיצוני, בחוץ" },
     { word: "race", partOfSpeech: "noun", definition: "מרוץ, תחרות מי הכי מהיר", example: "She won the race.", exampleHe: "היא ניצחה במרוץ.", translation: "מרוץ" },
-    { word: "announcement", partOfSpeech: "noun", definition: "הודעה לכולם, למשל ברמקול", example: "Listen to the announcement at the station.", exampleHe: "הקשב להודעה בתחנה.", translation: "הודעה, הכרזה" },
+    { word: "announcement", partOfSpeech: "noun", definition: "הודעה לכולם, למשל ברמקול", example: "Listen to the announcement at the station.", exampleHe: "הקשיבו להודעה בתחנה.", translation: "הודעה, הכרזה" },
     { word: "entry", partOfSpeech: "noun", definition: "כניסה, הרשות להיכנס", example: "Entry to the park is free.", exampleHe: "הכניסה לפארק בחינם.", translation: "כניסה" },
     { word: "total", partOfSpeech: "noun", definition: "הסכום הכולל, הכול ביחד", example: "The total is fifty shekels.", exampleHe: "הסכום הכולל הוא חמישים שקלים.", translation: "סך הכול" },
     { word: "platform", partOfSpeech: "noun", definition: "רציף, המקום בתחנה שבו עולים לרכבת", example: "The train leaves from platform two.", exampleHe: "הרכבת יוצאת מרציף שתיים.", translation: "רציף" },
