@@ -79,10 +79,13 @@ describe("LevelTest", () => {
     expect(screen.getByText("להתחיל את המבחן")).toBeInTheDocument();
   });
 
-  it("says when the level has no test", async () => {
+  it("says when the level has no test and names the levels that do", async () => {
     renderTest("B2");
     expect(
       await screen.findByText("אין עדיין מבחן לרמה B2"),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText("מבחן סוף רמה קיים כרגע לרמות A1, A2, B1."),
     ).toBeInTheDocument();
   });
 });
