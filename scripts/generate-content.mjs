@@ -46,6 +46,12 @@ import { MORE_WORDS19 } from "./content/wordbank-extra19.mjs";
 import { MORE_WORDS20 } from "./content/wordbank-extra20.mjs";
 import { MORE_WORDS21 } from "./content/wordbank-extra21.mjs";
 import { MORE_WORDS22 } from "./content/wordbank-extra22.mjs";
+import { MORE_WORDS23 } from "./content/wordbank-extra23.mjs";
+import { MORE_WORDS24 } from "./content/wordbank-extra24.mjs";
+import { MORE_WORDS25 } from "./content/wordbank-extra25.mjs";
+import { MORE_WORDS26 } from "./content/wordbank-extra26.mjs";
+import { MORE_WORDS27 } from "./content/wordbank-extra27.mjs";
+import { MORE_WORDS28 } from "./content/wordbank-extra28.mjs";
 import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
@@ -56,12 +62,15 @@ import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
 import { A2_ORDER } from "./content/a2-order.mjs";
 import { B1_ORDER } from "./content/b1-order.mjs";
+import { B2_ORDER } from "./content/b2-order.mjs";
 import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
 import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
 import { B1_GRAMMAR } from "./content/b1-grammar.mjs";
+import { B2_GRAMMAR } from "./content/b2-grammar.mjs";
 import { A1_SPEAKING } from "./content/a1-speaking.mjs";
 import { A2_SPEAKING } from "./content/a2-speaking.mjs";
 import { B1_SPEAKING } from "./content/b1-speaking.mjs";
+import { B2_SPEAKING } from "./content/b2-speaking.mjs";
 import { alignToWeeks } from "./content-align.mjs";
 import { shuffleOptions } from "./content-questions.mjs";
 import { MORE_READINGS, MORE_LISTENINGS } from "./content/passages-extra.mjs";
@@ -86,11 +95,18 @@ import { MORE_READINGS19, MORE_LISTENINGS19 } from "./content/passages-extra19.m
 import { MORE_READINGS20, MORE_LISTENINGS20 } from "./content/passages-extra20.mjs";
 import { MORE_READINGS21, MORE_LISTENINGS21 } from "./content/passages-extra21.mjs";
 import { MORE_READINGS22, MORE_LISTENINGS22 } from "./content/passages-extra22.mjs";
+import { MORE_READINGS23, MORE_LISTENINGS23 } from "./content/passages-extra23.mjs";
+import { MORE_READINGS24, MORE_LISTENINGS24 } from "./content/passages-extra24.mjs";
+import { MORE_READINGS25, MORE_LISTENINGS25 } from "./content/passages-extra25.mjs";
+import { MORE_READINGS26, MORE_LISTENINGS26 } from "./content/passages-extra26.mjs";
+import { MORE_READINGS27, MORE_LISTENINGS27 } from "./content/passages-extra27.mjs";
+import { MORE_READINGS28, MORE_LISTENINGS28 } from "./content/passages-extra28.mjs";
+import { MORE_READINGS29, MORE_LISTENINGS29 } from "./content/passages-extra29.mjs";
 
 // All extra vocabulary rounds, merged in order. Append new rounds here.
-const WORD_ROUNDS = [MORE_WORDS, MORE_WORDS2, MORE_WORDS3, MORE_WORDS4, MORE_WORDS5, MORE_WORDS6, MORE_WORDS7, MORE_WORDS8, MORE_WORDS9, MORE_WORDS10, MORE_WORDS11, MORE_WORDS12, MORE_WORDS13, MORE_WORDS14, MORE_WORDS15, MORE_WORDS16, LEVEL_MOVES, WORDS_2026, MORE_WORDS17, MORE_WORDS18, MORE_WORDS19, MORE_WORDS20, MORE_WORDS21, MORE_WORDS22];
-const READING_ROUNDS = [MORE_READINGS, MORE_READINGS2, MORE_READINGS3, MORE_READINGS4, MORE_READINGS5, MORE_READINGS6, MORE_READINGS7, MORE_READINGS8, MORE_READINGS9, MORE_READINGS10, MORE_READINGS11, MORE_READINGS12, MORE_READINGS13, MORE_READINGS14, MORE_READINGS15, MORE_READINGS16, MORE_READINGS17, MORE_READINGS18, MORE_READINGS19, MORE_READINGS20, MORE_READINGS21, MORE_READINGS22, READINGS_2026];
-const LISTENING_ROUNDS = [MORE_LISTENINGS, MORE_LISTENINGS2, MORE_LISTENINGS3, MORE_LISTENINGS4, MORE_LISTENINGS5, MORE_LISTENINGS6, MORE_LISTENINGS7, MORE_LISTENINGS8, MORE_LISTENINGS9, MORE_LISTENINGS10, MORE_LISTENINGS11, MORE_LISTENINGS12, MORE_LISTENINGS13, MORE_LISTENINGS14, MORE_LISTENINGS15, MORE_LISTENINGS16, MORE_LISTENINGS17, MORE_LISTENINGS18, MORE_LISTENINGS19, MORE_LISTENINGS20, MORE_LISTENINGS21, MORE_LISTENINGS22];
+const WORD_ROUNDS = [MORE_WORDS, MORE_WORDS2, MORE_WORDS3, MORE_WORDS4, MORE_WORDS5, MORE_WORDS6, MORE_WORDS7, MORE_WORDS8, MORE_WORDS9, MORE_WORDS10, MORE_WORDS11, MORE_WORDS12, MORE_WORDS13, MORE_WORDS14, MORE_WORDS15, MORE_WORDS16, LEVEL_MOVES, WORDS_2026, MORE_WORDS17, MORE_WORDS18, MORE_WORDS19, MORE_WORDS20, MORE_WORDS21, MORE_WORDS22, MORE_WORDS23, MORE_WORDS24, MORE_WORDS25, MORE_WORDS26, MORE_WORDS27, MORE_WORDS28];
+const READING_ROUNDS = [MORE_READINGS, MORE_READINGS2, MORE_READINGS3, MORE_READINGS4, MORE_READINGS5, MORE_READINGS6, MORE_READINGS7, MORE_READINGS8, MORE_READINGS9, MORE_READINGS10, MORE_READINGS11, MORE_READINGS12, MORE_READINGS13, MORE_READINGS14, MORE_READINGS15, MORE_READINGS16, MORE_READINGS17, MORE_READINGS18, MORE_READINGS19, MORE_READINGS20, MORE_READINGS21, MORE_READINGS22, MORE_READINGS23, MORE_READINGS24, MORE_READINGS25, MORE_READINGS26, MORE_READINGS27, MORE_READINGS28, MORE_READINGS29, READINGS_2026];
+const LISTENING_ROUNDS = [MORE_LISTENINGS, MORE_LISTENINGS2, MORE_LISTENINGS3, MORE_LISTENINGS4, MORE_LISTENINGS5, MORE_LISTENINGS6, MORE_LISTENINGS7, MORE_LISTENINGS8, MORE_LISTENINGS9, MORE_LISTENINGS10, MORE_LISTENINGS11, MORE_LISTENINGS12, MORE_LISTENINGS13, MORE_LISTENINGS14, MORE_LISTENINGS15, MORE_LISTENINGS16, MORE_LISTENINGS17, MORE_LISTENINGS18, MORE_LISTENINGS19, MORE_LISTENINGS20, MORE_LISTENINGS21, MORE_LISTENINGS22, MORE_LISTENINGS23, MORE_LISTENINGS24, MORE_LISTENINGS25, MORE_LISTENINGS26, MORE_LISTENINGS27, MORE_LISTENINGS28, MORE_LISTENINGS29];
 const SPEAKING_ROUNDS = [MORE_SPEAKING, MORE_SPEAKING3, MORE_SPEAKING4, MORE_SPEAKING5, MORE_SPEAKING6, MORE_SPEAKING7, MORE_SPEAKING8, MORE_SPEAKING9];
 const merge = (rounds, level) => rounds.flatMap((r) => r[level] || []);
 
@@ -831,7 +847,7 @@ function curriculum(levelIdx) {
   return [...byLevel[levelIdx], ...base];
 }
 
-const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER, B1: B1_ORDER };
+const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER, B1: B1_ORDER, B2: B2_ORDER };
 
 // --- Build everything for one level ------------------------------------------
 function buildLevel(level, levelIdx) {
@@ -869,9 +885,9 @@ function buildLevel(level, levelIdx) {
     const questions = genDistinct(() => GEN[topic.key](rng, ctx), 3);
     lessons.push({ title: topic.title, explanation: topic.explanation, questions });
   }
-  // The written A1, A2 and B1 syllabi take the first course days; later days keep
+  // The written A1, A2, B1 and B2 syllabi take the first course days; later days keep
   // the generated rotation until their weeks are written.
-  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR }[level] ?? [];
+  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B2_GRAMMAR }[level] ?? [];
   written.forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
@@ -910,7 +926,7 @@ function buildLevel(level, levelIdx) {
 // learner up a level (src/data/levelTest.ts has the pass mark).
 const LEVEL_TEST_GRAMMAR = 12;
 const LEVEL_TEST_WORDS = 8;
-const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR, B1: () => B1_GRAMMAR };
+const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR, B1: () => B1_GRAMMAR, B2: () => B2_GRAMMAR };
 
 function buildLevelTest(level, vocabulary) {
   const written = WRITTEN_SYLLABUS[level]?.();
@@ -1057,7 +1073,7 @@ function main() {
     }
     // A1, A2 and B1 have one written round per course day (index = course day), so it
     // replaces the sentence-chunked pool.
-    const speakingPool = { A1: A1_SPEAKING, A2: A2_SPEAKING, B1: B1_SPEAKING }[level] ?? curatedSpeaking(level);
+    const speakingPool = { A1: A1_SPEAKING, A2: A2_SPEAKING, B1: B1_SPEAKING, B2: B2_SPEAKING }[level] ?? curatedSpeaking(level);
     readingPool.forEach((r, d) => {
       if (!r.text || !r.textHe) throw new Error(`${level} curated reading ${d}: missing text`);
       if (!Array.isArray(r.glossary) || r.glossary.length === 0) {

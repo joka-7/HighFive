@@ -290,7 +290,16 @@ The 215 speaking rounds (`b1-speaking.mjs`, one per grammar lesson) are written 
 passage. One older B1 reading (the old harbor, in `passages-2026.mjs`) is above the B1 vocabulary
 gate, so the app skips it for the generated text.
 
-A1, A2 and B1 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
+B2 is being extended the same way. Its word bank adds 765 B2 words that the CEFR-J list has and no
+level taught yet (`scripts/content/wordbank-extra23.mjs` to `wordbank-extra27.mjs`: verbs,
+adjectives, adverbs and nouns), so the B2 course grows from 53 to 206 days. They are taught in the
+themed order of `scripts/content/b2-order.mjs`.
+The B2 grammar syllabus (`scripts/content/b2-grammar.mjs`) is written for 205 days, five lessons a
+week over 41 weeks, using only words a B2 learner knows (`check-curated.mjs B2 --lessons`);
+`wordbank-extra28.mjs` adds the twenty everyday and grammar-term words those lessons needed.
+The 205 B2 speaking rounds (`b2-speaking.mjs`, one per grammar lesson) are written too. Reading and listening pools hold 206 passages each (`passages-extra23`–`29`).
+
+A1, A2, B1 and B2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
 `offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
 questions. 16 right answers (`LEVEL_TEST_PASS_RATIO` in `data/levelTest.ts`) move the learner
