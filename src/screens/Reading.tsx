@@ -78,7 +78,7 @@ export default function Reading() {
       <div className="celebrate">
         <div className="big">📖</div>
         <h2>כל הכבוד!</h2>
-        <p className="muted">סיימת את קטע הקריאה.</p>
+        <p className="muted">סיימתם את קטע הקריאה.</p>
         <button className="btn accent mt-3" onClick={() => load(true)}>
           קטע חדש 🔄
         </button>
@@ -106,7 +106,7 @@ export default function Reading() {
           <button
             className="icon-btn"
             title="הקראה"
-            aria-label="הקרא את הקטע"
+            aria-label="הקריאו את הקטע"
             onClick={() => speak(reading.text)}
           >
             <span aria-hidden="true">🔊</span>
@@ -118,7 +118,7 @@ export default function Reading() {
         {reading.textHe ? (
           <>
             <button className="btn ghost small mt-2" onClick={() => setShowHe((s) => !s)}>
-              {showHe ? "הסתר תרגום מלא" : "הצג תרגום מלא"}
+              {showHe ? "הסתירו תרגום מלא" : "הציגו תרגום מלא"}
             </button>
             {showHe && (
               <pre className="explanation-text mt-2">
@@ -156,7 +156,7 @@ export default function Reading() {
                   </strong>
                   <button
                     className="icon-btn"
-                    aria-label={`השמע את המילה ${w.word}`}
+                    aria-label={`השמיעו את המילה ${w.word}`}
                     onClick={() => speak(w.word)}
                   >
                     <span aria-hidden="true">🔊</span>
@@ -178,7 +178,7 @@ export default function Reading() {
                     })
                   }
                 >
-                  {isWordSaved(w.word) ? "⭐ נשמר — הסר" : "☆ שמור לחזרה (+10)"}
+                  {isWordSaved(w.word) ? "⭐ נשמר — הסירו" : "☆ שמרו לחזרה (+10)"}
                 </button>
               </div>
             );

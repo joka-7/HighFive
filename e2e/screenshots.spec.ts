@@ -11,7 +11,7 @@ const OUT_DIR = path.resolve(__dirname, "../docs/screenshots");
 
 async function onboard(page: Page, name: string, level: string) {
   await page.goto("/");
-  await page.getByPlaceholder("השם שלך").fill(name);
+  await page.getByPlaceholder("השם שלכם").fill(name);
   await page.getByRole("button", { name: /בואו נתחיל/ }).click();
   await page.getByRole("button", { name: "✍️ אבחר רמה בעצמי" }).click();
   await page.getByRole("button", { name: level, exact: true }).click();
@@ -51,10 +51,10 @@ test.describe("capture README screenshots", () => {
 
   test("onboarding — name + level", async ({ page }) => {
     await page.goto("/");
-    await page.getByPlaceholder("השם שלך").fill("דנה");
+    await page.getByPlaceholder("השם שלכם").fill("דנה");
     await page.getByRole("button", { name: /בואו נתחיל/ }).click();
     await page.getByRole("button", { name: "✍️ אבחר רמה בעצמי" }).click();
-    await page.getByText("בחר/י רמה (CEFR)").waitFor();
+    await page.getByText("בחרו רמה (CEFR)").waitFor();
 
     await snap(page, "onboarding-level.png");
   });
@@ -82,12 +82,12 @@ test.describe("capture README screenshots", () => {
     await page.getByRole("button", { name: /להבין/ }).click();
     await settle(page);
     await page
-      .getByRole("button", { name: /בוא נתרגל/ })
+      .getByRole("button", { name: /בואו נתרגל/ })
       .waitFor({ timeout: 30_000 });
 
     await snap(page, "daily-lesson.png");
 
-    await page.getByRole("button", { name: /בוא נתרגל/ }).click();
+    await page.getByRole("button", { name: /בואו נתרגל/ }).click();
     await page.getByText(/שאלה 1\//).waitFor();
 
     await snap(page, "practice-quiz.png");
@@ -101,7 +101,7 @@ test.describe("capture README screenshots", () => {
       .click();
     await settle(page);
     await page
-      .getByRole("button", { name: /שמור את/ })
+      .getByRole("button", { name: /שמרו את/ })
       .first()
       .waitFor({ timeout: 30_000 });
 

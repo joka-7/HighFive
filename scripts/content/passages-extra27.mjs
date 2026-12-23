@@ -119,7 +119,7 @@ export const MORE_READINGS27 = {
       "At sixty-five, Mr. Peretz decided to learn chess, and his seven-year-old grandson became his teacher. The boy was strict and did not allow him to take back a single move. Grandfather lost twenty games in a row. Then, to the surprise of both, he won, and the boy hugged him as if he had won the world championship.",
       "בגיל שישים וחמש מר פרץ החליט ללמוד שח, ונכדו בן השבע הפך למורה שלו. הילד היה קפדן ולא אפשר לו להחזיר אפילו מהלך אחד. הסב הפסיד עשרים משחקים ברצף. אז, להפתעת שניהם, הוא ניצח, והילד חיבק אותו כאילו זכה באליפות העולם.",
       [["strict", "adjective", "לא מוותר על כללים", "The teacher is strict.", "קפדן"], ["championship", "noun", "תחרות גדולה", "He won the championship.", "אליפות"]],
-      [["Who taught Mr. Peretz?", "מי לימד את מר פרץ?", ["His grandson", "A teacher", "A friend", "A book"], ["נכדו", "מורה", "חבר", "ספר"], "כתוב 'his grandson became his teacher'."], ["How many games did he lose first?", "כמה משחקים הוא הפסיד קודם?", ["Twenty", "Two", "One", "Ten"], ["עשרים", "שניים", "אחד", "עשרה"], "כתוב 'twenty games in a row'."]],
+      [["Who taught Mr. Peretz?", "מי לימד את מר פרץ?", ["His grandson", "A teacher", "A friend", "A book"], ["נכדו", "מורה", "חבר", "ספר"], "כתוב 'his seven-year-old grandson became his teacher'."], ["How many games did he lose first?", "כמה משחקים הוא הפסיד קודם?", ["Twenty", "Two", "One", "Ten"], ["עשרים", "שניים", "אחד", "עשרה"], "כתוב 'twenty games in a row'."]],
     ),
     R(
       "The Importance of Small Talk (חשיבותה של שיחת חולין)",
@@ -254,7 +254,7 @@ export const MORE_LISTENINGS27 = {
     ),
     L(
       "A strange thing happened to me yesterday. I was walking in the street, and a stranger gave me a flower and said that I looked like I needed one. He was right. I had had a terrible day, and that small flower made me smile for the first time in hours.",
-      "דבר מוזר קרה לי אתמול. הלכתי ברחוב, וזר נתן לי פרח ואמר שנראה לו שאני צריך אחד. הוא צדק. היה לי יום נורא, והפרח הקטן הזה גרם לי לחייך בפעם הראשונה אחרי שעות.",
+      "דבר מוזר קרה לי אתמול. הלכתי ברחוב, ואדם זר נתן לי פרח ואמר שנראה לו שאני צריך אחד. הוא צדק. היה לי יום נורא, והפרח הקטן הזה גרם לי לחייך בפעם הראשונה אחרי שעות.",
       [["What did the stranger give him?", "מה הזר נתן לו?", ["A flower", "A book", "A coin", "A map"], ["פרח", "ספר", "מטבע", "מפה"], "נאמר 'gave me a flower'."], ["How had his day been?", "איך היה היום שלו?", ["Terrible", "Wonderful", "Boring", "Short"], ["נורא", "נפלא", "משעמם", "קצר"], "נאמר 'a terrible day'."]],
     ),
     L(

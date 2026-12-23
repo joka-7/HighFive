@@ -61,7 +61,7 @@ export const MORE_WORDS16 = {
     { word: "news", partOfSpeech: "noun", definition: "מידע על דברים שקרו", example: "I read the news every morning.", exampleHe: "אני קורא את החדשות כל בוקר.", translation: "חדשות" },
     // clothes, food and places
     { word: "glasses", partOfSpeech: "noun", definition: "משקפיים, עוזרים לראות טוב", example: "My grandfather wears glasses.", exampleHe: "סבא שלי מרכיב משקפיים.", translation: "משקפיים" },
-        { word: "yourself", partOfSpeech: "pronoun", definition: "אתה עצמך, את עצמך", example: "Look at yourself in the mirror.", exampleHe: "הסתכל על עצמך במראה.", translation: "עצמך" },
+        { word: "yourself", partOfSpeech: "pronoun", definition: "אתה עצמך, את עצמך", example: "Look at yourself in the mirror.", exampleHe: "הסתכלי על עצמך במראה.", translation: "עצמך" },
     { word: "burger", partOfSpeech: "noun", definition: "קציצה בלחמנייה", example: "I eat a burger for lunch.", exampleHe: "אני אוכל המבורגר בארוחת צהריים.", translation: "המבורגר" },
     { word: "turkey", partOfSpeech: "noun", definition: "עוף גדול שאוכלים", example: "We eat turkey for dinner.", exampleHe: "אנחנו אוכלים הודו לארוחת ערב.", translation: "הודו" },
     { word: "coke", partOfSpeech: "noun", definition: "משקה מוגז חום", example: "I drink a coke with my pizza.", exampleHe: "אני שותה קולה עם הפיצה.", translation: "קולה" },

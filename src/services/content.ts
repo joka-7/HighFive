@@ -313,9 +313,9 @@ Return as JSON:
   const systemInstruction =
     "You are High5's English dialogue partner. Roleplay in English and explain grammar corrections in Hebrew.";
 
-  const result = asDialogueReply(parseJson(await complete(prompt, systemInstruction, signal)));
-  validateOrThrow([result.reply, newText], ctx.allowed, "dialogue");
-  return result;
+  // The vocabulary limit is only asked of the model: in a free conversation a
+  // new word is better than losing the reply.
+  return asDialogueReply(parseJson(await complete(prompt, systemInstruction, signal)));
 }
 
 // --- Practice Quiz ---

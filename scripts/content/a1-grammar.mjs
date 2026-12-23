@@ -1112,7 +1112,7 @@ export const A1_GRAMMAR = [
     "בשמות תואר ארוכים לא מוסיפים סיומת אלא שמים more לפניהם: more beautiful. The garden is more beautiful than the house.",
     [
       gap("The garden is ___ than the house. (beautiful)", ["more beautiful", "beautifuler", "beautiful", "most beautiful"], 0, "תואר ארוך: more beautiful."),
-      gap("This book is ___ than that book. (difficult)", ["more difficult", "difficulter", "difficult", "more difficulter"], 0, "תואר ארוך: more beautiful."),
+      gap("This book is ___ than that book. (difficult)", ["more difficult", "difficulter", "difficult", "more difficulter"], 0, "תואר ארוך: more difficult."),
       gap("Her bag is ___ than my bag. (beautiful)", ["more beautiful", "beautifuler", "most beautiful", "beautiful"], 0, "תואר ארוך: more beautiful."),
     ],
   ),

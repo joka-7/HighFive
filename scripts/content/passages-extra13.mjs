@@ -326,12 +326,12 @@ export const MORE_READINGS13 = {
       "בשבת אני הולכת לבית של סבתא שלי. היא מכינה לי כוס שוקו חם ואנחנו משחקות קלפים. היא מלמדת אותי שיר ישן. אני שרה אותו כל הדרך הביתה.",
       [
         g("chocolate", "noun", "ממתק חום", "She makes hot chocolate.", "שוקולד"),
-        g("teach", "verb", "ללמד", "She teaches me a song.", "ללמד"),
+        g("teach", "verb", "ללמד", "She teaches me an old song.", "ללמד"),
         g("song", "noun", "מוזיקה עם מילים", "I sing a song.", "שיר"),
       ],
       [
         q("What does Grandma make?", "מה סבתא מכינה?", ["Hot chocolate", "Tea", "Soup", "Juice"], ["שוקו חם", "תה", "מרק", "מיץ"], 0, "כתוב 'a cup of hot chocolate'."),
-        q("What does she teach the writer?", "מה היא מלמדת את הכותבת?", ["A song", "A game", "A story", "A dance"], ["שיר", "משחק", "סיפור", "ריקוד"], 0, "כתוב 'teaches me a song'."),
+        q("What does she teach the writer?", "מה היא מלמדת את הכותבת?", ["A song", "A game", "A story", "A dance"], ["שיר", "משחק", "סיפור", "ריקוד"], 0, "כתוב 'teaches me an old song'."),
       ],
     ),
     R(
@@ -653,7 +653,7 @@ export const MORE_READINGS13 = {
       ],
       [
         q("Where does the cat sleep all day?", "איפה החתולה ישנה כל היום?", ["On the sofa", "On the bed", "In a box", "In the garden"], ["על הספה", "על המיטה", "בקופסה", "בגינה"], 0, "כתוב 'on the sofa'."),
-        q("What does the cat do at night?", "מה החתולה עושה בלילה?", ["Runs around and plays", "Sleeps", "Eats only", "Goes out"], ["רץ בבית ומשחק", "ישן", "רק אוכל", "יוצא"], 0, "כתוב 'runs around the house and plays'."),
+        q("What does the cat do at night?", "מה החתולה עושה בלילה?", ["Runs around and plays", "Sleeps", "Eats only", "Goes out"], ["רצה בבית ומשחקת", "ישן", "רק אוכל", "יוצא"], 0, "כתוב 'runs around the house and plays'."),
       ],
     ),
     R(
