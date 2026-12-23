@@ -110,16 +110,16 @@ export const ARTICLE_NOUNS = [
 export const PREP_ITEMS = [
   { before: "The keys are ", after: " the table.", correct: "on", wrong: ["in", "at", "to"], he: "'on' = על (משטח)." },
   { before: "She lives ", after: " London.", correct: "in", wrong: ["on", "at", "to"], he: "'in' לערים ומדינות." },
-  { before: "We meet ", after: " 8 o'clock.", correct: "at", wrong: ["in", "on", "by"], he: "'at' לשעה מדויקת." },
-  { before: "He is good ", after: " math.", correct: "at", wrong: ["in", "on", "for"], he: "'good at' = טוב ב־." },
-  { before: "I'm waiting ", after: " the bus.", correct: "for", wrong: ["to", "at", "on"], he: "'wait for' = לחכות ל־." },
-  { before: "They went ", after: " the beach.", correct: "to", wrong: ["at", "in", "on"], he: "'to' לכיוון/יעד." },
-  { before: "The picture is ", after: " the wall.", correct: "on", wrong: ["in", "at", "by"], he: "'on the wall' = על הקיר." },
+  { before: "We meet ", after: " 8 o'clock.", correct: "at", wrong: ["in", "on", "to"], he: "'at' לשעה מדויקת." },
+  { before: "He is good ", after: " math.", correct: "at", wrong: ["of", "on", "for"], he: "'good at' = טוב ב־." },
+  { before: "I'm waiting ", after: " the bus.", correct: "for", wrong: ["to", "at", "of"], he: "'wait for' = לחכות ל־." },
+  { before: "They went ", after: " the beach.", correct: "to", wrong: ["at", "in", "into"], he: "'to' לכיוון/יעד." },
+  { before: "The picture is ", after: " the wall.", correct: "on", wrong: ["in", "at", "to"], he: "'on the wall' = על הקיר." },
   { before: "She arrived ", after: " Monday.", correct: "on", wrong: ["in", "at", "to"], he: "'on' לימים ותאריכים." },
   { before: "I was born ", after: " May.", correct: "in", wrong: ["on", "at", "of"], he: "'in' לחודשים ולשנים." },
   { before: "He's afraid ", after: " dogs.", correct: "of", wrong: ["from", "to", "at"], he: "'afraid of' = מפחד מ־." },
   { before: "This gift is ", after: " you.", correct: "for", wrong: ["to", "at", "of"], he: "'for' = עבור." },
-  { before: "We talked ", after: " the problem.", correct: "about", wrong: ["on", "of", "for"], he: "'talk about' = לדבר על." },
+  { before: "We talked ", after: " the problem.", correct: "about", wrong: ["to", "at", "for"], he: "'talk about' = לדבר על." },
   { before: "She's interested ", after: " art.", correct: "in", wrong: ["on", "at", "for"], he: "'interested in' = מתעניין ב־." },
   { before: "It depends ", after: " the weather.", correct: "on", wrong: ["of", "in", "at"], he: "'depend on' = תלוי ב־.", lvl: 1 },
 ];
@@ -159,8 +159,8 @@ export const MODAL_ITEMS = [
   { before: "You ", after: " see a doctor; it's serious.", correct: "should", wrong: ["can", "might", "would"], he: "'should' = המלצה (כדאי ש־)." },
   { before: "I ", after: " swim when I was five.", correct: "could", wrong: ["can", "must", "should"], he: "'could' = יכולת בעבר." },
   { before: "You ", after: " smoke here. It's forbidden.", correct: "mustn't", wrong: ["don't have to", "could", "might"], he: "'mustn't' = איסור." },
-  { before: "It ", after: " rain later, so take an umbrella.", correct: "might", wrong: ["must", "should", "can't"], he: "'might' = אפשרות." },
-  { before: "She ", after: " speak three languages.", correct: "can", wrong: ["must", "should", "ought"], he: "'can' = יכולת בהווה." },
+  { before: "It ", after: " rain later, so take an umbrella.", correct: "might", wrong: ["must", "mights", "can't"], he: "'might' = אפשרות." },
+  { before: "She ", after: " speak three languages.", correct: "can", wrong: ["cans", "is can", "can to"], he: "'can' = יכולת בהווה." },
   { before: "We ", after: " hurry or we'll miss the train.", correct: "must", wrong: ["might", "could", "would"], he: "'must' = הכרח." },
 ];
 
