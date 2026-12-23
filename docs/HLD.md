@@ -284,7 +284,11 @@ CEFR-J list has and no level taught yet (`scripts/content/wordbank-extra18.mjs` 
 `wordbank-extra22.mjs`: verbs and adverbs, adjectives, then nouns). The B1 grammar syllabus
 (`scripts/content/b1-grammar.mjs`) is written for all 215 days, five lessons a week over
 43 weeks, and each lesson uses only words a B1 learner knows (`check-curated.mjs B1 --lessons`).
-The 215 speaking rounds (`b1-speaking.mjs`, one per grammar lesson) are written too; themed word order and passages follow in later steps.
+The 215 speaking rounds (`b1-speaking.mjs`, one per grammar lesson) are written too, and B1 has
+216 hand-written readings and 216 listenings (the last 179 of each in
+`scripts/content/passages-extra17.mjs` to `passages-extra22.mjs`), so every course day has its own
+passage. One older B1 reading (the old harbor, in `passages-2026.mjs`) is above the B1 vocabulary
+gate, so the app skips it for the generated text.
 
 A1 and A2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
