@@ -172,9 +172,9 @@ export const MORE_LISTENINGS7 = {
     L("Thank you for calling the dentist. We are closed now. Our hours are nine to five, Monday to Friday. For emergencies, press one.",
       "תודה שהתקשרתם לרופא השיניים. אנחנו סגורים כעת. שעות הפעילות שלנו הן 9:00 עד 17:00, מיום שני עד יום שישי. למקרי חירום, הקישו 1.",
       [q("What are the opening hours?", "מהן שעות הפתיחה?", ["Nine to five, Mon–Fri", "All day", "Weekends only", "Eight to four"], ["9:00 עד 17:00, שני עד שישי", "כל היום", "רק בסופי שבוע", "8:00 עד 16:00"], 0, "'nine to five, Monday to Friday'."), q("What should you do in an emergency?", "מה צריך לעשות במקרה חירום?", ["Wait", "Press one", "Call back", "Email"], ["לחכות", "להקיש 1", "להתקשר שוב", "לשלוח אימייל"], 1, "'For emergencies, press one'.")]),
-    L("Welcome to the gym. New members get a free class this week. The changing rooms are downstairs, and towels are by the door.",
-      "ברוכים הבאים לחדר הכושר. מנויים חדשים מקבלים שיעור חינם השבוע. חדרי ההלבשה נמצאים למטה, והמגבות נמצאות ליד הדלת.",
-      [q("What do new members get?", "מה מקבלים מנויים חדשים?", ["A free drink", "A free class this week", "A discount", "A locker"], ["משקה חינם", "שיעור חינם השבוע", "הנחה", "לוקר"], 1, "'a free class this week'."), q("Where are the towels?", "איפה המגבות?", ["Downstairs", "By the door", "Upstairs", "In the office"], ["למטה", "ליד הדלת", "למעלה", "במשרד"], 1, "'towels are by the door'.")]),
+    L("Hello, this is the photo shop on King Street. Your photos are ready. There are forty pictures, and they cost twenty shekels. We are open until six this evening.",
+      "שלום, כאן חנות הצילום ברחוב המלך. התמונות שלך מוכנות. יש ארבעים תמונות, והן עולות עשרים שקלים. אנחנו פתוחים עד שש הערב.",
+      [q("What is ready?", "מה מוכן?", ["A camera", "The photos", "A book", "A frame"], ["מצלמה", "התמונות", "ספר", "מסגרת"], 1, "'Your photos are ready'."), q("How much do the photos cost?", "כמה עולות התמונות?", ["Six shekels", "Twenty shekels", "Forty shekels", "Sixty shekels"], ["שישה שקלים", "עשרים שקלים", "ארבעים שקלים", "שישים שקלים"], 1, "'they cost twenty shekels'.")]),
   ],
   B1: [
     L("Good morning, team. Quick update: the client moved the deadline to next Wednesday. Let's focus on the main report first and leave the extra charts for later if there's time.",
