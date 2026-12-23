@@ -61,7 +61,7 @@ export const MORE_WORDS2 = {
   B1: [
     { word: "ability", partOfSpeech: "noun", definition: "יכולת לעשות משהו", example: "She has the ability to lead.", translation: "יכולת" },
     { word: "accept", partOfSpeech: "verb", definition: "לקבל הצעה או עובדה", example: "He accepted the offer.", translation: "לקבל" },
-    { word: "admit", partOfSpeech: "verb", definition: "להודות במשהו", example: "She admitted her mistake.", translation: "להודות" },
+    { word: "admit", partOfSpeech: "verb", definition: "להודות במשהו", example: "You should admit your mistake.", translation: "להודות" },
     { word: "arrange", partOfSpeech: "verb", definition: "לארגן או לסדר מראש", example: "I arranged a meeting.", translation: "לארגן/לסדר" },
     { word: "attend", partOfSpeech: "verb", definition: "להשתתף או להיות נוכח", example: "Will you attend the class?", translation: "להשתתף/לנכוח" },
     { word: "attract", partOfSpeech: "verb", definition: "למשוך תשומת לב או עניין", example: "The show attracts tourists.", translation: "למשוך" },

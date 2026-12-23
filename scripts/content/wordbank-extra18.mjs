@@ -38,7 +38,7 @@ export const MORE_WORDS18 = {
     { word: "flow", partOfSpeech: "verb", definition: "לנוע בקלות כמו מים", example: "The river flows through the middle of the city.", exampleHe: "הנהר זורם דרך מרכז העיר.", translation: "לזרום" },
     { word: "fool", partOfSpeech: "verb", definition: "לגרום למישהו להאמין למשהו לא נכון", example: "You can't fool me. I know the truth.", exampleHe: "אתה לא יכול לרמות אותי. אני יודע את האמת.", translation: "לרמות, להוליך שולל" },
     { word: "fund", partOfSpeech: "verb", definition: "לתת כסף לפרויקט או לעבודה", example: "The city funds the new library.", exampleHe: "העיר מממנת את הספרייה החדשה.", translation: "לממן" },
-    { word: "grab", partOfSpeech: "verb", definition: "לתפוס משהו מהר ובחוזקה", example: "He grabbed his coat and ran out.", exampleHe: "הוא חטף את המעיל שלו ורץ החוצה.", translation: "לחטוף, לתפוס" },
+    { word: "grab", partOfSpeech: "verb", definition: "לתפוס משהו מהר ובחוזקה", example: "He had to grab his coat and run out.", exampleHe: "הוא היה צריך לחטוף את המעיל שלו ולרוץ החוצה.", translation: "לחטוף, לתפוס" },
     { word: "grant", partOfSpeech: "verb", definition: "לתת משהו בצורה רשמית", example: "The school granted him a place in the team.", exampleHe: "בית הספר העניק לו מקום בקבוצה.", translation: "להעניק, לתת" },
     { word: "hunt", partOfSpeech: "verb", definition: "לרדוף אחרי חיה כדי לתפוס אותה", example: "Lions hunt at night.", exampleHe: "אריות צדים בלילה.", translation: "לצוד" },
     { word: "imitate", partOfSpeech: "verb", definition: "לעשות כמו מישהו אחר", example: "The little boy imitates his big brother.", exampleHe: "הילד הקטן מחקה את אחיו הגדול.", translation: "לחקות" },

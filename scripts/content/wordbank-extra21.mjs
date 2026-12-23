@@ -37,7 +37,7 @@ export const MORE_WORDS21 = {
     { word: "growth", partOfSpeech: "noun", definition: "התפתחות ושיפור", example: "The growth of the town was fast.", exampleHe: "הצמיחה של העיר הייתה מהירה.", translation: "גדילה, צמיחה" },
     { word: "guilt", partOfSpeech: "noun", definition: "הרגשה שעשית משהו רע", example: "He felt a lot of guilt about the accident.", exampleHe: "הוא הרגיש הרבה אשמה בגלל התאונה.", translation: "אשמה" },
     { word: "gymnastics", partOfSpeech: "noun", definition: "ספורט של תרגילים בגוף", example: "My sister does gymnastics twice a week.", exampleHe: "אחותי עושה התעמלות פעמיים בשבוע.", translation: "התעמלות" },
-    { word: "hairdresser", partOfSpeech: "noun", definition: "אדם שגוזר ומעצב שיער", example: "I have an appointment at the hairdresser's.", exampleHe: "יש לי תור אצל הספר.", translation: "ספר, מעצב שיער" },
+    { word: "hairdresser", partOfSpeech: "noun", definition: "אדם שגוזר ומעצב שיער", example: "The hairdresser cut my hair.", exampleHe: "הספר סיפר אותי.", translation: "ספר, מעצב שיער" },
     { word: "hammer", partOfSpeech: "noun", definition: "כלי להכות בו מסמרים", example: "He used a hammer to put the nail in the wall.", exampleHe: "הוא השתמש בפטיש כדי לתקוע את המסמר בקיר.", translation: "פטיש" },
     { word: "handshake", partOfSpeech: "noun", definition: "כשאנשים לוחצים ידיים", example: "The two men ended the meeting with a handshake.", exampleHe: "שני הגברים סיימו את הפגישה בלחיצת יד.", translation: "לחיצת יד" },
     { word: "handwriting", partOfSpeech: "noun", definition: "הדרך שבה אדם כותב", example: "Her handwriting is very clear.", exampleHe: "כתב היד שלה ברור מאוד.", translation: "כתב יד" },

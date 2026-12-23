@@ -6,6 +6,8 @@ describe("content-text", () => {
     it.each([
       { name: "a single word", text: "My house is big.", word: "house", form: "house" },
       { name: "a regular inflection", text: "The baby cried.", word: "cry", form: "cried" },
+      { name: "an abbreviation with dots", text: "School starts at eight a.m.", word: "a.m.", form: "a.m." },
+      { name: "an accented word", text: "We have tea at the café.", word: "café", form: "café" },
       { name: "a past tense of a word ending in e", text: "The balloon exploded.", word: "explode", form: "exploded" },
       { name: "a phrase as written", text: "I wake up at seven.", word: "wake up", form: "wake up" },
       { name: "a phrase with an inflected first word", text: "They are still waiting for the bus.", word: "wait for", form: "waiting for" },
