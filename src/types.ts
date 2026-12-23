@@ -239,4 +239,5 @@ export type Screen =
   | "calendar"
   | "missions"
   | "memorize"
-  | "exam";
+  | "exam"
+  | "leveltest";
