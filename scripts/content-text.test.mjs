@@ -37,6 +37,13 @@ describe("applyInflection", () => {
   it.each([
     ["ed", "drive", "drove"],
     ["ed", "drop", "dropped"],
+    ["ed", "misunderstand", "misunderstood"],
+    ["ed", "overhear", "overheard"],
+    ["ed", "withdraw", "withdrew"],
+    ["ed", "flee", "fled"],
+    ["ed", "kneel", "knelt"],
+    ["ed", "spin", "spun"],
+    ["ed", "broadcast", "broadcast"],
     ["ed", "permit", "permitted"],
     ["ed", "extol", "extolled"],
     ["ing", "extol", "extolling"],

@@ -59,6 +59,8 @@ const IRREGULAR_PAST = {
   sew: "sewed", shake: "shook", shine: "shone", shut: "shut", sing: "sang", sit: "sat", spill: "spilled",
   spread: "spread", stand: "stood", steal: "stole", stick: "stuck", strike: "struck", swim: "swam",
   swing: "swung", tear: "tore", throw: "threw", wake: "woke", wear: "wore", lay: "laid",
+  misunderstand: "misunderstood", overhear: "overheard", withdraw: "withdrew", flee: "fled", kneel: "knelt",
+  spin: "spun", broadcast: "broadcast",
 };
 
 const LATIN_PLURALS = { phenomenon: "phenomena", criterion: "criteria" };
