@@ -1,6 +1,11 @@
 import { describe, it, expect } from "vitest";
 import tests from "./offline/level-test.json";
-import { hasLevelTest, LEVEL_TEST_LEVELS, loadLevelTest, passMark } from "./levelTest";
+import {
+  hasLevelTest,
+  LEVEL_TEST_LEVELS,
+  loadLevelTest,
+  passMark,
+} from "./levelTest";
 
 describe("levelTest", () => {
   it("lists exactly the levels the generated file has", () => {
@@ -18,7 +23,8 @@ describe("levelTest", () => {
   it.each([
     { level: "A1", has: true },
     { level: "A2", has: true },
-    { level: "B1", has: false },
+    { level: "B1", has: true },
+    { level: "B2", has: false },
   ] as const)("hasLevelTest($level) is $has", ({ level, has }) => {
     expect(hasLevelTest(level)).toBe(has);
   });
@@ -29,6 +35,6 @@ describe("levelTest", () => {
       expect(questions?.length).toBe(20);
       expect(new Set(questions?.map((q) => q.question)).size).toBe(20);
     }
-    expect(await loadLevelTest("B1")).toBeNull();
+    expect(await loadLevelTest("B2")).toBeNull();
   });
 });
