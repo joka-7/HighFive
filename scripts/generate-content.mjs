@@ -287,6 +287,16 @@ function hebrewSentence(w, level, templateIndex = 0) {
   return fallbacks[templateIndex % fallbacks.length](w);
 }
 
+/**
+ * Hebrew for the gap in `englishSentence(w, templateIndex)`: the example's
+ * translation, or just the missing word's for a template sentence, whose
+ * assembled Hebrew (FALLBACK_HE) doesn't conjugate.
+ */
+function sentenceHe(w, level, templateIndex) {
+  if (englishSentence(w, templateIndex) !== w.example) return `המילה החסרה: ${w.translation}`;
+  return enrichWord(w, level).exampleHe ?? null;
+}
+
 function sentenceForWord(w, level, templateIndex = 0) {
   return englishSentence(w, templateIndex);
 }
@@ -329,7 +339,10 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
     lemmaOf.set(shown, d);
     return shown;
   });
-  return mcq(
+  // Distractors are random words, several of which often fit the gap; the
+  // sentence's Hebrew is what leaves one right answer.
+  const hintHe = sentenceHe(w, level, templateIndex);
+  const question = mcq(
     rng,
     `Choose the right word: "${sentence}"${hintSuffix}`,
     form,
@@ -341,6 +354,7 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
       optionHe: (opt) => wordTranslation(lemmaOf.get(opt) ?? opt, today, bank),
     },
   );
+  return hintHe ? { ...question, hintHe } : question;
 }
 
 function uniqueExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, startTemplate,
