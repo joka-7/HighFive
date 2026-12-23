@@ -59,7 +59,7 @@ export const MORE_WORDS22 = {
     { word: "signature", partOfSpeech: "noun", definition: "השם שכותבים בכתב יד", example: "I need your signature here.", exampleHe: "אני צריך את החתימה שלך כאן.", translation: "חתימה" },
     { word: "skin", partOfSpeech: "noun", definition: "הכיסוי החיצוני של הגוף", example: "The sun can hurt your skin.", exampleHe: "השמש יכולה לפגוע בעור שלך.", translation: "עור" },
     { word: "skyscraper", partOfSpeech: "noun", definition: "בניין גבוה מאוד", example: "There are many skyscrapers in New York.", exampleHe: "יש הרבה גורדי שחקים בניו יורק.", translation: "גורד שחקים" },
-    { word: "sleeve", partOfSpeech: "noun", definition: "החלק של החולצה על הזרוע", example: "He rolled up his sleeves and started to work.", exampleHe: "הוא פשל שרוולים והתחיל לעבוד.", translation: "שרוול" },
+    { word: "sleeve", partOfSpeech: "noun", definition: "החלק של החולצה על הזרוע", example: "He rolled up his sleeves and started to work.", exampleHe: "הוא הפשיל שרוולים והתחיל לעבוד.", translation: "שרוול" },
     { word: "slope", partOfSpeech: "noun", definition: "משטח משופע", example: "We walked up the steep slope.", exampleHe: "עלינו במדרון התלול.", translation: "מדרון" },
     { word: "smoker", partOfSpeech: "noun", definition: "אדם שמעשן סיגריות", example: "He stopped being a smoker last year.", exampleHe: "הוא הפסיק להיות מעשן בשנה שעברה.", translation: "מעשן" },
     { word: "sneeze", partOfSpeech: "noun", definition: "פליטת אוויר חזקה מהאף", example: "She gave a big sneeze.", exampleHe: "היא התעטשה התעטשות גדולה.", translation: "התעטשות" },
