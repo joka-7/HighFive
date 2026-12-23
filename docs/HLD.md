@@ -301,6 +301,7 @@ The 205 B2 speaking rounds (`b2-speaking.mjs`, one per grammar lesson) are writt
 
 The C1 grammar syllabus (`scripts/content/c1-grammar.mjs`) is written for 205 days, five lessons a
 week over 41 weeks, using only words a C1 learner knows (`check-curated.mjs C1 --lessons`).
+The 205 C1 speaking rounds (`c1-speaking.mjs`, one per grammar lesson) are written too.
 
 C1 is being built the same way. CEFR-J has no C1 list, so `scripts/content/wordbank-extra29.mjs`
 holds 773 C1 words written for the level (formal and academic verbs, adjectives, nouns and adverbs

@@ -179,6 +179,8 @@ HighFive/
 │   │   ├── c1-grammar.mjs
 │   │   ├── c1-grammar.test.mjs
 │   │   ├── c1-order.mjs
+│   │   ├── c1-speaking.mjs
+│   │   ├── c1-speaking.test.mjs
 │   │   ├── b2-speaking.mjs
 │   │   ├── b2-speaking.test.mjs
 │   │   ├── banks.mjs
