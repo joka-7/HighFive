@@ -81,7 +81,6 @@ export const MORE_WORDS21 = {
     { word: "lightning", partOfSpeech: "noun", definition: "אור חזק בשמיים בזמן סערה", example: "We saw lightning and then heard thunder.", exampleHe: "ראינו ברק ואז שמענו רעם.", translation: "ברק" },
     { word: "loaf", partOfSpeech: "noun", definition: "לחם שלם", example: "He bought a loaf of bread.", exampleHe: "הוא קנה כיכר לחם.", translation: "כיכר" },
     { word: "log", partOfSpeech: "noun", definition: "חתיכת עץ עבה", example: "We put a log on the fire.", exampleHe: "שמנו בול עץ על האש.", translation: "גזע, בול עץ" },
-    { word: "lorry", partOfSpeech: "noun", definition: "רכב גדול להובלת סחורות", example: "A lorry blocked the road.", exampleHe: "משאית חסמה את הכביש.", translation: "משאית" },
     { word: "lottery", partOfSpeech: "noun", definition: "משחק שבו זוכים בכסף במזל", example: "He won a lot of money in the lottery.", exampleHe: "הוא זכה בהרבה כסף בהגרלה.", translation: "הגרלה, לוטו" },
     { word: "luxury", partOfSpeech: "noun", definition: "דבר יקר ונהדר שלא חייבים", example: "They stayed in a luxury hotel.", exampleHe: "הם התארחו במלון יוקרה.", translation: "מותרות, יוקרה" },
     { word: "magician", partOfSpeech: "noun", definition: "אדם שעושה קסמים", example: "The magician pulled a rabbit out of a hat.", exampleHe: "הקוסם הוציא ארנב מתוך כובע.", translation: "קוסם" },

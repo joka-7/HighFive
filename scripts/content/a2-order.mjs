@@ -20,7 +20,7 @@ export const A2_ORDER = [
   {
     theme: "Describing words 1",
     themeHe: "מילות תיאור 1",
-    words: ["different","enough","busy","afraid","careful","ready","able","sure","real","true","possible","impossible","free","full","empty","dirty","local","lucky","favourite","funny","terrible","perfect","special","several","various","certain","alone","comfortable","uncomfortable","acceptable","basic","clear"],
+    words: ["different","enough","busy","afraid","careful","ready","able","sure","real","true","possible","impossible","free","full","empty","dirty","local","lucky","favorite","funny","terrible","perfect","special","several","various","certain","alone","comfortable","uncomfortable","acceptable","basic","clear"],
   },
   {
     theme: "Describing words 2",
@@ -50,7 +50,7 @@ export const A2_ORDER = [
   {
     theme: "Rooms & furniture",
     themeHe: "חדרים ורהיטים",
-    words: ["apartment","basement","balcony","armchair","bookcase","bookshelf","cupboard","curtain","drawer","furniture","garage","upstairs","downstairs","fence","gate","corner","elevator","escalator","stove","oven","refrigerator","pillow","bulb","heating","pot","pan","mug","napkin","dust","rent","clean","cleaner","tidy","messy","washing machine","alarm clock","tap","stair","screw","pile"],
+    words: ["basement","balcony","armchair","bookcase","bookshelf","cupboard","curtain","drawer","furniture","garage","upstairs","downstairs","fence","gate","corner","elevator","escalator","stove","oven","refrigerator","pillow","bulb","heating","pot","pan","mug","napkin","dust","rent","clean","cleaner","tidy","messy","washing machine","alarm clock","tap","stair","screw","pile"],
   },
   {
     theme: "Cooking",
@@ -95,7 +95,7 @@ export const A2_ORDER = [
   {
     theme: "People & relationships",
     themeHe: "אנשים ומערכות יחסים",
-    words: ["adult","teenager","teenage","elderly","female","citizen","couple","member","neighbour","neighbourhood","passenger","stranger","tourist","traveler","visitor","winner","learner","speaker","dancer","queen","enemy","friendship","childhood","grandchild","granddaughter","grandson","marry","wedding","anniversary","reunion","kiss","hug","invite","introduce","surname","first name","native","nation","national","crowd","crowded","host","bride","orphan","granny","granddad","psychologist","schoolchild","pal","youth"],
+    words: ["adult","teenager","teenage","elderly","female","citizen","couple","member","neighbor","neighborhood","passenger","stranger","tourist","traveler","visitor","winner","learner","speaker","dancer","queen","enemy","friendship","childhood","grandchild","granddaughter","grandson","marry","wedding","anniversary","reunion","kiss","hug","invite","introduce","surname","first name","native","nation","national","crowd","crowded","host","bride","orphan","granny","granddad","psychologist","schoolchild","pal","youth"],
   },
   {
     theme: "Jobs",

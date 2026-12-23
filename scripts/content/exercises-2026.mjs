@@ -18,8 +18,8 @@ export const GRAMMAR_2026 = {
     { before: "Little ", after: " that the party was for him.", correct: "did he know", wrong: ["he knew", "he did know", "knew he"] },
     { before: "Seldom ", after: " late for a meeting.", correct: "is she", wrong: ["she is", "she being", "does she is"] },
     { before: "No sooner ", after: " the lights than the music started.", correct: "had they turned off", wrong: ["they had turned off", "they turned off", "did they turned off"] },
-    { before: "Only after the storm ", after: " how much damage it had caused.", correct: "did we realise", wrong: ["we realised", "we did realise", "realised we"] },
-    { before: "Not until the end of the film ", after: " the truth.", correct: "did I understand", wrong: ["I understood", "I did understand", "understood I"] },
+    { before: "Only after the storm ", after: " how much damage it had caused.", correct: "did we realize", wrong: ["we realized", "we did realize", "realized we"] },
+    { before: "Not until the end of the movie ", after: " the truth.", correct: "did I understand", wrong: ["I understood", "I did understand", "understood I"] },
   ],
   participleClauses: [
     { before: "", after: " her homework, she went out to play.", correct: "Having finished", wrong: ["Finished", "Having finish", "To have finish"] },
@@ -34,12 +34,12 @@ export const GRAMMAR_2026 = {
   reportingVerbs: [
     { before: "Researchers ", after: " the decline in attention span to screen time.", correct: "attribute", wrong: ["blame", "explain", "suggest"] },
     { before: "The minister ", after: " that mistakes had been made.", correct: "acknowledged", wrong: ["attributed", "urged", "advocated"] },
-    { before: "She ", after: " the students to start revising early.", correct: "urged", wrong: ["suggested", "acknowledged", "emphasised"] },
-    { before: "The report ", after: " the importance of sleep for learning.", correct: "emphasises", wrong: ["urges", "alleges", "attributes"] },
+    { before: "She ", after: " the students to start revising early.", correct: "urged", wrong: ["suggested", "acknowledged", "emphasized"] },
+    { before: "The report ", after: " the importance of sleep for learning.", correct: "emphasizes", wrong: ["urges", "alleges", "attributes"] },
     { before: "Many experts ", after: " a shorter school day.", correct: "advocate", wrong: ["insist", "allege", "attribute"] },
     { before: "The newspaper ", after: " that the company had hidden the problem.", correct: "alleged", wrong: ["advocated", "urged", "attributed"] },
     { before: "He ", after: " having broken the window.", correct: "denied", wrong: ["refused", "urged", "attributed"] },
-    { before: "The teacher ", after: " us of the deadline.", correct: "reminded", wrong: ["remembered", "emphasised", "advocated"] },
+    { before: "The teacher ", after: " us of the deadline.", correct: "reminded", wrong: ["remembered", "emphasized", "advocated"] },
   ],
   subjunctive: [
     { before: "It is essential that every student ", after: " the form.", correct: "complete", wrong: ["to complete", "completed", "will complete"] },
@@ -63,7 +63,7 @@ export const GRAMMAR_2026 = {
   ],
   modalsDeduction: [
     { before: "They ", after: " missed the announcement; otherwise they would have arrived on time.", correct: "must have", wrong: ["must", "should", "can have"] },
-    { before: "She ", after: " at home yesterday; I saw her at the cinema.", correct: "can't have been", wrong: ["must have been", "must be", "might be"] },
+    { before: "She ", after: " at home yesterday; I saw her at the movie theater.", correct: "can't have been", wrong: ["must have been", "must be", "might be"] },
     { before: "You ", after: " told me earlier! Now it's too late.", correct: "should have", wrong: ["must have", "might", "can"] },
     { before: "The ground is wet. It ", after: " during the night.", correct: "must have rained", wrong: ["must rain", "should rain", "can't rain"] },
     { before: "I'm not sure where my keys are. I ", after: " them at work.", correct: "might have left", wrong: ["must leave", "should leave", "can have left"] },
@@ -94,7 +94,16 @@ export const GRAMMAR_2026_RULES = {
   collocations: "צירופים קבועים (collocations) הם מילים שבאות יחד באופן טבעי: pose a threat, play a role, take sth for granted. לומדים אותם כיחידה אחת.",
 };
 
-const q = (question, questionHe, options, correctIndex, explanation) => ({ question, questionHe, options, correctIndex, explanation });
+// `requires` names words the question tests that its text doesn't quote; the quiz
+// shows it only once they are taught.
+const q = (question, questionHe, options, correctIndex, explanation, requires) => ({
+  question,
+  questionHe,
+  options,
+  correctIndex,
+  explanation,
+  ...(requires ? { requires } : {}),
+});
 
 export const SKILL_QUIZ_2026 = {
   A1: [
@@ -103,8 +112,8 @@ export const SKILL_QUIZ_2026 = {
     q('In which sentence does "well" mean "בקו הבריאות"?', 'באיזה משפט "well" פירושו "בקו הבריאות"?', ["She sings well.", "He did the job well.", "Well, let's start.", "I don't feel well today."], 3, "I don't feel well = אני לא מרגיש טוב. בשאר: well = היטב, או מילת פתיחה."),
     q('In which sentence does "letter" mean "מכתב"?', 'באיזה משפט "letter" פירושו "מכתב"?', ["I wrote a letter to my cousin.", "A is the first letter.", "Write each letter on the line.", "This word has five letters."], 0, "write a letter to sb = לכתוב מכתב. בשאר letter = אות."),
     q('In which sentence does "grade" mean "ציון"?', 'באיזה משפט "grade" פירושו "ציון"?', ["She is in sixth grade.", "I got a good grade on the test.", "The sixth grade went on a trip.", "Which grade is your brother in?"], 1, "a good grade = ציון טוב. בשאר grade = כיתה."),
-    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["I am waiting to the bus.", "I am waiting the bus to.", "I am waiting for the bus.", "I am wait for the bus."], 2, "wait for = לחכות ל-, תמיד עם for."),
-    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["She is interested at music.", "She is interesting in music.", "She interested in music.", "She is interested in music."], 3, "interested in = מתעניין ב-, תמיד עם in."),
+    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["I am waiting to the bus.", "I am waiting the bus to.", "I am waiting for the bus.", "I am wait for the bus."], 2, "wait for = לחכות ל-, תמיד עם for.", ["wait"]),
+    q("Choose the correct sentence.", "בחרו את המשפט הנכון.", ["She is interested at music.", "She is interesting in music.", "She interested in music.", "She is interested in music."], 3, "interested in = מתעניין ב-, תמיד עם in.", ["interested"]),
     q('In which sentence does "smart" mean "אלגנטי"?', 'באיזה משפט "smart" פירושו "אלגנטי"?', ["He is a smart student.", "You look smart in that dress.", "That was a smart idea.", "Dogs are smart animals."], 1, "look smart = להיראות אלגנטי. בשאר smart = חכם."),
   ],
   A2: [
@@ -113,7 +122,7 @@ export const SKILL_QUIZ_2026 = {
     q('Which phrase completes the sentence: "The doctors will ___ the test today."', 'איזה צירוף משלים את המשפט: "The doctors will ___ the test today."?', ["carry away", "look after", "carry out", "break down"], 2, "carry out = לבצע; carry on = להמשיך."),
     q('Choose the right word: "I\'m looking forward ___ the holiday."', 'איזו מילה משלימה את המשפט: "I\'m looking forward ___ the holiday."?', ["for", "after", "at", "to"], 3, "look forward to = לצפות ל-, תמיד עם to."),
     q('In which sentence does "case" mean "מזוודה"?', 'באיזה משפט "case" פירושו "מזוודה"?', ["In that case, let's go.", "He carried a heavy case to the train.", "It was a strange case.", "In any case, call me."], 1, "carry a heavy case = לסחוב מזוודה כבדה. בשאר case = מקרה."),
-    q('In which sentence does "coach" mean "אוטובוס"?', 'באיזה משפט "coach" פירושו "אוטובוס"?', ["We went to Eilat by coach.", "Our coach shouted at the team.", "The coach trains us every day.", "She is a good tennis coach."], 0, "by coach = באוטובוס בין-עירוני. בשאר coach = מאמן."),
+    q('In which sentence does "coach" mean "אוטובוס"?', 'באיזה משפט "coach" פירושו "אוטובוס"?', ["We went to Eilat by bus.", "Our coach shouted at the team.", "The coach trains us every day.", "She is a good tennis coach."], 0, "by bus = באוטובוס בין-עירוני. בשאר coach = מאמן."),
     q('Choose the right word: "She is a great ___ and sings every day."', 'איזו מילה משלימה את המשפט: "She is a great ___ and sings every day."?', ["sing", "song", "singer", "sang"], 2, "singer = זמר (אדם). sing (v) → singer (n); song = שיר."),
     q('Which sentence means "זה לא משנה"?', 'איזה משפט פירושו "זה לא משנה"?', ["It doesn't mind.", "It doesn't matter.", "It isn't matter.", "It doesn't care."], 1, "It doesn't matter = זה לא משנה."),
     q("Which word is spelled correctly?", "איזו מילה כתובה נכון?", ["pronounciation", "pronuncation", "pronunciation", "prononciation"], 2, "pronounce נכתב עם ou (pro-NOUNCE), אבל pronunciation בלי o (pro-NUN-ciation)."),
@@ -135,7 +144,7 @@ export const SKILL_QUIZ_2026 = {
     q('Choose the right word: "After the ___, they sold the house."', 'איזו מילה משלימה את המשפט: "After the ___, they sold the house."?', ["divorced", "divorcing", "divorces", "divorce"], 3, "אחרי the צריך שם עצם ביחיד: divorce (גירושין). divorce (n) → divorced (adj)."),
     q('Choose the right word: "Be careful, the soup is ___ hot."', 'איזו מילה משלימה את המשפט: "Be careful, the soup is ___ hot."?', ["boiling", "boiled", "boil", "boils"], 0, "boiling hot = רותח. boiled = מבושל במים."),
     q('In which sentence does "deck" mean "סיפון"?', 'באיזה משפט "deck" פירושו "סיפון"?', ["She shuffled the deck of cards.", "He bought a new deck of cards.", "We stood on the deck of the ship.", "Deal the cards from the deck."], 2, "the deck of the ship = סיפון. בשאר deck = חפיסת קלפים."),
-    q('Choose the right word: "It is ___ that the match will be cancelled."', 'איזו מילה משלימה את המשפט: "It is ___ that the match will be cancelled."?', ["probably", "probable", "probability", "probabilities"], 1, "It is probable that = סביר ש- (שם תואר אחרי is). probably הוא תואר הפועל."),
+    q('Choose the right word: "It is ___ that the match will be canceled."', 'איזו מילה משלימה את המשפט: "It is ___ that the match will be canceled."?', ["probably", "probable", "probability", "probabilities"], 1, "It is probable that = סביר ש- (שם תואר אחרי is). probably הוא תואר הפועל."),
     q('Choose the right word: "The new law will ___ thousands of families."', 'איזו מילה משלימה את המשפט: "The new law will ___ thousands of families."?', ["effect", "affection", "effective", "affect"], 3, "אחרי will צריך פועל: affect (להשפיע על). effect כפועל פירושו לחולל (effect change), ובדרך כלל הוא שם עצם (השפעה)."),
     q('In which sentence does "range" mean "רכס"?', 'באיזה משפט "range" פירושו "רכס"?', ["The shop has a wide range of shoes.", "We hiked across the mountain range.", "Prices range from 10 to 50 shekels.", "The age range is 12 to 15."], 1, "a mountain range = רכס הרים. בשאר range = טווח או מגוון."),
     q('Which phrase completes the sentence: "Use an eraser to ___ the mistake."', 'איזה צירוף משלים את המשפט: "Use an eraser to ___ the mistake."?', ["rub out", "rub in", "run out", "put out"], 0, "rub out = למחוק בעזרת מחק."),

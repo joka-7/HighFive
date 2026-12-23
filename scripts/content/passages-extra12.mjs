@@ -321,8 +321,8 @@ export const MORE_READINGS12 = {
       ],
     ),
     R(
-      "The Football Shoes (נעלי הכדורגל)",
-      "I need new shoes for football. My old shoes are too small and they have holes. My father takes me to the sports shop. I choose black shoes with a red line on the side.",
+      "The Soccer Shoes (נעלי הכדורגל)",
+      "I need new shoes for soccer. My old shoes are too small and they have holes. My father takes me to the sports shop. I choose black shoes with a red line on the side.",
       "אני צריך נעליים חדשות לכדורגל. הנעליים הישנות שלי קטנות מדי ויש בהן חורים. אבא שלי לוקח אותי לחנות הספורט. אני בוחר נעליים שחורות עם פס אדום בצד.",
       [
         g("hole", "noun", "פתח קטן", "My shoes have holes.", "חור"),
@@ -638,7 +638,7 @@ export const MORE_READINGS12 = {
         g("teach", "verb", "ללמד", "He teaches me a game.", "ללמד"),
       ],
       [
-        q("What do they play?", "במה הם משחקים?", ["Cards", "Football", "Tennis", "Basketball"], ["קלפים", "כדורגל", "טניס", "כדורסל"], 0, "כתוב 'play cards'."),
+        q("What do they play?", "במה הם משחקים?", ["Cards", "soccer", "Tennis", "Basketball"], ["קלפים", "כדורגל", "טניס", "כדורסל"], 0, "כתוב 'play cards'."),
         q("Who wins the second game?", "מי מנצח במשחק השני?", ["The writer", "The grandfather", "The mother", "A friend"], ["הכותב", "הסבא", "האמא", "חבר"], 0, "כתוב 'I win the second'."),
       ],
     ),
@@ -827,15 +827,15 @@ export const MORE_LISTENINGS12 = {
       "בית הספר שלי גדול וישן. יש בו שתי קומות וחצר רחבה. יש ספרייה וגינה קטנה. יש לי עשרים חברים לכיתה. אני אוהב מאוד את בית הספר שלי.",
       [
         q("How many floors does the school have?", "כמה קומות יש לבית הספר?", ["Two", "One", "Three", "Five"], ["שתיים", "אחת", "שלוש", "חמש"], 0, "נאמר 'two floors'."),
-        q("What is in the school?", "מה יש בבית הספר?", ["A library and a garden", "A pool", "A cinema", "A shop"], ["ספרייה וגינה", "בריכה", "קולנוע", "חנות"], 0, "נאמר 'a library and a small garden'."),
+        q("What is in the school?", "מה יש בבית הספר?", ["A library and a garden", "A pool", "A movie theater", "A shop"], ["ספרייה וגינה", "בריכה", "קולנוע", "חנות"], 0, "נאמר 'a library and a small garden'."),
       ],
     ),
     L(
-      "This is my Wednesday. I get up at seven. School starts at eight and ends at one. After school I do my homework. At four I play football. At eight I go to bed.",
+      "This is my Wednesday. I get up at seven. School starts at eight and ends at one. After school I do my homework. At four I play soccer. At eight I go to bed.",
       "זה יום רביעי שלי. אני קם בשבע. בית הספר מתחיל בשמונה ונגמר באחת. אחרי בית הספר אני עושה שיעורי בית. בארבע אני משחק כדורגל. בשמונה אני הולך לישון.",
       [
         q("When does school end?", "מתי בית הספר נגמר?", ["At one", "At eight", "At four", "At seven"], ["באחת", "בשמונה", "בארבע", "בשבע"], 0, "נאמר 'ends at one'."),
-        q("What does he do at four?", "מה הוא עושה בארבע?", ["He plays football", "He does homework", "He goes to bed", "He eats"], ["הוא משחק כדורגל", "הוא עושה שיעורי בית", "הוא הולך לישון", "הוא אוכל"], 0, "נאמר 'At four I play football'."),
+        q("What does he do at four?", "מה הוא עושה בארבע?", ["He plays soccer", "He does homework", "He goes to bed", "He eats"], ["הוא משחק כדורגל", "הוא עושה שיעורי בית", "הוא הולך לישון", "הוא אוכל"], 0, "נאמר 'At four I play soccer'."),
       ],
     ),
     L(
@@ -1063,11 +1063,11 @@ export const MORE_LISTENINGS12 = {
       ],
     ),
     L(
-      "Hello, can I speak to Dan, please? He is not here? Okay. Please tell him that his friend called. We play football on Sunday at four. He knows the place. Thank you. Goodbye.",
+      "Hello, can I speak to Dan, please? He is not here? Okay. Please tell him that his friend called. We play soccer on Sunday at four. He knows the place. Thank you. Goodbye.",
       "שלום, אפשר לדבר עם דן, בבקשה? הוא לא כאן? בסדר. בבקשה תגיד לו שהחבר שלו התקשר. אנחנו משחקים כדורגל ביום ראשון בארבע. הוא מכיר את המקום. תודה. להתראות.",
       [
         q("Who does the speaker want to talk to?", "עם מי הדובר רוצה לדבר?", ["Dan", "The teacher", "The mother", "A doctor"], ["דן", "המורה", "האמא", "רופא"], 0, "נאמר 'speak to Dan'."),
-        q("When do they play football?", "מתי הם משחקים כדורגל?", ["On Sunday at four", "On Monday at five", "On Friday", "Tomorrow at six"], ["ביום ראשון בארבע", "ביום שני בחמש", "ביום שישי", "מחר בשש"], 0, "נאמר 'on Sunday at four'."),
+        q("When do they play soccer?", "מתי הם משחקים כדורגל?", ["On Sunday at four", "On Monday at five", "On Friday", "Tomorrow at six"], ["ביום ראשון בארבע", "ביום שני בחמש", "ביום שישי", "מחר בשש"], 0, "נאמר 'on Sunday at four'."),
       ],
     ),
     L(
