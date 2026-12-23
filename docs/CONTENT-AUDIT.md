@@ -103,7 +103,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A2 | 1074 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
 | B2 | 1049 | 1.7× | 212 | 1879 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
-| C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| C1 | 1030 | 1.8× | 216 | 1792 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 696 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
@@ -118,7 +118,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | A2 | 827 | 227 | 0 | 0 | 20 |
 | B1 | 823 | 197 | 0 | 21 | 28 |
 | B2 | 839 | 120 | 0 | 18 | 72 |
-| C1 | 34 | 79 | 0 | 8 | 137 |
+| C1 | 133 | 229 | 0 | 74 | 594 |
 | C2 | 27 | 10 | 0 | 1 | 199 |
 
 ### A1
@@ -148,8 +148,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 ### C1
 
 - **Two or more levels harder:** none
-- **Two or more levels easier:** nevertheless (B1), constitute (B1), vague (B1), prominent (B1), inevitable (B1), nonetheless (B1), diligent (B1), compound (B1)
-- **In neither list:** undermine, advocate, discrepancy, mitigate, prevalent, viable, underlying, intricate, explicit, empower, predominant, subsequent, albeit, deteriorate, discern, arbitrary, cumbersome, feasible, futile, mundane, obsolete, stark, tangible, threshold, unprecedented, ambivalent, conducive, discreet, exemplify, prerequisite, nuanced, scrupulous, adamant, akin, astute, bleak, cohesive, conspicuous, contentious, copious, culminate, curtail, disparity, exacerbate, imminent, lucid, pragmatic, entail, erode, foster, gauge, implicit, incremental, irrespective, juncture, manifest, offset, onset, overt, poignant, preclude, presume, reciprocal, aloof, amenable, belated, circumvent, contend, covert, culpable, debunk, deplete, deride, despondent, divulge, elicit, equitable, abate, abstain, acquiesce, affable, affinity, ambivalence, amiable, antecedent, apathy, appease, arbiter, assuage, attune, cordial, discord, condescend, confound, contemplate, cumulative, empirical, erratic, exemplary, accentuate, admonish, appraise, ascribe, delineate, extrapolate, instigate, necessitate, supplant, discernible, staunch, tenable, unwarranted, verbose, affront, aftermath, caveat, leverage, influx, shortfall, accolade, amass, anecdote, apex, avert, backlash, belie, blatant, caustic, censure, chronic, coerce, constrain, contingency, converge, corollary, covet, decry
+- **Two or more levels easier:** constitute (B1), compound (B1), complement (B1), deprive (B1), dissolve (B1), enrich (B1), govern (B1), harness (B1), illuminate (B1), impair (B1), modify (B1), negotiate (B1), oppress (B1), proclaim (B1), promote (B1), pursue (A2), reproduce (B1), restore (B1), safeguard (B1), secure (B1), trigger (B1), unify (B1), harbor (B1), mourn (B1), outweigh (B1), wither (B1), vague (B1), prominent (B1), inevitable (B1), diligent (B1), notorious (B1), overwhelming (B1), precise (A2), thorough (B1), tremendous (B1), dogged (A1), mere (B1), vivid (B1), nevertheless (B1), nonetheless (B1), briefly (B1), extensively (B1), intentionally (B1), largely (B1), merely (B1), normally (B1), occasionally (B1), primarily (B1), roughly (A2), simultaneously (B1), supposedly (B1), appetite (B1), avenue (B1), burden (B1), consumption (B1), curriculum (B1), democracy (B1), devotion (B1), ecosystem (B1), essence (B1), formula (B1), glimpse (B1), harmony (A2), insight (B1), invasion (B1), limitation (B1), misery (B1), motive (B1), narrative (B1), oppression (B1), prejudice (B1), significance (B1), strategy (A2), syndrome (B1)
+- **In neither list:** undermine, advocate, mitigate, deteriorate, discern, exemplify, culminate, curtail, exacerbate, entail, erode, foster, gauge, manifest, offset, preclude, presume, circumvent, contend, debunk, deplete, deride, divulge, elicit, abate, abstain, acquiesce, appease, assuage, attune, condescend, confound, contemplate, accentuate, admonish, appraise, ascribe, delineate, extrapolate, instigate, necessitate, supplant, amass, avert, belie, coerce, constrain, converge, covet, decry, capitalize, catalyze, configure, convene, diagnose, dictate, enact, escalate, forge, impart, inflict, infuse, initiate, intensify, intervene, legitimize, marginalize, mobilize, nurture, orchestrate, overhaul, pervade, pledge, preside, procure, propagate, propel, rectify, redefine, reiterate, rescind, restrain, revoke, segregate, simulate, sever, stagnate, subdue, surpass, sway, synthesize, thrive, uphold, waive, withhold, withstand, arbitrate, decipher, decode, dwindle, empower, enlighten, entrench, fortify, ignite, incite, infiltrate, inundate, meander, nullify, obstruct, precipitate, predispose, pry, quell, recoup, regress, reinstate, relish, reprimand, retaliate, smother, spearhead, stifle, subvert, surmount, swindle, thwart, tout, transcend, usurp, vilify, whittle, wield, wrestle, aggravate, berate, concoct, cower, debilitate, decimate, defer, deplore, dispel, eavesdrop, emanate, encroach, endow, ensue, enthrall, eradicate, evade, exasperate, flaunt, foil, forgo, frustrate, gloat, grapple, hoard, impinge, impoverish, inaugurate, ingrain, intercept, intimidate, lurk, meddle, misconstrue, obliterate, ostracize, pacify, pamper, partake, pester, plunder, prune, ratify, rekindle, renounce, rummage, savor, scavenge, sidestep, slander, smolder, snub, stunt, subjugate, tamper, tarnish, unearth, unleash, vanquish, vex, wade, waver, prevalent, viable, underlying, intricate, explicit, predominant, subsequent, arbitrary, cumbersome, feasible, futile, mundane, obsolete, stark, tangible, unprecedented, ambivalent, conducive, discreet, nuanced, scrupulous, adamant, akin, astute, bleak, cohesive, conspicuous, contentious, copious, imminent, lucid, pragmatic, implicit, incremental, irrespective, overt, poignant, reciprocal, aloof, amenable, belated, covert, culpable, despondent, equitable, affable, amiable, cordial, cumulative, empirical, erratic, exemplary, discernible, staunch, tenable, unwarranted, verbose, blatant, caustic, chronic, abrupt, blunt, boisterous, brittle, charismatic, complacent, concise, cryptic, dormant, dubious, enigmatic, equivalent, erroneous, eventual, extravagant, fallacious, fertile, flagrant, frail, gratuitous, gregarious, gullible, illicit, immune, impending, implausible, inadvertent, incessant, incidental, incompatible, inconsistent, indigenous, inept, infamous, inhibited, innocuous, insatiable, insolent, intangible, intermittent, interminable, invaluable, irrelevant, jovial, judicious, lavish, lenient, lethal, literate, lofty, lukewarm, miserly, momentous, nominal, oblivious, obstinate, ominous, outspoken, parallel, perennial, perilous, pivotal, prudent, quaint, rampant, random, replete, reputable, restrained, reticent, rigid, skeptical, shrewd, sluggish, solemn, sparse, sporadic, sturdy, subjective, succinct, supreme, susceptible, tentative, unanimous, undeniable, unruly, unwieldy, urbane, vehement, vigilant, volatile, vulnerable, whimsical, wholesome, wretched, zealous, acrimonious, ailing, ambient, amicable, ardent, arid, audible, baffling, brazen, buoyant, cavalier, complicit, defiant, dejected, deplorable, destitute, devout, dexterous, diffident, dire, drastic, emphatic, exasperated, flamboyant, forthright, genial, glib, jubilant, mischievous, nimble, onerous, pensive, pristine, profuse, prosaic, resolute, rustic, savage, sinister, slender, sublime, sumptuous, venerable, albeit, arguably, chiefly, decidedly, explicitly, fundamentally, implicitly, inevitably, markedly, namely, objectively, overwhelmingly, partially, predominantly, purely, reportedly, respectively, seemingly, solely, strikingly, subsequently, undeniably, whereby, discrepancy, threshold, prerequisite, disparity, juncture, onset, affinity, ambivalence, antecedent, apathy, arbiter, discord, affront, aftermath, caveat, leverage, influx, shortfall, accolade, anecdote, apex, backlash, censure, contingency, corollary, allegiance, amendment, anarchy, asset, atrocity, audacity, backdrop, blueprint, censorship, charisma, clemency, cliche, clout, collateral, consortium, contention, convergence, critique, crux, deadlock, decadence, deception, delegation, delusion, denial, dependency, deterioration, dialect, diplomacy, discretion, dissent, doctrine, dominance, echelon, efficacy, embargo, empathy, entity, epidemic, erosion, espionage, expertise, facade, fervour, fiasco, fidelity, finesse, flair, flux, foresight, frenzy, friction, homage, hurdle, illusion, immunity, impasse, impetus, implementation, imprint, incidence, inclination, indicator, inequality, inertia, inhibition, integrity, intrigue, inventory, justification, kinship, legitimacy, liability, literacy, loophole, mandate, maxim, memoir, mentality, milestone, mindset, momentum, monopoly, morale, oasis, omission, opportunism, orthodoxy, oversight, patronage, peril, persona, pitfall, plight, pluralism, populace, prerogative, pretext, proficiency, prognosis, propensity, prowess, quandary, quota, rebuttal, rehabilitation, relevance, reliance, remnant, renaissance, reprieve, repercussion, reservoir, restraint, retribution, ripple, rivalry, sanction, scarcity, schism, solidarity, sovereignty, stagnation, stakeholder, standpoint, stigma, stimulus, successor, supremacy, sustenance, symmetry, synergy, tangent, tenant, tenure, trajectory, tribute, trivia, tumult, ultimatum, vanguard, velocity, viability, vigilance, void, vulnerability, wariness, whim, workload, zenith
 
 ### C2
 
@@ -168,7 +168,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | A2 | 430 | 10 | 1.2% | 1.2% |
 | B1 | 432 | 12.8 | 1% | 1.1% |
 | B2 | 413 | 14 | 0.2% | 1.8% |
-| C1 | 60 | 16 | 0.4% | 4.2% |
+| C1 | 416 | 15.2 | 0.1% | 2.3% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 
 ## Words above the learner's level
@@ -201,12 +201,12 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B2 | reading | 572 | 8 | conditional (1), crumb (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 571 | 15 | carpenter (2), unplug (2), blisters (1), descent (1), enormously (1), expire (1), gadgets (1), norms (1) |
 | B2 | speaking | 1800 | 2 | carpenter (1), conditional (1) |
-| C1 | word example | 258 | 0 | none |
+| C1 | word example | 1030 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
-| C1 | grammar question | 923 | 0 | none |
-| C1 | reading | 395 | 3 | automating (1), paradoxically (1), practitioners (1) |
-| C1 | listening | 395 | 3 | chronology (1), curator (1), fallacy (1), remit (1) |
-| C1 | speaking | 298 | 1 | merit (1) |
+| C1 | grammar question | 1054 | 0 | none |
+| C1 | reading | 572 | 5 | allotments (1), automating (1), echo (1), paradoxically (1), practitioners (1) |
+| C1 | listening | 574 | 4 | automate (1), automated (1), chronology (1), curator (1), scroll (1) |
+| C1 | speaking | 1793 | 0 | none |
 | C2 | word example | 237 | 0 | none |
 | C2 | daily quiz | 1825 | 0 | none |
 | C2 | grammar question | 1004 | 0 | none |
@@ -283,7 +283,7 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 | A2 | 414 |
 | B1 | 115 |
 | B2 | 69 |
-| C1 | 12 |
+| C1 | 142 |
 | C2 | 4 |
 
 ## Rules CI enforces

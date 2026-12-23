@@ -179,6 +179,11 @@ HighFive/
 │   │   ├── b2-speaking.mjs
 │   │   ├── b2-speaking.test.mjs
 │   │   ├── banks.mjs
+│   │   ├── c1-grammar.mjs
+│   │   ├── c1-grammar.test.mjs
+│   │   ├── c1-order.mjs
+│   │   ├── c1-speaking.mjs
+│   │   ├── c1-speaking.test.mjs
 │   │   ├── example-he.mjs
 │   │   ├── exercises-2026.mjs                    # 2026 B2–C1 grammar items and A1–B2 skill quiz questions (second meanings,…
 │   │   ├── level-overrides.mjs
@@ -206,6 +211,15 @@ HighFive/
 │   │   ├── passages-extra28.mjs
 │   │   ├── passages-extra29.mjs
 │   │   ├── passages-extra3.mjs
+│   │   ├── passages-extra30.mjs
+│   │   ├── passages-extra31.mjs
+│   │   ├── passages-extra32.mjs
+│   │   ├── passages-extra33.mjs
+│   │   ├── passages-extra34.mjs
+│   │   ├── passages-extra35.mjs
+│   │   ├── passages-extra36.mjs
+│   │   ├── passages-extra37.mjs
+│   │   ├── passages-extra38.mjs
 │   │   ├── passages-extra4.mjs
 │   │   ├── passages-extra5.mjs
 │   │   ├── passages-extra6.mjs
@@ -236,6 +250,7 @@ HighFive/
 │   │   ├── wordbank-extra26.mjs
 │   │   ├── wordbank-extra27.mjs
 │   │   ├── wordbank-extra28.mjs
+│   │   ├── wordbank-extra29.mjs
 │   │   ├── wordbank-extra3.mjs
 │   │   ├── wordbank-extra4.mjs
 │   │   ├── wordbank-extra5.mjs
