@@ -115,7 +115,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "Review: a short story (סיפור קצר)",
-    "בסיפור על ההווה המורחב משתמשים בהווה מושלם, ובסיפור על זמן מסוים בעבר משתמשים בעבר פשוט: I have lived here for ten years. I moved here in 2015.",
+    "כשמספרים על משהו שנמשך עד עכשיו משתמשים בהווה מושלם, ובסיפור על זמן מסוים בעבר משתמשים בעבר פשוט: I have lived here for ten years. I moved here in 2015.",
     [
       gap("I have lived here ___ ten years.", ["for", "since", "ago", "yet"], 0, "ten years הוא פרק זמן, לכן for."),
       gap("I moved here ___ 2015.", ["in", "for", "since", "ago"], 0, "עם שנה בעבר, in 2015."),
@@ -447,7 +447,7 @@ export const B1_GRAMMAR = [
     "חזרה: הווה פשוט ללוח זמנים, about to לדבר שקורה ממש עכשיו, will להחלטה, going to לתוכנית, והווה ממושך לתוכנית קבועה.",
     [
       gap("The bus ___ at seven in the morning.", ["leaves", "is leave", "leaving", "will leaving"], 0, "לוח זמנים."),
-      gap("I think she ___ win the game.", ["will", "is", "does", "has"], 0, "ניחוש: will pass."),
+      gap("I think she ___ win the game.", ["will", "is", "does", "has"], 0, "ניחוש: will win."),
       gap("We ___ going to visit my aunt next week.", ["are", "will", "do", "have"], 0, "תוכנית: are going to."),
     ],
   ),
@@ -484,7 +484,7 @@ export const B1_GRAMMAR = [
     "If I were you (אם הייתי במקומך)",
     "בתנאי שני אומרים was או were עם I, he ו-she, ובעצות אומרים If I were you, I would…: If I were you, I would talk to him. If she were here, she would help.",
     [
-      gap("If I ___ you, I would talk to him.", ["were", "was", "am", "will be"], 0, "בעצה: If I were you."),
+      gap("If I ___ you, I would talk to him.", ["were", "be", "am", "will be"], 0, "בעצה: If I were you."),
       gap("If she ___ here, she would help us.", ["were", "is", "will be", "has been"], 0, "דמיוני: were."),
       gap("I wouldn't do that if I ___ you.", ["were", "am", "have been", "will be"], 0, "If I were you."),
     ],
@@ -600,7 +600,7 @@ export const B1_GRAMMAR = [
     [
       gap("___ you hurry, you will be late.", ["Unless", "If", "When", "Because"], 0, "unless = אם לא."),
       gap("I won't go ___ you come with me.", ["unless", "if", "when", "because"], 0, "אלא אם כן: unless."),
-      gap("She will not win ___ she tries.", ["unless", "if", "because", "while"], 0, "אלא אם כן היא תלמד."),
+      gap("She will not win ___ she tries.", ["unless", "if", "because", "while"], 0, "אלא אם כן היא תנסה."),
     ],
   ),
   lesson(
@@ -681,7 +681,7 @@ export const B1_GRAMMAR = [
     "Review: all the conditionals (חזרה כללית)",
     "חזרה על כל המבנים: if + הווה פשוט (עובדה או אפשרי), if + עבר פשוט + would (דמיוני), if + עבר מושלם + would have (עבר), unless, as long as ו-in case.",
     [
-      gap("Unless it ___ , we will play outside.", ["rains", "rained", "will rain", "rain"], 0, "אחרי unless הווה פשוט: rains."),
+      gap("Unless it ___, we will play outside.", ["rains", "rained", "will rain", "rain"], 0, "אחרי unless הווה פשוט: rains."),
       gap("If I had known you were ill, I ___ have come.", ["would", "will", "did", "had"], 0, "תנאי שלישי."),
       gap("What ___ you do if you won a prize?", ["would", "will", "did", "have"], 0, "תנאי שני בשאלה."),
     ],
@@ -785,7 +785,7 @@ export const B1_GRAMMAR = [
     "Have something done (לעשות משהו על ידי אחר)",
     "כשמישהו אחר עושה בשבילנו משהו, אומרים have + חפץ + צורה שלישית: I had my hair cut. (גזרו לי את השיער - לא גזרתי בעצמי.)",
     [
-      gap("I ___ my hair cut yesterday.", ["had", "have", "has", "am"], 0, "יום אתמול הוא עבר: had my hair cut."),
+      gap("I ___ my hair cut yesterday.", ["had", "have", "has", "am"], 0, "yesterday הוא עבר: had my hair cut."),
       gap("We ___ our windows cleaned last week.", ["had", "have", "were", "did"], 0, "last week הוא עבר: had our windows cleaned."),
       pick("Who cut her hair? She had her hair cut.", "מי גזר לה את השיער?", ["Someone else", "She did it herself", "Nobody", "Her hair did"], 0, "have + צורה שלישית אומר שמישהו אחר עשה את זה."),
     ],
@@ -851,7 +851,7 @@ export const B1_GRAMMAR = [
     "כשהכינוי הוא המושא של המשפט, אפשר להשמיט אותו: The book (that) I read was great. כשהוא הנושא אסור להשמיט: The man who lives here is kind.",
     [
       pick("In which sentence can we leave out 'that'?", "באיזה משפט אפשר להשמיט את that?", ["The bag that I bought is red.", "The man that lives here is kind.", "The dog that barks is mine.", "The girl that sings is my sister."], 0, "ב-that I bought, that הוא מושא ואפשר להשמיט."),
-      gap("The movie ___ we saw was funny. (without that)", ["we saw", "saw we", "what we saw", "where we saw"], 0, "משמיטים את that: The movie we saw."),
+      gap("The movie ___ was funny. (without that)", ["we saw", "saw we", "what we saw", "where we saw"], 0, "משמיטים את that: The movie we saw."),
       pick("In which sentence must we keep 'who'?", "באיזה משפט חייבים להשאיר את who?", ["The woman who lives here is kind.", "The woman I met is kind.", "The woman we know is kind.", "The woman you saw is kind."], 0, "who הוא הנושא ולכן חייב להישאר."),
     ],
   ),
@@ -2021,7 +2021,7 @@ export const B1_GRAMMAR = [
     "will: החלטה ברגע או דעה. going to: תוכנית או משהו שרואים. הווה ממושך: תוכנית קבועה. Look at the clouds! It is going to rain.",
     [
       gap("Look at the clouds! It ___ rain.", ["is going to", "will", "would", "did"], 0, "רואים סימנים: is going to."),
-      gap("I ___ meet my friend at six. We planned it.", ["am meeting", "meet", "will meet", "would"], 0, "תוכנית קבועה: am meeting."),
+      gap("I ___ my friend at six. We planned it.", ["am meeting", "meet", "meets", "meeting"], 0, "תוכנית קבועה: am meeting."),
       gap("I think it ___ be a good day tomorrow.", ["will", "is going", "did", "has"], 0, "דעה: will."),
     ],
   ),
