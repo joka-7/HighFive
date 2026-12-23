@@ -1,17 +1,72 @@
 import { useState, type FormEvent } from "react";
 import { useLingo } from "../store/useLingo";
 import { speak } from "../services/tts";
+import { loadPrefs, savePrefs } from "../services/prefs";
+import { daysUntilExam } from "../utils/examDate";
+import { buildMemorizationQuiz } from "../utils/memorize";
+import type { GemQuestion } from "../types";
+import QuizRunner from "../components/QuizRunner";
+
+// buildMemorizationQuiz needs one answer plus three distractors.
+const MIN_QUIZ_WORDS = 4;
+
+function countdownLabel(days: number): string {
+  if (days < 0) return "המבחן כבר עבר";
+  if (days === 0) return "המבחן היום! בהצלחה 🍀";
+  if (days === 1) return "המבחן מחר";
+  return `עוד ${days} ימים למבחן`;
+}
 
 // Words the learner types in for an upcoming exam. They are ordinary saved
 // words flagged `isExam`, so they enter the spaced-repetition queue at once.
 export default function ExamWords() {
-  const { progress, savedWords, isWordSaved, toggleSaveWord } = useLingo();
+  const { progress, savedWords, isWordSaved, toggleSaveWord, completeQuiz } = useLingo();
   const [word, setWord] = useState("");
   const [translation, setTranslation] = useState("");
   const [example, setExample] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [examDate, setExamDate] = useState(() => loadPrefs().examDate);
+  const [questions, setQuestions] = useState<GemQuestion[] | null>(null);
+  const [result, setResult] = useState<{ score: number; total: number } | null>(null);
 
   const examWords = savedWords.filter((w) => w.isExam);
+  const level = progress?.currentLevel ?? "A1";
+
+  function changeExamDate(value: string) {
+    const next = value === "" ? null : value;
+    setExamDate(next);
+    savePrefs({ ...loadPrefs(), examDate: next });
+  }
+
+  function startQuiz() {
+    setResult(null);
+    setQuestions(buildMemorizationQuiz(examWords, Date.now()));
+  }
+
+  if (questions) {
+    if (result) {
+      return (
+        <div className="celebrate">
+          <div className="big">{result.score === result.total ? "🏆" : "👏"}</div>
+          <h2>
+            {result.score}/{result.total} נכון
+          </h2>
+          <button className="btn mt-3" onClick={() => setQuestions(null)}>
+            חזרה לרשימה
+          </button>
+        </div>
+      );
+    }
+    return (
+      <QuizRunner
+        questions={questions}
+        onFinish={(score) => {
+          completeQuiz(level, "Exam words", score, questions.length);
+          setResult({ score, total: questions.length });
+        }}
+      />
+    );
+  }
 
   function submit(e: FormEvent) {
     e.preventDefault();
@@ -32,7 +87,7 @@ export default function ExamWords() {
       example: example.trim(),
       partOfSpeech: "",
       definition: "",
-      level: progress?.currentLevel ?? "A1",
+      level,
       isExam: true,
     });
     setWord("");
@@ -41,8 +96,35 @@ export default function ExamWords() {
     setError(null);
   }
 
+  const missingForQuiz = MIN_QUIZ_WORDS - examWords.length;
+
   return (
     <div>
+      <div className="card">
+        <label className="field">
+          <span>תאריך המבחן</span>
+          <input
+            className="input"
+            type="date"
+            value={examDate ?? ""}
+            onChange={(e) => changeExamDate(e.target.value)}
+          />
+        </label>
+        {examDate && (
+          <p className="center">
+            <strong>{countdownLabel(daysUntilExam(examDate, Date.now()))}</strong>
+          </p>
+        )}
+        <button className="btn" disabled={missingForQuiz > 0} onClick={startQuiz}>
+          חידון על מילות המבחן 🧠
+        </button>
+        {missingForQuiz > 0 && (
+          <p className="muted center">
+            הוסף עוד {missingForQuiz} {missingForQuiz === 1 ? "מילה" : "מילים"} כדי להתחיל חידון.
+          </p>
+        )}
+      </div>
+
       <form className="card" onSubmit={submit}>
         <h2 className="center">הוספת מילה למבחן</h2>
         <label className="field">

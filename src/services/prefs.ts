@@ -12,6 +12,8 @@ export interface Prefs {
   remindersEnabled: boolean;
   /** Local hour (0–23) at/after which a reminder may fire while the app is open. */
   reminderHour: number;
+  /** Local date (YYYY-MM-DD) of the learner's exam, or null when none is set. */
+  examDate: string | null;
 }
 
 const KEY = "high5.prefs";
@@ -21,6 +23,7 @@ const DEFAULTS: Prefs = {
   speechSpeed: "normal",
   remindersEnabled: false,
   reminderHour: 18,
+  examDate: null,
 };
 
 export const SPEECH_RATES: Record<SpeechSpeed, number> = {

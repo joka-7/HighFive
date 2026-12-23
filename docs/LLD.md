@@ -582,7 +582,7 @@ plus a quarter-local index) and only the current quarter is downloaded.
   grade pronunciation; awards up to +20 scaled by accuracy; graceful when ASR is
   unsupported.
 - **`SavedWords`** — lists saved words; TTS, toggle mastered, delete.
-- **`ExamWords`** — form to type in your own words for an exam (English, Hebrew, optional example); saves them as `SavedWord`s with `isExam: true` so they join the spaced-repetition review; lists and removes them.
+- **`ExamWords`** — form to type in your own words for an exam (English, Hebrew, optional example); saves them as `SavedWord`s with `isExam: true` so they join the spaced-repetition review; lists and removes them; also stores an optional exam date (`Prefs.examDate`, shown as a countdown via `utils/examDate.ts`) and, from four exam words, runs a multiple-choice quiz built by `buildMemorizationQuiz`.
 - **`Progress`** — stat grid (points, streak, saved, mastered), CEFR level
   switcher (`updateLevel`), last-10 quiz history.
 - **`Settings`** — AI provider/key/model form (Ollama-URL variant + show/hide
