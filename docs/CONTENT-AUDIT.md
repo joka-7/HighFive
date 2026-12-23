@@ -167,7 +167,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
 | A2 | 430 | 10 | 1.2% | 1.6% |
 | B1 | 432 | 12.8 | 1% | 1.9% |
-| B2 | 61 | 15.1 | 0.8% | 3.8% |
+| B2 | 61 | 15 | 0.8% | 3.6% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 

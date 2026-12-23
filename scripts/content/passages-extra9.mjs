@@ -192,17 +192,17 @@ export const MORE_READINGS9 = {
   ],
   B2: [
     R(
-      "The Myth of Multitasking (המיתוס של ריבוי משימות)",
-      "Research consistently shows that what we call multitasking is really rapid switching between tasks, and every switch carries a cost. The brain needs time to reload the context it just abandoned, so a person answering messages while writing a report finishes both more slowly and less accurately. Organizations that protect blocks of uninterrupted time tend to report better output with fewer hours. The implication is uncomfortable: availability and productivity often pull in opposite directions.",
-      "מחקרים מראים באופן עקבי שמה שאנחנו מכנים ריבוי משימות הוא למעשה מעבר מהיר בין משימות, ולכל מעבר יש מחיר. המוח זקוק לזמן כדי לטעון מחדש את ההקשר שזה עתה נטש, ולכן אדם שעונה להודעות בזמן כתיבת דוח מסיים את שניהם לאט יותר ובדיוק נמוך יותר. ארגונים ששומרים על מקטעי זמן ללא הפרעה נוטים לדווח על תפוקה טובה יותר בפחות שעות. המסקנה לא נוחה: זמינות ופרודוקטיביות מושכות לרוב לכיוונים מנוגדים.",
+      "Why Waiting Feels So Long (למה ההמתנה מרגישה ארוכה כל כך)",
+      "The time we spend waiting is rarely measured by the clock alone. Studies of queues show that people who have nothing to do, or who do not know how long the delay will be, consistently overestimate how long they have waited. This is why many services now display an estimated time or give customers something to look at. The queue itself may move no faster, yet complaints often fall. Managing a wait, in other words, is partly a matter of managing uncertainty.",
+      "את הזמן שאנחנו מבלים בהמתנה רק לעיתים רחוקות מודד השעון לבדו. מחקרים על תורים מראים שאנשים שאין להם מה לעשות, או שאינם יודעים כמה זמן יימשך העיכוב, מעריכים באופן עקבי שחיכו יותר ממה שחיכו בפועל. לכן שירותים רבים מציגים היום זמן משוער או נותנים ללקוחות משהו להסתכל עליו. התור עצמו אולי לא מתקדם מהר יותר, ובכל זאת מספר התלונות יורד לא פעם. במילים אחרות, ניהול המתנה הוא במידה מסוימת ניהול של אי-ודאות.",
       [
-        g("switch", "noun", "מעבר בין דברים", "Every switch carries a cost.", "מעבר"),
-        g("context", "noun", "ההקשר שבו משהו קורה", "The brain reloads the context.", "הקשר"),
-        g("output", "noun", "התפוקה שנוצרת", "Better output in fewer hours.", "תפוקה"),
+        g("queue", "noun", "תור של אנשים שמחכים", "The queue is long.", "תור"),
+        g("delay", "noun", "עיכוב, זמן המתנה", "There is a long delay.", "עיכוב"),
+        g("estimated", "adjective", "משוער, מוערך", "The estimated time is ten minutes.", "משוער"),
       ],
       [
-        q("What is multitasking, according to the text?", "מהו ריבוי משימות לפי הטקסט?", ["Doing two things at once", "Rapid switching between tasks", "Working faster", "Delegating work"], ["עשיית שני דברים בו זמנית", "מעבר מהיר בין משימות", "עבודה מהירה יותר", "האצלת עבודה"], 1, "כתוב 'really rapid switching between tasks'."),
-        q("What do organizations gain by protecting focus time?", "מה מרוויחים ארגונים ששומרים על זמן מרוכז?", ["More meetings", "Better output with fewer hours", "Lower salaries", "Faster replies"], ["יותר פגישות", "תפוקה טובה יותר בפחות שעות", "משכורות נמוכות יותר", "מענה מהיר יותר"], 1, "כתוב 'better output with fewer hours'."),
+        q("Who tends to overestimate their waiting time?", "מי נוטה להעריך ביתר את זמן ההמתנה?", ["People who arrive early", "People with nothing to do", "People who know the delay", "People in short queues"], ["מי שמגיעים מוקדם", "מי שאין להם מה לעשות", "מי שיודעים כמה יימשך העיכוב", "מי שעומדים בתורים קצרים"], 1, "כתוב 'people who have nothing to do'."),
+        q("What often happens when an estimated time is shown?", "מה קורה לא פעם כשמציגים זמן משוער?", ["The queue moves faster", "Prices go up", "Complaints fall", "More people leave"], ["התור מתקדם מהר יותר", "המחירים עולים", "מספר התלונות יורד", "יותר אנשים עוזבים"], 2, "כתוב 'complaints often fall'."),
       ],
     ),
     R(
@@ -220,17 +220,17 @@ export const MORE_READINGS9 = {
       ],
     ),
     R(
-      "The Value of Boredom (הערך של השעמום)",
-      "Boredom has a bad reputation, yet psychologists increasingly treat it as a productive state rather than a failure of entertainment. When nothing external demands attention, the mind drifts and begins to connect ideas that focused work keeps apart. Filling every empty moment with a screen removes precisely the conditions under which original thinking appears. Protecting a little boredom may be one of the cheapest creative investments available.",
-      "לשעמום יש מוניטין רע, ובכל זאת פסיכולוגים רואים בו יותר ויותר מצב פורה ולא כישלון של בידור. כשדבר חיצוני אינו דורש תשומת לב, המחשבה נודדת ומתחילה לחבר רעיונות שעבודה ממוקדת מפרידה ביניהם. מילוי כל רגע ריק במסך מבטל בדיוק את התנאים שבהם מופיעה חשיבה מקורית. שמירה על מעט שעמום היא אולי אחת ההשקעות היצירתיות הזולות ביותר.",
+      "Gardens in the Middle of the City (גינות בלב העיר)",
+      "Community gardens are often promoted as a source of fresh vegetables, but their harvest is usually modest. Their greater value seems to lie elsewhere. Neighbours who would otherwise pass one another in silence begin to share tools, advice and responsibility for a patch of ground. Some cities have noticed that streets near these gardens feel safer and better cared for. The tomatoes, it appears, are partly an excuse for people to meet.",
+      "גינות קהילתיות מוצגות לא פעם כמקור לירקות טריים, אבל היבול שלהן בדרך כלל צנוע. נראה שהערך הגדול יותר שלהן נמצא במקום אחר. שכנים שהיו חולפים זה ליד זה בשתיקה מתחילים לחלוק כלים, עצות ואחריות לחלקת אדמה. בכמה ערים שמו לב שהרחובות שליד הגינות האלה מרגישים בטוחים ומטופחים יותר. מסתבר שהעגבניות הן במידה מסוימת תירוץ לאנשים להיפגש.",
       [
-        g("reputation", "noun", "המוניטין של משהו", "Boredom has a bad reputation.", "מוניטין"),
-        g("drift", "verb", "לנוע בלי כיוון קבוע", "The mind drifts.", "לנדוד"),
-        g("original", "adjective", "מקורי, חדשני", "Original thinking appears.", "מקורי"),
+        g("community", "noun", "קהילה, אנשים שחיים יחד", "A community garden.", "קהילה"),
+        g("harvest", "noun", "יבול שקוטפים", "The harvest is small.", "יבול"),
+        g("modest", "adjective", "צנוע, לא גדול", "A modest result.", "צנוע"),
       ],
       [
-        q("How do psychologists increasingly view boredom?", "איך פסיכולוגים רואים יותר ויותר את השעמום?", ["As a disorder", "As a productive state", "As laziness", "As harmless"], ["כהפרעה", "כמצב פורה", "כעצלות", "כלא מזיק"], 1, "כתוב 'a productive state'."),
-        q("What does filling every moment with a screen remove?", "מה מבטל מילוי כל רגע במסך?", ["Free time", "The conditions for original thinking", "Social contact", "Sleep"], ["זמן פנוי", "התנאים לחשיבה מקורית", "קשר חברתי", "שינה"], 1, "כתוב 'removes precisely the conditions'."),
+        q("What is said about the harvest?", "מה נאמר על היבול?", ["It is usually modest", "It feeds the whole city", "It is sold abroad", "It never grows"], ["הוא בדרך כלל צנוע", "הוא מזין את כל העיר", "הוא נמכר לחו״ל", "הוא אף פעם לא צומח"], 0, "כתוב 'their harvest is usually modest'."),
+        q("Where does the greater value seem to lie?", "היכן נראה שנמצא הערך הגדול יותר?", ["In cheaper food", "In connections between neighbours", "In higher rents", "In new tools"], ["באוכל זול יותר", "בקשרים בין שכנים", "בשכר דירה גבוה יותר", "בכלים חדשים"], 1, "כתוב 'begin to share tools, advice and responsibility'."),
       ],
     ),
     R(
@@ -250,17 +250,17 @@ export const MORE_READINGS9 = {
   ],
   C1: [
     R(
-      "The Tyranny of Metrics (עריצות המדדים)",
-      "Once a measure becomes a target, it tends to stop measuring anything useful. Hospitals judged on waiting times learn to reclassify patients; schools judged on averages quietly discourage weaker candidates from sitting exams. None of this requires dishonesty — it emerges naturally wherever a single number carries disproportionate weight. The remedy is rarely a better metric but a willingness to hold several imperfect ones in view at once.",
-      "ברגע שמדד הופך ליעד, הוא נוטה להפסיק למדוד משהו מועיל. בתי חולים שנשפטים לפי זמני המתנה לומדים לסווג מחדש מטופלים; בתי ספר שנשפטים לפי ממוצעים מרתיעים בשקט מועמדים חלשים מלגשת לבחינות. שום דבר מזה אינו מחייב חוסר יושר — הוא מתהווה באופן טבעי בכל מקום שבו מספר יחיד נושא משקל בלתי מידתי. התרופה היא רק לעיתים רחוקות מדד טוב יותר, אלא נכונות להחזיק כמה מדדים לא מושלמים בו זמנית.",
+      "When Incentives Backfire (כשתמריצים פועלים נגד המטרה)",
+      "A reward intended to solve a problem can occasionally deepen it. In a frequently retold example, officials offered payment for dead snakes, only to discover that enterprising residents had begun breeding them. Whether or not every detail of the story is accurate, the pattern it describes is familiar: people respond to the incentive actually offered rather than to the intention behind it. Designing a sound policy therefore requires imagining how a reasonable person might exploit it. That exercise is uncomfortable, since it assumes ingenuity where planners had hoped for cooperation.",
+      "תגמול שנועד לפתור בעיה עלול לפעמים להעמיק אותה. בדוגמה שמרבים לספר, פקידים הציעו תשלום עבור נחשים מתים, וגילו שתושבים יזמים התחילו לגדל אותם. בין אם כל פרט בסיפור מדויק ובין אם לא, הדפוס שהוא מתאר מוכר: אנשים מגיבים לתמריץ שהוצע בפועל ולא לכוונה שמאחוריו. לכן תכנון מדיניות טובה מחייב לדמיין איך אדם סביר עשוי לנצל אותה. זהו תרגיל לא נוח, משום שהוא מניח תושייה היכן שהמתכננים קיוו לשיתוף פעולה.",
       [
-        g("metric", "noun", "מדד כמותי", "A single metric misleads.", "מדד"),
-        g("emerge", "verb", "להתהוות, להופיע בהדרגה", "It emerges naturally.", "להתהוות"),
-        g("remedy", "noun", "פתרון לבעיה", "The remedy is not a better metric.", "תרופה/פתרון"),
+        g("incentive", "noun", "תמריץ, גמול שמעודד פעולה", "A financial incentive.", "תמריץ"),
+        g("breed", "verb", "לגדל ולהרבות בעלי חיים", "They breed snakes.", "לגדל"),
+        g("exploit", "verb", "לנצל לטובתו", "People exploit the rule.", "לנצל"),
       ],
       [
-        q("What happens when a measure becomes a target?", "מה קורה כשמדד הופך ליעד?", ["It becomes precise", "It stops measuring anything useful", "It is abandoned", "It gets cheaper"], ["הוא נעשה מדויק", "הוא מפסיק למדוד משהו מועיל", "הוא ננטש", "הוא נעשה זול יותר"], 1, "כתוב 'stop measuring anything useful'."),
-        q("What remedy does the text propose?", "איזה פתרון מציע הטקסט?", ["One better metric", "Holding several imperfect metrics in view", "Removing all metrics", "Stricter audits"], ["מדד אחד טוב יותר", "החזקת כמה מדדים לא מושלמים יחד", "ביטול כל המדדים", "ביקורות מחמירות"], 1, "כתוב 'several imperfect ones in view at once'."),
+        q("What did some residents begin to do?", "מה התחילו לעשות חלק מהתושבים?", ["Hide the snakes", "Breed snakes for the reward", "Refuse the payment", "Leave the city"], ["להסתיר את הנחשים", "לגדל נחשים בשביל התגמול", "לסרב לתשלום", "לעזוב את העיר"], 1, "כתוב 'had begun breeding them'."),
+        q("What does a sound policy require, per the text?", "מה מחייבת מדיניות טובה לפי הטקסט?", ["Larger rewards", "Trusting good intentions", "Imagining how it might be exploited", "Fewer officials"], ["תגמולים גדולים יותר", "לסמוך על כוונות טובות", "לדמיין איך אפשר לנצל אותה", "פחות פקידים"], 2, "כתוב 'imagining how a reasonable person might exploit it'."),
       ],
     ),
     R(

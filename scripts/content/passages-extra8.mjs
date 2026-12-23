@@ -364,7 +364,7 @@ export const MORE_LISTENINGS8 = {
         q("What does 'creeping determinism' erase?", "מה מוחק ״הדטרמיניזם הזוחל״?", ["The facts", "The genuine uncertainty people faced", "The ending", "The dates"], ["את העובדות", "את אי-הוודאות האמיתית שהאנשים התמודדו איתה", "את הסוף", "את התאריכים"], 1, "'erases the genuine uncertainty that the people involved actually faced'."),
       ]),
     L("Note how often a 'compromise' is mistaken for wisdom. Splitting the difference between a true claim and a false one does not yield a half-truth; it yields a confident error. Balance is a virtue between reasonable positions, not a substitute for judging which positions are reasonable.",
-      "שימו לב כמה פעמים ״פשרה״ נתפסת בטעות כחוכמה. מציאת נקודת אמצע בין טענה נכונה לטענה שקרית אינה מניבה חצי אמת; הוא מניב טעות בטוחה בעצמה. איזון הוא מעלה בין עמדות סבירות, לא תחליף לשיפוט אילו עמדות הן סבירות.",
+      "שימו לב כמה פעמים ״פשרה״ נתפסת בטעות כחוכמה. מציאת נקודת אמצע בין טענה נכונה לטענה שקרית אינה מניבה חצי אמת; היא מניבה טעות בטוחה בעצמה. איזון הוא מעלה בין עמדות סבירות, לא תחליף לשיפוט אילו עמדות הן סבירות.",
       [
         q("What does splitting the difference between true and false yield?", "מה מניבה נקודת אמצע בין נכון לשקרי?", ["A half-truth", "A confident error", "Wisdom", "Balance"], ["חצי אמת", "טעות בטוחה בעצמה", "חוכמה", "איזון"], 1, "'it yields a confident error'."),
         q("Balance is a virtue between what?", "איזון הוא מעלה בין מה?", ["Any positions", "Reasonable positions", "Numbers", "People"], ["כל עמדה שהיא", "עמדות סבירות", "מספרים", "אנשים"], 1, "'a virtue between reasonable positions'."),
