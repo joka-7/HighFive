@@ -467,7 +467,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "Independence Day Barbecue (על האש ביום העצמאות)",
-      "On Independence Day we always have a barbecue in the park. My uncle brings the meat, my aunt brings salads, and the children bring the soccer. We sit on blankets, eat until we are full, and watch the planes fly over. In the evening everyone goes home sunburnt and happy.",
+      "On Independence Day we always have a barbecue in the park. My uncle brings the meat, my aunt brings salads, and the children bring the ball. We sit on blankets, eat until we are full, and watch the planes fly over. In the evening everyone goes home sunburnt and happy.",
       "ביום העצמאות אנחנו תמיד עושים על האש בפארק. הדוד שלי מביא את הבשר, הדודה שלי מביאה סלטים, והילדים מביאים את הכדורגל. אנחנו יושבים על שמיכות, אוכלים עד שאנחנו שבעים, וצופים במטוסים שעוברים מעלינו. בערב כולם חוזרים הביתה שרופים מהשמש ושמחים.",
       [
         g("barbecue", "noun", "בישול בשר על אש בחוץ", "We have a barbecue in the park.", "על האש"),
@@ -1060,7 +1060,7 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "I really love my school, but there are a few things I would like to change. First, the lessons start too early, at seven thirty. Second, we do not have enough time for lunch. Third, the playground is small, and we have only one soccer. If I were the headteacher, I would start at nine.",
+      "I really love my school, but there are a few things I would like to change. First, the lessons start too early, at seven thirty. Second, we do not have enough time for lunch. Third, the playground is small, and we have only one ball. If I were the headteacher, I would start at nine.",
       "אני ממש אוהב את בית הספר שלי, אבל יש כמה דברים שהייתי רוצה לשנות. קודם, השיעורים מתחילים מוקדם מדי, בשבע וחצי. שנית, אין לנו מספיק זמן לארוחת צהריים. שלישית, המגרש קטן, ויש לנו רק כדורגל אחד. אילו הייתי המנהל, הייתי מתחיל בתשע.",
       [
         q("What time do lessons start?", "באיזו שעה השיעורים מתחילים?", ["Seven thirty", "Eight", "Nine", "Seven"], ["שבע וחצי", "שמונה", "תשע", "שבע"], 0, "נאמר 'seven thirty'."),

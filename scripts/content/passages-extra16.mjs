@@ -939,7 +939,7 @@ export const MORE_READINGS16 = {
     ),
     R(
       "A Copy of the Key (העתק של המפתח)",
-      "My son is starting middle school, and he will come home before me. So today we went to the key shop on Main Street. The man made a copy of our door key in five minutes. It cost fifteen shekels. My son put the key on a ring with a small soccer. I hope he does not lose it!",
+      "My son is starting middle school, and he will come home before me. So today we went to the key shop on Main Street. The man made a copy of our door key in five minutes. It cost fifteen shekels. My son put the key on a ring with a small ball. I hope he does not lose it!",
       "הבן שלי מתחיל חטיבת ביניים, והוא יחזור הביתה לפניי. אז היום הלכנו לחנות המפתחות ברחוב הראשי. האיש הכין העתק של מפתח הדלת שלנו בחמש דקות. זה עלה חמישה עשר שקלים. הבן שלי שם את המפתח על טבעת עם כדורגל קטן. אני מקווה שהוא לא יאבד אותו!",
       [
         g("copy", "noun", "דבר שנראה בדיוק כמו המקורי", "He made a copy of the key.", "העתק"),
@@ -1088,7 +1088,7 @@ export const MORE_READINGS16 = {
     ),
     R(
       "An Email to My Uncle (מייל לדוד שלי)",
-      "Dear Uncle, How are you, and how is your new job? We all miss you a lot. Here at home there is some big news: Mom is going to have a baby in the spring! We don't know yet if it is a boy or a girl. Also, I started guitar lessons, and Dad says I am getting better every week. Please come and visit us in the summer vacations. Love, Tom",
+      "Dear Uncle, How are you, and how is your new job? We all miss you a lot. Here at home there is some big news: Mom is going to have a baby in the spring! We don't know yet if it is a boy or a girl. Also, I started guitar lessons, and Dad says I am getting better every week. Please come and visit us in the summer vacation. Love, Tom",
       "דוד יקר, מה שלומך, ואיך העבודה החדשה שלך? כולנו מתגעגעים אליך מאוד. כאן בבית יש חדשות גדולות: אמא הולכת ללדת תינוק באביב! אנחנו עוד לא יודעים אם זה בן או בת. חוץ מזה, התחלתי שיעורי גיטרה, ואבא אומר שאני משתפר בכל שבוע. בבקשה תבוא לבקר אותנו בחופש הגדול. באהבה, טום",
       [
         g("miss", "verb", "להרגיש עצוב כי מישהו רחוק", "We all miss you a lot.", "להתגעגע"),
@@ -1096,7 +1096,7 @@ export const MORE_READINGS16 = {
       ],
       [
         q("What is the big news?", "מהן החדשות הגדולות?", ["Mom is going to have a baby","The family is moving","Dad has a new job","Tom is going abroad"], ["אמא הולכת ללדת תינוק","המשפחה עוברת דירה","לאבא יש עבודה חדשה","טום נוסע לחו״ל"], 0, "כתוב 'Mom is going to have a baby in the spring'."),
-        q("What does Tom ask his uncle to do?", "מה טום מבקש מהדוד שלו לעשות?", ["Visit in the summer vacations","Send him a guitar","Call every day","Find him a job"], ["לבקר בחופש הגדול","לשלוח לו גיטרה","להתקשר כל יום","למצוא לו עבודה"], 0, "כתוב 'Please come and visit us in the summer vacations'."),
+        q("What does Tom ask his uncle to do?", "מה טום מבקש מהדוד שלו לעשות?", ["Visit in the summer vacation","Send him a guitar","Call every day","Find him a job"], ["לבקר בחופש הגדול","לשלוח לו גיטרה","להתקשר כל יום","למצוא לו עבודה"], 0, "כתוב 'Please come and visit us in the summer vacation'."),
       ],
     ),
     R(
@@ -1358,15 +1358,15 @@ export const MORE_READINGS16 = {
     ),
     R(
       "Around the Lake by Bike (סביב האגם באופניים)",
-      "During the holiday my brother and I rode our bikes around the Sea of Galilee. We started early in the morning because it gets very hot later. We stopped many times to drink and to swim. In the afternoon my bike had an apartment tire, but a family at the beach helped us fix it. We finished the ride just before dark.",
+      "During the holiday my brother and I rode our bikes around the Sea of Galilee. We started early in the morning because it gets very hot later. We stopped many times to drink and to swim. In the afternoon my bike had a flat tire, but a family at the beach helped us fix it. We finished the ride just before dark.",
       "בחופש אחי ואני רכבנו על האופניים סביב הכנרת. התחלנו מוקדם בבוקר כי מאוחר יותר נהיה חם מאוד. עצרנו הרבה פעמים כדי לשתות ולשחות. אחר הצהריים היה לאופניים שלי פנצ׳ר, אבל משפחה בחוף עזרה לנו לתקן אותו. סיימנו את הרכיבה ממש לפני החושך.",
       [
-        g("flat tire", "noun", "גלגל בלי אוויר", "My bike has an apartment tire.", "פנצ׳ר"),
+        g("flat tire", "noun", "גלגל בלי אוויר", "My bike has a flat tire.", "פנצ׳ר"),
         g("fix", "verb", "לתקן", "They helped us fix the bike.", "לתקן"),
       ],
       [
         q("Why did they start early in the morning?", "למה הם התחילו מוקדם בבוקר?", ["It gets very hot later","The beach closes early","They had a train to catch","Their parents told them to"], ["מאוחר יותר נהיה חם מאוד","החוף נסגר מוקדם","הם היו צריכים לתפוס רכבת","ההורים שלהם אמרו להם"], 0, "כתוב 'because it gets very hot later'."),
-        q("Who helped with the apartment tire?", "מי עזר עם הפנצ׳ר?", ["A family at the beach","A bike shop","Their father","A bus driver"], ["משפחה בחוף","חנות אופניים","אבא שלהם","נהג אוטובוס"], 0, "כתוב 'a family at the beach helped us fix it'."),
+        q("Who helped with the flat tire?", "מי עזר עם הפנצ׳ר?", ["A family at the beach","A bike shop","Their father","A bus driver"], ["משפחה בחוף","חנות אופניים","אבא שלהם","נהג אוטובוס"], 0, "כתוב 'a family at the beach helped us fix it'."),
       ],
     ),
     R(
@@ -2220,7 +2220,7 @@ export const MORE_LISTENINGS16 = {
       "שלום, כאן המרפאה של הווטרינר. החתולה שלכם צריכה בדיקה בשבוע הבא. יש לנו שני זמנים פנויים: יום שני בארבע אחר הצהריים או יום רביעי בעשר בבוקר. בבקשה תחזרו אלינו כדי לבחור אחד. ובבקשה אל תתנו לה אוכל שעתיים לפני שאתם באים. תודה!",
       [
         q("What are the two free times?", "מהם שני הזמנים הפנויים?", ["Monday at four or Wednesday at ten","Sunday at nine or Tuesday at five","Monday at ten or Friday at four","Thursday at noon or Saturday morning"], ["יום שני בארבע או יום רביעי בעשר","יום ראשון בתשע או יום שלישי בחמש","יום שני בעשר או יום שישי בארבע","יום חמישי בצהריים או שבת בבוקר"], 0, "נאמר 'Monday at four in the afternoon or Wednesday at ten in the morning'."),
-        q("What should you not do before the visit?", "מה אסור לעשות לפני הביקור?", ["Give the cat food for two hours","Give the cat water","Wash the cat","Call the office"], ["לתת לחתולה אוכל במשך שעתיים","לתת לחתולה מים","לרחוץ את החתולה","להתקשר למרפאה"], 0, "נאמר 'don't give her any food for two hours before you come'."),
+        q("What should you not do before the visit?", "מה אסור לעשות לפני הביקור?", ["Feed the cat in the two hours before","Give the cat water","Wash the cat","Call the office"], ["להאכיל את החתולה בשעתיים שלפני","לתת לחתולה מים","לרחוץ את החתולה","להתקשר למרפאה"], 0, "נאמר 'don't give her any food for two hours before you come'."),
       ],
     ),
     L(
