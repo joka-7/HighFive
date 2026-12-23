@@ -165,10 +165,10 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | Level | Passages | Words per sentence | Above level | In neither list |
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
-| A2 | 430 | 10 | 1.2% | 1.6% |
-| B1 | 432 | 12.8 | 1% | 1.9% |
-| B2 | 413 | 14 | 0.2% | 2.3% |
-| C1 | 60 | 16 | 0.4% | 4.5% |
+| A2 | 430 | 10 | 1.2% | 1.2% |
+| B1 | 432 | 12.8 | 1% | 1.1% |
+| B2 | 413 | 14 | 0.2% | 1.8% |
+| C1 | 60 | 16 | 0.4% | 4.2% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 
 ## Words above the learner's level
@@ -184,10 +184,10 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | listening | 625 | 0 | none |
 | A1 | speaking | 1509 | 0 | none |
 | A2 | word example | 1074 | 0 | none |
-| A2 | daily quiz | 2016 | 2 | bent (1), stuck (1) |
+| A2 | daily quiz | 2016 | 0 | none |
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
-| A2 | listening | 580 | 1 | stuck (1) |
+| A2 | listening | 580 | 0 | none |
 | A2 | speaking | 1870 | 0 | none |
 | B1 | word example | 1069 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B1 | daily quiz | 2017 | 7 | cables (1), calmly (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1), project (1) |
@@ -290,9 +290,5 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 
 Every word entry has a word, part of speech, definition, example and translation, and its example uses the word. At A1 and A2, every word card example, quiz, grammar question, reading, listening and speaking sentence uses only words at or below the level, words already taught at or below it, or (in a reading) words in its glossary.
 
-- A1 cloze answer does not fit the blank: The shop closes at six ___ → p.m.
-- A2 daily quiz: "Choose the right word: "The loud noise ___…" uses words above A2: bent
-- A2 daily quiz: "Choose the right word: "She ___ a secret.".…" uses words above A2: stuck
-- A2 listening: "Dive into the pool. They danced all night.…" uses words above A2: stuck
-- A2 British spelling: flat
+All pass.
 <!-- END GENERATED -->

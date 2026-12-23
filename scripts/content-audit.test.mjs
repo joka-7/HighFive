@@ -77,6 +77,10 @@ describe("content-audit", () => {
         "child",
       ]);
     });
+
+    it("maps a past from the generator's table back to its verb", () => {
+      expect(buildIrregulars([], [], { stick: "stuck" }).bases.get("stuck")).toBe("stick");
+    });
   });
 
   describe("tokenize", () => {
@@ -314,6 +318,7 @@ describe("clozeMisfits", () => {
     ["an irregular plural after a plural cue", cloze("I have two ___.", ["children", "tree", "hat", "dog"]), 0],
     ["a blank an adjective can follow", cloze("She has two ___ sons.", ["teenage", "tree", "hat", "dog"]), 0],
     ["a time answer with an apostrophe", cloze("It is seven ___.", ["o'clock", "tree", "hat", "dog"]), 0],
+    ["an abbreviation after a number", cloze("The shop closes at six ___", ["p.m.", "tree", "hat", "dog"]), 0],
     ["a question that is not a cloze", { question: "What is two?", options: ["a"], correctIndex: 0 }, 0],
   ])("finds %s", (_label, question, expected) => {
     expect(clozeMisfits([question], irregulars)).toHaveLength(expected);
@@ -363,6 +368,7 @@ describe("britishSpellings", () => {
     ["We watched a film at the cinema in a flat.", ["film", "cinema", "flat"]],
     ["We watched a movie at the movie theater in an apartment.", []],
     ["My favorite color is gray.", []],
+    ["My bike had a flat tire.", []],
     ["She realized the neighbors were traveling and practiced math.", []],
     ["That is realistic and an analysis.", []],
   ])("checks %s", (text, expected) => {
