@@ -44,6 +44,7 @@ async function main() {
         A1: async () => (await import("./content/a1-grammar.mjs")).A1_GRAMMAR,
         A2: async () => (await import("./content/a2-grammar.mjs")).A2_GRAMMAR,
         B1: async () => (await import("./content/b1-grammar.mjs")).B1_GRAMMAR,
+        B2: async () => (await import("./content/b2-grammar.mjs")).B2_GRAMMAR,
       };
       if (!syllabi[level]) throw new Error(`--lessons: no written syllabus for ${level}`);
       const syllabus = await syllabi[level]();

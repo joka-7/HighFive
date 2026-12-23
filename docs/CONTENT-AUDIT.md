@@ -102,7 +102,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A1 | 868 | 2.1× | 182 | 1830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
 | A2 | 1074 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
-| B2 | 264 | 6.9× | 7 | 795 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
+| B2 | 1049 | 1.7× | 212 | 1875 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 696 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
@@ -117,7 +117,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | A1 | 797 | 46 | 0 | 0 | 25 |
 | A2 | 827 | 227 | 0 | 0 | 20 |
 | B1 | 823 | 197 | 0 | 21 | 28 |
-| B2 | 103 | 83 | 0 | 8 | 70 |
+| B2 | 839 | 120 | 0 | 18 | 72 |
 | C1 | 34 | 79 | 0 | 8 | 137 |
 | C2 | 27 | 10 | 0 | 1 | 199 |
 
@@ -142,8 +142,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 ### B2
 
 - **Two or more levels harder:** none
-- **Two or more levels easier:** significant (A2), establish (A2), consequence (A2), appropriate (A2), indicate (A2), release (A2), reveal (A2), context (A2)
-- **In neither list:** framework, distinct, allocate, variable, domain, notably, bias, terminate, validate, verify, comprehend, ratio, accommodate, adjacent, amend, ascertain, augment, confer, consolidate, counteract, devise, differentiate, affirm, analogous, autonomy, bolster, brisk, consecutive, contingent, deviate, discrete, accelerate, accountable, designate, deter, disclose, dispose, distort, incorporate, inhibit, negate, postulate, supersede, warrant, underpin, optimize, streamline, pinpoint, optimal, rigorous, rationale, surplus, spectrum, hierarchy, infrastructure, magnitude, criterion, benchmark, breach, commence, conclusive, condense, counterpart, curb, deploy, equate, exhaustive, inception, iterate, rub out
+- **Two or more levels easier:** load (A2), lack (A2), trade (A2), establish (A2), indicate (A2), release (A2), reveal (A2), worldwide (A2), significant (A2), appropriate (A2), consequence (A2), context (A2), pass (A2), children (A1), film (A2), shall (A2), smoke (A1), million (A2)
+- **In neither list:** allocate, terminate, validate, verify, comprehend, accommodate, amend, ascertain, augment, confer, consolidate, counteract, devise, differentiate, affirm, bolster, deviate, accelerate, designate, deter, disclose, dispose, distort, incorporate, inhibit, negate, postulate, supersede, warrant, underpin, optimize, streamline, pinpoint, commence, condense, curb, deploy, equate, iterate, notably, distinct, adjacent, analogous, brisk, consecutive, contingent, discrete, accountable, optimal, rigorous, conclusive, exhaustive, framework, variable, domain, bias, ratio, autonomy, rationale, surplus, spectrum, hierarchy, infrastructure, magnitude, criterion, benchmark, breach, counterpart, inception, rub out, earlier, ought
 
 ### C1
 
@@ -167,7 +167,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
 | A2 | 430 | 10 | 1.2% | 1.6% |
 | B1 | 432 | 12.8 | 1% | 1.9% |
-| B2 | 61 | 15 | 0.8% | 3.6% |
+| B2 | 413 | 14 | 0.2% | 2.3% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 
@@ -195,12 +195,12 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B1 | reading | 581 | 38 | recipe (4), lower (3), cables (2), decades (2), neither (2), calmly (1), concrete (1), conductor (1) |
 | B1 | listening | 581 | 67 | reminder (4), calmly (3), skip (3), clap (2), clapped (2), client (2), decades (2), erupted (2) |
 | B1 | speaking | 1853 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
-| B2 | word example | 264 | 0 | none |
-| B2 | daily quiz | 2014 | 0 | none |
-| B2 | grammar question | 856 | 0 | none |
-| B2 | reading | 396 | 7 | conditional (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
-| B2 | listening | 395 | 5 | enormously (1), norms (1), notable (1), patchy (1), scrutiny (1) |
-| B2 | speaking | 304 | 1 | cons (1) |
+| B2 | word example | 1049 | 1 | carpenter (1) |
+| B2 | daily quiz | 2015 | 0 | none |
+| B2 | grammar question | 1041 | 0 | none |
+| B2 | reading | 572 | 8 | conditional (1), crumb (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
+| B2 | listening | 571 | 15 | carpenter (2), unplug (2), blisters (1), descent (1), enormously (1), expire (1), gadgets (1), norms (1) |
+| B2 | speaking | 1805 | 2 | carpenter (1), conditional (1) |
 | C1 | word example | 258 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
 | C1 | grammar question | 923 | 0 | none |
@@ -282,7 +282,7 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 | A1 | 190 |
 | A2 | 414 |
 | B1 | 115 |
-| B2 | 23 |
+| B2 | 69 |
 | C1 | 12 |
 | C2 | 4 |
 
