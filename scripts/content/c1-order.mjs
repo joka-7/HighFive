@@ -8,7 +8,7 @@ export const C1_ORDER = [
   {
     theme: "Verbs 1",
     themeHe: "פעלים 1",
-    words: ["undermine","advocate","mitigate","diminish","alleviate","constitute","facilitate","render","deteriorate","discern","impede","scrutinize","exemplify","culminate","curtail","exacerbate","encompass","endorse","entail","erode","formulate","foster","gauge","hamper","hinder","manifest","offset","precede","preclude","presume","abound","circumvent","concede","connote","contend","debunk","deplete","deride","diffuse","divulge","elicit","emulate","abate","abstain","acquiesce","allude","appease","articulate","assuage","attune","condescend","confound","contemplate","accentuate","admonish","appraise","ascribe","assimilate","delineate","disseminate"],
+    words: ["undermine","advocate","mitigate","diminish","alleviate","constitute","render","deteriorate","discern","impede","scrutinize","exemplify","culminate","curtail","exacerbate","encompass","endorse","entail","erode","formulate","foster","gauge","hamper","hinder","manifest","offset","precede","preclude","presume","abound","circumvent","concede","connote","contend","debunk","deplete","deride","diffuse","divulge","elicit","emulate","abate","abstain","acquiesce","allude","appease","articulate","assuage","attune","condescend","confound","contemplate","accentuate","admonish","appraise","ascribe","assimilate","delineate","disseminate"],
   },
   {
     theme: "Verbs 2",

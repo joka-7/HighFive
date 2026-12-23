@@ -81,7 +81,7 @@ export const B2_GRAMMAR = [
     "הווה מושלם (have/has + צורה שלישית) מחבר את העבר להווה: חוויה בלי זמן מסוים (I have visited three countries) או תוצאה שרואים עכשיו (She has lost her keys, so she can't get in). עם זמן מסוים בעבר משתמשים בעבר פשוט: I visited the museum in 2019.",
     [
       gap("I ___ three countries so far.", ["have visited", "visited", "was visiting", "had visited"], 0, "so far מחבר לעכשיו, לכן הווה מושלם."),
-      gap("She ___ her keys, so she can't get in.", ["has lost", "lost", "was losing", "loses"], 0, "התוצאה קיימת עכשיו: הווה מושלם."),
+      gap("She ___ her keys, so she can't get in.", ["has lost", "had lost", "was losing", "loses"], 0, "התוצאה קיימת עכשיו: הווה מושלם."),
       gap("We ___ to the beach in 2019.", ["went", "have been", "have gone", "had been"], 0, "in 2019 הוא זמן מסוים, לכן עבר פשוט."),
     ],
   ),
@@ -239,7 +239,7 @@ export const B2_GRAMMAR = [
     "Otherwise and or else (אחרת)",
     "otherwise ו-or else אומרים מה יקרה אם לא תעשו משהו: Hurry up, otherwise we will miss the bus. Take your coat, or else you will be cold.",
     [
-      gap("Hurry up, ___ we will miss the bus.", ["otherwise", "although", "because", "unless"], 0, "אחרת: otherwise."),
+      gap("Hurry up, ___ we will miss the bus.", ["otherwise", "although", "despite", "unless"], 0, "אחרת: otherwise."),
       gap("Leave now, ___ else you will be late.", ["or", "and", "but", "so"], 0, "or else = אחרת."),
       gap("You must wear a helmet; ___, you could be hurt.", ["otherwise", "therefore", "besides", "however"], 0, "otherwise = כי אחרת."),
     ],
@@ -445,7 +445,7 @@ export const B2_GRAMMAR = [
     "When to use the passive (מתי משתמשים בסביל)",
     "סביל מתאים כשהעושה לא ידוע או לא חשוב (My phone was stolen), או כשרוצים להתמקד בתוצאה. אפשר להוסיף by + העושה כשזה מעניין: The song was written by a famous poet.",
     [
-      pick("Which sentence is better when we don't know who did it?", "איזה משפט מתאים כשלא יודעים מי עשה זאת?", ["My bike was stolen.", "Someone stole my bike.", "A thief has stolen my bike.", "They stole my bike."], 0, "כשהעושה לא ידוע, סביל טבעי."),
+      pick("Which sentence uses the passive?", "איזה משפט הוא בסביל?", ["My bike was stolen.", "Someone stole my bike.", "A thief has stolen my bike.", "They stole my bike."], 0, "כשהעושה לא ידוע, סביל טבעי."),
       gap("The novel was written ___ a young author.", ["by", "from", "with", "of"], 0, "העושה אחרי by."),
       gap("The window ___ by the wind last night.", ["was broken", "broke", "had broke", "is breaking"], 0, "was broken by the wind."),
     ],
@@ -559,7 +559,7 @@ export const B2_GRAMMAR = [
     "Tense changes in reported speech (שינויי זמן)",
     "עבר פשוט והווה מושלם הופכים לעבר מושלם: “I lost it” → He said he had lost it. will → would, can → could, must → had to, may → might: “I can help” → She said she could help.",
     [
-      gap("“I lost my wallet.” → He said he ___ his wallet.", ["had lost", "lost", "has lost", "loses"], 0, "עבר פשוט → עבר מושלם."),
+      gap("“I lost my wallet.” → He said he ___ his wallet.", ["had lost", "was losing", "has lost", "loses"], 0, "עבר פשוט → עבר מושלם."),
       gap("“I will call you.” → She said she ___ call me.", ["would", "will", "can", "did"], 0, "will → would."),
       gap("“I must go.” → He said he ___ go.", ["had to", "must to", "has to", "is to"], 0, "must → had to."),
     ],
@@ -1425,7 +1425,7 @@ export const B2_GRAMMAR = [
     [
       pick("Which sentence means nobody else saw him?", "איזה משפט אומר שאף אחד אחר לא ראה אותו?", ["Only I saw him.", "I only saw him.", "I saw only him.", "I saw him only."], 0, "Only I = רק אני."),
       gap("It is so easy that ___ a child can do it.", ["even", "only", "just", "also"], 0, "even = אפילו."),
-      gap("She is a doctor. She ___ writes books.", ["also", "only", "even", "ever"], 0, "also = גם."),
+      gap("She is a doctor. She ___ writes books.", ["also", "only", "yet", "ever"], 0, "also = גם."),
     ],
   ),
   lesson(
@@ -1996,7 +1996,7 @@ export const B2_GRAMMAR = [
     "Final challenge (אתגר סיום)",
     "אתגר אחרון: ערבוב נושאים. קראו את המשפט, מצאו את הרמז (מילת זמן, if, מילת יחס, בעל מקצוע), ובחרו.",
     [
-      gap("The report ___ finished by Friday.", ["will have been", "will be", "has", "is"], 0, "הסתיים עד: עתיד מושלם סביל."),
+      gap("The report ___ finished by Friday.", ["will have been", "will have", "has", "is"], 0, "הסתיים עד: עתיד מושלם סביל."),
       gap("You haven't seen it, ___?", ["have you", "haven't you", "do you", "did you"], 0, "שלילי + חיובי."),
       gap("She suggested ___ a taxi.", ["taking", "to take", "take", "took"], 0, "suggest + ing."),
     ],

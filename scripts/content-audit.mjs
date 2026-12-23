@@ -53,7 +53,7 @@ const COMPOUND_PREFIXES = ["be", "under", "fore", "over", "with", "out", "mis", 
  * @param {{base: string, third: string, past: string, pp: string, ing: string}[]} verbs
  * @param {{sg: string, pl: string}[]} plurals
  */
-export function buildIrregulars(verbs, plurals) {
+export function buildIrregulars(verbs, plurals, pasts = {}) {
   const forms = new Map();
   const bases = new Map();
   const add = (base, list) => {
@@ -62,6 +62,7 @@ export function buildIrregulars(verbs, plurals) {
   };
   for (const v of verbs) add(v.base, [v.third, v.past, v.pp, v.ing]);
   for (const p of plurals) add(p.sg, [p.pl]);
+  for (const [base, past] of Object.entries(pasts)) add(base, [past]);
   return { forms, bases };
 }
 
@@ -296,7 +297,7 @@ export function clozeMisfits(questions, irregulars) {
   return questions.flatMap((q) => {
     const match = CLOZE.exec(q.question);
     const answer = q.options?.[q.correctIndex];
-    if (!match?.[1] || answer === undefined || /[\s']/.test(answer)) return [];
+    if (!match?.[1] || answer === undefined || /[\s'.]/.test(answer)) return [];
     const [head = "", tail = ""] = match[1].split("___");
     if (/^\s*[A-Za-z]/.test(tail)) return [];
     const before = tokenize(head).at(-1) ?? "";
@@ -306,9 +307,9 @@ export function clozeMisfits(questions, irregulars) {
   });
 }
 
-/** Whether two Hebrew translations share a comma- or slash-separated meaning. */
+/** Whether two Hebrew translations share a meaning; a note in brackets doesn't make it a different one. */
 export function translationsShareMeaning(a, b) {
-  const parts = (t) => new Set(String(t).split(/[,/]/).map((x) => x.trim()).filter(Boolean));
+  const parts = (t) => new Set(String(t).replace(/\(.*?\)/g, "").split(/[,;/]/).map((x) => x.trim()).filter(Boolean));
   const other = parts(b);
   return [...parts(a)].some((p) => other.has(p));
 }
@@ -350,7 +351,7 @@ export function tautologicalWords(entries) {
 }
 
 // British spellings and vocabulary the app doesn't use; every text is American English.
-const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?|films?|cinemas?|biscuits?|trousers|lorr(?:y|ies)|queues?|rubbish|mobile phones?|petrol|sweets|chemists?|by tube|flats?)\b/gi;
+const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?|films?|cinemas?|biscuits?|trousers|lorr(?:y|ies)|queues?|rubbish|mobile phones?|petrol|sweets|chemists?|by tube|flats?(?! tires?\b))\b/gi;
 
 /** British spellings in a text, lowercased and without repeats. */
 export function britishSpellings(text) {

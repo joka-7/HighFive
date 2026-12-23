@@ -277,7 +277,7 @@ export const MORE_LISTENINGS17 = {
     ),
     L(
       "This morning I got up late, and I missed my bus. Then it started to rain, and I did not have an umbrella. By the time I got to the office, I was soaking wet and my manager was already waiting for me. It was not the best Monday.",
-      "הבוקר קמתי מאוחר ופספסתי את האוטובוס. אחר כך התחיל גשם ולא היה לי מטריה. עד שהגעתי למשרד הייתי רטוב לגמרי והמנהלת שלי כבר חיכתה לי. זה לא היה יום שני הכי טוב.",
+      "הבוקר קמתי מאוחר ופספסתי את האוטובוס. אחר כך התחיל גשם ולא הייתה לי מטריה. עד שהגעתי למשרד הייתי רטוב לגמרי והמנהלת שלי כבר חיכתה לי. זה לא היה יום שני הכי טוב.",
       [["What happened first?", "מה קרה קודם?", ["He got up late", "It rained", "He met his manager", "He lost his umbrella"], ["הוא קם מאוחר", "ירד גשם", "הוא פגש את המנהלת", "הוא איבד מטריה"], "נאמר 'I got up late'."], ["Who was waiting at the office?", "מי חיכה במשרד?", ["His manager", "His wife", "A friend", "A customer"], ["המנהלת שלו", "אשתו", "חבר", "לקוח"], "נאמר 'my manager was already waiting'."]],
     ),
     L(
@@ -323,7 +323,7 @@ export const MORE_LISTENINGS17 = {
     L(
       "I have a headache and a sore throat, and I think I am getting a cold. The pharmacist told me to drink a lot of water and to rest for two days. She also gave me some tablets, but only if the pain gets worse.",
       "יש לי כאב ראש וכאב גרון, ואני חושב שאני מתקרר. הרוקחת אמרה לי לשתות הרבה מים ולנוח יומיים. היא גם נתנה לי כמה כדורים, אבל רק אם הכאב יחמיר.",
-      [["What did the pharmacist advise?", "מה הרוקחת יעצה?", ["Drink water and rest", "Go to work", "Eat ice cream", "Run every day"], ["לשתות מים ולנוח", "ללכת לעבודה", "לאכול גלידה", "לרוץ כל יום"], "נאמר 'drink a lot of water and rest'."], ["When should he take the tablets?", "מתי הוא צריך לקחת את הכדורים?", ["If the pain gets worse", "Every hour", "Before sleep only", "Never"], ["אם הכאב יחמיר", "כל שעה", "רק לפני השינה", "אף פעם"], "נאמר 'only if the pain gets worse'."]],
+      [["What did the pharmacist advise?", "מה הרוקחת יעצה?", ["Drink water and rest", "Go to work", "Eat ice cream", "Run every day"], ["לשתות מים ולנוח", "ללכת לעבודה", "לאכול גלידה", "לרוץ כל יום"], "נאמר 'drink a lot of water and to rest'."], ["When should he take the tablets?", "מתי הוא צריך לקחת את הכדורים?", ["If the pain gets worse", "Every hour", "Before sleep only", "Never"], ["אם הכאב יחמיר", "כל שעה", "רק לפני השינה", "אף פעם"], "נאמר 'only if the pain gets worse'."]],
     ),
     L(
       "Last weekend we visited my aunt in the countryside. She has a small farm with chickens, two goats and a very old horse. In the morning my children collected eggs, and in the afternoon we picked apples. They did not want to go home.",

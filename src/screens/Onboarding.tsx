@@ -33,11 +33,11 @@ export default function Onboarding() {
 
           <div className="card">
             <label className="field">
-              <span>איך קוראים לך?</span>
+              <span>איך קוראים לכם?</span>
               <input
                 className="input"
                 value={name}
-                placeholder="השם שלך"
+                placeholder="השם שלכם"
                 onChange={(e) => setName(e.target.value)}
               />
             </label>
@@ -55,7 +55,7 @@ export default function Onboarding() {
 
       {step === "choose" && (
         <div className="card">
-          <h2>מה הרמה שלך באנגלית?</h2>
+          <h2>מה הרמה שלכם באנגלית?</h2>
           <p className="muted">אפשר לעשות מבחן מיון קצר, או לבחור רמה בעצמך.</p>
           <button className="btn accent" onClick={() => setStep("test")}>
             🎯 מבחן מיון (6 שאלות)
@@ -79,7 +79,7 @@ export default function Onboarding() {
 
       {step === "manual" && (
         <div className="card">
-          <h2>בחר/י רמה (CEFR)</h2>
+          <h2>בחרו רמה (CEFR)</h2>
           <p className="muted">A1 = מתחיל · C2 = מתקדם מאוד</p>
           <div className="level-row">
             {LEVELS.map((lvl) => (

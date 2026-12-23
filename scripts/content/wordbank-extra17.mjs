@@ -11,11 +11,11 @@ export const MORE_WORDS17 = {
     { word: "boiled", partOfSpeech: "adjective", definition: "מבושל במים רותחים", example: "I eat a boiled egg for breakfast.", exampleHe: "אני אוכל ביצה קשה לארוחת בוקר.", translation: "מבושל, שלוק" },
     { word: "fried", partOfSpeech: "adjective", definition: "מטוגן בשמן", example: "We had fried fish and rice for dinner.", exampleHe: "אכלנו דג מטוגן ואורז לארוחת ערב.", translation: "מטוגן" },
     { word: "grilled", partOfSpeech: "adjective", definition: "צלוי על גריל או על האש", example: "Dad made grilled chicken in the garden.", exampleHe: "אבא הכין עוף צלוי בגינה.", translation: "צלוי" },
-    { word: "raw", partOfSpeech: "adjective", definition: "לא מבושל, חי", example: "Don't eat raw meat.", exampleHe: "אל תאכל בשר לא מבושל.", translation: "לא מבושל, חי" },
+    { word: "raw", partOfSpeech: "adjective", definition: "לא מבושל, חי", example: "Don't eat raw meat.", exampleHe: "אל תאכלי בשר לא מבושל.", translation: "לא מבושל, חי" },
     { word: "soft drink", partOfSpeech: "noun", definition: "משקה קל, משקה מתוק בלי אלכוהול", example: "Would you like a soft drink?", exampleHe: "אתה רוצה משקה קל?", translation: "משקה קל" },
     { word: "main course", partOfSpeech: "noun", definition: "המנה העיקרית בארוחה", example: "For the main course, I want the chicken.", exampleHe: "למנה העיקרית אני רוצה את העוף.", translation: "מנה עיקרית" },
     { word: "mineral water", partOfSpeech: "noun", definition: "מים מינרליים בבקבוק", example: "Can I have a bottle of mineral water, please?", exampleHe: "אפשר לקבל בקבוק מים מינרליים, בבקשה?", translation: "מים מינרליים" },
-    { word: "olive oil", partOfSpeech: "noun", definition: "שמן זית", example: "Put some olive oil on the salad.", exampleHe: "שים קצת שמן זית על הסלט.", translation: "שמן זית" },
+    { word: "olive oil", partOfSpeech: "noun", definition: "שמן זית", example: "Put some olive oil on the salad.", exampleHe: "שימי קצת שמן זית על הסלט.", translation: "שמן זית" },
     { word: "soda", partOfSpeech: "noun", definition: "משקה מתוק עם גז", example: "I want water, not soda.", exampleHe: "אני רוצה מים, לא משקה מוגז.", translation: "משקה מוגז, סודה" },
     { word: "chili", partOfSpeech: "noun", definition: "פלפל חריף", example: "This soup has a lot of chili in it.", exampleHe: "יש במרק הזה הרבה פלפל חריף.", translation: "צ׳ילי, פלפל חריף" },
     { word: "curry", partOfSpeech: "noun", definition: "תבשיל הודי חריף עם תבלינים", example: "My mom makes a great chicken curry.", exampleHe: "אמא שלי מכינה קארי עוף מעולה.", translation: "קארי" },
@@ -63,7 +63,7 @@ export const MORE_WORDS17 = {
     { word: "rugby", partOfSpeech: "noun", definition: "רוגבי, משחק כדור עם כדור אליפטי", example: "They play rugby in the park on Sundays.", exampleHe: "הם משחקים רוגבי בפארק בימי ראשון.", translation: "רוגבי" },
 
     // ── Nature ──
-    { word: "seed", partOfSpeech: "noun", definition: "זרע שממנו צומח צמח", example: "Put the seeds in the ground and give them water.", exampleHe: "שים את הזרעים באדמה ותשקה אותם.", translation: "זרע" },
+    { word: "seed", partOfSpeech: "noun", definition: "זרע שממנו צומח צמח", example: "Put the seeds in the ground and give them water.", exampleHe: "שימי את הזרעים באדמה והשקי אותם.", translation: "זרע" },
     { word: "root", partOfSpeech: "noun", definition: "שורש של צמח או עץ", example: "The roots of the tree are very long.", exampleHe: "השורשים של העץ ארוכים מאוד.", translation: "שורש" },
     { word: "shell", partOfSpeech: "noun", definition: "צדף, או קליפה קשה", example: "We found pretty shells on the beach.", exampleHe: "מצאנו צדפים יפים בחוף.", translation: "צדף, קליפה" },
     { word: "rock", partOfSpeech: "noun", definition: "סלע, אבן גדולה", example: "The kids sat on a big rock.", exampleHe: "הילדים ישבו על סלע גדול.", translation: "סלע" },
@@ -71,7 +71,7 @@ export const MORE_WORDS17 = {
     { word: "bug", partOfSpeech: "noun", definition: "חרק קטן, או תקלה במחשב", example: "There is a bug on your arm!", exampleHe: "יש חרק על היד שלך!", translation: "חרק, באג" },
 
     // ── Home and everyday things ──
-    { word: "tap", partOfSpeech: "noun", definition: "ברז", example: "Turn off the tap when you wash your hands.", exampleHe: "סגור את הברז כשאתה שוטף ידיים.", translation: "ברז" },
+    { word: "tap", partOfSpeech: "noun", definition: "ברז", example: "Turn off the tap when you wash your hands.", exampleHe: "סגרי את הברז כשאת שוטפת ידיים.", translation: "ברז" },
     { word: "stair", partOfSpeech: "noun", definition: "מדרגה (בדרך כלל ברבים: stairs)", example: "Go up the stairs to the second floor.", exampleHe: "עלה במדרגות לקומה השנייה.", translation: "מדרגה" },
     { word: "screw", partOfSpeech: "noun", definition: "בורג", example: "This chair needs a new screw.", exampleHe: "הכיסא הזה צריך בורג חדש.", translation: "בורג" },
     { word: "pile", partOfSpeech: "noun", definition: "ערימה", example: "There is a pile of clothes on my bed.", exampleHe: "יש ערימת בגדים על המיטה שלי.", translation: "ערימה" },
@@ -96,7 +96,7 @@ export const MORE_WORDS17 = {
     { word: "pleased", partOfSpeech: "adjective", definition: "מרוצה, שמח", example: "The teacher was pleased with our work.", exampleHe: "המורה הייתה מרוצה מהעבודה שלנו.", translation: "מרוצה" },
     { word: "married", partOfSpeech: "adjective", definition: "נשוי", example: "My aunt is married to a doctor.", exampleHe: "הדודה שלי נשואה לרופא.", translation: "נשוי" },
     { word: "retired", partOfSpeech: "adjective", definition: "בפנסיה, שכבר לא עובד", example: "My grandpa is retired, so he has lots of free time.", exampleHe: "סבא שלי בפנסיה, אז יש לו הרבה זמן פנוי.", translation: "פנסיונר, בגמלאות" },
-    { word: "dressed", partOfSpeech: "adjective", definition: "לבוש", example: "Get dressed. We are leaving in five minutes!", exampleHe: "התלבש. אנחנו יוצאים בעוד חמש דקות!", translation: "לבוש" },
+    { word: "dressed", partOfSpeech: "adjective", definition: "לבוש", example: "Get dressed. We are leaving in five minutes!", exampleHe: "התלבשי. אנחנו יוצאים בעוד חמש דקות!", translation: "לבוש" },
     { word: "latest", partOfSpeech: "adjective", definition: "האחרון, החדש ביותר", example: "Have you heard their latest song?", exampleHe: "שמעת את השיר החדש ביותר שלהם?", translation: "האחרון, העדכני" },
     { word: "likely", partOfSpeech: "adjective", definition: "סביר, כנראה יקרה", example: "It is likely to rain tomorrow.", exampleHe: "סביר שירד גשם מחר.", translation: "סביר" },
     { word: "kindly", partOfSpeech: "adverb", definition: "בטוב לב, בנחמדות", example: "A woman kindly showed us the way.", exampleHe: "אישה הראתה לנו בטוב לב את הדרך.", translation: "בטוב לב" },

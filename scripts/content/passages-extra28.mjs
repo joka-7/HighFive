@@ -19,7 +19,7 @@ export const MORE_READINGS28 = {
     R(
       "The Forest That Returned (היער שחזר)",
       "Fifty years ago, a hillside was cut bare for firewood, and the soil washed away in every storm. Villagers began planting small trees, one by one. Today, the hill is green again, springs have returned, and birds nest in the branches. The villagers say that patience, not money, was the most important tool.",
-      "לפני חמישים שנה גבעה נכרתה עד לחלוטין עבור עצי הסקה, והאדמה נשטפה בכל סערה. תושבי הכפר התחילו לשתול עצים קטנים, אחד אחד. היום הגבעה ירוקה שוב, מעיינות חזרו וציפורים מקננות בענפים. התושבים אומרים שסבלנות, לא כסף, הייתה הכלי החשוב ביותר.",
+      "לפני חמישים שנה גבעה נחשפה לחלוטין מעצים עבור עצי הסקה, והאדמה נשטפה בכל סערה. תושבי הכפר התחילו לשתול עצים קטנים, אחד אחד. היום הגבעה ירוקה שוב, מעיינות חזרו וציפורים מקננות בענפים. התושבים אומרים שסבלנות, לא כסף, הייתה הכלי החשוב ביותר.",
       [["firewood", "noun", "עץ ששורפים לחימום", "We collected firewood.", "עצי הסקה"], ["spring", "noun", "מקום שבו מים יוצאים מהאדמה", "A spring flows from the rock.", "מעיין"]],
       [["Why was the hill bare?", "למה הגבעה הייתה חשופה?", ["Trees were cut for firewood", "A fire", "A flood", "A war"], ["כרתו עצים להסקה", "שריפה", "שיטפון", "מלחמה"], "כתוב 'cut bare for firewood'."], ["What returned?", "מה חזר?", ["Springs and birds", "Cars", "Shops", "Snow"], ["מעיינות וציפורים", "מכוניות", "חנויות", "שלג"], "כתוב 'springs have returned'."]],
     ),
@@ -115,9 +115,9 @@ export const MORE_READINGS28 = {
       [["How often does a language disappear?", "באיזו תדירות שפה נעלמת?", ["Every two weeks", "Every day", "Every year", "Every century"], ["כל שבועיים", "כל יום", "כל שנה", "כל מאה"], "כתוב 'every two weeks'."], ["What do some communities do?", "מה כמה קהילות עושות?", ["Teach the old language to children", "Forget it", "Sell it", "Write books"], ["מלמדות את הילדים את השפה", "שוכחות אותה", "מוכרות אותה", "כותבות ספרים"], "כתוב 'teaching the old language'."]],
     ),
     R(
-      "The Value of Boredom (ערכו של משעמם)",
+      "Let Them Be Bored (תנו להם להשתעמם)",
       "Parents often worry when their children say, I am bored. Yet psychologists claim that boredom is useful. When nothing is planned, the mind starts to invent games, stories and questions. Some of the most creative adults remember long, empty summer afternoons from which their first ideas came.",
-      "הורים דואגים לעיתים קרובות כשילדיהם אומרים: משעמם לי. ובכל זאת פסיכולוגים טוענים שמשעמם הוא מועיל. כשלא מתוכנן דבר, המוח מתחיל להמציא משחקים, סיפורים ושאלות. כמה מהמבוגרים היצירתיים ביותר זוכרים אחר צהריים ארוכים וריקים של קיץ שמהם באו הרעיונות הראשונים שלהם.",
+      "הורים דואגים לעיתים קרובות כשילדיהם אומרים: משעמם לי. ובכל זאת פסיכולוגים טוענים ששעמום מועיל. כשלא מתוכנן דבר, המוח מתחיל להמציא משחקים, סיפורים ושאלות. כמה מהמבוגרים היצירתיים ביותר זוכרים אחר צהריים ארוכים וריקים של קיץ שמהם באו הרעיונות הראשונים שלהם.",
       [["boredom", "noun", "הרגשה שאין מה לעשות", "Boredom led to a good idea.", "שעמום"], ["invent", "verb", "לחשוב על משהו חדש", "He invented a game.", "להמציא"]],
       [["What does the mind do when bored?", "מה המוח עושה כשמשעמם?", ["Invents games and stories", "Sleeps", "Stops", "Worries"], ["ממציא משחקים וסיפורים", "ישן", "עוצר", "דואג"], "כתוב 'invent games, stories'."], ["What do creative adults remember?", "מה מבוגרים יצירתיים זוכרים?", ["Empty summer afternoons", "Busy schools", "Exams", "Trips"], ["אחר צהריים ריקים של קיץ", "בתי ספר עמוסים", "מבחנים", "טיולים"], "כתוב 'empty summer afternoons'."]],
     ),
@@ -166,7 +166,7 @@ export const MORE_READINGS28 = {
     R(
       "Fast Fashion and Its Cost (אופנה מהירה ומחירה)",
       "Cheap clothes are easy to buy and easy to throw away, and that is exactly the problem. Producing one shirt can need thousands of liters of water, and millions of tons of clothing end up in landfills each year. More and more shoppers now buy fewer items, choose better quality and repair what they own.",
-      "בגדים זולים קל לקנות וקל לזרוק, וזו בדיוק הבעיה. ייצור חולצה אחת יכול לדרוש אלפי ליטרים של מים, ומיליוני טונות של בגדים מגיעים להטמנה בכל שנה. יותר ויותר קונים קונים פחות פריטים, בוחרים איכות טובה יותר ומתקנים את מה שיש להם.",
+      "בגדים זולים קל לקנות וקל לזרוק, וזו בדיוק הבעיה. ייצור חולצה אחת יכול לדרוש אלפי ליטרים של מים, ומיליוני טונות של בגדים מגיעים להטמנה בכל שנה. יותר ויותר קונים רוכשים פחות פריטים, בוחרים איכות טובה יותר ומתקנים את מה שיש להם.",
       [["landfill", "noun", "מקום שבו קוברים זבל", "Rubbish goes to a landfill.", "אתר הטמנה"], ["repair", "verb", "לתקן", "He repaired the shirt.", "לתקן"]],
       [["What is the problem?", "מהי הבעיה?", ["Cheap clothes are thrown away", "Clothes are expensive", "No clothes", "Too few shops"], ["בגדים זולים נזרקים", "בגדים יקרים", "אין בגדים", "מעט חנויות"], "כתוב 'easy to throw away'."], ["What do shoppers now do?", "מה קונים עושים עכשיו?", ["Buy fewer, better items", "Buy more", "Stop wearing", "Sell"], ["קונים פחות פריטים טובים יותר", "קונים יותר", "מפסיקים ללבוש", "מוכרים"], "כתוב 'buy fewer items, choose better quality'."]],
     ),
@@ -226,7 +226,7 @@ export const MORE_LISTENINGS28 = {
     L(
       "When I was young, I was afraid of speaking in front of people. My hands shook and my voice disappeared. A teacher told me to imagine that I was explaining something to a friend. It sounds simple, but it worked. Today, I give talks to hundreds of people, and I still think of one friend.",
       "כשהייתי צעיר פחדתי לדבר מול אנשים. הידיים שלי רעדו והקול נעלם. מורה אמרה לי לדמיין שאני מסביר משהו לחבר. זה נשמע פשוט, אבל זה עבד. היום אני נותן הרצאות למאות אנשים, ועדיין חושב על חבר אחד.",
-      [["What was he afraid of?", "ממה הוא פחד?", ["Speaking in front of people", "Heights", "Dogs", "Water"], ["לדבר מול אנשים", "גבהים", "כלבים", "מים"], "נאמר 'speaking in front of people'."], ["What helped him?", "מה עזר לו?", ["Imagining a friend", "Practicing alone", "Medicine", "Silence"], ["לדמיין חבר", "להתאמן לבד", "תרופה", "שתיקה"], "נאמר 'imagine that I was explaining to a friend'."]],
+      [["What was he afraid of?", "ממה הוא פחד?", ["Speaking in front of people", "Heights", "Dogs", "Water"], ["לדבר מול אנשים", "גבהים", "כלבים", "מים"], "נאמר 'speaking in front of people'."], ["What helped him?", "מה עזר לו?", ["Imagining a friend", "Practicing alone", "Medicine", "Silence"], ["לדמיין חבר", "להתאמן לבד", "תרופה", "שתיקה"], "נאמר 'imagine that I was explaining something to a friend'."]],
     ),
     L(
       "Ancient sailors found their way across the ocean without maps. They watched the stars at night and the direction of the waves by day. Birds told them where land was near. Modern machines make navigation easy, but a few people still learn the old methods, so that this knowledge is not lost.",
@@ -266,7 +266,7 @@ export const MORE_LISTENINGS28 = {
     L(
       "Welcome to the first lesson of our beginners' swimming course. Many of you are afraid of water, and that is perfectly normal. We begin in the shallow end, where you can stand. First, we will learn to breathe calmly. Only then will we move on to the arms and legs. Nobody will be forced to do anything.",
       "ברוכים הבאים לשיעור הראשון בקורס השחייה למתחילים. רבים מכם מפחדים ממים, וזה לגמרי נורמלי. נתחיל בקצה הרדוד, שבו אפשר לעמוד. קודם נלמד לנשום ברוגע. רק אחר כך נעבור לידיים ולרגליים. איש לא יאולץ לעשות דבר.",
-      [["Where do they begin?", "איפה מתחילים?", ["In the shallow end", "In the deep end", "In the sea", "In a river"], ["בקצה הרדוד", "בקצה העמוק", "בים", "בנהר"], "נאמר 'the shallow end'."], ["What do they learn first?", "מה לומדים קודם?", ["To breathe calmly", "To dive", "To race", "To kick"], ["לנשום ברוגע", "לצלול", "לרוץ", "לבעוט"], "נאמר 'to breathe calmly'."]],
+      [["Where do they begin?", "איפה מתחילים?", ["In the shallow end", "In the deep end", "In the sea", "In a river"], ["בקצה הרדוד", "בקצה העמוק", "בים", "בנהר"], "נאמר 'the shallow end'."], ["What do they learn first?", "מה לומדים קודם?", ["To breathe calmly", "To dive", "To race", "To kick"], ["לנשום ברוגע", "לצלול", "להתחרות", "לבעוט"], "נאמר 'to breathe calmly'."]],
     ),
     L(
       "In my opinion, the best way to learn a language is not to study it, but to use it. Read what interests you, listen to songs and talk to anyone who will listen. Mistakes are not a problem; they are proof that you are trying. After a year, you will be surprised by how much you understand.",

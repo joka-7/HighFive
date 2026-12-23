@@ -227,6 +227,7 @@ HighFive/
 │   │   ├── passages-extra8.mjs
 │   │   ├── passages-extra9.mjs
 │   │   ├── passages.mjs
+│   │   ├── speaking-gender.test.mjs
 │   │   ├── wordbank-2026.mjs                     # Ministry of Education 2026 bagrut lists: Band I/II/III words and curriculum…
 │   │   ├── wordbank-extra.mjs
 │   │   ├── wordbank-extra10.mjs
@@ -286,6 +287,7 @@ HighFive/
 │   │   ├── HandBoard.test.tsx
 │   │   ├── HandBoard.tsx
 │   │   ├── MiniBarChart.tsx
+│   │   ├── QuizRunner.test.tsx
 │   │   ├── QuizRunner.tsx
 │   │   ├── Spinner.tsx
 │   │   ├── Tile.tsx

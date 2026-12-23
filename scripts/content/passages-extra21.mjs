@@ -165,7 +165,7 @@ export const MORE_READINGS21 = {
     R(
       "The Ice Cream Seller (מוכר הגלידה)",
       "Every summer, an old man sells ice cream from a small cart on the beach. He knows all the children by name and always gives them a little extra. When I asked him why, he said that he was once a child who could not afford ice cream, and he promised himself that if he ever sold it, no child would go away disappointed.",
-      "בכל קיץ זקן מוכר גלידה מעגלה קטנה בחוף. הוא מכיר את כל הילדים בשמם ותמיד נותן להם קצת יותר. כששאלתי אותו למה, הוא אמר שפעם היה ילד שלא יכול היה להרשות לעצמו גלידה, והבטיח לעצמו שאם יימכור אי פעם, אף ילד לא יילך מאוכזב.",
+      "בכל קיץ זקן מוכר גלידה מעגלה קטנה בחוף. הוא מכיר את כל הילדים בשמם ותמיד נותן להם קצת יותר. כששאלתי אותו למה, הוא אמר שפעם היה ילד שלא יכול היה להרשות לעצמו גלידה, והבטיח לעצמו שאם ימכור אי פעם, אף ילד לא ילך מאוכזב.",
       [["cart", "noun", "כלי עם גלגלים", "The man pushed the cart.", "עגלה"], ["disappointed", "adjective", "עצוב כי משהו לא קרה", "She was disappointed.", "מאוכזב"]],
       [["Where does the man sell ice cream?", "איפה האיש מוכר גלידה?", ["On the beach", "In a shop", "At school", "At the market"], ["בחוף", "בחנות", "בבית ספר", "בשוק"], "כתוב 'from a small cart on the beach'."], ["Why does he give extra?", "למה הוא נותן יותר?", ["He once could not afford ice cream", "He is rich", "He is bored", "It is a rule"], ["פעם לא יכול היה להרשות לעצמו גלידה", "הוא עשיר", "הוא משועמם", "זה כלל"], "כתוב 'could not afford ice cream'."]],
     ),

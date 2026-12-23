@@ -125,7 +125,7 @@ export default function Listening() {
         )}
         <div className="icon-row mt-2">
           <button className="btn" onClick={() => speak(clip.transcript)}>
-            ▶️ נגן
+            ▶️ נגנו
           </button>
           <button className="btn secondary" onClick={() => speak(clip.transcript, "en-US", 0.6)}>
             🐢 לאט
@@ -135,7 +135,7 @@ export default function Listening() {
           className="btn ghost small mt-2_5"
           onClick={() => setShowText((s) => !s)}
         >
-          {showText ? "הסתר תמלול" : "הצג תמלול (לא חובה)"}
+          {showText ? "הסתירו תמלול" : "הציגו תמלול (לא חובה)"}
         </button>
         {showText && (
           <>

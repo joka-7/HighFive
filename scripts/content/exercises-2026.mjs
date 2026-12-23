@@ -73,7 +73,7 @@ export const GRAMMAR_2026 = {
   ],
   collocations: [
     { before: "Climate change ", after: " a threat to many coastal cities.", correct: "poses", wrong: ["makes", "does", "takes"] },
-    { before: "Good teachers can ", after: " the gap between theory and practice.", correct: "bridge", wrong: ["close up", "build", "jump"] },
+    { before: "Good teachers can ", after: " the gap between theory and practice.", correct: "bridge", wrong: ["cross", "build", "jump"] },
     { before: "Technology ", after: " a pivotal role in modern education.", correct: "plays", wrong: ["makes", "does", "gives"] },
     { before: "Artificial intelligence is often seen as a double-", after: " sword.", correct: "edged", wrong: ["sided", "bladed", "pointed"] },
     { before: "Many people take clean water for ", after: ".", correct: "granted", wrong: ["given", "sure", "certain"] },
@@ -122,7 +122,7 @@ export const SKILL_QUIZ_2026 = {
     q('Which phrase completes the sentence: "The doctors will ___ the test today."', 'איזה צירוף משלים את המשפט: "The doctors will ___ the test today."?', ["carry away", "look after", "carry out", "break down"], 2, "carry out = לבצע; carry on = להמשיך."),
     q('Choose the right word: "I\'m looking forward ___ the holiday."', 'איזו מילה משלימה את המשפט: "I\'m looking forward ___ the holiday."?', ["for", "after", "at", "to"], 3, "look forward to = לצפות ל-, תמיד עם to."),
     q('In which sentence does "case" mean "מזוודה"?', 'באיזה משפט "case" פירושו "מזוודה"?', ["In that case, let's go.", "He carried a heavy case to the train.", "It was a strange case.", "In any case, call me."], 1, "carry a heavy case = לסחוב מזוודה כבדה. בשאר case = מקרה."),
-    q('In which sentence does "coach" mean "אוטובוס"?', 'באיזה משפט "coach" פירושו "אוטובוס"?', ["We went to Eilat by bus.", "Our coach shouted at the team.", "The coach trains us every day.", "She is a good tennis coach."], 0, "by bus = באוטובוס בין-עירוני. בשאר coach = מאמן."),
+    q('In which sentence does "change" mean "עודף"?', 'באיזה משפט "change" פירושו "עודף"?', ["Here is your change.", "I need to change my shirt.", "The weather may change.", "We made one small change."], 0, "your change = העודף שלכם. בשאר change = להחליף, להשתנות או שינוי."),
     q('Choose the right word: "She is a great ___ and sings every day."', 'איזו מילה משלימה את המשפט: "She is a great ___ and sings every day."?', ["sing", "song", "singer", "sang"], 2, "singer = זמר (אדם). sing (v) → singer (n); song = שיר."),
     q('Which sentence means "זה לא משנה"?', 'איזה משפט פירושו "זה לא משנה"?', ["It doesn't mind.", "It doesn't matter.", "It isn't matter.", "It doesn't care."], 1, "It doesn't matter = זה לא משנה."),
     q("Which word is spelled correctly?", "איזו מילה כתובה נכון?", ["pronounciation", "pronuncation", "pronunciation", "prononciation"], 2, "pronounce נכתב עם ou (pro-NOUNCE), אבל pronunciation בלי o (pro-NUN-ciation)."),

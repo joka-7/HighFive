@@ -216,7 +216,7 @@ export const MORE_SPEAKING = {
   ],
   C1: [
     { text: "I'd like to play devil's advocate for a moment.", translation: "אני רוצה לשחק עורך דין של השטן לרגע." },
-    { text: "On balance, I think the risk is justified.", translation: "בסך הכול, אני חושב שהסיכון מוצדק." },
+    { text: "On balance, I think the risk is justified.", translation: "בסך הכול, אני חושבת שהסיכון מוצדק." },
     { text: "That's a valid concern, and worth addressing.", translation: "זה חשש לגיטימי, וכדאי להתייחס אליו." },
     { text: "I'd hesitate to draw firm conclusions yet.", translation: "הייתי נמנע מלהסיק מסקנות נחרצות בשלב זה." },
     { text: "Let's distinguish the symptom from the cause.", translation: "בוא נבחין בין הסימפטום לסיבה." },

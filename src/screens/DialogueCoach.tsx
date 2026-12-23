@@ -42,7 +42,7 @@ export default function DialogueCoach({ go }: { go: (s: Screen) => void }) {
       <div className="card">
         <h2>💬 מאמן שיחה</h2>
         <p className="muted">
-          מאמן השיחה משתמש ב-AI חי ולכן דורש ספק AI מוגדר. הוסף מפתח בהגדרות כדי
+          מאמן השיחה משתמש ב-AI חי ולכן דורש ספק AI מוגדר. הוסיפו מפתח בהגדרות כדי
           לתרגל דיבור עם תיקונים בזמן אמת.
         </p>
         <NoProviderPrompt
@@ -57,7 +57,7 @@ export default function DialogueCoach({ go }: { go: (s: Screen) => void }) {
   if (!scenario) {
     return (
       <div>
-        <h2 className="center">בחר תרחיש לשיחה 💬</h2>
+        <h2 className="center">בחרו תרחיש לשיחה 💬</h2>
         {scenarios.map((s) => (
           <button
             key={s.id}
@@ -120,7 +120,7 @@ export default function DialogueCoach({ go }: { go: (s: Screen) => void }) {
         </button>
         <span className="tag">{scenario.label}</span>
         <button className="btn ghost small" onClick={() => clearChat(scenario.id, level)}>
-          נקה
+          נקו
         </button>
       </div>
 
@@ -143,7 +143,7 @@ export default function DialogueCoach({ go }: { go: (s: Screen) => void }) {
         {messages.length === 0 && (
           <>
             <ConversationIntro locale="he" />
-            <p className="center muted">התחל את השיחה באנגלית — אני אענה ואתקן אותך 🙂</p>
+            <p className="center muted">התחילו את השיחה באנגלית — אני אענה ואתקן אתכם 🙂</p>
           </>
         )}
         {messages.map((m) => (
@@ -193,7 +193,7 @@ export default function DialogueCoach({ go }: { go: (s: Screen) => void }) {
           onKeyDown={(e) => e.key === "Enter" && send()}
         />
         <button className="btn small" disabled={busy || !text.trim()} onClick={send}>
-          שלח
+          שלחו
         </button>
       </div>
     </div>

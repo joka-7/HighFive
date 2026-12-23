@@ -145,7 +145,7 @@ export const MORE_WORDS8 = {
     { word: "urgent", partOfSpeech: "adjective", definition: "דחוף", example: "An urgent message.", translation: "דחוף" },
   ],
   B2: [
-    { word: "undertake", partOfSpeech: "verb", definition: "לקחת על עצמו משימה", example: "They undertook the project.", translation: "לבצע/לקחת על עצמו" },
+    { word: "undertake", partOfSpeech: "verb", definition: "לקחת על עצמו משימה", example: "They agreed to undertake the project.", translation: "לבצע/לקחת על עצמו" },
     { word: "oversee", partOfSpeech: "verb", definition: "לפקח על", example: "She oversees the team.", translation: "לפקח" },
     { word: "reinforce", partOfSpeech: "verb", definition: "לחזק או לתגבר", example: "Reinforce the message.", translation: "לחזק/לתגבר" },
     { word: "correspond", partOfSpeech: "verb", definition: "להתאים, או להתכתב", example: "The results correspond to the theory.", translation: "להתאים/להתכתב" },
