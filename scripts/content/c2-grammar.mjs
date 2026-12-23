@@ -977,4 +977,188 @@ export const C2_GRAMMAR = [
       pick("What does the verb 'transport' mean?", "מה פירוש הפועל transport?", ["to carry things from place to place", "to say what will happen", "to write about something", "to look at something"], 0, "לשאת."),
     ],
   ),
+  // --- Week 21: register and tone ----------------------------------------------
+  lesson(
+    "Formal and informal vocabulary (משלב: מילים)",
+    "אותו רעיון בשני משלבים: get / obtain, buy / purchase, ask for / request, need / require, show / demonstrate, think about / consider. במכתב רשמי בוחרים את הצורה הרשמית.",
+    [
+      pick("Which word is more formal?", "איזו מילה רשמית יותר?", ["require", "need", "want", "get"], 0, "require רשמי."),
+      pick("Which word is more formal than 'show'?", "איזו מילה רשמית יותר מ-show?", ["demonstrate", "tell", "let see", "put out"], 0, "demonstrate."),
+      gap("We would like to ___ a refund.", ["request", "ask", "want of", "get at"], 0, "request = בקשה רשמית."),
+    ],
+  ),
+  lesson(
+    "Contractions and sentence style (קיצורים וסגנון)",
+    "בשיחה אומרים don't, can't, I'm. בכתיבה רשמית כותבים do not, will not בלי קיצור, ומעדיפים משפטים ארוכים וברורים. סימני קריאה ושאלות רטוריות מתאימים לכתיבה לא רשמית.",
+    [
+      gap("In a formal letter, write: We ___ accept your offer.", ["do not", "don't", "isn't", "doesn't"], 0, "ללא קיצור."),
+      gap("In a letter, write: I ___ to inform you of a change.", ["am writing", "wrote", "am write", "will write"], 0, "פתיחה רשמית."),
+      pick("Which sentence sounds formal?", "איזה משפט נשמע רשמי?", ["I would be grateful if you could reply soon.", "Write back quick, OK?", "Just answer me soon!", "Give me an answer now."], 0, "רשמי."),
+    ],
+  ),
+  lesson(
+    "Politeness and softening requests (נימוס וריכוך)",
+    "ככל שהבקשה מנומסת יותר, המבנה ארוך יותר: Give me the file. Can you give me the file? Could you possibly give me the file? I was wondering whether you might give me the file.",
+    [
+      pick("Which request is the most polite?", "איזו בקשה מנומסת ביותר?", ["I was wondering whether you could help me.", "Help me.", "Can you help?", "You must help me."], 0, "הכי מרוכך."),
+      gap("___ you possibly open the window?", ["Could", "Do", "Will to", "Are"], 0, "Could you possibly."),
+      gap("I would be ___ if you could reply soon.", ["grateful", "gratefully", "great", "thanks"], 0, "I would be grateful."),
+    ],
+  ),
+  lesson(
+    "Warm and cold writing (כתיבה חמה וקרה)",
+    "אותו תוכן יכול להישמע קר או חם לפי המילים: I regret to inform you ... (קר ורשמי). I'm sorry to tell you ... (חם יותר). Well, that went well! אחרי כישלון הוא בא להגיד את ההפך.",
+    [
+      pick("Which sentence sounds the warmest?", "איזה משפט נשמע חם ביותר?", ["I'm so glad you could come.", "Your visit is noted.", "You came.", "Visit recorded."], 0, "חם."),
+      gap("I ___ to inform you that the job has been filled.", ["regret", "enjoy", "wish of", "love"], 0, "regret to inform = רשמי."),
+      pick("After a disaster, someone says: Well, that went well! What does the speaker mean?", "מה הדובר מתכוון?", ["It went badly.", "It went well.", "I am proud.", "It was easy."], 0, "אירוניה: ההפך."),
+    ],
+  ),
+  lesson(
+    "Review: register (חזרה: משלב)",
+    "מחזור: מילים רשמיות, קיצורים, נימוס וטון. לפני שכותבים שאלו: מי הקורא ומה המטרה?",
+    [
+      pick("Which word is more formal than 'buy'?", "איזו מילה רשמית מ-buy?", ["purchase", "get", "pick up", "grab"], 0, "purchase."),
+      gap("___ you mind closing the door?", ["Would", "Do", "Are", "Will to"], 0, "Would you mind."),
+      gap("We ___ to announce a new plan.", ["are pleased", "pleased", "are pleasing", "please"], 0, "are pleased to."),
+    ],
+  ),
+  // --- Week 22: rhetoric: emphasis, irony and understatement -------------------
+  lesson(
+    "Questions that need no answer (שאלות רטוריות)",
+    "שאלה שלא מחכה לתשובה: Who cares? = לאף אחד לא אכפת. What difference does it make? Isn't it obvious? משמשת להדגשה בנאום ובכתיבה.",
+    [
+      pick("What does the question Who cares really mean?", "מה באמת פירוש Who cares?", ["Nobody cares.", "Someone must care.", "Please ask someone.", "I do not know."], 0, "לאף אחד לא אכפת."),
+      gap("What ___ does it make?", ["difference", "different", "differently", "differences"], 0, "What difference does it make?"),
+      gap("Isn't it ___ that we need help?", ["obvious", "obviously", "obvious of", "obvious to"], 0, "Isn't it obvious?"),
+    ],
+  ),
+  lesson(
+    "Repetition and the rule of three (חזרה ושלישייה)",
+    "חזרה מדגישה: We shall not give up. We shall not stop. We shall not fail. שלישייה נשמעת שלמה ומשכנעת: I came, I saw, I won. Government of the people, by the people, for the people.",
+    [
+      gap("I came, I saw, I ___.", ["won", "win", "winning", "wins"], 0, "שלישייה."),
+      gap("We shall not give up. We shall not ___. We shall not fail.", ["stop", "stopped", "stopping", "stops"], 0, "חזרה."),
+      pick("Why do speakers use three examples?", "למה משתמשים בשלושה דברים?", ["It sounds complete and strong.", "It is shorter.", "It is more formal.", "It is simpler to spell."], 0, "הכלל של שלוש."),
+    ],
+  ),
+  lesson(
+    "Saying less and saying the opposite (המעטה ואירוניה)",
+    "המעטה אומרת פחות ממה שנכון: It was a bit cold (בשלג של מינוס עשרים). אירוניה אומרת את ההפך: What lovely weather! (בגשם). שניהם דורשים הקשר.",
+    [
+      pick("Which sentence says much less than the truth about a very big storm?", "מה המעטה לסופה גדולה?", ["It was a bit windy.", "It was a disaster.", "It was the worst storm ever.", "Everyone was terrified."], 0, "המעטה."),
+      pick("In the rain, someone says: What lovely weather! What does the speaker mean?", "מה הדובר אומר בגשם?", ["The weather is bad.", "The weather is good.", "I love the rain.", "It is warm."], 0, "אירוניה."),
+      gap("It's ___ a problem, just a small matter.", ["hardly", "highly", "greatly", "fully"], 0, "hardly = כמעט לא."),
+    ],
+  ),
+  lesson(
+    "Metaphor and comparison (מטאפורה ודימוי)",
+    "דימוי משתמש ב-like או as: as brave as a lion, as quiet as a mouse, like a star. מטאפורה אומרת שדבר אחד הוא דבר אחר: Time is money. The world is a stage. Life is a journey.",
+    [
+      gap("She is as brave as a ___.", ["lion", "mouse", "dog", "bird"], 0, "דימוי."),
+      gap("Time ___ money.", ["is", "like", "as", "looks"], 0, "מטאפורה."),
+      pick("Which sentence uses like to compare?", "איזה משפט הוא דימוי?", ["He ran like the wind.", "He was the wind.", "Wind is time.", "He ran fast."], 0, "like."),
+    ],
+  ),
+  lesson(
+    "Review: rhetoric (חזרה: רטוריקה)",
+    "מחזור: שאלות רטוריות, חזרה, המעטה, אירוניה ודימוי. אלה כלים שנותנים לדיבור ולכתיבה כוח.",
+    [
+      pick("Which sentence is a question that needs no answer?", "איזה משפט הוא שאלה רטורית?", ["Who doesn't want to be happy?", "What time is it?", "Where is the bank?", "Can you spell it?"], 0, "שאלה רטורית."),
+      gap("He is as ___ as a mouse.", ["quiet", "quietly", "quieter", "more quiet"], 0, "as ... as."),
+      pick("What is the effect of repeating a phrase?", "מה ההשפעה של חזרה?", ["It makes the idea stronger.", "It makes the text shorter.", "It makes the text formal.", "It hides the idea."], 0, "חיזוק."),
+    ],
+  ),
+  // --- Week 23: style and punctuation -----------------------------------------
+  lesson(
+    "Small marks in writing: lists and extra information (פיסוק: פסיקים)",
+    "פסיק מפריד בין פריטים: I bought bread, milk and eggs. אחרי פתיח: However, we stayed. סביב מידע נוסף: My brother, who lives abroad, is a doctor. בלי פסיקים המשמעות משתנה.",
+    [
+      pick("Which sentence is written correctly?", "איזה משפט כתוב נכון?", ["My brother, who lives abroad, is a doctor.", "My brother who, lives abroad is a doctor.", "My, brother who lives abroad, is a doctor.", "My brother who lives, abroad is a doctor."], 0, "מידע נוסף בין פסיקים."),
+      pick("Where is the pause in the right place?", "איפה הפסיק נכון?", ["However, we stayed at home.", "However we, stayed at home.", "However we stayed, at home.", "However we stayed at, home."], 0, "אחרי פתיח."),
+      pick("Which list is correct?", "איזו רשימה נכונה?", ["I bought bread, milk and eggs.", "I bought, bread milk and eggs.", "I bought bread milk, and eggs.", "I, bought bread milk and eggs."], 0, "פסיקים בין פריטים."),
+    ],
+  ),
+  lesson(
+    "Joining and explaining (נקודה-פסיק, נקודותיים ומקף)",
+    "נקודה-פסיק מחברת שני משפטים קרובים: It was late; we went home. נקודותיים מציגות הסבר או רשימה: He had one wish: peace. מקף מדגיש: She won, at last, after ten years.",
+    [
+      pick("Which sentence joins two close sentences correctly?", "איזה משפט משתמש נכון בנקודה-פסיק?", ["It was late; we went home.", "It was; late we went home.", "It was late we; went home.", "It; was late we went home."], 0, "בין שני משפטים."),
+      pick("Which sentence introduces an explanation correctly?", "איזה משפט משתמש נכון בנקודותיים?", ["He had one wish: peace.", "He had: one wish peace.", "He: had one wish peace.", "He had one: wish peace."], 0, "הסבר."),
+      gap("The box contained three things: a book, a pen ___ a key.", ["and", "but", "or of", "so"], 0, "רשימה."),
+    ],
+  ),
+  lesson(
+    "Apostrophes and quotation marks (גרש וציטוט)",
+    "גרש מראה בעלות: the boy's book (ספר של ילד), the boys' books (של כמה ילדים). וגם קיצור: it's = it is. its הוא בעלות בלי גרש. מצטטים במרכאות: She said, \"I will come.\"",
+    [
+      gap("The ___ coat was wet.", ["boy's", "boys", "boy", "boyes"], 0, "בעלות של ילד אחד."),
+      gap("___ raining again.", ["It's", "Its", "Its'", "Is"], 0, "it's = it is."),
+      gap("The dog loves ___ food.", ["its", "it's", "its'", "it"], 0, "its = שלו."),
+    ],
+  ),
+  lesson(
+    "Paragraphs and topic sentences (פסקאות)",
+    "פסקה אחת = רעיון אחד. משפט הנושא בהתחלה אומר מה הרעיון. אחריו באים הסבר, דוגמה ומשפט סיום. פסקה חדשה בכל רעיון חדש.",
+    [
+      pick("What does a topic sentence do?", "מה עושה משפט נושא?", ["It says the main idea of the paragraph.", "It ends the essay.", "It lists every example.", "It repeats the title."], 0, "משפט נושא."),
+      pick("When should you start a new paragraph?", "מתי מתחילים פסקה חדשה?", ["When you start a new idea.", "After every sentence.", "Only at the end.", "Never."], 0, "רעיון חדש."),
+      pick("Where is the topic sentence usually?", "איפה בדרך כלל משפט הנושא?", ["At the beginning.", "In the middle of the example.", "After the conclusion.", "In the title only."], 0, "בהתחלה."),
+    ],
+  ),
+  lesson(
+    "Review: style and punctuation (חזרה: סגנון ופיסוק)",
+    "מחזור: פסיק, נקודה-פסיק, נקודותיים, גרש ופסקאות. פיסוק טוב הוא הקול של הכותב.",
+    [
+      pick("Which sentence is correct?", "איזה משפט נכון?", ["The teacher's desk was empty.", "The teachers desk's was empty.", "The teacher desk's was empty.", "The teachers' desks' empty."], 0, "גרש."),
+      gap("It was cold; ___ we stayed in.", ["so", "but", "or if", "although"], 0, "תוצאה."),
+      pick("Which sentence is written correctly?", "איזה משפט כתוב נכון?", ["After lunch, we went home.", "After, lunch we went home.", "After lunch we, went home.", "After lunch we went, home."], 0, "פסיק אחרי פתיח."),
+    ],
+  ),
+  // --- Week 24: final review --------------------------------------------------
+  lesson(
+    "Final review: tenses, conditionals and modals (חזרה סופית: זמנים ותנאים)",
+    "חזרה: זמנים, תנאי, wish והיפוך, ומודלים של הסקה. אלה היסודות שכל כותב ברמה גבוהה שולט בהם.",
+    [
+      gap("If I had known, I ___ you.", ["would have told", "would tell", "will tell", "told"], 0, "תנאי בעבר."),
+      gap("He ___ left; his coat is gone.", ["must have", "can", "should", "might to"], 0, "הסקה."),
+      gap("Never ___ I seen such a crowd.", ["have", "had to", "was", "did"], 0, "היפוך."),
+    ],
+  ),
+  lesson(
+    "Final review: structures (חזרה סופית: מבנים)",
+    "חזרה: משפטי הדגשה, סביל, פסוקיות קצרות ושם עצם. כך כותבים טקסט צפוף וברור.",
+    [
+      gap("It was my sister ___ found the answer.", ["who", "which", "what", "whose"], 0, "הדגשה."),
+      gap("___ the report, she went home.", ["Having finished", "Finishing to", "To finish", "Finish"], 0, "פסוקית מושלמת."),
+      gap("The report ___ by next week.", ["will have been finished", "will finish", "finished", "is finish"], 0, "סביל בעתיד מושלם."),
+    ],
+  ),
+  lesson(
+    "Final review: connectors and stance (חזרה סופית: קישור ועמדה)",
+    "חזרה: מילות קישור, ריכוך ועמדה. מילות הקישור בונות את הטיעון, והריכוך מראה זהירות.",
+    [
+      gap("Prices rose; ___, demand fell.", ["consequently", "although", "despite", "whereas"], 0, "תוצאה."),
+      gap("The results ___ that the method works.", ["suggest", "prove", "order", "insist"], 0, "ריכוך."),
+      gap("___ the delay, we arrived on time.", ["Despite", "Although", "Because", "Unless"], 0, "ויתור."),
+    ],
+  ),
+  lesson(
+    "Final review: reporting and vocabulary (חזרה סופית: דיווח ואוצר מילים)",
+    "חזרה: פעלי דיווח, צירופים, ניבים ופעלים עם מילית. ללמוד מילים בצירוף, ולא לבד.",
+    [
+      gap("He ___ taking the money.", ["denied", "promised", "refused", "offered"], 0, "deny + ing."),
+      gap("We must ___ a decision by Friday.", ["make", "do", "give", "put"], 0, "make a decision."),
+      gap("They called ___ the meeting.", ["off", "on", "in", "at"], 0, "called off."),
+    ],
+  ),
+  lesson(
+    "Final review: writing well at C2 (חזרה סופית: כתיבה ברמה גבוהה)",
+    "סיכום הקורס: בחרו משלב, קשרו רעיונות, רככו טענות, הדגישו מה שחשוב ופסקו נכון. זו רמת הכתיבה של דובר שולט.",
+    [
+      pick("Which phrase makes a claim softer?", "איזה כלי מרכך טענה?", ["It seems that ...", "Everyone knows that ...", "Obviously ...", "It is a fact that ..."], 0, "ריכוך."),
+      pick("Which linker shows contrast?", "איזו מילה מראה ניגוד?", ["however", "moreover", "therefore", "besides"], 0, "ניגוד."),
+      pick("Which sentence is written correctly?", "איזה משפט כתוב נכון?", ["My sister, who lives abroad, called me.", "My sister who, lives abroad called me.", "My, sister who lives abroad called me.", "My sister who lives, abroad called me."], 0, "מידע נוסף בין פסיקים."),
+    ],
+  ),
 ];
