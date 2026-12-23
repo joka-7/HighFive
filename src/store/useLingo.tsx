@@ -180,6 +180,8 @@ interface LingoContextValue {
   // Passing the end-of-level test of the learner's current level moves them up one level.
   passLevelTest: (level: Level) => void;
   addPoints: (points: number) => void;
+  // Sets the exam date (YYYY-MM-DD) shown on the exam screen; null clears it.
+  setExamDate: (date: string | null) => void;
   // Speaking-practice points, gated to diminishing returns after the first
   // full round of the day (see SPEAKING_FULL_CREDIT_ATTEMPTS).
   awardSpeakingPoints: (score0to100: number) => void;
@@ -426,6 +428,15 @@ export function LingoProvider({ children }: { children: ReactNode }) {
 
   const addPoints = useCallback((points: number) => {
     setProgress((prev) => (prev ? { ...prev, points: prev.points + points } : prev));
+  }, []);
+
+  const setExamDate = useCallback((date: string | null) => {
+    setProgress((prev) => {
+      if (!prev) return prev;
+      const rest = { ...prev };
+      delete rest.examDate;
+      return date === null ? rest : { ...rest, examDate: date };
+    });
   }, []);
 
   const isWordSaved = useCallback(
@@ -835,6 +846,7 @@ export function LingoProvider({ children }: { children: ReactNode }) {
       clearLevelUpNotice,
       passLevelTest,
       addPoints,
+      setExamDate,
       awardSpeakingPoints,
       isWordSaved,
       markWordsLearned,
@@ -879,6 +891,7 @@ export function LingoProvider({ children }: { children: ReactNode }) {
       clearLevelUpNotice,
       passLevelTest,
       addPoints,
+      setExamDate,
       awardSpeakingPoints,
       isWordSaved,
       markWordsLearned,

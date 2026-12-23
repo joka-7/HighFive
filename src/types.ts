@@ -104,6 +104,8 @@ export interface UserProgress {
   dailyLessonCompletedText: string; // date key — prevents multiple daily claims
   /** Per-level course position (see utils/course.ts); absent until a first lesson is finished. */
   courses?: CourseByLevel;
+  /** Local date (YYYY-MM-DD) of the learner's exam; absent when none is set. Synced with the rest of progress. */
+  examDate?: string;
 }
 
 /** A word the learner has seen in the app (vocabulary screen or saved). */
@@ -124,6 +126,8 @@ export interface SavedWord {
   level: Level;
   isMastered: boolean;
   savedAt: number;
+  /** Typed in by the learner for an upcoming exam (ExamWords screen); absent on ordinary saved words. */
+  isExam?: boolean;
   // --- Spaced-repetition (Leitner) fields. Optional so words saved before this
   // feature still load; they are backfilled on first review. ---
   srsLevel?: number; // 0..INTERVALS.length-1 box
@@ -235,4 +239,5 @@ export type Screen =
   | "calendar"
   | "missions"
   | "memorize"
+  | "exam"
   | "leveltest";
