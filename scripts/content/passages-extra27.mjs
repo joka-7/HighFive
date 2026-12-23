@@ -109,8 +109,8 @@ export const MORE_READINGS27 = {
     ),
     R(
       "The Boy and the Stray Dog (הילד והכלב הנודד)",
-      "A thin dog began to follow a boy to school every day. The boy shared his sandwich, and soon the dog waited at the gate until the end of class. His parents were worried about the cost, but after seeing how happy he was, they agreed to adopt it. The dog now sleeps at the foot of the boy's bed.",
-      "כלב רזה התחיל ללוות ילד לבית הספר כל יום. הילד חלק את הכריך שלו, ובקרוב הכלב חיכה בשער עד סוף השיעורים. הוריו דאגו מהעלות, אבל אחרי שראו כמה הוא שמח הסכימו לאמץ אותו. הכלב ישן עכשיו למרגלות מיטת הילד.",
+      "A thin stray dog began to follow a boy to school every day. The boy shared his sandwich, and soon the dog waited at the gate until the end of class. His parents were worried about the cost, but after seeing how happy he was, they agreed to adopt it. The dog now sleeps at the foot of the boy's bed.",
+      "כלב משוטט ורזה התחיל ללוות ילד לבית הספר כל יום. הילד חלק את הכריך שלו, ובקרוב הכלב חיכה בשער עד סוף השיעורים. הוריו דאגו מהעלות, אבל אחרי שראו כמה הוא שמח הסכימו לאמץ אותו. הכלב ישן עכשיו למרגלות מיטת הילד.",
       [["stray", "adjective", "בלי בעלים", "A stray cat sat outside.", "משוטט"], ["adopt", "verb", "לקחת לבית", "They adopted a puppy.", "לאמץ"]],
       [["What did the boy share?", "מה הילד חלק?", ["His sandwich", "His toy", "His book", "His bed"], ["את הכריך שלו", "את הצעצוע שלו", "את הספר שלו", "את המיטה שלו"], "כתוב 'shared his sandwich'."], ["Why were the parents worried?", "למה ההורים דאגו?", ["The cost", "The noise", "The size", "The color"], ["העלות", "הרעש", "הגודל", "הצבע"], "כתוב 'worried about the cost'."]],
     ),
@@ -309,7 +309,7 @@ export const MORE_LISTENINGS27 = {
     ),
     L(
       "I once spent a whole summer in a village without electricity. At first, I missed the television and the internet, but slowly I began to enjoy the evenings. We sat outside, watched the stars and listened to the old people telling stories. I returned home feeling lighter than when I left.",
-      "פעם בילינו קיץ שלם בכפר בלי חשמל. בהתחלה התגעגעתי לטלוויזיה ולאינטרנט, אבל לאט לאט התחלתי ליהנות מהערבים. ישבנו בחוץ, התבוננו בכוכבים והקשבנו לזקנים מספרים סיפורים. חזרתי הביתה מרגיש קל יותר מכפי שיצאתי.",
+      "פעם בילתי קיץ שלם בכפר בלי חשמל. בהתחלה התגעגעתי לטלוויזיה ולאינטרנט, אבל לאט לאט התחלתי ליהנות מהערבים. ישבנו בחוץ, התבוננו בכוכבים והקשבנו לזקנים מספרים סיפורים. חזרתי הביתה מרגיש קל יותר מכפי שיצאתי.",
       [["What did the village lack?", "מה היה חסר בכפר?", ["Electricity", "Water", "Food", "People"], ["חשמל", "מים", "אוכל", "אנשים"], "נאמר 'without electricity'."], ["What did they do in the evenings?", "מה הם עשו בערבים?", ["Watched stars and listened to stories", "Watched television", "Worked", "Slept"], ["הסתכלו בכוכבים והקשיבו לסיפורים", "צפו בטלוויזיה", "עבדו", "ישנו"], "נאמר 'watched the stars and listened'."]],
     ),
   ],
