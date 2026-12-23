@@ -118,8 +118,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | A2 | 827 | 227 | 0 | 0 | 20 |
 | B1 | 823 | 197 | 0 | 21 | 28 |
 | B2 | 103 | 83 | 0 | 8 | 70 |
-| C1 | 34 | 80 | 0 | 8 | 136 |
-| C2 | 27 | 9 | 0 | 1 | 200 |
+| C1 | 34 | 79 | 0 | 8 | 137 |
+| C2 | 27 | 10 | 0 | 1 | 199 |
 
 ### A1
 
@@ -149,13 +149,13 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** nevertheless (B1), constitute (B1), vague (B1), prominent (B1), inevitable (B1), nonetheless (B1), diligent (B1), compound (B1)
-- **In neither list:** undermine, advocate, discrepancy, mitigate, prevalent, viable, underlying, intricate, explicit, predominant, subsequent, albeit, deteriorate, discern, arbitrary, cumbersome, feasible, futile, mundane, obsolete, stark, tangible, threshold, unprecedented, ambivalent, conducive, discreet, exemplify, prerequisite, nuanced, scrupulous, adamant, akin, astute, bleak, cohesive, conspicuous, contentious, copious, culminate, curtail, disparity, exacerbate, imminent, lucid, pragmatic, entail, erode, foster, gauge, implicit, incremental, irrespective, juncture, manifest, offset, onset, overt, poignant, preclude, presume, reciprocal, aloof, amenable, belated, circumvent, contend, covert, culpable, debunk, deplete, deride, despondent, divulge, elicit, equitable, abate, abstain, acquiesce, affable, affinity, ambivalence, amiable, antecedent, apathy, appease, arbiter, assuage, attune, cordial, discord, condescend, confound, contemplate, cumulative, empirical, erratic, exemplary, accentuate, admonish, appraise, ascribe, delineate, extrapolate, instigate, necessitate, supplant, discernible, staunch, tenable, unwarranted, verbose, affront, aftermath, caveat, leverage, influx, shortfall, accolade, amass, anecdote, apex, avert, backlash, belie, blatant, caustic, censure, chronic, coerce, constrain, contingency, converge, corollary, covet, decry
+- **In neither list:** undermine, advocate, discrepancy, mitigate, prevalent, viable, underlying, intricate, explicit, empower, predominant, subsequent, albeit, deteriorate, discern, arbitrary, cumbersome, feasible, futile, mundane, obsolete, stark, tangible, threshold, unprecedented, ambivalent, conducive, discreet, exemplify, prerequisite, nuanced, scrupulous, adamant, akin, astute, bleak, cohesive, conspicuous, contentious, copious, culminate, curtail, disparity, exacerbate, imminent, lucid, pragmatic, entail, erode, foster, gauge, implicit, incremental, irrespective, juncture, manifest, offset, onset, overt, poignant, preclude, presume, reciprocal, aloof, amenable, belated, circumvent, contend, covert, culpable, debunk, deplete, deride, despondent, divulge, elicit, equitable, abate, abstain, acquiesce, affable, affinity, ambivalence, amiable, antecedent, apathy, appease, arbiter, assuage, attune, cordial, discord, condescend, confound, contemplate, cumulative, empirical, erratic, exemplary, accentuate, admonish, appraise, ascribe, delineate, extrapolate, instigate, necessitate, supplant, discernible, staunch, tenable, unwarranted, verbose, affront, aftermath, caveat, leverage, influx, shortfall, accolade, amass, anecdote, apex, avert, backlash, belie, blatant, caustic, censure, chronic, coerce, constrain, contingency, converge, corollary, covet, decry
 
 ### C2
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** eloquence (B2)
-- **In neither list:** ubiquitous, paradigm, juxtapose, esoteric, pragmatic, nuance, quintessential, obfuscate, tenuous, salient, anomaly, dichotomy, espouse, pernicious, eschew, sanguine, ameliorate, perfunctory, burgeon, capitulate, equivocal, intransigent, laconic, vicarious, untenable, circumspect, acerbic, acumen, antipathy, cacophony, camaraderie, capricious, clandestine, denigrate, disparate, ebullient, egregious, enigma, erudite, fastidious, garrulous, hegemony, iconoclast, impetuous, ineffable, nadir, panacea, pejorative, pithy, recalcitrant, sycophant, vociferous, abstruse, ennui, obstreperous, recondite, vitriolic, aplomb, apocryphal, bellicose, bombastic, churlish, contrite, effrontery, fatuous, insidious, intractable, mendacious, obdurate, nebulous, ostentatious, placate, precarious, proclivity, quagmire, parsimonious, iniquity, lugubrious, auspicious, banal, candour, cursory, dearth, debacle, decorum, deference, diatribe, dogmatic, elucidate, enmity, epitome, equanimity, fervent, furtive, galvanize, hackneyed, idyllic, cajole, acrimony, alacrity, anathema, assiduous, bourgeois, bucolic, cantankerous, cognizant, conflagration, denouement, dilettante, disabuse, effusive, enervate, equivocate, extol, facetious, fortuitous, grandiloquent, abscond, acclaim, adroit, affluent, aggrieved, ascetic, aspersion, avarice, bane, beleaguered, blithe, callow, connive, decorous, dogma, duplicity, epiphany, exonerate, expedient, abrogate, adumbrate, arrogate, castigate, coalesce, excoriate, expiate, foment, gainsay, inveigh, obviate, promulgate, repudiate, vacillate, abstemious, diaphanous, grandiose, inimical, insipid, mercurial, munificent, perspicacious, pusillanimous, querulous, sanctimonious, truculent, turgid, vapid, approbation, asperity, calumny, chicanery, obloquy, opprobrium, pariah, penchant, perfidy, platitude, rectitude, sagacity, veracity, zeal, aphorism, apotheosis, assail, beguile, bulwark, catharsis, chagrin, charlatan, conflate, conundrum, convivial, countenance, deleterious, demur, desultory, dissonance, draconian, endemic, evanescent, germane, gravitas, hubris
+- **In neither list:** ubiquitous, paradigm, juxtapose, esoteric, nuance, quintessential, obfuscate, tenuous, salient, anomaly, dichotomy, espouse, pernicious, eschew, sanguine, ameliorate, perfunctory, burgeon, capitulate, equivocal, intransigent, laconic, vicarious, untenable, circumspect, acerbic, acumen, antipathy, cacophony, camaraderie, capricious, clandestine, denigrate, disparate, ebullient, egregious, enigma, erudite, fastidious, garrulous, hegemony, iconoclast, impetuous, ineffable, nadir, panacea, pejorative, pithy, recalcitrant, sycophant, vociferous, abstruse, ennui, obstreperous, recondite, vitriolic, aplomb, apocryphal, bellicose, bombastic, churlish, contrite, effrontery, fatuous, insidious, intractable, mendacious, obdurate, nebulous, ostentatious, placate, precarious, proclivity, quagmire, parsimonious, iniquity, lugubrious, auspicious, banal, candour, cursory, dearth, debacle, decorum, deference, diatribe, dogmatic, elucidate, enmity, epitome, equanimity, fervent, furtive, galvanize, hackneyed, idyllic, cajole, acrimony, alacrity, anathema, assiduous, bourgeois, bucolic, cantankerous, cognizant, conflagration, denouement, dilettante, disabuse, effusive, enervate, equivocate, extol, facetious, fortuitous, grandiloquent, abscond, acclaim, adroit, affluent, aggrieved, ascetic, aspersion, avarice, bane, beleaguered, blithe, callow, connive, decorous, dogma, duplicity, epiphany, exonerate, expedient, abrogate, adumbrate, arrogate, castigate, coalesce, excoriate, expiate, foment, gainsay, inveigh, obviate, promulgate, repudiate, vacillate, abstemious, diaphanous, grandiose, inimical, insipid, mercurial, munificent, perspicacious, pusillanimous, querulous, sanctimonious, truculent, turgid, vapid, approbation, asperity, calumny, chicanery, obloquy, opprobrium, pariah, penchant, perfidy, platitude, rectitude, sagacity, veracity, zeal, aphorism, apotheosis, assail, beguile, bulwark, catharsis, chagrin, charlatan, conflate, conundrum, convivial, countenance, deleterious, demur, desultory, dissonance, draconian, endemic, evanescent, germane, gravitas, hubris
 
 
 ## Hand-written passages
@@ -236,7 +236,6 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 - drop: A1, A2
 - excited: A1, A2
 - explain: A2, B1
-- facilitate: B2, C1
 - favorite: A1, A2
 - feed: A1, B1
 - free: A1, A2
@@ -252,7 +251,6 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 - lose: A1, A2
 - money: A1, A2
 - notice: A2, B1
-- pragmatic: C1, C2
 - quiet: A1, A2
 - realize: A2, B1
 - recommend: A2, B1
