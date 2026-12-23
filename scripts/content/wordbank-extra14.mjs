@@ -39,7 +39,7 @@ export const MORE_WORDS14 = {
     { word: "plenty", partOfSpeech: "noun", definition: "הרבה, די והותר", example: "We have plenty of time.", exampleHe: "יש לנו הרבה זמן.", translation: "שפע, הרבה" },
     { word: "plural", partOfSpeech: "noun", definition: "צורת רבים", example: "The plural of \"child\" is \"children\".", exampleHe: "צורת הרבים של \"child\" היא \"children\".", translation: "רבים" },
     { word: "police station", partOfSpeech: "noun", definition: "תחנת משטרה", example: "The police station is on Herzl Street.", exampleHe: "תחנת המשטרה נמצאת ברחוב הרצל.", translation: "תחנת משטרה" },
-    { word: "popular", partOfSpeech: "adjective", definition: "פופולרי, שהרבה אנשים אוהבים", example: "soccer is very popular in Israel.", exampleHe: "כדורגל מאוד פופולרי בישראל.", translation: "פופולרי" },
+    { word: "popular", partOfSpeech: "adjective", definition: "פופולרי, שהרבה אנשים אוהבים", example: "Soccer is very popular in Israel.", exampleHe: "כדורגל מאוד פופולרי בישראל.", translation: "פופולרי" },
     { word: "population", partOfSpeech: "noun", definition: "אוכלוסייה, כמה אנשים גרים במקום", example: "What is the population of Tel Aviv?", exampleHe: "מה גודל האוכלוסייה של תל אביב?", translation: "אוכלוסייה" },
     { word: "portrait", partOfSpeech: "noun", definition: "דיוקן, ציור או תמונה של אדם", example: "She painted a portrait of her mother.", exampleHe: "היא ציירה דיוקן של אמא שלה.", translation: "דיוקן" },
     { word: "possibly", partOfSpeech: "adverb", definition: "אולי, ייתכן", example: "\"Are you coming to the party?\" \"Possibly.\"", exampleHe: "\"אתה בא למסיבה?\" \"ייתכן.\"", translation: "אולי, ייתכן" },

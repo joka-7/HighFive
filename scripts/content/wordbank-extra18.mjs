@@ -36,7 +36,7 @@ export const MORE_WORDS18 = {
     { word: "fascinate", partOfSpeech: "verb", definition: "למשוך מאוד את העניין של מישהו", example: "Space has always fascinated me.", exampleHe: "החלל תמיד ריתק אותי.", translation: "לרתק" },
     { word: "fetch", partOfSpeech: "verb", definition: "ללכת ולהחזיר משהו", example: "Can you fetch my bag from the car?", exampleHe: "אתה יכול להביא את התיק שלי מהמכונית?", translation: "להביא" },
     { word: "flow", partOfSpeech: "verb", definition: "לנוע בקלות כמו מים", example: "The river flows through the middle of the city.", exampleHe: "הנהר זורם דרך מרכז העיר.", translation: "לזרום" },
-    { word: "fool", partOfSpeech: "verb", definition: "לגרום למישהו להאמין למשהו לא נכון", example: "You can't fool me. I know the truth.", exampleHe: "אתה לא יכול לרמות אותי. אני יודע את האמת.", translation: "לרמות, להעלות על הדעת" },
+    { word: "fool", partOfSpeech: "verb", definition: "לגרום למישהו להאמין למשהו לא נכון", example: "You can't fool me. I know the truth.", exampleHe: "אתה לא יכול לרמות אותי. אני יודע את האמת.", translation: "לרמות, להוליך שולל" },
     { word: "fund", partOfSpeech: "verb", definition: "לתת כסף לפרויקט או לעבודה", example: "The city funds the new library.", exampleHe: "העיר מממנת את הספרייה החדשה.", translation: "לממן" },
     { word: "grab", partOfSpeech: "verb", definition: "לתפוס משהו מהר ובחוזקה", example: "He grabbed his coat and ran out.", exampleHe: "הוא חטף את המעיל שלו ורץ החוצה.", translation: "לחטוף, לתפוס" },
     { word: "grant", partOfSpeech: "verb", definition: "לתת משהו בצורה רשמית", example: "The school granted him a place in the team.", exampleHe: "בית הספר העניק לו מקום בקבוצה.", translation: "להעניק, לתת" },

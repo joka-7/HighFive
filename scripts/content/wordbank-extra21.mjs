@@ -101,7 +101,7 @@ export const MORE_WORDS21 = {
     { word: "muscle", partOfSpeech: "noun", definition: "חלק בגוף שעוזר לנוע", example: "Swimming makes your muscles strong.", exampleHe: "שחייה מחזקת את השרירים שלך.", translation: "שריר" },
     { word: "mustard", partOfSpeech: "noun", definition: "רוטב חריף וצהוב", example: "He put mustard on his sausage.", exampleHe: "הוא שם חרדל על הנקניקייה שלו.", translation: "חרדל" },
     { word: "nail", partOfSpeech: "noun", definition: "מתכת קטנה לתקיעה או הציפורן באצבע", example: "He put a nail in the wall to hang the picture.", exampleHe: "הוא תקע מסמר בקיר כדי לתלות את התמונה.", translation: "מסמר, ציפורן" },
-    { word: "nap", partOfSpeech: "noun", definition: "שינה קצרה ביום", example: "I always take a short nap after lunch.", exampleHe: "אני תמיד נרדם לתנומה קצרה אחרי הצהריים.", translation: "תנומה" },
+    { word: "nap", partOfSpeech: "noun", definition: "שינה קצרה ביום", example: "I always take a short nap after lunch.", exampleHe: "אני תמיד נרדם לתנומה קצרה אחרי ארוחת הצהריים.", translation: "תנומה" },
     { word: "necklace", partOfSpeech: "noun", definition: "תכשיט שעונדים על הצוואר", example: "She wore a gold necklace.", exampleHe: "היא ענדה שרשרת זהב.", translation: "שרשרת" },
     { word: "nephew", partOfSpeech: "noun", definition: "הבן של האח או האחות", example: "My nephew is five years old.", exampleHe: "האחיין שלי בן חמש.", translation: "אחיין" },
     { word: "network", partOfSpeech: "noun", definition: "קבוצה של דברים מחוברים", example: "The company has a big computer network.", exampleHe: "לחברה יש רשת מחשבים גדולה.", translation: "רשת" },
