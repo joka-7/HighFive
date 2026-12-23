@@ -17,7 +17,6 @@ const defaults = {
   speechSpeed: "normal" as const,
   remindersEnabled: false,
   reminderHour: 18,
-  examDate: null,
 };
 
 describe("prefs", () => {
@@ -31,14 +30,12 @@ describe("prefs", () => {
       speechSpeed: "fast",
       remindersEnabled: true,
       reminderHour: 20,
-      examDate: "2027-01-15",
     });
     expect(loadPrefs()).toEqual({
       theme: "dark",
       speechSpeed: "fast",
       remindersEnabled: true,
       reminderHour: 20,
-      examDate: "2027-01-15",
     });
   });
 
