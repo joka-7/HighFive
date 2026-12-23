@@ -103,7 +103,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
 | B2 | 1049 | 1.7× | 212 | 1874 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
-| C1 | 1031 | 1.8× | 216 | 1787 | 365 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| C1 | 1031 | 1.8× | 216 | 1787 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
@@ -168,7 +168,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | A2 | 430 | 10 | 1.2% | 1.6% |
 | B1 | 432 | 12.8 | 1% | 1.9% |
 | B2 | 413 | 14 | 0.2% | 2.4% |
-| C1 | 60 | 16 | 0.4% | 4.5% |
+| C1 | 416 | 15.2 | 0.1% | 2.6% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 
 ## Words above the learner's level
@@ -204,8 +204,8 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | C1 | word example | 1031 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
 | C1 | grammar question | 1054 | 0 | none |
-| C1 | reading | 395 | 3 | automating (1), paradoxically (1), practitioners (1) |
-| C1 | listening | 395 | 1 | chronology (1), curator (1) |
+| C1 | reading | 572 | 5 | allotments (1), automating (1), echo (1), paradoxically (1), practitioners (1) |
+| C1 | listening | 574 | 4 | automate (1), automated (1), chronology (1), curator (1), scroll (1) |
 | C1 | speaking | 1798 | 0 | none |
 | C2 | word example | 237 | 0 | none |
 | C2 | daily quiz | 1825 | 0 | none |
