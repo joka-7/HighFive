@@ -8,7 +8,7 @@ export const C2_ORDER = [
   {
     theme: "Verbs 1",
     themeHe: "פעלים 1",
-    words: ["expunge", "forestall", "garner", "gravitate", "harangue", "ingratiate", "languish", "lambast", "loathe", "malign", "mollify", "palliate", "pander", "perpetrate", "proscribe", "propitiate", "recant", "redress", "remonstrate", "resuscitate", "revile", "satiate", "transgress", "truncate", "whet", "wrest", "abet", "accost", "adulterate", "alienate", "allay", "apportion", "chastise", "deluge", "dissuade", "ensnare", "impugn", "inculcate", "mar", "pillage", "begrudge", "bewilder", "brandish", "castrate", "chafe", "cleave", "cull", "daunt", "deign", "disgorge", "embellish", "encumber", "entreat", "expound", "fathom", "heed", "implore", "lacerate", "loiter", "malinger", "muse", "peruse", "pervert", "rejuvenate", "reproach", "shun", "stem", "trivialize", "underscore", "usher", "winnow", "writhe"],
+    words: ["juxtapose", "obfuscate", "proliferate", "espouse", "eschew", "ameliorate", "burgeon", "capitulate", "denigrate", "placate", "elucidate", "galvanize", "cajole", "disabuse", "enervate", "equivocate", "extol", "abscond", "bequeath", "connive", "disparage", "exonerate", "abrogate", "adumbrate", "arrogate", "castigate", "coalesce", "excoriate", "expiate", "foment", "gainsay", "inveigh", "obviate", "promulgate", "repudiate", "vacillate", "venerate", "assail", "beguile", "conflate", "countenance", "demur", "dissemble", "abdicate", "adjudicate", "aggrandize", "annihilate", "arraign", "attenuate", "belittle", "besiege", "consecrate", "contravene", "corroborate", "efface", "encapsulate", "engender", "enunciate", "exculpate", "exhort"],
   },
   {
     theme: "Verbs 2",

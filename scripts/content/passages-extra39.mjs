@@ -1,4 +1,4 @@
-// Round 39 of additional Reading and Listening content — C2, part 1 (24 + 24).
+// Round 39 of additional Reading and Listening content — C2, part 1 (24 + 22).
 //
 // Written for the C2 level: formal and literary vocabulary, longer sentences, and glossary
 // words taken from the C2 word cards. Same shape as the earlier rounds.
