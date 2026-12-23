@@ -76,7 +76,7 @@ function NewAiSettingsCard() {
       <h2>🤖 הגדרות AI</h2>
 
       <div className="banner">
-        🔒 המפתח נשמר אך ורק בדפדפן שלך (localStorage) ונשלח ישירות לספק שבחרת.
+        🔒 המפתח נשמר אך ורק בדפדפן שלכם (localStorage) ונשלח ישירות לספק שבחרתם.
         הוא לא נשמר בשום שרת. לפרסום ציבורי מומלץ פרוקסי בצד שרת.
       </div>
 
@@ -145,7 +145,7 @@ function LegacyAiSettingsCard() {
       <h2>🤖 הגדרות AI</h2>
 
       <div className="banner">
-        🔒 המפתח נשמר אך ורק בדפדפן שלך (localStorage) ונשלח ישירות לספק שבחרת.
+        🔒 המפתח נשמר אך ורק בדפדפן שלכם (localStorage) ונשלח ישירות לספק שבחרתם.
         הוא לא נשמר בשום שרת. לפרסום ציבורי מומלץ פרוקסי בצד שרת.
       </div>
 
@@ -194,7 +194,7 @@ function LegacyAiSettingsCard() {
             />
             <button
               className="icon-btn"
-              aria-label={showKey ? "הסתר מפתח API" : "הצג מפתח API"}
+              aria-label={showKey ? "הסתירו מפתח API" : "הציגו מפתח API"}
               aria-pressed={showKey}
               onClick={() => setShowKey((s) => !s)}
             >
@@ -285,7 +285,7 @@ export default function Settings() {
       setPushError(
         result.error === "denied"
           ? "לא ניתנה הרשאה להתראות. אפשר לשנות זאת בהגדרות הדפדפן."
-          : "הפעלת התזכורות נכשלה. נסה שוב מאוחר יותר.",
+          : "הפעלת התזכורות נכשלה. נסו שוב מאוחר יותר.",
       );
     }
     setPushBusy(false);
@@ -375,7 +375,7 @@ export default function Settings() {
     // it) — the account's real progress stays safe in its own Drive.
     if (
       !confirm(
-        "להתנתק מ-Google Drive? נתוני הלמידה שנשמרו במכשיר הזה יימחקו. ההתקדמות שלך נשארת ב-Drive ותחזור בחיבור הבא.",
+        "להתנתק מ-Google Drive? נתוני הלמידה שנשמרו במכשיר הזה יימחקו. ההתקדמות שלכם נשארת ב-Drive ותחזור בחיבור הבא.",
       )
     ) {
       return;
@@ -391,7 +391,7 @@ export default function Settings() {
   async function handleDeleteCloudData() {
     if (
       !confirm(
-        "למחוק את כל נתוני High5 מה-Google Drive שלך ולבטל את הגישה של האפליקציה? ההתקדמות במכשיר הזה נשארת. מכשירים אחרים שעדיין מחוברים יעלו את העותק שלהם שוב — התנתקו בהם קודם.",
+        "למחוק את כל נתוני High5 מה-Google Drive שלכם ולבטל את הגישה של האפליקציה? ההתקדמות במכשיר הזה נשארת. מכשירים אחרים שעדיין מחוברים יעלו את העותק שלהם שוב — התנתקו בהם קודם.",
       )
     ) {
       return;
@@ -568,11 +568,11 @@ export default function Settings() {
             </>
           )}
           {installed ? (
-            <p className="muted">✅ האפליקציה מותקנת במכשיר שלך.</p>
+            <p className="muted">✅ האפליקציה מותקנת במכשיר שלכם.</p>
           ) : canInstall ? (
             <>
               <p className="muted">
-                התקן את High5 כאפליקציה במסך הבית לגישה מהירה וגם ללא אינטרנט.
+                התקינו את High5 כאפליקציה במסך הבית לגישה מהירה וגם ללא אינטרנט.
               </p>
               <button className="btn" onClick={install}>
                 📥 התקנת האפליקציה
@@ -580,7 +580,7 @@ export default function Settings() {
             </>
           ) : (
             <p className="muted">
-              כדי להתקין: פתח את תפריט הדפדפן ובחר "הוסף למסך הבית". ב-iPhone —
+              כדי להתקין: פתחו את תפריט הדפדפן ובחרו "הוסף למסך הבית". ב-iPhone —
               דרך כפתור השיתוף בספארי.
             </p>
           )}
@@ -610,14 +610,14 @@ export default function Settings() {
           <>
             {cloudSyncError && (
               <div className="banner mb-2_5">
-                ⚠️ הסנכרון ל-Drive נכשל — ההתקדמות שלך נשארת במכשיר בינתיים
+                ⚠️ הסנכרון ל-Drive נכשל — ההתקדמות שלכם נשארת במכשיר בינתיים
                 ולא תידרס. בדקו את החיבור לאינטרנט ונסו שוב.
                 <div>
                   <button
                     className="btn ghost small mt-1_5"
                     onClick={retryCloudSync}
                   >
-                    נסה סנכרון שוב
+                    נסו סנכרון שוב
                   </button>
                 </div>
               </div>
@@ -625,7 +625,7 @@ export default function Settings() {
             <p className="muted">
               מחובר כ-
               <strong>{user.email || user.displayName || "משתמש Google"}</strong>
-              . ההתקדמות נשמרת בתיקייה מוסתרת ב-Google Drive שלך, שרק האפליקציה
+              . ההתקדמות נשמרת בתיקייה מוסתרת ב-Google Drive שלכם, שרק האפליקציה
               יכולה לקרוא — אף אחד אחר לא רואה אותה, גם לא מפעיל האפליקציה.
             </p>
             <button className="btn secondary" onClick={retryCloudSync}>
@@ -671,8 +671,8 @@ export default function Settings() {
           ) : pushEnabled ? (
             <>
               <p className="muted">
-                ✅ תזכורות פעילות. אם לא תיכנס/י ולא תשלים/י את המשימות היומיות,
-                תישלח לך תזכורת בשש בערב.
+                ✅ תזכורות פעילות. אם לא תיכנסו ולא תשלימו את המשימות היומיות,
+                תישלח אליכם תזכורת בשש בערב.
               </p>
               <button className="btn ghost" disabled={pushBusy} onClick={handleDisablePush}>
                 {pushBusy ? "מבטל…" : "ביטול תזכורות"}
@@ -681,8 +681,8 @@ export default function Settings() {
           ) : (
             <>
               <p className="muted">
-                קבל/י תזכורת אם לא נכנסת לאפליקציה ולא השלמת את המשימות היומיות
-                שלך. השרת שומר רק אסימון התראה, אזור זמן ותאריך — בלי חשבון ובלי
+                קבלו תזכורת אם לא נכנסתם לאפליקציה ולא השלמתם את המשימות היומיות
+                שלכם. השרת שומר רק אסימון התראה, אזור זמן ותאריך — בלי חשבון ובלי
                 נתוני למידה.
               </p>
               <button className="btn" disabled={pushBusy} onClick={handleEnablePush}>

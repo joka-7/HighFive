@@ -32,7 +32,7 @@ function renderExam() {
 function fill(word: string, translation: string) {
   fireEvent.change(screen.getByLabelText("מילה באנגלית"), { target: { value: word } });
   fireEvent.change(screen.getByLabelText("תרגום"), { target: { value: translation } });
-  fireEvent.click(screen.getByRole("button", { name: "הוסף למבחן" }));
+  fireEvent.click(screen.getByRole("button", { name: "הוסיפו למבחן" }));
 }
 
 describe("ExamWords", () => {
@@ -63,7 +63,7 @@ describe("ExamWords", () => {
   it("removes an exam word", () => {
     renderExam();
     fill("resilient", "עמיד");
-    fireEvent.click(screen.getByRole("button", { name: "מחק את resilient" }));
+    fireEvent.click(screen.getByRole("button", { name: "מחקו את resilient" }));
     expect(screen.queryByText("resilient")).toBeNull();
   });
 
@@ -72,7 +72,7 @@ describe("ExamWords", () => {
     fill("one", "אחת");
     const quiz = screen.getByRole("button", { name: /חידון על מילות המבחן/ });
     expect((quiz as HTMLButtonElement).disabled).toBe(true);
-    expect(screen.getByText(/הוסף עוד 3 מילים/)).toBeTruthy();
+    expect(screen.getByText(/הוסיפו עוד 3 מילים/)).toBeTruthy();
   });
 
   it("runs a multiple-choice quiz over the exam words", () => {

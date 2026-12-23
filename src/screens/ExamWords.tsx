@@ -72,7 +72,7 @@ export default function ExamWords() {
     }
     // toggleSaveWord would delete a word that is already saved.
     if (isWordSaved(cleanWord)) {
-      setError("המילה הזו כבר שמורה אצלך.");
+      setError("המילה הזו כבר שמורה אצלכם.");
       return;
     }
     toggleSaveWord({
@@ -114,7 +114,7 @@ export default function ExamWords() {
         </button>
         {missingForQuiz > 0 && (
           <p className="muted center">
-            הוסף עוד {missingForQuiz} {missingForQuiz === 1 ? "מילה" : "מילים"} כדי להתחיל חידון.
+            הוסיפו עוד {missingForQuiz} {missingForQuiz === 1 ? "מילה" : "מילים"} כדי להתחיל חידון.
           </p>
         )}
       </div>
@@ -155,13 +155,13 @@ export default function ExamWords() {
           </p>
         )}
         <button className="btn mt-3" type="submit">
-          הוסף למבחן
+          הוסיפו למבחן
         </button>
       </form>
 
       {examWords.length === 0 ? (
         <div className="card center">
-          <p className="muted">עוד לא הוספת מילים למבחן. הן יופיעו כאן ובחזרה היומית.</p>
+          <p className="muted">עוד לא הוספתם מילים למבחן. הן יופיעו כאן ובחזרה היומית.</p>
         </div>
       ) : (
         examWords.map((w) => (
@@ -174,7 +174,7 @@ export default function ExamWords() {
                 <button
                   type="button"
                   className="icon-btn"
-                  aria-label={`השמע את המילה ${w.word}`}
+                  aria-label={`השמיעו את המילה ${w.word}`}
                   onClick={() => speak(w.word)}
                 >
                   <span aria-hidden="true">🔊</span>
@@ -182,7 +182,7 @@ export default function ExamWords() {
                 <button
                   type="button"
                   className="icon-btn"
-                  aria-label={`מחק את ${w.word}`}
+                  aria-label={`מחקו את ${w.word}`}
                   onClick={() => toggleSaveWord(w)}
                 >
                   <span aria-hidden="true">🗑️</span>

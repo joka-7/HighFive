@@ -54,7 +54,7 @@ export default function PracticeQuiz() {
         <h2>
           {result.score}/{total} נכון
         </h2>
-        <p className="muted">זכית ב-{result.earned} נקודות!</p>
+        <p className="muted">זכיתם ב-{result.earned} נקודות!</p>
       </div>
     );
   }

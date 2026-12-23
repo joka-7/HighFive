@@ -16,7 +16,7 @@ const DASHBOARD_SECTIONS: { title: string; tiles: TileSpec[] }[] = [
     title: "עוד תרגול",
     tiles: [
       { screen: "dialogue", emoji: "💬", title: "מאמן שיחה", sub: "תרגול דיבור" },
-      { screen: "quiz", emoji: "🧠", title: "חידון", sub: "בחן את עצמך" },
+      { screen: "quiz", emoji: "🧠", title: "חידון", sub: "בחנו את עצמכם" },
     ],
   },
   {
@@ -24,7 +24,7 @@ const DASHBOARD_SECTIONS: { title: string; tiles: TileSpec[] }[] = [
     tiles: [
       { screen: "vocabulary", emoji: "🃏", title: "אוצר מילים", sub: "מילות היום" },
       { screen: "saved", emoji: "⭐", title: "מילים שמורות", sub: "הרשימה שלי" },
-      { screen: "exam", emoji: "📝", title: "מילים למבחן", sub: "הוסף מילים משלך" },
+      { screen: "exam", emoji: "📝", title: "מילים למבחן", sub: "הוסיפו מילים משלכם" },
       { screen: "review", emoji: "🔁", title: "חזרה יומית", sub: "זיכרון מרווח" },
     ],
   },
@@ -53,7 +53,7 @@ export default function Dashboard({ go }: { go: (s: Screen) => void }) {
       {levelUpNotice && (
         <div className="banner banner-levelup">
           <span>
-            🎉 עלית לרמה {levelUpNotice}! +100 נקודות. תוכן חדש מחכה לך.
+            🎉 עליתם לרמה {levelUpNotice}! +100 נקודות. תוכן חדש מחכה לכם.
           </span>
           <button className="btn small btn-on-banner" onClick={clearLevelUpNotice}>
             מעולה!
@@ -77,7 +77,7 @@ export default function Dashboard({ go }: { go: (s: Screen) => void }) {
 
       {canInstall && (
         <div className="banner banner-row">
-          <span>📲 התקן את High5 במסך הבית לגישה מהירה וגם ללא אינטרנט.</span>
+          <span>📲 התקינו את High5 במסך הבית לגישה מהירה וגם ללא אינטרנט.</span>
           <button className="btn small" onClick={() => install()}>
             התקנה
           </button>

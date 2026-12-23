@@ -13,7 +13,7 @@ export const VIDEOS_BY_LEVEL: Record<Level, CuratedVideo[]> = {
     {
       youtubeId: "I_tRSrPru94",
       title: "How to introduce yourself",
-      titleHe: "איך להציג את עצמך",
+      titleHe: "איך להציג את עצמכם",
     },
     {
       youtubeId: "31y2Bq1RYQA",
@@ -35,7 +35,7 @@ export const VIDEOS_BY_LEVEL: Record<Level, CuratedVideo[]> = {
     {
       youtubeId: "I_tRSrPru94",
       title: "How to introduce yourself",
-      titleHe: "איך להציג את עצמך",
+      titleHe: "איך להציג את עצמכם",
     },
     {
       youtubeId: "31y2Bq1RYQA",
@@ -74,7 +74,7 @@ export const VIDEOS_BY_LEVEL: Record<Level, CuratedVideo[]> = {
     {
       youtubeId: "I_tRSrPru94",
       title: "How to introduce yourself",
-      titleHe: "איך להציג את עצמך",
+      titleHe: "איך להציג את עצמכם",
     },
   ],
   C1: [
@@ -103,7 +103,7 @@ export const VIDEOS_BY_LEVEL: Record<Level, CuratedVideo[]> = {
     {
       youtubeId: "I_tRSrPru94",
       title: "How to introduce yourself",
-      titleHe: "איך להציג את עצמך",
+      titleHe: "איך להציג את עצמכם",
     },
     {
       youtubeId: "wUF33157hYI",
