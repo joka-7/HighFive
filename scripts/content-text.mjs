@@ -20,7 +20,8 @@ function inflections(word) {
 export function wordFormInText(text, word) {
   if (!text || !word) return null;
   const lw = word.toLowerCase();
-  if (/[\s-]/.test(lw)) {
+  // The token scan below only sees plain letters, so "a.m." and "café" match as phrases.
+  if (/[^a-z0-9_']/.test(lw)) {
     const [first = "", ...rest] = lw.split(/\s+/);
     const firstForms = inflections(first).map(escapeRegExp).join("|");
     const tail = rest.map((part) => `\\s+${escapeRegExp(part)}`).join("");
