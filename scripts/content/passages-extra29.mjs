@@ -103,7 +103,7 @@ export const MORE_READINGS29 = {
     R(
       "The Science of Laughter (המדע של צחוק)",
       "Laughter is not only a reaction to jokes. Scientists found that we laugh most often in ordinary conversation, as a sign that we are friendly and relaxed. It is also contagious: we laugh when others laugh, even without hearing a joke. Perhaps this is why laughter has been called the shortest distance between two people.",
-      "צחוק אינו רק תגובה לבדיחות. מדענים מצאו שאנחנו צוחקים לעיתים הכי קרובות בשיחה רגילה, כסימן שאנחנו ידידותיים ורגועים. הוא גם מדבק: אנחנו צוחקים כשאחרים צוחקים, גם בלי לשמוע בדיחה. אולי לכן צחוק נקרא המרחק הקצר ביותר בין שני אנשים.",
+      "צחוק אינו רק תגובה לבדיחות. מדענים מצאו שאנחנו צוחקים הכי הרבה בשיחה רגילה, כסימן שאנחנו ידידותיים ורגועים. הוא גם מדבק: אנחנו צוחקים כשאחרים צוחקים, גם בלי לשמוע בדיחה. אולי לכן צחוק נקרא המרחק הקצר ביותר בין שני אנשים.",
       [["contagious", "adjective", "עובר מאדם לאדם", "A smile is contagious.", "מדבק"], ["reaction", "noun", "מה שעושים בתגובה", "His reaction was surprise.", "תגובה"]],
       [["When do we laugh most often?", "מתי אנחנו צוחקים הכי הרבה?", ["In ordinary conversation", "At jokes", "Alone", "At night"], ["בשיחה רגילה", "בבדיחות", "לבד", "בלילה"], "כתוב 'ordinary conversation'."], ["Why is laughter contagious?", "למה צחוק מדבק?", ["We laugh when others laugh", "It is loud", "It is funny", "It is rare"], ["צוחקים כשאחרים צוחקים", "הוא חזק", "הוא מצחיק", "הוא נדיר"], "כתוב 'we laugh when others laugh'."]],
     ),
@@ -140,7 +140,7 @@ export const MORE_READINGS29 = {
       "When the snow arrives, the mountain village changes completely. Roads close, and people stay near the fire, telling stories and repairing tools. Children make slides from old boards. Though life is hard, the villagers say that winter brings them together, and that the first warm day of spring feels like a national holiday.",
       "כשהשלג מגיע כפר ההר משתנה לחלוטין. כבישים נסגרים, ואנשים נשארים ליד האש, מספרים סיפורים ומתקנים כלים. ילדים עושים מגלשות מלוחות ישנים. אף על פי שהחיים קשים, תושבי הכפר אומרים שהחורף מקרב אותם, ושהיום החם הראשון של האביב מרגיש כמו חג לאומי.",
       [["slide", "noun", "משטח להחלקה", "Children played on a slide.", "מגלשה"], ["holiday", "noun", "יום חג", "Today is a holiday.", "חג"]],
-      [["What closes in winter?", "מה נסגר בחורף?", ["Roads", "Schools", "Shops", "Farms"], ["כבישים", "בתי ספר", "חנויות", "חוות"], "כתוב 'roads close'."], ["What does winter do for villagers?", "מה החורף עושה לתושבים?", ["Brings them together", "Makes them leave", "Makes them rich", "Makes them angry"], ["מקרב אותם", "גורם להם לעזוב", "מעשיר אותם", "כועס אותם"], "כתוב 'brings them together'."]],
+      [["What closes in winter?", "מה נסגר בחורף?", ["Roads", "Schools", "Shops", "Farms"], ["כבישים", "בתי ספר", "חנויות", "חוות"], "כתוב 'roads close'."], ["What does winter do for villagers?", "מה החורף עושה לתושבים?", ["Brings them together", "Makes them leave", "Makes them rich", "Makes them angry"], ["מקרב אותם", "גורם להם לעזוב", "מעשיר אותם", "מכעיס אותם"], "כתוב 'brings them together'."]],
     ),
     R(
       "A Letter to the Future (מכתב לעתיד)",
@@ -187,9 +187,9 @@ export const MORE_READINGS29 = {
     R(
       "The Gardener of the Square (הגנן של הכיכר)",
       "Every dawn, an old gardener waters the flowers in the main square before the city wakes. Few people know his name, but everybody knows his work. When he fell ill last spring, the flowers began to dry, and neighbors quietly took over, one by one, until he returned.",
-      "בכל עלות השחר גנן זקן משקה את הפרחים בכיכר הראשית לפני שהעיר מתעוררת. מעטים יודעים את שמו, אבל כולם מכירים את עבודתו. כשחלה באביב האחרון הפרחים התחילו להתייבש, ושכנים השתלטו בשקט, אחד אחד, עד שחזר.",
+      "בכל עלות השחר גנן זקן משקה את הפרחים בכיכר הראשית לפני שהעיר מתעוררת. מעטים יודעים את שמו, אבל כולם מכירים את עבודתו. כשחלה באביב האחרון הפרחים התחילו להתייבש, ושכנים לקחו בשקט את התפקיד, אחד אחד, עד שחזר.",
       [["dawn", "noun", "תחילת הבוקר", "We woke at dawn.", "עלות השחר"], ["neighbor", "noun", "מי שגר קרוב", "My neighbor is kind.", "שכן"]],
-      [["What does the gardener water?", "מה הגנן משקה?", ["The flowers", "The trees", "The grass", "The road"], ["הפרחים", "העצים", "הדשא", "הכביש"], "כתוב 'waters the flowers'."], ["What did neighbors do when he was ill?", "מה השכנים עשו כשחלה?", ["Took over", "Ignored it", "Cut the flowers", "Left"], ["השתלטו על העבודה", "התעלמו", "קטפו פרחים", "עזבו"], "כתוב 'quietly took over'."]],
+      [["What does the gardener water?", "מה הגנן משקה?", ["The flowers", "The trees", "The grass", "The road"], ["הפרחים", "העצים", "הדשא", "הכביש"], "כתוב 'waters the flowers'."], ["What did neighbors do when he was ill?", "מה השכנים עשו כשחלה?", ["Took over", "Ignored it", "Cut the flowers", "Left"], ["לקחו על עצמם את העבודה", "התעלמו", "קטפו פרחים", "עזבו"], "כתוב 'quietly took over'."]],
     ),
     R(
       "A Teacher's Letter (מכתבה של מורה)",
@@ -246,7 +246,7 @@ export const MORE_LISTENINGS29 = {
     L(
       "A new study of a thousand people found that those who spent at least two hours a week in nature felt healthier and happier. The time did not have to be in one visit, and it did not matter whether they hiked or just sat in a park. Even a small green space in the city appears to help.",
       "מחקר חדש של אלף אנשים מצא שאלה שבילו לפחות שעתיים בשבוע בטבע הרגישו בריאים ומאושרים יותר. הזמן לא היה חייב להיות בביקור אחד, ולא משנה אם טיילו או פשוט ישבו בפארק. אפילו מרחב ירוק קטן בעיר נראה כעוזר.",
-      [["How much time helps?", "כמה זמן עוזר?", ["Two hours a week", "Two minutes", "A day", "A month"], ["שעתיים בשבוע", "שתי דקות", "יום", "חודש"], "נאמר 'two hours a week'."], ["Does it matter how they spent time?", "האם משנה איך בילו?", ["No", "Yes", "Only hiking", "Only sitting"], ["לא", "כן", "רק טיולים", "רק ישיבה"], "נאמר 'did not matter whether they hiked or sat'."]],
+      [["How much time helps?", "כמה זמן עוזר?", ["Two hours a week", "Two minutes", "A day", "A month"], ["שעתיים בשבוע", "שתי דקות", "יום", "חודש"], "נאמר 'two hours a week'."], ["Does it matter how they spent time?", "האם משנה איך בילו?", ["No", "Yes", "Only hiking", "Only sitting"], ["לא", "כן", "רק טיולים", "רק ישיבה"], "נאמר 'it did not matter whether they hiked or just sat'."]],
     ),
     L(
       "My grandmother had a rule about arguments: never go to bed angry. She and my grandfather were married for sixty years, and she said that this was the secret. Even when they disagreed deeply, they stayed up until they found a way to make peace. I try to follow her advice, though it often costs me sleep.",
@@ -270,7 +270,7 @@ export const MORE_LISTENINGS29 = {
     ),
     L(
       "Today, we will make a vegetable soup that anyone can prepare. Cut an onion, two carrots and a potato into small pieces, and cook them in a little oil. Add water, a bit of salt and some herbs, and let the soup simmer for thirty minutes. Serve it hot with fresh bread.",
-      "היום נכין מרק ירקות שכל אחד יכול להכין. חתכו בצל, שתי גזרים ותפוח אדמה לחתיכות קטנות ובשלו אותם בקצת שמן. הוסיפו מים, מעט מלח וכמה עשבי תיבול, ותנו למרק להתבשל על אש קטנה שלושים דקות. הגישו חם עם לחם טרי.",
+      "היום נכין מרק ירקות שכל אחד יכול להכין. חתכו בצל, שני גזרים ותפוח אדמה לחתיכות קטנות ובשלו אותם בקצת שמן. הוסיפו מים, מעט מלח וכמה עשבי תיבול, ותנו למרק להתבשל על אש קטנה שלושים דקות. הגישו חם עם לחם טרי.",
       [["How long should the soup simmer?", "כמה זמן המרק מתבשל?", ["Thirty minutes", "Five minutes", "Two hours", "A day"], ["שלושים דקות", "חמש דקות", "שעתיים", "יום"], "נאמר 'thirty minutes'."], ["How is it served?", "איך מגישים?", ["Hot with fresh bread", "Cold", "With rice", "Without bread"], ["חם עם לחם טרי", "קר", "עם אורז", "בלי לחם"], "נאמר 'hot with fresh bread'."]],
     ),
     L(
@@ -306,7 +306,7 @@ export const MORE_LISTENINGS29 = {
     L(
       "I admire people who can say, I do not know. In a world where everyone pretends to have answers, such honesty is rare. My professor used to say it often, and instead of losing respect, he gained ours. A good teacher, he said, is not the one with every answer, but the one who is curious about the question.",
       "אני מעריץ אנשים שיכולים לומר: אני לא יודע. בעולם שבו כולם מעמידים פנים שיש להם תשובות, כנות כזאת נדירה. הפרופסור שלי אמר זאת לעיתים קרובות, ובמקום לאבד כבוד הוא הרוויח את שלנו. מורה טוב, אמר, אינו מי שיש לו כל תשובה אלא מי שסקרן בשאלה.",
-      [["What does he admire?", "במה הוא מעריץ?", ["People who say I do not know", "Rich people", "Fast talkers", "Teachers"], ["אנשים שאומרים אני לא יודע", "עשירים", "מדברים מהר", "מורים"], "נאמר 'say, I do not know'."], ["What is a good teacher like?", "איך מורה טוב?", ["Curious about the question", "Always right", "Strict", "Quiet"], ["סקרן לגבי השאלה", "תמיד צודק", "קפדן", "שקט"], "נאמר 'curious about the question'."]],
+      [["What does he admire?", "את מי הוא מעריץ?", ["People who say I do not know", "Rich people", "Fast talkers", "Teachers"], ["אנשים שאומרים אני לא יודע", "עשירים", "מדברים מהר", "מורים"], "נאמר 'say, I do not know'."], ["What is a good teacher like?", "איך נראה מורה טוב?", ["Curious about the question", "Always right", "Strict", "Quiet"], ["סקרן לגבי השאלה", "תמיד צודק", "קפדן", "שקט"], "נאמר 'curious about the question'."]],
     ),
     L(
       "There is a small cafe on the corner of my street where the owner remembers every customer's order. When I enter, she is already pouring my coffee. It costs the same as in any other place, but I would not trade the feeling of being known. In a big city, it is a luxury worth much more.",
@@ -321,7 +321,7 @@ export const MORE_LISTENINGS29 = {
     L(
       "To save energy at home, start with simple steps. Turn off lights when you leave a room, and unplug devices that you do not use. Wash clothes at a lower temperature, and dry them in the sun. These habits cost nothing, and together they can reduce your electricity bill by a noticeable amount.",
       "כדי לחסוך באנרגיה בבית, התחילו בצעדים פשוטים. כבו אורות כשאתם יוצאים מחדר, ונתקו מכשירים שאינכם משתמשים בהם. כבסו בטמפרטורה נמוכה יותר וייבשו בשמש. ההרגלים האלה לא עולים כלום, ויחד הם יכולים להפחית את חשבון החשמל בסכום ניכר.",
-      [["What should you do with lights?", "מה לעשות עם האורות?", ["Turn them off", "Keep them on", "Change them", "Paint them"], ["לכבות אותם", "להשאיר דולקים", "להחליף", "לצבוע"], "נאמר 'turn off lights'."], ["How do these habits cost?", "כמה ההרגלים עולים?", ["Nothing", "A lot", "A little", "Much"], ["כלום", "הרבה", "מעט", "רבות"], "נאמר 'cost nothing'."]],
+      [["What should you do with lights?", "מה לעשות עם האורות?", ["Turn them off", "Keep them on", "Change them", "Paint them"], ["לכבות אותם", "להשאיר דולקים", "להחליף", "לצבוע"], "נאמר 'turn off lights'."], ["How much do these habits cost?", "כמה ההרגלים עולים?", ["Nothing", "A lot", "A little", "Much"], ["כלום", "הרבה", "מעט", "הרבה מאוד"], "נאמר 'cost nothing'."]],
     ),
     L(
       "We spend a third of our lives asleep, yet we rarely think about how we do it. A good mattress, a quiet room and a regular routine matter more than expensive gadgets. If you wake up tired, try going to bed fifteen minutes earlier each week until you find the amount of sleep that suits you.",
@@ -340,7 +340,7 @@ export const MORE_LISTENINGS29 = {
     ),
     L(
       "The train to the coast leaves from platform three at ten past nine. Please note that the first two carriages are reserved for people with bicycles. Tickets must be shown to the conductor on request. We wish you a pleasant journey and remind you to take all your belongings with you when you leave.",
-      "הרכבת לחוף יוצאת מרציף שלוש בתשע ועשר. שימו לב ששתי הקרונות הראשונים שמורים לאנשים עם אופניים. יש להציג כרטיסים לכרטיסן לפי בקשה. אנו מאחלים לכם נסיעה נעימה ומזכירים לקחת את כל חפצכם בעת היציאה.",
+      "הרכבת לחוף יוצאת מרציף שלוש בתשע ועשר. שימו לב ששני הקרונות הראשונים שמורים לאנשים עם אופניים. יש להציג כרטיסים לכרטיסן לפי בקשה. אנו מאחלים לכם נסיעה נעימה ומזכירים לקחת את כל חפצכם בעת היציאה.",
       [["Which platform?", "איזה רציף?", ["Three", "Nine", "Ten", "One"], ["שלוש", "תשע", "עשר", "אחד"], "נאמר 'platform three'."], ["Who uses the first carriages?", "מי משתמש בקרונות הראשונים?", ["People with bicycles", "Children", "Workers", "Tourists"], ["אנשים עם אופניים", "ילדים", "עובדים", "תיירים"], "נאמר 'reserved for people with bicycles'."]],
     ),
     L(

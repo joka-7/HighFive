@@ -80,7 +80,7 @@ export const MORE_READINGS24 = {
       [["How did Rina feel before?", "איך רינה הרגישה קודם?", ["Tired and slightly angry", "Happy", "Bored", "Afraid"], ["עייפה וקצת כועסת", "שמחה", "משועממת", "מפוחדת"], "כתוב 'always tired and slightly angry'."], ["What happened when she refused?", "מה קרה כשסירבה?", ["People respected her more", "People stopped talking to her", "She lost her job", "She moved away"], ["אנשים כיבדו אותה יותר", "אנשים הפסיקו לדבר איתה", "היא איבדה עבודה", "היא עברה דירה"], "כתוב 'respected her more'."]],
     ),
     R(
-      "The Mystery of Yawning (תעלומת ההיפהוף)",
+      "The Mystery of Yawning (תעלומת הפיהוק)",
       "Why do we yawn when we see someone else yawn? Scientists are not sure, but they know that the habit is strongest among close friends and family. Some believe that it is a sign of sympathy. Others think that yawning cools the brain. Whatever the truth, it is hard to read this paragraph without yawning at least once.",
       "למה אנחנו מפהקים כשאנחנו רואים מישהו אחר מפהק? מדענים לא בטוחים, אבל הם יודעים שההרגל חזק ביותר בין חברים קרובים ומשפחה. יש מאמינים שזה סימן של אמפתיה. אחרים חושבים שפיהוק מקרר את המוח. תהיה האמת אשר תהיה, קשה לקרוא את הפסקה הזאת בלי לפהק לפחות פעם אחת.",
       [["sympathy", "noun", "הבנה לרגשות של אחרים", "She felt sympathy for him.", "אמפתיה"], ["sign", "noun", "משהו שמראה שמשהו קורה", "Smoke is a sign of fire.", "סימן"]],
@@ -152,12 +152,12 @@ export const MORE_READINGS24 = {
     R(
       "Giving Blood (תורמים דם)",
       "It takes less than an hour, and one donation can help save up to three lives. Yet only a small percentage of people give blood regularly. The most common reason is fear of needles, but nurses say that the pain is brief and the feeling afterwards is rewarding. Many regular donors bring a friend each time.",
-      "זה לוקח פחות משעה, ותרומה אחת יכולה לעזור להציל עד שלוש חיים. ועדיין רק אחוז קטן מהאנשים תורם דם באופן קבוע. הסיבה הנפוצה ביותר היא פחד ממחטים, אבל אחיות אומרות שהכאב קצר והתחושה אחר כך מספקת. תורמים קבועים רבים מביאים חבר בכל פעם.",
+      "זה לוקח פחות משעה, ותרומה אחת יכולה לעזור להציל עד שלושה חיים. ועדיין רק אחוז קטן מהאנשים תורם דם באופן קבוע. הסיבה הנפוצה ביותר היא פחד ממחטים, אבל אחיות אומרות שהכאב קצר והתחושה אחר כך מספקת. תורמים קבועים רבים מביאים חבר בכל פעם.",
       [["donation", "noun", "מתנה לעזור לאחרים", "She made a donation.", "תרומה"], ["needle", "noun", "דבר חד וקטן לתפירה או זריקה", "The nurse used a needle.", "מחט"]],
       [["How many lives can one donation help save?", "כמה חיים תרומה אחת יכולה להציל?", ["Up to three", "One hundred", "None", "Ten"], ["עד שלושה", "מאה", "אף אחד", "עשרה"], "כתוב 'up to three lives'."], ["Why do many people not give blood?", "למה אנשים רבים לא תורמים דם?", ["Fear of needles", "No time", "No hospitals", "No money"], ["פחד ממחטים", "אין זמן", "אין בתי חולים", "אין כסף"], "כתוב 'fear of needles'."]],
     ),
     R(
-      "The Value of Boredom (הערך של שעמום)",
+      "Why Boredom Helps (למה שעמום עוזר)",
       "Parents often rush to fill every free moment of their children with activities. But psychologists argue that boredom is useful. When children have nothing to do, they begin to invent games, build things and imagine stories. Many creative adults remember long, empty afternoons as the place where their best ideas were born.",
       "הורים ממהרים לעיתים קרובות למלא כל רגע פנוי של ילדיהם בפעילויות. אבל פסיכולוגים טוענים ששעמום מועיל. כשלילדים אין מה לעשות הם מתחילים להמציא משחקים, לבנות דברים ולדמיין סיפורים. מבוגרים יצירתיים רבים נזכרים באחר צהריים ארוכים וריקים כמקום שבו נולדו הרעיונות הטובים ביותר שלהם.",
       [["invent", "verb", "ליצור משהו שלא היה", "He invented a new game.", "להמציא"], ["creative", "adjective", "מי שיש לו רעיונות חדשים", "She is a creative artist.", "יצירתי"]],
@@ -173,7 +173,7 @@ export const MORE_READINGS24 = {
     R(
       "Recovering from a Broken Leg (מתאוששים מרגל שבורה)",
       "When Dan broke his leg playing football, he was told to rest for eight weeks. At first, he felt trapped at home. Then he learned to draw, something he had always wanted to try. By the time the cast came off, he had filled three notebooks. He says he is still waiting to thank the player who tackled him.",
-      "כשדן שבר את הרגל במשחק כדורגל אמרו לו לנוח שמונה שבועות. בהתחלה הוא הרגיש כלוא בבית. אז למד לצייר, משהו שתמיד רצה לנסות. עד שהגבס ירד הוא מילא שלוש מחברות. הוא אומר שהוא עדיין מחכה להודות לשחקן שעצר אותו.",
+      "כשדן שבר את הרגל במשחק כדורגל אמרו לו לנוח שמונה שבועות. בהתחלה הוא הרגיש כלוא בבית. אז למד לצייר, משהו שתמיד רצה לנסות. עד שהגבס ירד הוא מילא שלוש מחברות. הוא אומר שהוא עדיין מחכה להודות לשחקן שתיקל אותו.",
       [["trapped", "adjective", "לא יכול לצאת", "He felt trapped in the lift.", "כלוא"], ["cast", "noun", "מעטה קשה סביב עצם שבורה", "He wore a cast on his arm.", "גבס"]],
       [["How long did Dan have to rest?", "כמה זמן דן היה צריך לנוח?", ["Eight weeks", "One day", "Two years", "One week"], ["שמונה שבועות", "יום", "שנתיים", "שבוע"], "כתוב 'eight weeks'."], ["What did he learn?", "מה הוא למד?", ["To draw", "To sing", "To swim", "To cook"], ["לצייר", "לשיר", "לשחות", "לבשל"], "כתוב 'learned to draw'."]],
     ),
@@ -290,7 +290,7 @@ export const MORE_LISTENINGS24 = {
     ),
     L(
       "To reduce waste, many schools now ask children to bring lunch in reusable boxes instead of plastic bags. At first, the parents complained about the extra washing. But after a few weeks, they noticed that their children were eating more of their food, because the boxes kept it fresh.",
-      "כדי להפחית פסולת, בתי ספר רבים מבקשים עכשיו מילדים להביא ארוחה בקופסאות רב פעמיות במקום שקיות פלסטיק. בהתחלה הורים התלוננו על הכביסה הנוספת. אבל אחרי כמה שבועות הם שמו לב שילדיהם אוכלים יותר מהאוכל, כי הקופסאות שמרו אותו טרי.",
+      "כדי להפחית פסולת, בתי ספר רבים מבקשים עכשיו מילדים להביא ארוחה בקופסאות רב פעמיות במקום שקיות פלסטיק. בהתחלה הורים התלוננו על השטיפה הנוספת. אבל אחרי כמה שבועות הם שמו לב שילדיהם אוכלים יותר מהאוכל, כי הקופסאות שמרו אותו טרי.",
       [["What do schools ask children to bring?", "מה בתי הספר מבקשים מהילדים להביא?", ["Reusable lunch boxes", "More money", "Plastic bags", "Hot meals"], ["קופסאות ארוחה רב פעמיות", "יותר כסף", "שקיות פלסטיק", "ארוחות חמות"], "נאמר 'reusable boxes'."], ["What did parents notice later?", "מה ההורים שמו לב אחר כך?", ["Children ate more food", "Children ate less", "The boxes broke", "The lunches cost more"], ["הילדים אכלו יותר", "הילדים אכלו פחות", "הקופסאות נשברו", "הארוחות עלו יותר"], "נאמר 'eating more of their food'."]],
     ),
     L(
