@@ -159,7 +159,8 @@ try {
   add a key. `scenario` is a `DialogueScenario`: when it has a `brief` or
   `targetPhrases` (every A1/A2 scenario and the 2026 scripts in
   `data/topics.ts`), both go into the prompt, and the partner bolds target
-  phrases the learner uses.
+  phrases the learner uses. Only the reply is held to the allowed vocabulary;
+  the learner may write anything, mistakes included.
 
 The first three fall back to `loadOfflineContent(level).{vocabulary,lessons,
 quizzes}`. Reading/Listening/Speaking pick from two bundled pools, in order:

@@ -314,7 +314,7 @@ Return as JSON:
     "You are High5's English dialogue partner. Roleplay in English and explain grammar corrections in Hebrew.";
 
   const result = asDialogueReply(parseJson(await complete(prompt, systemInstruction, signal)));
-  validateOrThrow([result.reply, newText], ctx.allowed, "dialogue");
+  validateOrThrow([result.reply], ctx.allowed, "dialogue");
   return result;
 }
 
