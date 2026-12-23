@@ -162,17 +162,17 @@ export const MORE_READINGS9 = {
       ],
     ),
     R(
-      "The Quiet Carriage (הקרון השקט)",
-      "Some trains have a carriage where phone calls are not allowed. At first it sounds like a small detail, but for many travelers it is the only quiet hour of the day. Interestingly, passengers there rarely need to enforce the rule — the shared expectation does the work. It is a good example of how a simple agreement can change behavior without any punishment.",
-      "בחלק מהרכבות יש קרון שבו אסור לדבר בטלפון. בהתחלה זה נשמע כמו פרט קטן, אבל עבור נוסעים רבים זו השעה השקטה היחידה ביום. מעניין שהנוסעים שם כמעט אף פעם לא צריכים לאכוף את הכלל — הציפייה המשותפת עושה את העבודה. זו דוגמה טובה לאיך הסכמה פשוטה יכולה לשנות התנהגות בלי שום ענישה.",
+      "Leaving the Map Closed (להשאיר את המפה סגורה)",
+      "When I visit a new city, I used to follow the map on my phone from the first minute. Recently I tried something different: for one afternoon I kept the phone in my pocket and chose streets that looked interesting. I got lost twice and had to ask for directions. However, those conversations turned out to be the part of the trip I remember best.",
+      "כשהייתי מבקר בעיר חדשה, נהגתי לעקוב אחרי המפה בטלפון מהרגע הראשון. לאחרונה ניסיתי משהו אחר: במשך אחר צהריים שלם השארתי את הטלפון בכיס ובחרתי רחובות שנראו מעניינים. הלכתי לאיבוד פעמיים ונאלצתי לשאול איך להגיע. אבל דווקא השיחות האלה התבררו כחלק מהטיול שאני זוכר הכי טוב.",
       [
-        g("allow", "verb", "לאפשר, לתת רשות", "Calls are not allowed.", "לאפשר"),
-        g("shared", "adjective", "משותף לכמה אנשים", "A shared expectation.", "משותף"),
-        g("behavior", "noun", "הדרך שבה אנשים מתנהגים", "It changes behavior.", "התנהגות"),
+        g("directions", "noun", "הוראות איך להגיע למקום", "I asked for directions.", "הוראות הגעה"),
+        g("recently", "adverb", "לאחרונה", "Recently I tried it.", "לאחרונה"),
+        g("turn out", "phrase", "להתברר בסוף", "It turned out well.", "להתברר"),
       ],
       [
-        q("What is special about that carriage?", "מה מיוחד בקרון הזה?", ["It is cheaper", "Phone calls are not allowed", "It has more seats", "It is faster"], ["הוא זול יותר", "אסור לדבר בטלפון", "יש בו יותר מושבים", "הוא מהיר יותר"], 1, "כתוב 'phone calls are not allowed'."),
-        q("Why does the rule work?", "למה הכלל עובד?", ["Guards enforce it", "The shared expectation does the work", "There are fines", "Phones do not work there"], ["שומרים אוכפים אותו", "הציפייה המשותפת עושה את העבודה", "יש קנסות", "הטלפונים לא עובדים שם"], 1, "כתוב 'the shared expectation does the work'."),
+        q("What did the writer do differently?", "מה עשה הכותב אחרת?", ["Bought a paper map", "Kept the phone in his pocket", "Joined a tour", "Stayed at the hotel"], ["קנה מפת נייר", "השאיר את הטלפון בכיס", "הצטרף לסיור", "נשאר במלון"], 1, "כתוב 'kept the phone in my pocket'."),
+        q("What does the writer remember best?", "מה הכותב זוכר הכי טוב?", ["The famous buildings", "The food", "The conversations", "The hotel"], ["הבניינים המפורסמים", "האוכל", "את השיחות", "את המלון"], 2, "כתוב 'those conversations'."),
       ],
     ),
     R(
