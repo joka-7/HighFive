@@ -4,7 +4,7 @@ import type { GemQuestion, Level } from "../types";
 // for the levels whose course has a written syllabus. Loaded on demand.
 
 /** Levels that have an end-of-level test; matches the keys of offline/level-test.json. */
-export const LEVEL_TEST_LEVELS: readonly Level[] = ["A1", "A2", "B1", "B2"];
+export const LEVEL_TEST_LEVELS: readonly Level[] = ["A1", "A2", "B1", "B2", "C1"];
 
 /** Share of right answers needed to pass. */
 export const LEVEL_TEST_PASS_RATIO = 0.8;

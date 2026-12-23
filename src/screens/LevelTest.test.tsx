@@ -11,7 +11,7 @@ function Register({
   level,
   children,
 }: {
-  level: "A1" | "C1";
+  level: "A1" | "C2";
   children: ReactNode;
 }) {
   const { progress, registerUser } = useLingo();
@@ -27,7 +27,7 @@ function LevelShown() {
   return <p data-testid="level">{progress?.currentLevel}</p>;
 }
 
-function renderTest(level: "A1" | "C1") {
+function renderTest(level: "A1" | "C2") {
   return render(
     <LingoProvider>
       <Register level={level}>
@@ -80,12 +80,12 @@ describe("LevelTest", () => {
   });
 
   it("says when the level has no test and names the levels that do", async () => {
-    renderTest("C1");
+    renderTest("C2");
     expect(
-      await screen.findByText("אין עדיין מבחן לרמה C1"),
+      await screen.findByText("אין עדיין מבחן לרמה C2"),
     ).toBeInTheDocument();
     expect(
-      screen.getByText("מבחן סוף רמה קיים כרגע לרמות A1, A2, B1, B2."),
+      screen.getByText("מבחן סוף רמה קיים כרגע לרמות A1, A2, B1, B2, C1."),
     ).toBeInTheDocument();
   });
 });
