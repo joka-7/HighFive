@@ -171,6 +171,7 @@ HighFive/
 │   │   ├── b1-grammar.mjs
 │   │   ├── b1-grammar.test.mjs
 │   │   ├── b1-order.mjs
+│   │   ├── b2-order.mjs
 │   │   ├── b1-speaking.mjs
 │   │   ├── b1-speaking.test.mjs
 │   │   ├── banks.mjs
@@ -217,6 +218,11 @@ HighFive/
 │   │   ├── wordbank-extra20.mjs
 │   │   ├── wordbank-extra21.mjs
 │   │   ├── wordbank-extra22.mjs
+│   │   ├── wordbank-extra23.mjs
+│   │   ├── wordbank-extra24.mjs
+│   │   ├── wordbank-extra25.mjs
+│   │   ├── wordbank-extra26.mjs
+│   │   ├── wordbank-extra27.mjs
 │   │   ├── wordbank-extra3.mjs
 │   │   ├── wordbank-extra4.mjs
 │   │   ├── wordbank-extra5.mjs
