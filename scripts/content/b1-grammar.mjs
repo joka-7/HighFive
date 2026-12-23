@@ -734,4 +734,238 @@ export const B1_GRAMMAR = [
       gap("Many books ___ sold every year.", ["are", "is", "was", "did"], 0, "סביל בהווה: are sold."),
     ],
   ),
+  // --- Week 15: the passive: perfect, future and modals ------------------------
+  lesson(
+    "Present perfect passive (הווה מושלם סביל)",
+    "הווה מושלם בסביל: have/has been + צורה שלישית. The room has been cleaned. The tickets have been sold. משתמשים בו כשהתוצאה חשובה עכשיו.",
+    [
+      gap("The room ___ cleaned already.", ["has been", "was being", "is", "have been"], 0, "הנושא יחיד וההווה המושלם סביל: has been cleaned."),
+      gap("All the tickets ___ sold.", ["have been", "has been", "are been", "were been"], 0, "נושא רבים: have been sold."),
+      gap("My phone ___ stolen!", ["has been", "have been", "is been", "was been"], 0, "הנושא יחיד: has been stolen."),
+    ],
+  ),
+  lesson(
+    "Future passive: will be (עתיד סביל)",
+    "עתיד בסביל: will be + צורה שלישית. The new bridge will be built next year. Dinner will be served at eight.",
+    [
+      gap("The new bridge ___ built next year.", ["will be", "will", "has", "is been"], 0, "עתיד סביל: will be built."),
+      gap("Dinner ___ served at eight.", ["will be", "will been", "would been", "has"], 0, "will be served."),
+      gap("The results ___ announced tomorrow.", ["will be", "will been", "are been", "were"], 0, "will be announced."),
+    ],
+  ),
+  lesson(
+    "Modals in the passive (מודלים בסביל)",
+    "אחרי מודל (can, must, should, may) הסביל הוא be + צורה שלישית: This door must be closed. Mistakes can be fixed. The homework should be finished today.",
+    [
+      gap("This door must ___ closed.", ["be", "been", "being", "is"], 0, "אחרי must בא be: must be closed."),
+      gap("The homework should ___ finished today.", ["be", "been", "is", "being"], 0, "should be finished."),
+      gap("Mistakes can ___ fixed.", ["be", "been", "being", "to be"], 0, "can be fixed."),
+    ],
+  ),
+  lesson(
+    "Going to in the passive (going to בסביל)",
+    "going to בסביל: is/are going to be + צורה שלישית. The old house is going to be sold. These flowers are going to be planted tomorrow.",
+    [
+      gap("The old house is going to ___ sold.", ["be", "been", "being", "is"], 0, "is going to be sold."),
+      gap("A new school ___ going to be built here.", ["is", "are", "was", "has"], 0, "הנושא יחיד: is going to be built."),
+      gap("These flowers ___ going to be planted tomorrow.", ["are", "is", "was", "been"], 0, "נושא רבים: are going to be planted."),
+    ],
+  ),
+  lesson(
+    "Review: the passive in all tenses (חזרה)",
+    "סביל = be + צורה שלישית. הווה: is made. עבר: was made. הווה מושלם: has been made. עתיד: will be made. מודל: can be made. הזמן נקבע לפי צורת be.",
+    [
+      pick("Which sentence is in the future?", "איזה משפט הוא בעתיד?", ["The cake will be eaten.", "The cake was eaten.", "The cake is eaten.", "The cake has been eaten."], 0, "will be eaten הוא עתיד."),
+      gap("The letter ___ written last night.", ["was", "has been", "will be", "is"], 0, "last night הוא עבר פשוט: was written."),
+      gap("The work ___ finished, so we can go home.", ["has been", "will be", "was being", "is been"], 0, "התוצאה חשובה עכשיו: has been finished."),
+    ],
+  ),
+
+  // --- Week 16: have something done -------------------------------------------
+  lesson(
+    "Have something done (לעשות משהו על ידי אחר)",
+    "כשמישהו אחר עושה בשבילנו משהו, אומרים have + חפץ + צורה שלישית: I had my hair cut. (גזרו לי את השיער - לא גזרתי בעצמי.)",
+    [
+      gap("I ___ my hair cut yesterday.", ["had", "have", "has", "am"], 0, "יום אתמול הוא עבר: had my hair cut."),
+      gap("We ___ our windows cleaned last week.", ["had", "have", "were", "did"], 0, "last week הוא עבר: had our windows cleaned."),
+      pick("Who cut her hair? She had her hair cut.", "מי גזר לה את השיער?", ["Someone else", "She did it herself", "Nobody", "Her hair did"], 0, "have + צורה שלישית אומר שמישהו אחר עשה את זה."),
+    ],
+  ),
+  lesson(
+    "Have it done: present and future (הווה ועתיד)",
+    "בהווה: She has her car washed every week. בעתיד: I'm going to have my car checked. אחרי have בא החפץ ואז צורה שלישית, לא צורה בסיסית.",
+    [
+      gap("She ___ her car washed every week.", ["has", "have", "is", "does"], 0, "הנושא she: has her car washed."),
+      gap("I'm going to have my car ___.", ["checked", "check", "checking", "to check"], 0, "have + חפץ + צורה שלישית: checked."),
+      gap("They ___ their house painted next month.", ["are going to have", "are going", "have been", "will had"], 0, "are going to have their house painted."),
+    ],
+  ),
+  lesson(
+    "Have something done: questions (שאלות ושלילה)",
+    "בשאלה ובשלילה משתמשים ב-do/does/did: Did you have your phone fixed? I didn't have the window repaired. Where do you have your hair cut?",
+    [
+      gap("___ you have your car checked last year?", ["Did", "Do", "Have", "Were"], 0, "שאלה בעבר: Did you have…?"),
+      gap("I didn't have the window ___.", ["repaired", "repair", "repairing", "to repair"], 0, "צורה שלישית אחרי החפץ: repaired."),
+      gap("Where do you ___ your hair cut?", ["have", "has", "had", "having"], 0, "אחרי do בא have בצורה בסיסית."),
+    ],
+  ),
+  lesson(
+    "Get something done (get במקום have)",
+    "בדיבור יומיומי אפשר לומר get במקום have: I need to get my bike fixed. She got her hair cut. המשמעות זהה.",
+    [
+      gap("I need to get my bike ___.", ["fixed", "fix", "fixing", "to fix"], 0, "get + חפץ + צורה שלישית: fixed."),
+      gap("She ___ her phone repaired yesterday.", ["got", "get", "gets", "getting"], 0, "yesterday הוא עבר: got."),
+      gap("We must get the car ___ before the trip.", ["checked", "check", "checking", "to check"], 0, "get the car checked."),
+    ],
+  ),
+  lesson(
+    "Do it yourself or have it done? (בעצמך או אצל אחר)",
+    "I painted the wall = אני צבעתי. I had the wall painted = מישהו אחר צבע. ההבדל הוא בצורה שלישית אחרי have.",
+    [
+      pick("Which sentence means someone else painted the house?", "איזה משפט אומר שמישהו אחר צבע את הבית?", ["We had the house painted.", "We painted the house.", "We are painting the house.", "We will paint the house."], 0, "had the house painted: מישהו אחר עשה."),
+      gap("I cut my own hair. = I didn't ___ it cut.", ["have", "had", "has", "having"], 0, "אחרי didn't בא have."),
+      gap("He ___ his coat made in a small shop.", ["had", "makes", "made", "was"], 0, "had his coat made: מישהו אחר עשה אותו."),
+    ],
+  ),
+
+  // --- Week 17: defining relative clauses -------------------------------------
+  lesson(
+    "Who for people (who לאנשים)",
+    "who מחבר משפט שמסביר איזה אדם: The woman who lives next door is a nurse. I know a boy who plays the violin.",
+    [
+      gap("The woman ___ lives next door is a nurse.", ["who", "which", "where", "whose"], 0, "מדובר באדם: who."),
+      gap("I have a friend ___ speaks four languages.", ["who", "which", "where", "what"], 0, "who לאדם."),
+      gap("The man ___ called you is my uncle.", ["who", "which", "where", "when"], 0, "who לאדם."),
+    ],
+  ),
+  lesson(
+    "Which and that for things (which ו-that לחפצים)",
+    "לחפצים משתמשים ב-which או ב-that: The book which I read was great. The bike that I bought is red. אפשר גם that לאנשים.",
+    [
+      gap("The bag ___ I bought is red.", ["which", "who", "where", "whose"], 0, "חפץ: which או that."),
+      gap("This is the song ___ I love most.", ["that", "who", "where", "whose"], 0, "חפץ: that."),
+      gap("The girl ___ sits next to me is my cousin.", ["that", "which", "where", "what"], 0, "that מתאים גם לאדם."),
+    ],
+  ),
+  lesson(
+    "Leaving out who, which or that (השמטה)",
+    "כשהכינוי הוא המושא של המשפט, אפשר להשמיט אותו: The book (that) I read was great. כשהוא הנושא אסור להשמיט: The man who lives here is kind.",
+    [
+      pick("In which sentence can we leave out 'that'?", "באיזה משפט אפשר להשמיט את that?", ["The bag that I bought is red.", "The man that lives here is kind.", "The dog that barks is mine.", "The girl that sings is my sister."], 0, "ב-that I bought, that הוא מושא ואפשר להשמיט."),
+      gap("The movie ___ we saw was funny. (without that)", ["we saw", "saw we", "what we saw", "where we saw"], 0, "משמיטים את that: The movie we saw."),
+      pick("In which sentence must we keep 'who'?", "באיזה משפט חייבים להשאיר את who?", ["The woman who lives here is kind.", "The woman I met is kind.", "The woman we know is kind.", "The woman you saw is kind."], 0, "who הוא הנושא ולכן חייב להישאר."),
+    ],
+  ),
+  lesson(
+    "Whose (של מי)",
+    "whose מחבר ומראה בעלות: That is the girl whose bag was lost. I know a man whose son is a doctor.",
+    [
+      gap("That is the girl ___ bag was lost.", ["whose", "who", "which", "who's"], 0, "בעלות: whose bag."),
+      gap("I met a man ___ son is a doctor.", ["whose", "who", "which", "that"], 0, "whose son."),
+      gap("The boy ___ phone rang left the room.", ["whose", "who", "which", "where"], 0, "whose phone."),
+    ],
+  ),
+  lesson(
+    "Where and when (where ו-when)",
+    "where אחרי מקום: This is the town where I grew up. when אחרי זמן: I remember the day when we met.",
+    [
+      gap("This is the town ___ I grew up.", ["where", "when", "who", "which"], 0, "מקום: where."),
+      gap("I remember the day ___ we met.", ["when", "where", "which", "who"], 0, "זמן: when."),
+      gap("That is the cafe ___ we met.", ["where", "when", "whose", "who"], 0, "מקום: where."),
+    ],
+  ),
+
+  // --- Week 18: non-defining relative clauses ---------------------------------
+  lesson(
+    "Extra information with commas (מידע נוסף בפסיקים)",
+    "משפט זיקה לא מגדיר נותן מידע נוסף ונכתב בין פסיקים: My brother, who lives far away, is a doctor. אפשר להוריד אותו והמשפט נשאר ברור.",
+    [
+      gap("My brother, ___ lives far away, is a doctor.", ["who", "that", "which", "whose"], 0, "אדם עם פסיקים: who."),
+      pick("Which sentence has extra information?", "באיזה משפט יש מידע נוסף?", ["My mother, who is a teacher, is here.", "The woman who is a teacher is here.", "The woman I know is here.", "The teacher that you like is here."], 0, "הפסיקים מסמנים מידע נוסף."),
+      gap("The city, ___ is very big, is by the sea.", ["which", "that", "who", "where"], 0, "חפץ או מקום עם פסיקים: which."),
+    ],
+  ),
+  lesson(
+    "Which in non-defining clauses (which עם פסיקים)",
+    "במשפט לא מגדיר לא משתמשים ב-that: The lake, which is very big, is near the town. My bike, which is old, still works.",
+    [
+      gap("My bike, ___ is old, still works.", ["which", "that", "who", "what"], 0, "עם פסיקים לא משתמשים ב-that."),
+      gap("The museum, ___ opened last year, is very big.", ["which", "that", "who", "whose"], 0, "which עם פסיקים."),
+      gap("My phone, ___ I bought last week, is broken.", ["which", "that", "who", "where"], 0, "which עם פסיקים."),
+    ],
+  ),
+  lesson(
+    "Defining or non-defining? (מגדיר או לא מגדיר)",
+    "מגדיר: אומר איזה אחד - בלי פסיקים. לא מגדיר: מוסיף מידע - עם פסיקים. My sister who lives far away = יש לי כמה אחיות. My sister, who lives far away = יש לי אחות אחת.",
+    [
+      pick("Which sentence means I have only one sister?", "איזה משפט אומר שיש לי רק אחות אחת?", ["My sister, who lives far away, is a nurse.", "My sister who lives far away is a nurse.", "A sister who lives far away is a nurse.", "Sisters who live far away are nurses."], 0, "הפסיקים מוסיפים מידע על אחות שכבר ברור מי היא."),
+      pick("Which sentence is written correctly?", "איזה משפט כתוב נכון?", ["Our teacher, who is very kind, is here.", "Our teacher who, is very kind is here.", "Our teacher who is very, kind is here.", "Our, teacher who is very kind is here."], 0, "שני פסיקים סביב המידע הנוסף."),
+      gap("My grandfather, ___ is eighty, still works.", ["who", "that", "which", "whose"], 0, "אדם עם פסיקים: who."),
+    ],
+  ),
+  lesson(
+    "Which about a whole idea (which על משפט שלם)",
+    "which יכול להתייחס לכל המשפט שלפניו: He won the game, which surprised everyone. She was late, which made me angry.",
+    [
+      gap("He won the game, ___ made his parents happy.", ["which", "who", "what", "that"], 0, "which מתייחס לכל המשפט."),
+      gap("It rained all day, ___ was bad for the picnic.", ["which", "who", "what", "where"], 0, "which על כל המשפט."),
+      gap("She was late again, ___ made me angry.", ["which", "who", "what", "that"], 0, "which על כל המשפט."),
+    ],
+  ),
+  lesson(
+    "Writing extra information (פסיקים)",
+    "במשפט לא מגדיר שמים פסיק לפני ואחרי: My uncle, who lives abroad, is coming. אם המשפט נגמר, שמים פסיק אחד לפניו ונקודה בסוף.",
+    [
+      pick("Which sentence is written correctly?", "איזה משפט כתוב נכון?", ["My uncle, who lives abroad, is coming.", "My uncle who lives abroad, is coming.", "My uncle, who lives abroad is coming.", "My uncle who, lives abroad is coming."], 0, "שני פסיקים סביב המידע הנוסף."),
+      pick("Which sentence about a city is written correctly?", "איזה משפט על עיר כתוב נכון?", ["I live in a town, which is by the sea.", "I live in a town which, is by the sea.", "I live in, a town which is by the sea.", "I live in a town which is, by the sea."], 0, "פסיק לפני which."),
+      gap("Our teacher, ___ is very kind, helps everyone.", ["who", "that", "which", "whose"], 0, "who עם פסיקים."),
+    ],
+  ),
+
+  // --- Week 19: relative clauses with prepositions ----------------------------
+  lesson(
+    "A preposition at the end (מילת יחס בסוף)",
+    "בדיבור מילת היחס נשארת בסוף המשפט: The man I waited for never came. The girl I gave the book to is my cousin.",
+    [
+      gap("The man I waited ___ never came.", ["for", "to", "at", "with"], 0, "wait for."),
+      gap("The girl I gave the book ___ is my cousin.", ["to", "for", "at", "of"], 0, "give to."),
+      gap("This is the pen I write ___.", ["with", "to", "for", "at"], 0, "write with a pen."),
+    ],
+  ),
+  lesson(
+    "Which and who with prepositions (עם מילת יחס)",
+    "אפשר להוסיף which או who: This is the house which I grew up in. That is the friend who I talked about. בדיבור אפשר גם להשמיט: the house I grew up in.",
+    [
+      gap("This is the house ___ I grew up in.", ["which", "who", "whose", "where"], 0, "חפץ: which."),
+      gap("She is the teacher ___ I talked about.", ["who", "which", "whose", "where"], 0, "אדם: who."),
+      gap("This is the box I put my keys ___.", ["in", "of", "at", "for"], 0, "put in the box."),
+    ],
+  ),
+  lesson(
+    "In which, to whom (סגנון רשמי)",
+    "בכתיבה רשמית מעבירים את מילת היחס לפני: This is the house in which I grew up. The man to whom I spoke was kind. בדיבור זה נשמע רשמי מאוד.",
+    [
+      pick("Which sentence is written in a very polite style?", "איזה משפט רשמי יותר?", ["This is the house in which I grew up.", "This is the house I grew up in.", "This is the house that I grew up in.", "This is the house which I grew up in."], 0, "in which לפני הפועל היא סגנון רשמי."),
+      gap("The man to ___ I spoke was very kind. (very polite)", ["whom", "who", "which", "whose"], 0, "אחרי to בסגנון רשמי: whom."),
+      gap("The reason for ___ I called is simple. (very polite)", ["which", "who", "whom", "where"], 0, "אחרי for על דבר: which."),
+    ],
+  ),
+  lesson(
+    "Object of a verb (whom)",
+    "whom הוא המושא הרשמי של who: The man whom I met was kind. בדיבור אומרים: The man I met was kind. אחרי מילת יחס בכתיבה רשמית חייבים whom.",
+    [
+      gap("The man ___ I met was kind. (very polite)", ["whom", "whose", "which", "where"], 0, "מושא אדם בסגנון רשמי: whom."),
+      gap("The woman with ___ I work is very nice. (very polite)", ["whom", "who", "which", "whose"], 0, "אחרי with: whom."),
+      pick("Which is the most natural in speech?", "מה הכי טבעי בדיבור?", ["The man I met was kind.", "The man whom I met was kind.", "The man to whom I met was kind.", "The man which I met was kind."], 0, "בדיבור משמיטים את הכינוי."),
+    ],
+  ),
+  lesson(
+    "Review: relative clauses (חזרה)",
+    "who לאנשים, which/that לחפצים, whose לבעלות, where למקום, when לזמן. עם פסיקים: מידע נוסף. אפשר להשמיט את הכינוי כשהוא המושא.",
+    [
+      gap("I met a girl ___ father is a pilot.", ["whose", "who", "which", "that"], 0, "בעלות: whose."),
+      gap("The city ___ I grew up is by the sea.", ["where", "when", "who", "whose"], 0, "מקום: where."),
+      gap("My dog, ___ is two years old, loves swimming.", ["which", "that", "who", "whose"], 0, "עם פסיקים לא משתמשים ב-that."),
+    ],
+  ),
 ];
