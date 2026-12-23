@@ -144,7 +144,7 @@ export const MORE_READINGS21 = {
     R(
       "The Flood (השיטפון)",
       "After three days of heavy rain, the river rose and entered the streets of our town. We carried furniture upstairs and watched the brown water move slowly past our door. Neighbors came in small boats to bring food to older people. When the water finally went down, there was mud everywhere, but also something warm: we all knew each other's names.",
-      "אחרי שלושה ימים של גשם כבד הנהר עלה ונכנס לרחובות העיר שלנו. נשאנו רהיטים למעלה וצפינו במים החומים נעים לאט ליד הדלת. שכנים באו בסירות קטנות להביא אוכל לאנשים מבוגרים. כשהמים סוף סוף ירדו, היה בוץ בכל מקום, אבל גם משהו חם: כולנו הכרנו את שמותיהם של זה.",
+      "אחרי שלושה ימים של גשם כבד הנהר עלה ונכנס לרחובות העיר שלנו. נשאנו רהיטים למעלה וצפינו במים החומים נעים לאט ליד הדלת. שכנים באו בסירות קטנות להביא אוכל לאנשים מבוגרים. כשהמים סוף סוף ירדו, היה בוץ בכל מקום, אבל גם משהו חם: כולנו הכרנו זה את שמו של זה.",
       [["mud", "noun", "אדמה רטובה", "The shoes were full of mud.", "בוץ"], ["upstairs", "adverb", "לקומה למעלה", "Go upstairs.", "למעלה"]],
       [["How long did the rain last before the flood?", "כמה זמן נמשך הגשם לפני השיטפון?", ["Three days", "One hour", "A week", "One day"], ["שלושה ימים", "שעה", "שבוע", "יום"], "כתוב 'After three days of heavy rain'."], ["How did neighbors help?", "איך השכנים עזרו?", ["They brought food in small boats", "They left", "They built a wall", "They sold things"], ["הם הביאו אוכל בסירות קטנות", "הם עזבו", "הם בנו חומה", "הם מכרו דברים"], "כתוב 'came in small boats to bring food'."]],
     ),
@@ -285,7 +285,7 @@ export const MORE_LISTENINGS21 = {
     ),
     L(
       "I once spent a night on a boat in the middle of a lake. There was no wind, and the water was so still that the stars looked like they were above and below me at the same time. I did not take a single photo, because I knew that no picture could keep it.",
-      "פעם ביליתי לילה על סירה באמצע אגם. לא הייתה רוח, והמים היו כל כך נינוחים שהכוכבים נראו כאילו הם למעלה ולמטה באותו זמן. לא צילמתי אף תמונה, כי ידעתי שאף תמונה לא יכולה לשמור על זה.",
+      "פעם ביליתי לילה על סירה באמצע אגם. לא הייתה רוח, והמים היו כל כך דוממים שהכוכבים נראו כאילו הם למעלה ולמטה באותו זמן. לא צילמתי אף תמונה, כי ידעתי שאף תמונה לא יכולה לשמור על זה.",
       [["Where did he spend the night?", "איפה הוא בילה את הלילה?", ["On a boat on a lake", "In a tent", "In a hotel", "At home"], ["על סירה באגם", "באוהל", "במלון", "בבית"], "נאמר 'on a boat in the middle of a lake'."], ["Why did he take no photo?", "למה הוא לא צילם?", ["No picture could keep it", "His phone broke", "It was dark", "He forgot"], ["אף תמונה לא יכולה לשמור על זה", "הטלפון נשבר", "היה חשוך", "הוא שכח"], "נאמר 'no picture could keep it'."]],
     ),
     L(
@@ -301,7 +301,7 @@ export const MORE_LISTENINGS21 = {
     L(
       "The Great Wall of China is more than two thousand years old. It was built to protect the country from enemies, and thousands of workers spent decades building it. Today, millions of tourists walk on it, and from a plane, you can see how it follows the hills like a long, quiet snake.",
       "החומה הגדולה של סין בת יותר מאלפיים שנה. היא נבנתה כדי להגן על המדינה מאויבים, ואלפי פועלים בילו עשרות שנים בבנייתה. היום מיליוני תיירים הולכים עליה, ומהמטוס אפשר לראות איך היא עוקבת אחרי הגבעות כמו נחש ארוך ושקט.",
-      [["Why was the wall built?", "למה החומה נבנתה?", ["To protect from enemies", "For tourists", "For trade", "For water"], ["כדי להגן מאויבים", "לתיירים", "למסחר", "למים"], "נאמר 'to protect the country from enemies'."], ["What does the wall look like from a plane?", "איך החומה נראית מהמטוס?", ["Like a long snake", "Like a river", "Like a road", "Like a line"], ["כמו נחש ארוך", "כמו נהר", "כמו כביש", "כמו קו"], "נאמר 'like a long, quiet snake'."]],
+      [["Why was the wall built?", "למה החומה נבנתה?", ["To protect from enemies", "For tourists", "For trade", "For water"], ["כדי להגן מפני אויבים", "לתיירים", "למסחר", "למים"], "נאמר 'to protect the country from enemies'."], ["What does the wall look like from a plane?", "איך החומה נראית מהמטוס?", ["Like a long snake", "Like a river", "Like a road", "Like a line"], ["כמו נחש ארוך", "כמו נהר", "כמו כביש", "כמו קו"], "נאמר 'like a long, quiet snake'."]],
     ),
     L(
       "When we moved to the countryside, I could not sleep because it was too quiet. In the city, I was used to cars and voices. After a week, I started to hear things I had never heard: crickets, wind in the trees and a distant dog. Now I cannot sleep when I visit the city.",
@@ -356,7 +356,7 @@ export const MORE_LISTENINGS21 = {
     L(
       "The northern lights are a natural show of green and purple light that appears in the sky in cold countries. They happen when particles from the sun meet the air near the Earth. People travel thousands of kilometers to see them, and many of them say that it was the most beautiful thing they have ever seen.",
       "הזוהר הצפוני הוא הצגה טבעית של אור ירוק וסגול שמופיעה בשמיים במדינות קרות. הוא קורה כשחלקיקים מהשמש פוגשים את האוויר ליד כדור הארץ. אנשים נוסעים אלפי קילומטרים כדי לראות אותו, ורבים מהם אומרים שזה הדבר היפה ביותר שראו.",
-      [["What colors are the northern lights?", "מה צבעי הזוהר הצפוני?", ["Green and purple", "Red and blue", "White", "Yellow"], ["ירוק וסגול", "אדום וכחול", "לבן", "צהוב"], "נאמר 'green and purple light'."], ["Where do people travel from?", "מאיפה אנשים נוסעים?", ["They travel thousands of kilometers", "Nearby", "From the city", "They do not travel"], ["הם נוסעים אלפי קילומטרים", "מקרוב", "מהעיר", "הם לא נוסעים"], "נאמר 'travel thousands of kilometers to see them'."]],
+      [["What colors are the northern lights?", "מה צבעי הזוהר הצפוני?", ["Green and purple", "Red and blue", "White", "Yellow"], ["ירוק וסגול", "אדום וכחול", "לבן", "צהוב"], "נאמר 'green and purple light'."], ["How far do people travel to see them?", "כמה רחוק אנשים נוסעים כדי לראות אותו?", ["Thousands of kilometers", "Only a few meters", "Not at all", "Just across the street"], ["אלפי קילומטרים", "רק כמה מטרים", "בכלל לא", "רק מעבר לרחוב"], "נאמר 'travel thousands of kilometers to see them'."]],
     ),
     L(
       "As a child, I was afraid of the dark. My grandmother gave me a small flashlight and told me that every dark place is only a room without light. I started to explore my room at night. By the end of the week, I was not afraid any more. I still keep that flashlight in my drawer.",
