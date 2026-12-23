@@ -206,7 +206,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | C1 | grammar question | 1054 | 0 | none |
 | C1 | reading | 395 | 3 | automating (1), paradoxically (1), practitioners (1) |
 | C1 | listening | 395 | 1 | chronology (1), curator (1) |
-| C1 | speaking | 1031 | 0 | none |
+| C1 | speaking | 1798 | 0 | none |
 | C2 | word example | 237 | 0 | none |
 | C2 | daily quiz | 1825 | 0 | none |
 | C2 | grammar question | 1004 | 0 | none |
