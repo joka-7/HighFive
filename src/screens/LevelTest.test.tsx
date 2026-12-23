@@ -7,7 +7,13 @@ import LevelTest from "./LevelTest";
 
 vi.mock("../services/tts", () => ({ speak: vi.fn() }));
 
-function Register({ level, children }: { level: "A1" | "B1"; children: ReactNode }) {
+function Register({
+  level,
+  children,
+}: {
+  level: "A1" | "B2";
+  children: ReactNode;
+}) {
   const { progress, registerUser } = useLingo();
   if (!progress) {
     registerUser("Dana", "עברית", level);
@@ -21,7 +27,7 @@ function LevelShown() {
   return <p data-testid="level">{progress?.currentLevel}</p>;
 }
 
-function renderTest(level: "A1" | "B1") {
+function renderTest(level: "A1" | "B2") {
   return render(
     <LingoProvider>
       <Register level={level}>
@@ -35,10 +41,18 @@ function renderTest(level: "A1" | "B1") {
 /** Answers every question, right when `right(i)` says so, wrong otherwise. */
 function answerAll(right: (i: number) => boolean) {
   tests.A1.questions.forEach((q, i) => {
-    const options = screen.getAllByRole("button").filter((b) => b.classList.contains("option"));
-    const pick = right(i) ? q.correctIndex : (q.correctIndex + 1) % q.options.length;
+    const options = screen
+      .getAllByRole("button")
+      .filter((b) => b.classList.contains("option"));
+    const pick = right(i)
+      ? q.correctIndex
+      : (q.correctIndex + 1) % q.options.length;
     fireEvent.click(options[pick] as HTMLElement);
-    fireEvent.click(screen.getByText(i === tests.A1.questions.length - 1 ? "סיום ✓" : "הבא ←"));
+    fireEvent.click(
+      screen.getByText(
+        i === tests.A1.questions.length - 1 ? "סיום ✓" : "הבא ←",
+      ),
+    );
   });
 }
 
@@ -66,7 +80,9 @@ describe("LevelTest", () => {
   });
 
   it("says when the level has no test", async () => {
-    renderTest("B1");
-    expect(await screen.findByText("אין עדיין מבחן לרמה B1")).toBeInTheDocument();
+    renderTest("B2");
+    expect(
+      await screen.findByText("אין עדיין מבחן לרמה B2"),
+    ).toBeInTheDocument();
   });
 });

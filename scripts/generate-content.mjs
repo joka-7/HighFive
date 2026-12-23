@@ -910,7 +910,7 @@ function buildLevel(level, levelIdx) {
 // learner up a level (src/data/levelTest.ts has the pass mark).
 const LEVEL_TEST_GRAMMAR = 12;
 const LEVEL_TEST_WORDS = 8;
-const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR };
+const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR, B1: () => B1_GRAMMAR };
 
 function buildLevelTest(level, vocabulary) {
   const written = WRITTEN_SYLLABUS[level]?.();
