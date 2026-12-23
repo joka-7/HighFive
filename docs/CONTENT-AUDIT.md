@@ -103,7 +103,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
 | B2 | 1049 | 1.7× | 212 | 1874 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
-| C1 | 1031 | 1.8× | 11 | 1787 | 365 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| C1 | 1031 | 1.8× | 216 | 1787 | 365 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
@@ -203,7 +203,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B2 | speaking | 1810 | 2 | carpenter (1), conditional (1) |
 | C1 | word example | 1031 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
-| C1 | grammar question | 923 | 0 | none |
+| C1 | grammar question | 1054 | 0 | none |
 | C1 | reading | 395 | 3 | automating (1), paradoxically (1), practitioners (1) |
 | C1 | listening | 395 | 1 | chronology (1), curator (1) |
 | C1 | speaking | 1031 | 0 | none |

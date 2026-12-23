@@ -1766,4 +1766,239 @@ export const C1_GRAMMAR = [
       gap("That was the last ___; I quit.", ["straw", "stick", "hair", "leaf"], 0, "the last straw."),
     ],
   ),
+
+  // --- Week 37: word formation, prefixes and suffixes -------------------------
+  lesson(
+    "Negative prefixes (תחיליות שלילה)",
+    "תחילית הופכת את המשמעות: unhappy, unfair, dislike, disagree, impossible, incorrect, illegal. כך נוצרת המילה ההפוכה, וצריך לזכור איזו תחילית מתאימה לכל מילה.",
+    [
+      gap("It is ___ to finish all this work today.", ["impossible", "possible", "likely", "easy"], 0, "impossible = לא אפשרי."),
+      gap("Driving without a license is ___.", ["illegal", "legal", "normal", "common"], 0, "illegal = לא חוקי."),
+      gap("I ___ with your opinion.", ["disagree", "agree", "think", "believe"], 0, "disagree."),
+    ],
+  ),
+  lesson(
+    "Other prefixes (תחיליות נוספות)",
+    "תחיליות נוספות: שוב (return, repeat), יותר מדי (overweight), פחות מדי, לפני (prepare) וביחד (cooperate). כך אפשר להבין מילים חדשות.",
+    [
+      gap("Please ___ the report; it has some errors.", ["repeat", "do", "read", "sign"], 0, "repeat = לעשות שוב."),
+      gap("The box is ___ and I am not able to lift it.", ["overweight", "light", "small", "empty"], 0, "overweight = כבד מדי."),
+      gap("Both teams will ___ to finish the work.", ["cooperate", "compete", "argue", "refuse"], 0, "cooperate = לשתף פעולה."),
+    ],
+  ),
+  lesson(
+    "Noun suffixes (סופיות של שמות עצם)",
+    "הסופית יוצרת שם עצם: friend → friendship, child → childhood, agree → agreement, happy → happiness, able → ability, act → action, different → difference.",
+    [
+      gap("Their ___ lasted for many years.", ["friendship", "friend", "friendly", "friends"], 0, "friend + ship."),
+      gap("They reached an ___ after a long talk.", ["agreement", "agree", "agreed", "agreeing"], 0, "agree + ment."),
+      gap("She enjoyed her ___ in a small village.", ["childhood", "child", "children", "childish"], 0, "child + hood."),
+    ],
+  ),
+  lesson(
+    "Adjective and verb suffixes (סופיות של תארים ופעלים)",
+    "תארים: help → helpful, care → careful, fame → famous, act → active. פעלים: wide → widen, simple → make simple. הסופית = מלא ב.",
+    [
+      gap("The map was very ___; we found the way easily.", ["helpful", "helping", "helper", "helped"], 0, "helpful = מועיל."),
+      gap("Please be ___ with the glass.", ["careful", "care", "caring", "cared"], 0, "careful = זהיר."),
+      gap("The road is very ___; it is only one meter wide.", ["narrow", "wide", "long", "high"], 0, "צורה אחרת: narrow."),
+    ],
+  ),
+  lesson(
+    "Review: prefixes and suffixes (חזרה: תחיליות וסופיות)",
+    "כשרואים מילה חדשה, חלקו אותה: תחילית, שורש וסופית. כך אפשר לנחש את המשמעות ואת סוג המילה (שם עצם, תואר או פועל).",
+    [
+      gap("He gave a clear ___ of the problem.", ["explanation", "explain", "explained", "explaining"], 0, "explain → explanation."),
+      gap("She is a very ___ person who always thinks of others.", ["thoughtful", "thinking", "thought", "thinks"], 0, "thoughtful = מתחשב."),
+      gap("I made a ___ and took the wrong bus.", ["mistake", "mistakes", "mistaking", "mistaked"], 0, "make a mistake."),
+    ],
+  ),
+
+  // --- Week 38: word formation, conversion and compounds -----------------------
+  lesson(
+    "Conversion: same word, different class (המרה)",
+    "מילים רבות הן גם שם עצם וגם פועל: a look / to look, a walk / to walk, a visit / to visit, a plan / to plan. המקום במשפט מראה את סוג המילה.",
+    [
+      pick("In which sentence is 'walk' a noun?", "באיזה משפט walk הוא שם עצם?", ["We went for a walk.", "We walk to school.", "They walk fast.", "I will walk home."], 0, "a walk = שם עצם."),
+      pick("In which sentence is 'plan' a verb?", "באיזה משפט plan הוא פועל?", ["We plan to leave early.", "That is a good plan.", "The plan is ready.", "She has a plan."], 0, "plan to = פועל."),
+      gap("Can I have a ___ at your phone?", ["look", "looked", "looking", "looks"], 0, "have a look."),
+    ],
+  ),
+  lesson(
+    "Compound nouns (שמות עצם מורכבים)",
+    "שם עצם מורכב: a toothbrush, a sunrise, a bus stop, a living room, a washing machine. לפעמים מילה אחת, לפעמים שתיים. בודקים במילון.",
+    [
+      gap("We waited at the bus ___.", ["stop", "stopping", "stopped", "stops"], 0, "bus stop."),
+      gap("The washing ___ is broken.", ["machine", "machines", "machined", "machining"], 0, "washing machine."),
+      gap("We sat in the living ___.", ["room", "rooms", "rooming", "roomed"], 0, "living room."),
+    ],
+  ),
+  lesson(
+    "Compound adjectives (תארים מורכבים)",
+    "תואר מורכב עם מקף: a well-known actor, a part-time job, a long-term plan, a two-year contract. השם אחרי מספר בלי s: a two-year contract.",
+    [
+      gap("She is a ___ actor.", ["well-known", "good-known", "known-well", "well-knowing"], 0, "well-known."),
+      gap("He found a ___ job at the cafe.", ["part-time", "time-part", "part-times", "parting-time"], 0, "part-time."),
+      gap("They signed a ___ contract.", ["two-year", "two-years", "years-two", "two year's"], 0, "two-year."),
+    ],
+  ),
+  lesson(
+    "Nouns from phrasal verbs (שם עצם מפועל עם מילית)",
+    "מפעלים עם מילית נבנים שמות עצם: set back → a setback, take away → a takeaway, come out → outcome. הדגש במילה הראשונה.",
+    [
+      gap("We had a long ___ and had to wait.", ["delay", "break", "broken", "breaking"], 0, "delay."),
+      gap("The ___ of the game was a surprise.", ["outcome", "income", "outside", "output"], 0, "outcome = תוצאה."),
+      gap("Losing the first game was a big ___.", ["setback", "set", "back", "setting"], 0, "setback = נסיגה."),
+    ],
+  ),
+  lesson(
+    "Review: word formation (חזרה: בניית מילים)",
+    "בנו מילים בשלושה כלים: תחיליות וסופיות, המרה בין סוגים ומילים מורכבות. כל כלי מרחיב את אוצר המילים בלי ללמוד מילה חדשה לגמרי.",
+    [
+      gap("It was a ___ decision.", ["well-planned", "plan-well", "well-plan", "planning-well"], 0, "well-planned."),
+      gap("We took a ___ at the end of the trip.", ["break", "breaking", "broke", "broken"], 0, "take a break."),
+      gap("The ___ of the test was good.", ["result", "resulting", "resulted", "results"], 0, "result."),
+    ],
+  ),
+
+  // --- Week 39: ellipsis and substitution --------------------------------------
+  lesson(
+    "Ellipsis after and, but and or (השמטה אחרי and ו-but)",
+    "אפשר להשמיט מילים שחוזרות: She opened the door and (she) walked in. He can sing but (he) can't dance. We bought apples and (we bought) oranges. ההשמטה מקצרת ומחליקה.",
+    [
+      gap("She opened the door and ___ in.", ["walked", "she was walk", "to walk it", "walking it to"], 0, "השמטת הנושא."),
+      gap("He can sing but ___ dance.", ["can't", "he can't to", "can him", "doesn't to"], 0, "השמטת הנושא."),
+      gap("I like tea and he ___ coffee.", ["likes", "like", "does likes", "is like"], 0, "likes = שומרים על הפועל."),
+    ],
+  ),
+  lesson(
+    "Substitution: do so, one and ones (החלפה)",
+    "במקום לחזור על מילה: I need a pen. Do you have one? These shoes are old; I need new ones. do so = לעשות את זה: He asked me to wait, and I did so. so אחרי think / hope: I think so. I hope not.",
+    [
+      gap("I need a pen. Do you have ___?", ["one", "it", "ones", "any of"], 0, "one = pen."),
+      gap("These shoes are old; I need new ___.", ["ones", "one", "it", "them of"], 0, "ones = shoes."),
+      gap("“Will it rain?” “I think ___.”", ["so", "it", "yes of", "that"], 0, "I think so."),
+    ],
+  ),
+  lesson(
+    "Short answers and tags (תשובות קצרות)",
+    "תשובות קצרות בלי להחזיר את כל המשפט: “Can you swim?” “Yes, I can.” “Have you finished?” “Not yet.” “Do you mind?” “Not at all.” אפשר גם לדלג: “Coffee?” “Yes, please.”",
+    [
+      gap("“Have you finished?” “___ yet.”", ["Not", "No", "Never of", "Don't"], 0, "Not yet."),
+      gap("“Do you mind?” “___ at all.”", ["Not", "No of", "Never", "None"], 0, "Not at all."),
+      gap("“Can she drive?” “Yes, she ___.”", ["can", "is", "does", "has"], 0, "Yes, she can."),
+    ],
+  ),
+  lesson(
+    "Leaving out to and that (השמטת to ו-that)",
+    "אפשר להשמיט to אחרי want to / would like to כשהפעולה ברורה: “Are you coming?” “I'd love to.” אפשר להשמיט that: I think (that) he is right. He said (that) he would come.",
+    [
+      gap("“Are you coming?” “I'd love ___.”", ["to", "it", "so to", "for"], 0, "I'd love to."),
+      gap("I think ___ he is right.", ["(that)", "what", "who", "where of"], 0, "that אפשרי."),
+      gap("He said he ___ come.", ["would", "will to", "can to", "is"], 0, "דיווח."),
+    ],
+  ),
+  lesson(
+    "Review: ellipsis and substitution (חזרה)",
+    "השמטה והחלפה מונעות חזרות: and / but, one / ones, do so, I think so, ו-to לבד. אבל וודאו שהמשפט נשאר ברור.",
+    [
+      gap("“Did he pass?” “I hope ___.”", ["so", "it", "yes", "that of"], 0, "I hope so."),
+      gap("I lost my bag; I must buy a new ___.", ["one", "it", "ones", "any"], 0, "a new one."),
+      gap("He promised to call and ___.", ["did", "done", "doing it", "does"], 0, "השמטה."),
+    ],
+  ),
+
+  // --- Week 40: questions, tags and rhetorical devices ------------------------
+  lesson(
+    "Question tags (שאלות זנב)",
+    "משפט חיובי + זנב שלילי ולהפך: You are tired, aren't you? She can't swim, can she? I am late, aren't I? Let's go, shall we? Open the door, will you? אינטונציה עולה = שאלה אמיתית.",
+    [
+      gap("You are tired, ___ you?", ["aren't", "don't", "isn't", "are"], 0, "are → aren't."),
+      gap("She can't swim, ___ she?", ["can", "can't", "does", "is"], 0, "שלילי → חיובי."),
+      gap("I am late, ___ I?", ["aren't", "am not", "isn't", "don't"], 0, "I am → aren't I."),
+    ],
+  ),
+  lesson(
+    "Indirect questions (שאלות עקיפות)",
+    "לשאלה מנומסת: Could you tell me where the station is? Do you know what time it starts? I wonder if she is coming. סדר רגיל, בלי do: where the station is, ולא where is the station.",
+    [
+      gap("Could you tell me where the station ___?", ["is", "is it", "does", "are it"], 0, "סדר רגיל."),
+      gap("Do you know what time it ___?", ["starts", "does start", "start", "is start"], 0, "סדר רגיל."),
+      gap("I wonder ___ she is coming.", ["if", "that", "what", "do"], 0, "I wonder if."),
+    ],
+  ),
+  lesson(
+    "Negative questions and rhetorical questions (שאלות שליליות ורטוריות)",
+    "שאלה שלילית מבטאת הפתעה או ציפייה: Don't you like it? Isn't it strange? שאלה רטורית לא מחכה לתשובה: Who knows? What is the point? Who cares? How many times do I have to say it?",
+    [
+      gap("___ you like the food?", ["Don't", "Not", "Haven't", "Isn't"], 0, "Don't you like it?"),
+      gap("What is the ___ of arguing?", ["point", "pointing", "pointed", "pointless"], 0, "What is the point?"),
+      gap("___ you think it is strange?", ["Don't", "Not", "Aren't", "Isn't"], 0, "Don't you think."),
+    ],
+  ),
+  lesson(
+    "Rhetorical devices (כלים רטוריים)",
+    "בכתיבה משכנעת: חזרה (We will fight, we will win), רשימת שלושה (fast, cheap and easy), ניגוד (not only … but also), שאלה רטורית. מבנה משולש נשמע ברור וזכיר.",
+    [
+      gap("It is fast, cheap ___ easy.", ["and", "but", "so", "or"], 0, "רשימת שלושה."),
+      gap("We will try, we will learn, ___ we will win.", ["and", "but", "then of", "for"], 0, "חזרה."),
+      gap("Who ___ if we fail?", ["cares", "care", "caring", "cared of"], 0, "who cares?"),
+    ],
+  ),
+  lesson(
+    "Review: questions and devices (חזרה: שאלות וכלים)",
+    "שאלות זנב מבקשות אישור, שאלות עקיפות מנומסות, שאלות רטוריות משכנעות. בחרו לפי המטרה: לשאול, לבקש בנימוס או להשפיע.",
+    [
+      gap("It is a nice day, ___ it?", ["isn't", "is", "doesn't", "wasn't"], 0, "isn't it."),
+      gap("Do you know ___ she lives?", ["where", "where does", "where is", "does where"], 0, "סדר רגיל."),
+      gap("Let's start now, ___ we?", ["shall", "will", "do", "can"], 0, "Let's … shall we?"),
+    ],
+  ),
+
+  // --- Week 41: final review ---------------------------------------------------
+  lesson(
+    "Final review: tenses and the passive (חזרה: זמנים וסביל)",
+    "חזרה על זמנים ועל סביל: בדקו את מילת הזמן, את מי עושה ומי מקבל. סביל = be + צורה שלישית, בכל זמן.",
+    [
+      gap("By the time we arrived, the show ___.", ["had started", "started", "starts", "has started"], 0, "עבר מושלם."),
+      gap("The bridge ___ built in 1950.", ["was", "is", "has", "were"], 0, "סביל בעבר."),
+      gap("She ___ here since 2010.", ["has worked", "worked", "works", "is working"], 0, "since: הווה מושלם."),
+    ],
+  ),
+  lesson(
+    "Final review: conditionals and modals (חזרה: תנאים ומודלים)",
+    "חזרה: תנאי שני ושלישי, wish, must have / can't have, should have. בחרו את הזמן לפי המציאות: אמיתי, דמיוני בהווה או בעבר.",
+    [
+      gap("If I ___ you, I would apply for the job.", ["were", "am", "was to", "will be"], 0, "תנאי שני."),
+      gap("If she had left earlier, she ___ the train.", ["would have caught", "would catch", "will catch", "caught"], 0, "תנאי שלישי."),
+      gap("He ___ have forgotten; he never forgets.", ["can't", "must", "should", "might"], 0, "כמעט בטוח שלא."),
+    ],
+  ),
+  lesson(
+    "Final review: structures (חזרה: מבנים)",
+    "חזרה: היפוך, משפטי it ו-what, משפטי זיקה ופסוקיות עם ing. אלה מבנים שמראים רמה גבוהה בכתיבה.",
+    [
+      gap("Never ___ I seen such a view.", ["have", "I have", "had to", "did"], 0, "היפוך."),
+      gap("___ the report, she went home.", ["Having finished", "Finishing it", "Finish", "To finish"], 0, "פסוקית מושלמת."),
+      gap("It was my sister ___ found the answer.", ["who", "which", "what", "whom"], 0, "משפט it."),
+    ],
+  ),
+  lesson(
+    "Final review: reporting and verb patterns (חזרה: דיווח ופעלים)",
+    "חזרה: פעלי דיווח, ing או to, פעלים עם מילית וסביל לדיווח. כל פועל דורש מבנה משלו, ולכן ללמוד אותו בצירוף.",
+    [
+      gap("She suggested ___ by train.", ["going", "to go", "go", "went"], 0, "suggest + ing."),
+      gap("He is said ___ very rich.", ["to be", "being", "be", "is"], 0, "is said to be."),
+      gap("They congratulated him ___ winning.", ["on", "for", "at", "to"], 0, "congratulate on."),
+    ],
+  ),
+  lesson(
+    "Final review: style and register (חזרה: סגנון)",
+    "חזרה: מילות קישור, ריכוך, צירופים, ניבים ומשלב. כשכותבים: בחרו משלב, קשרו רעיונות, רככו טענות והשתמשו בצירופים טבעיים.",
+    [
+      gap("The plan is risky; ___, it could work.", ["however", "although", "despite", "because"], 0, "ניגוד."),
+      gap("The results ___ that the method works.", ["suggest", "prove", "say of", "insist"], 0, "ריכוך."),
+      gap("We must ___ a decision by Friday.", ["make", "do", "give", "put"], 0, "make a decision."),
+    ],
+  ),
 ];
