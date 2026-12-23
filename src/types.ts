@@ -31,6 +31,8 @@ export interface GemWordList {
 export interface GemQuestion {
   question: string;
   questionHe?: string;
+  /** Hebrew shown with the question itself, for a gap that more than one option could fill. */
+  hintHe?: string;
   options: string[];
   optionsHe?: string[];
   correctIndex: number;

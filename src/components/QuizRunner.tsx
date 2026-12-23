@@ -138,6 +138,7 @@ export default function QuizRunner({ questions, onFinish }: Props) {
             </button>
           </div>
         </div>
+        {q.hintHe && <p className="muted my-quiz-he">{q.hintHe}</p>}
         <h3 className="ltr" lang="en">{q.question}</h3>
         {revealQuestionHe && questionHe && (
           <p className="muted my-quiz-he">{questionHe}</p>
