@@ -294,6 +294,9 @@ B2 is being extended the same way. Its word bank adds 765 B2 words that the CEFR
 level taught yet (`scripts/content/wordbank-extra23.mjs` to `wordbank-extra27.mjs`: verbs,
 adjectives, adverbs and nouns), so the B2 course grows from 53 to 206 days. They are taught in the
 themed order of `scripts/content/b2-order.mjs`.
+The B2 grammar syllabus (`scripts/content/b2-grammar.mjs`) is written for 205 days, five lessons a
+week over 41 weeks, using only words a B2 learner knows (`check-curated.mjs B2 --lessons`);
+`wordbank-extra28.mjs` adds the twenty everyday and grammar-term words those lessons needed.
 
 A1, A2 and B1 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
