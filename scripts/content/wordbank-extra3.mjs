@@ -34,7 +34,7 @@ export const MORE_WORDS3 = {
     { word: "angry", partOfSpeech: "adjective", definition: "כועס", example: "Don't be angry with me.", translation: "כועס" },
     { word: "bored", partOfSpeech: "adjective", definition: "משועמם, חסר עניין", example: "The kids are bored.", translation: "משועמם" },
     { word: "excited", partOfSpeech: "adjective", definition: "נרגש, מלא ציפייה", example: "I'm excited about the trip.", translation: "נרגש" },
-    { word: "hungry", partOfSpeech: "adjective", definition: "רעב, רוצה לאכול", example: "I'm hungry.", translation: "רעב" },
+    { word: "hungry", partOfSpeech: "adjective", definition: "רעב, רוצה לאכול", example: "I'm hungry, let's eat dinner.", translation: "רעב" },
     { word: "thirsty", partOfSpeech: "adjective", definition: "צמא, רוצה לשתות", example: "Are you thirsty?", translation: "צמא" },
     { word: "sick", partOfSpeech: "adjective", definition: "חולה, לא מרגיש טוב", example: "She is sick today.", translation: "חולה" },
     { word: "famous", partOfSpeech: "adjective", definition: "מפורסם, מוכר לרבים", example: "A famous singer.", translation: "מפורסם" },

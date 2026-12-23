@@ -16,12 +16,17 @@ import { LEVEL_OVERRIDES } from "./content/level-overrides.mjs";
 import {
   LEVELS,
   aboveLevelWords,
+  capitalizationIssues,
+  clozeMisfits,
   buildIrregulars,
   tokenize,
   crossLevelDuplicates,
   exampleHasWord,
+  fragmentExamples,
   incompleteWords,
   levelFit,
+  overlappingDays,
+  overlappingDistractors,
   mergeCefrIndexes,
   parseCefrCsv,
   passageStats,
@@ -29,6 +34,7 @@ import {
   repetition,
   replaceGenerated,
   violations,
+  tautologicalWords,
   withOverrides,
 } from "./content-audit.mjs";
 
@@ -123,6 +129,30 @@ function aboveLevel(level, cefr, irregulars, known) {
   return { byKind, items };
 }
 
+/** Problems in the questions, words and same-day passages a learner gets at `level`. */
+function qualityChecks(level, irregulars) {
+  const lc = level.toLowerCase();
+  const daily = QUARTERS.map((q) => readJson(`${lc}.q${q}.json`));
+  const questions = daily.flatMap((d) => [...d.quizzes.flatMap((z) => z.questions), ...d.lessons.flatMap((l) => l.questions)]);
+  const words = [...new Map(daily.flatMap((d) => d.vocabulary.flatMap((day) => day.words)).map((w) => [w.word, w])).values()];
+  const perDay = (kind) => QUARTERS.flatMap((q) => readJson(`${lc}.${kind}.q${q}.json`));
+  const readings = perDay("reading");
+  const listenings = perDay("listening");
+  const unique = (list) => [...new Set(list)];
+  const shownText = (q) => [q.question, ...q.options, q.explanation].join(" ");
+  return {
+    clozeMisfits: unique(clozeMisfits(questions, irregulars)),
+    overlappingDistractors: unique(overlappingDistractors(questions)),
+    capitalization: unique([
+      ...words.flatMap((w) => capitalizationIssues(`${w.word} ${w.example}`).map((t) => `"${w.word}" (${t})`)),
+      ...questions.flatMap((q) => capitalizationIssues(shownText(q)).map((t) => `${q.question.slice(0, 50)} (${t})`)),
+    ]),
+    fragments: fragmentExamples(words),
+    tautologies: tautologicalWords(words),
+    overlappingDays: overlappingDays(readings, listenings),
+  };
+}
+
 function auditLevel(level, source, cefr, irregulars) {
   const lc = level.toLowerCase();
   const daily = QUARTERS.map((q) => readJson(`${lc}.q${q}.json`));
@@ -138,6 +168,7 @@ function auditLevel(level, source, cefr, irregulars) {
     quizQuestions: repetition(daily.flatMap((d) => d.quizzes.flatMap((z) => z.questions.map((q) => q.question)))),
     dailyReadings: repetition(readings),
     handWritten: written,
+    quality: qualityChecks(level, irregulars),
     fit: levelFit(firstOfEach.map((w) => String(w.word)), level, withOverrides(cefr, LEVEL_OVERRIDES), irregulars),
     passages: passageStats(written.texts, level, withOverrides(cefr, LEVEL_OVERRIDES), irregulars),
     incomplete: incompleteWords(firstOfEach),
