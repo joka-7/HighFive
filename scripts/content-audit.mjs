@@ -313,14 +313,13 @@ export function translationsShareMeaning(a, b) {
   return [...parts(a)].some((p) => other.has(p));
 }
 
-/** Questions with a Hebrew-labelled distractor that shares a meaning with the correct answer. */
+/** Questions where two Hebrew-labelled options share a meaning, so the answer isn't the only fit. */
 export function overlappingDistractors(questions) {
   return questions.flatMap((q) => {
     const labels = q.optionsHe ?? q.options;
-    const correct = labels?.[q.correctIndex];
-    if (correct === undefined || !/[\u0590-\u05FF]/.test(correct)) return [];
-    const clash = labels.find((label, i) => i !== q.correctIndex && translationsShareMeaning(label, correct));
-    return clash === undefined ? [] : [`${q.question}: "${clash}" ~ "${correct}"`];
+    if (!labels?.some((label) => /[\u0590-\u05FF]/.test(label))) return [];
+    const clash = labels.find((label, i) => labels.some((other, j) => j > i && translationsShareMeaning(label, other)));
+    return clash === undefined ? [] : [`${q.question}: "${clash}" appears twice in ${labels.join(" | ")}`];
   });
 }
 

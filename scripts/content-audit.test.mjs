@@ -334,6 +334,7 @@ describe("translationsShareMeaning", () => {
 describe("overlappingDistractors", () => {
   it.each([
     ["a distractor sharing a meaning", { question: "Q", options: ["a", "b"], optionsHe: ["ילד", "ילד"], correctIndex: 0 }, 1],
+    ["two distractors sharing a meaning", { question: "Q", options: ["a", "b", "c"], optionsHe: ["אבא", "קטן", "קטן, זעיר"], correctIndex: 0 }, 1],
     ["distinct meanings", { question: "Q", options: ["a", "b"], optionsHe: ["ילד", "ילדה"], correctIndex: 0 }, 0],
     ["English-only options", { question: "Q", options: ["I play, and she read.", "I play, and she reads."], correctIndex: 1 }, 0],
   ])("finds %s", (_label, question, expected) => {

@@ -10,9 +10,9 @@ export const LEVEL_MOVES = {
     { word: "available", partOfSpeech: "adjective", definition: "זמין — קיים ואפשר להשתמש בו", example: "Tickets are available online.", translation: "זמין", exampleHe: "כרטיסים זמינים באינטרנט." },
     { word: "confirm", partOfSpeech: "verb", definition: "לאשר", example: "Please confirm your booking.", translation: "לאשר", exampleHe: "בבקשה אשר את ההזמנה." },
     { word: "boot", partOfSpeech: "noun", definition: "נעל גבוהה", example: "She wears winter boots in the rain.", translation: "מגף", exampleHe: "היא נועלת מגפי חורף בגשם." },
-    { word: "pillow", partOfSpeech: "noun", definition: "כרית לראש", example: "A soft pillow.", translation: "כרית", exampleHe: "כרית רכה." },
-    { word: "pot", partOfSpeech: "noun", definition: "סיר", example: "A big pot.", translation: "סיר", exampleHe: "סיר גדול." },
-    { word: "sand", partOfSpeech: "noun", definition: "חול", example: "Sand on the beach.", translation: "חול", exampleHe: "חול על החוף." },
+    { word: "pillow", partOfSpeech: "noun", definition: "כרית לראש", example: "I sleep on a soft pillow.", translation: "כרית", exampleHe: "אני ישן על כרית רכה." },
+    { word: "pot", partOfSpeech: "noun", definition: "סיר", example: "She cooks soup in a big pot.", translation: "סיר", exampleHe: "היא מבשלת מרק בסיר גדול." },
+    { word: "sand", partOfSpeech: "noun", definition: "חול", example: "We play with sand on the beach.", translation: "חול", exampleHe: "אנחנו משחקים בחול בחוף." },
     { word: "candle", partOfSpeech: "noun", definition: "נר", example: "The cake has seven candles.", translation: "נר", exampleHe: "על העוגה יש שבעה נרות." },
   ],
   B1: [

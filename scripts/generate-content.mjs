@@ -332,7 +332,8 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
   const pool = samePos.length >= 3 ? samePos : distinct;
   const kind = inflectionKind(w.word, form);
   const lemmaOf = new Map([[form, w.word]]);
-  const distractors = shuffle(rng, pool).slice(0, 3).map((d) => {
+  const picked = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 3);
+  const distractors = picked.map((d) => {
     const shown = applyInflection(kind, d);
     lemmaOf.set(shown, d);
     return shown;
@@ -443,6 +444,20 @@ function dailyExtraQuestion(day, vocabulary, bank, skillBank, rng, used) {
   throw new Error(`day ${day + 1}: no review question distinct from the quiz`);
 }
 
+/** The first `count` words whose Hebrew translations share no meaning with the answer or each other. */
+function pickDistinctlyTranslated(words, translationOf, answerTranslation, count) {
+  const kept = [];
+  const used = [answerTranslation];
+  for (const word of words) {
+    const t = translationOf(word);
+    if (used.some((u) => translationsOverlap(t, u))) continue;
+    kept.push(word);
+    used.push(t);
+    if (kept.length === count) break;
+  }
+  return kept;
+}
+
 /** "What does X mean?" — the options are Hebrew translations of other bank words, of the same part of speech when possible. */
 function buildMeaningMcq(rng, w, bank) {
   const candidates = bank.filter((b) => b.word !== w.word && b.translation && !translationsOverlap(b.translation, w.translation));
@@ -460,8 +475,8 @@ function buildMeaningMcq(rng, w, bank) {
 function buildReverseMcq(rng, w, today, bank, distractorPool) {
   const samePos = distractorPool.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
   const pool = samePos.length >= 3 ? samePos : distractorPool;
-  const distractors = shuffle(rng, pool).filter((d) => !translationsOverlap(wordTranslation(d, today, bank), w.translation));
-  return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors.slice(0, 6), formatExplanation(w), [], {
+  const distractors = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 6);
+  return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors, formatExplanation(w), [], {
     questionHe: `איזו מילה פירושה "${w.translation}"?`,
     optionHe: (opt) => wordTranslation(opt, today, bank),
   });
