@@ -209,7 +209,7 @@ export const MORE_READINGS19 = {
       "My uncle goes to every home game of his local team, even when they lose. He sits in the same seat, wears the same scarf and sings the same songs. He once told me that he does not go for the football but for the people around him. After thirty years, they are like a second family, and they bring soup when he is sick.",
       "הדוד שלי הולך לכל משחק בית של הקבוצה המקומית שלו, גם כשהיא מפסידה. הוא יושב באותו מושב, עונד אותו צעיף ושר אותם שירים. פעם הוא אמר לי שהוא לא הולך בשביל הכדורגל אלא בשביל האנשים שסביבו. אחרי שלושים שנה הם כמו משפחה שנייה, והם מביאים מרק כשהוא חולה.",
       [["scarf", "noun", "בד ארוך סביב הצוואר", "She wears a warm scarf.", "צעיף"], ["fan", "noun", "מי שאוהב קבוצה או אמן", "He is a football fan.", "אוהד"]],
-      [["Why does the uncle go to the games?", "למה הדוד הולך למשחקים?", ["For the people around him", "For the football only", "For the food", "For the prize"], ["בשביל האנשים סביבו", "רק בשביל הכדורגל", "בשביל האוכל", "בשביל הפרס"], "כתוב 'not for the football but for the people'."], ["What do the fans bring when he is sick?", "מה האוהדים מביאים כשהוא חולה?", ["Soup", "Flowers", "A scarf", "A ticket"], ["מרק", "פרחים", "צעיף", "כרטיס"], "כתוב 'they bring soup when he is sick'."]],
+      [["Why does the uncle go to the games?", "למה הדוד הולך למשחקים?", ["For the people around him", "For the football only", "For the food", "For the prize"], ["בשביל האנשים סביבו", "רק בשביל הכדורגל", "בשביל האוכל", "בשביל הפרס"], "כתוב 'for the people around him'."], ["What do the fans bring when he is sick?", "מה האוהדים מביאים כשהוא חולה?", ["Soup", "Flowers", "A scarf", "A ticket"], ["מרק", "פרחים", "צעיף", "כרטיס"], "כתוב 'they bring soup when he is sick'."]],
     ),
     R(
       "Counting Steps (סופרים צעדים)",
@@ -289,7 +289,7 @@ export const MORE_LISTENINGS19 = {
     ),
     L(
       "At the restaurant I asked for a dish without nuts because I am allergic. The waiter checked with the kitchen and came back to say that the sauce had nuts in it. He suggested a different dish, and the chef prepared it separately. I felt safe and well looked after.",
-      "במסעדה ביקשתי מנה בלי אגוזים כי אני אלרגי. המלצר בדק עם המטבח וחזר להגיד שברוטב יש אגוזים. הוא הציע מנה אחרת, והטבח הכין אותה בנפרד. הרגשתי בטוח ושמורים עליי.",
+      "במסעדה ביקשתי מנה בלי אגוזים כי אני אלרגי. המלצר בדק עם המטבח וחזר להגיד שברוטב יש אגוזים. הוא הציע מנה אחרת, והטבח הכין אותה בנפרד. הרגשתי בטוח ומטופל היטב.",
       [["Why did he ask for no nuts?", "למה הוא ביקש בלי אגוזים?", ["He is allergic", "He dislikes them", "They are expensive", "He is on a diet"], ["הוא אלרגי", "הוא לא אוהב אותם", "הם יקרים", "הוא בדיאטה"], "נאמר 'I am allergic'."], ["What was in the sauce?", "מה היה ברוטב?", ["Nuts", "Milk", "Eggs", "Fish"], ["אגוזים", "חלב", "ביצים", "דג"], "נאמר 'the sauce had nuts in it'."]],
     ),
     L(
@@ -319,7 +319,7 @@ export const MORE_LISTENINGS19 = {
     ),
     L(
       "My grandfather has had the same breakfast for fifty years: two eggs, a slice of bread and a cup of tea. He says that a man who changes his breakfast also changes his mind too often. He is ninety, and he still walks to the market alone.",
-      "לסבא שלי יש אותה ארוחת בוקר כבר חמישים שנה: שתי ביצים, פרוסת לחם וכוס תה. הוא אומר שמי ששינה את ארוחת הבוקר שלו משנה גם את דעתו לעיתים קרובות מדי. הוא בן תשעים, ועדיין הולך לשוק לבד.",
+      "לסבא שלי יש אותה ארוחת בוקר כבר חמישים שנה: שתי ביצים, פרוסת לחם וכוס תה. הוא אומר שמי שמשנה את ארוחת הבוקר שלו משנה גם את דעתו לעיתים קרובות מדי. הוא בן תשעים, ועדיין הולך לשוק לבד.",
       [["What does the grandfather eat for breakfast?", "מה סבא אוכל בארוחת בוקר?", ["Two eggs, bread and tea", "Cereal", "Fruit", "Cake"], ["שתי ביצים, לחם ותה", "דגנים", "פירות", "עוגה"], "נאמר 'two eggs, a slice of bread and a cup of tea'."], ["How old is he?", "בן כמה הוא?", ["Ninety", "Fifty", "Seventy", "Eighty"], ["תשעים", "חמישים", "שבעים", "שמונים"], "נאמר 'He is ninety'."]],
     ),
     L(

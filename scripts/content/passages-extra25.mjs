@@ -216,7 +216,7 @@ export const MORE_LISTENINGS25 = {
     ),
     L(
       "Passengers for the night bus to the coast should go to platform six. The bus will leave at eleven-thirty, not at eleven as printed on the ticket. We are sorry for the confusion. Please keep your tickets ready, and remember that large bags must be placed in the luggage compartment.",
-      "נוסעים לאוטובוס הלילה לחוף מתבקשים ללכת לרציף שש. האוטובוס יצא בעשר וחצי ולא בעשר כפי שמודפס על הכרטיס. אנו מצטערים על הבלבול. אנא החזיקו את הכרטיסים מוכנים, וזכרו שתיקים גדולים חייבים להיות בתא המטען.",
+      "נוסעים לאוטובוס הלילה לחוף מתבקשים ללכת לרציף שש. האוטובוס יצא באחת עשרה וחצי ולא באחת עשרה כפי שמודפס על הכרטיס. אנו מצטערים על הבלבול. אנא החזיקו את הכרטיסים מוכנים, וזכרו שתיקים גדולים חייבים להיות בתא המטען.",
       [["Where should passengers go?", "לאן הנוסעים צריכים ללכת?", ["Platform six", "Platform one", "The exit", "The shop"], ["רציף שש", "רציף אחד", "היציאה", "החנות"], "נאמר 'platform six'."], ["Where do large bags go?", "לאן תיקים גדולים הולכים?", ["The luggage compartment", "The seat", "The platform", "Home"], ["תא המטען", "המושב", "הרציף", "הביתה"], "נאמר 'luggage compartment'."]],
     ),
     L(

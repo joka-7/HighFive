@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test";
 
 async function onboard(page: Page, name: string, level: string) {
   await page.goto("/");
-  await page.getByPlaceholder("השם שלך").fill(name);
+  await page.getByPlaceholder("השם שלכם").fill(name);
   await page.getByRole("button", { name: /בואו נתחיל/ }).click();
   await page.getByRole("button", { name: "✍️ אבחר רמה בעצמי" }).click();
   await page.getByRole("button", { name: level, exact: true }).click();
@@ -36,10 +36,10 @@ test("daily lesson loads and can start the practice quiz", async ({ page }) => {
   // The lesson is the "understand" finger of the hub's hand (and a card on
   // חמש ביום); it is deliberately not in the bottom nav.
   await page.getByRole("button", { name: /להבין/ }).click();
-  await expect(page.getByRole("button", { name: /בוא נתרגל/ })).toBeVisible({
+  await expect(page.getByRole("button", { name: /בואו נתרגל/ })).toBeVisible({
     timeout: 30_000,
   });
-  await page.getByRole("button", { name: /בוא נתרגל/ }).click();
+  await page.getByRole("button", { name: /בואו נתרגל/ }).click();
   await expect(page.getByText(/שאלה 1\//)).toBeVisible();
 });
 
@@ -47,10 +47,10 @@ test("vocabulary save word appears on the saved-words screen", async ({ page }) 
   await onboard(page, "Vocab", "A1");
   await page.getByRole("navigation").getByRole("button", { name: /מילים/ }).click();
   // Wait for flashcards to load from offline content.
-  await expect(page.getByRole("button", { name: /שמור את/ }).first()).toBeVisible({
+  await expect(page.getByRole("button", { name: /שמרו את/ }).first()).toBeVisible({
     timeout: 30_000,
   });
-  await page.getByRole("button", { name: /שמור את/ }).first().click();
+  await page.getByRole("button", { name: /שמרו את/ }).first().click();
   await page.goto("/#/saved");
   await expect(page.getByText(/מילים שמורות \(1/)).toBeVisible();
 });

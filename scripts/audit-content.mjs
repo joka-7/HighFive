@@ -12,6 +12,7 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { IRREGULAR_PLURALS, VERBS } from "./content/banks.mjs";
+import { IRREGULAR_PAST } from "./content-text.mjs";
 import { LEVEL_OVERRIDES } from "./content/level-overrides.mjs";
 import {
   LEVELS,
@@ -200,7 +201,7 @@ async function buildAudit() {
     parseCefrCsv(csv("cefrj-vocabulary-profile-1.5.csv")),
     parseCefrCsv(csv("octanove-vocabulary-profile-c1c2-1.0.csv")),
   );
-  const irregulars = buildIrregulars(VERBS, IRREGULAR_PLURALS);
+  const irregulars = buildIrregulars(VERBS, IRREGULAR_PLURALS, IRREGULAR_PAST);
   const source = await loadSourcePassages();
   const levels = LEVELS.map((level) => auditLevel(level, source, cefr, irregulars));
   const duplicates = crossLevelDuplicates(Object.fromEntries(levels.map((l) => [l.level, l.uniqueWords])));

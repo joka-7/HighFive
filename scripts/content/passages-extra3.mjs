@@ -71,7 +71,7 @@ export const MORE_READINGS3 = {
     R("The Authenticity Trap (מלכודת האותנטיות)",
       "We are urged endlessly to 'be authentic', as though the self were a fixed treasure to be uncovered rather than an ongoing act of creation. But the demand contains a paradox: the moment authenticity becomes a performance staged for others, it curdles into its opposite. Perhaps the most genuine people are those who never think to ask whether they are.",
       "מפצירים בנו בלי סוף ״להיות אותנטיים״, כאילו העצמי הוא אוצר קבוע שיש לחשוף ולא פעולת יצירה מתמשכת. אבל הדרישה הזאת טומנת בחובה פרדוקס: ברגע שהאותנטיות הופכת להופעה שמבוימת למען אחרים, היא מחמיצה והופכת להיפוכה. אולי האנשים הכנים ביותר הם אלה שאף פעם לא עולה בדעתם לשאול אם הם כאלה.",
-      [g("urged", "verb", "נדחקים, מומרצים", "Urged to act.", "נדחקים"), g("staged", "verb", "מבוים, מוצג", "A staged photo.", "מבוים"), g("genuine", "adjective", "אמיתי, כן", "Genuine concern.", "אמיתי/כן")],
+      [g("urged", "verb", "מפצירים ב-, מעודדים בתוקף", "Urged to act.", "מפצירים"), g("staged", "verb", "מבוים, מוצג", "A staged photo.", "מבוים"), g("genuine", "adjective", "אמיתי, כן", "Genuine concern.", "אמיתי/כן")],
       [q("How is 'be authentic' usually framed?", "איך בדרך כלל מוצגת הקריאה ״להיות אותנטי״?", ["As creation", "As uncovering a fixed self", "As impossible", "As selfish"], ["כיצירה", "כחשיפה של עצמי קבוע", "כבלתי אפשרית", "כאנוכית"], 1, "'a fixed treasure to be uncovered'."), q("What paradox does the writer note?", "על איזה פרדוקס מצביע הכותב?", ["Authenticity is easy", "As a performance, it becomes its opposite", "Genuine people ask most", "Selves never change"], ["אותנטיות היא דבר קל", "כשהיא הופכת להופעה, היא נהפכת להיפוכה", "אנשים כנים שואלים הכי הרבה", "העצמי לעולם אינו משתנה"], 1, "'staged for others, it curdles into its opposite'.")]),
     R("The Limits of Empathy (גבולות האמפתיה)",
       "Empathy is widely treated as an unalloyed good, but it has a quiet bias: it flows most easily toward the near, the visible, and the similar. The single named child moves us more than the statistic of thousands. A morality built on feeling alone will therefore be generous and unjust at once — vivid where it should be fair.",
@@ -120,7 +120,7 @@ export const MORE_LISTENINGS3 = {
       [q("Who currently loves the product?", "מי אוהב את המוצר כרגע?", ["Everyone", "Early adopters", "Critics", "No one"], ["כולם", "המאמצים המוקדמים", "המבקרים", "אף אחד"], 1, "'Early adopters love the product'."), q("When does the 'real test' come?", "מתי מגיע ״המבחן האמיתי״?", ["At launch", "When reaching people who weren't looking for it", "Never", "In testing"], ["בהשקה", "כשמגיעים לאנשים שלא חיפשו את המוצר", "אף פעם", "בשלב הבדיקות"], 1, "'people who didn't go looking for us'.")]),
     L("I'd push back on framing this as a failure. We set out to test an assumption, and we tested it: the assumption was wrong. Learning that early, cheaply, is precisely what the experiment was for.",
       "אני מסתייג מהצגת הדבר ככישלון. יצאנו לבדוק הנחה, ובדקנו אותה: ההנחה הייתה שגויה. ללמוד את זה מוקדם ובזול — זו בדיוק הייתה מטרת הניסוי.",
-      [q("How does the speaker reframe the result?", "איך הדובר מציג מחדש את התוצאה?", ["A clear success", "Not a failure but a useful test", "A disaster", "A waste"], ["הצלחה ברורה", "לא כישלון אלא בדיקה מועילה", "אסון", "בזבוז"], 1, "'push back on framing this as a failure'."), q("What was the experiment for?", "מה הייתה מטרת הניסוי?", ["To launch", "To test an assumption cheaply", "To raise money", "To hire"], ["להשיק", "לבדוק הנחה בזול", "לגייס כסף", "לגייס עובדים"], 1, "'Learning that early, cheaply... is what the experiment was for'.")]),
+      [q("How does the speaker reframe the result?", "איך הדובר מציג מחדש את התוצאה?", ["A clear success", "Not a failure but a useful test", "A disaster", "A waste"], ["הצלחה ברורה", "לא כישלון אלא בדיקה מועילה", "אסון", "בזבוז"], 1, "'push back on framing this as a failure'."), q("What was the experiment for?", "מה הייתה מטרת הניסוי?", ["To launch", "To test an assumption cheaply", "To raise money", "To hire"], ["להשיק", "לבדוק הנחה בזול", "לגייס כסף", "לגייס עובדים"], 1, "'Learning that early, cheaply... is precisely what the experiment was for'.")]),
   ],
   C2: [
     L("I'd introduce a note of caution amid the celebration. The figure is real, but it's a snapshot, and snapshots flatter or damn depending entirely on when the shutter happens to fall.",
@@ -158,13 +158,13 @@ export const MORE_SPEAKING3 = {
     { text: "Could we find a compromise that works for both sides?", translation: "נוכל למצוא פשרה שמתאימה לשני הצדדים?" },
   ],
   C1: [
-    { text: "I'd frame it slightly differently, if I may.", translation: "הייתי מנסח את זה קצת אחרת, אם יורשה לי." },
+    { text: "I'd frame it slightly differently, if I may.", translation: "הייתי מנסחת את זה קצת אחרת, אם יורשה לי." },
     { text: "There's a tension here we shouldn't gloss over.", translation: "יש כאן מתח שאסור לנו לטשטש." },
     { text: "Let's not let the perfect be the enemy of the good.", translation: "בוא לא ניתן למושלם להיות אויב של הטוב." },
     { text: "I'm cautiously optimistic, but I'd hedge my bets.", translation: "אני אופטימי בזהירות, אבל הייתי מפזר את ההימורים." },
   ],
   C2: [
-    { text: "I'd be loath to draw a sweeping conclusion from one case.", translation: "הייתי נרתע מלהסיק מסקנה גורפת ממקרה אחד." },
+    { text: "I'd be loath to draw a sweeping conclusion from one case.", translation: "הייתי נרתעת מלהסיק מסקנה גורפת ממקרה אחד." },
     { text: "The argument is seductive precisely because it's so simple.", translation: "הטיעון מפתה דווקא משום שהוא כה פשוט." },
     { text: "We'd do well to distinguish correlation from mere coincidence.", translation: "מוטב שנבחין בין מתאם לבין צירוף מקרים גרידא." },
     { text: "I take the point, but it strikes me as somewhat overstated.", translation: "אני מקבל את הנקודה, אך היא נראית לי מוגזמת במקצת." },

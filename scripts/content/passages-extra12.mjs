@@ -904,7 +904,7 @@ export const MORE_LISTENINGS12 = {
     ),
     L(
       "Good morning, welcome to the airport. Please give me your tickets and your bags. Your seat is number ten. The plane leaves from door four at half past eight. Have a good trip.",
-      "בוקר טוב, ברוכים הבאים לשדה התעופה. בבקשה תנו לי את הכרטיסים ואת התיקים. המושב שלכם הוא מספר עשר. המטוס יוצא מדלת ארבע בשמונה וחצי. נסיעה טובה.",
+      "בוקר טוב, ברוכים הבאים לשדה התעופה. בבקשה תנו לי את הכרטיסים ואת התיקים. המושב שלכם הוא מספר עשר. המטוס יוצא משער ארבע בשמונה וחצי. נסיעה טובה.",
       [
         q("What is the seat number?", "מהו מספר המושב?", ["Ten", "Four", "Eight", "Two"], ["עשר", "ארבע", "שמונה", "שתיים"], 0, "נאמר 'seat is number ten'."),
         q("When does the plane leave?", "מתי המטוס יוצא?", ["At half past eight", "At eight", "At nine", "At ten"], ["בשמונה וחצי", "בשמונה", "בתשע", "בעשר"], 0, "נאמר 'at half past eight'."),
@@ -994,7 +994,7 @@ export const MORE_LISTENINGS12 = {
       "Good morning. Your name, please? Thank you. Please sit here and wait. The doctor is with another child. Please wait ten minutes. Do you want some water? The water is near the window.",
       "בוקר טוב. שמך, בבקשה? תודה. בבקשה שב כאן וחכה. הרופא עם ילד אחר. חכה עשר דקות. אתה רוצה קצת מים? המים ליד החלון.",
       [
-        q("How long must the child wait?", "כמה זמן הילד צריך לחכות?", ["Ten minutes", "One hour", "Two minutes", "One day"], ["עשר דקות", "שעה", "שתי דקות", "יום"], 0, "נאמר 'It is ten minutes'."),
+        q("How long must the child wait?", "כמה זמן הילד צריך לחכות?", ["Ten minutes", "One hour", "Two minutes", "One day"], ["עשר דקות", "שעה", "שתי דקות", "יום"], 0, "נאמר 'Please wait ten minutes'."),
         q("Where is the water?", "איפה המים?", ["Near the window", "Near the door", "In the car", "On the floor"], ["ליד החלון", "ליד הדלת", "במכונית", "על הרצפה"], 0, "נאמר 'near the window'."),
       ],
     ),

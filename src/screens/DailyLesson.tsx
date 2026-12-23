@@ -76,7 +76,7 @@ export default function DailyLesson() {
       <div className="celebrate">
         <div className="big">🎉</div>
         <h2>כל הכבוד!</h2>
-        <p className="muted">סיימת את השיעור היומי וזכית ב-{earned} נקודות.</p>
+        <p className="muted">סיימתם את השיעור היומי וזכיתם ב-{earned} נקודות.</p>
       </div>
     );
   }
@@ -104,7 +104,7 @@ export default function DailyLesson() {
           <h2 className="m-0">{lesson.title}</h2>
           <button
             className="icon-btn"
-            aria-label="השמע את כותרת השיעור"
+            aria-label="השמיעו את כותרת השיעור"
             onClick={() => speak(lesson.title)}
           >
             <span aria-hidden="true">🔊</span>
@@ -115,7 +115,7 @@ export default function DailyLesson() {
         <pre className="explanation-text">{lesson.explanation}</pre>
       </div>
       <button className="btn" onClick={() => setPhase("quiz")}>
-        בוא נתרגל 📝 ({lesson.questions.length} שאלות)
+        בואו נתרגל 📝 ({lesson.questions.length} שאלות)
       </button>
     </div>
   );

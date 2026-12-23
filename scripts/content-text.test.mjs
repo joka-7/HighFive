@@ -1,12 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { blankWordInText, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, wordFormInText } from "./content-text.mjs";
 
 describe("content-text", () => {
   describe("wordFormInText", () => {
     it.each([
       { name: "a single word", text: "My house is big.", word: "house", form: "house" },
       { name: "a regular inflection", text: "The baby cried.", word: "cry", form: "cried" },
+      { name: "an abbreviation with dots", text: "School starts at eight a.m.", word: "a.m.", form: "a.m." },
+      { name: "an accented word", text: "We have tea at the café.", word: "café", form: "café" },
       { name: "a past tense of a word ending in e", text: "The balloon exploded.", word: "explode", form: "exploded" },
+      { name: "a past tense with a doubled consonant", text: "The audience clapped.", word: "clap", form: "clapped" },
+      { name: "an irregular past tense", text: "I withdrew fifty dollars.", word: "withdraw", form: "withdrew" },
       { name: "a phrase as written", text: "I wake up at seven.", word: "wake up", form: "wake up" },
       { name: "a phrase with an inflected first word", text: "They are still waiting for the bus.", word: "wait for", form: "waiting for" },
       { name: "a phrase starting a sentence", text: "Strangely enough, it was open.", word: "strangely enough", form: "Strangely enough" },
@@ -28,5 +32,36 @@ describe("content-text", () => {
     ])("blanks $word in “$text”", ({ text, word, blanked }) => {
       expect(blankWordInText(text, word)).toBe(blanked);
     });
+  });
+});
+
+describe("applyInflection", () => {
+  it.each([
+    ["ed", "drive", "drove"],
+    ["ed", "drop", "dropped"],
+    ["ed", "misunderstand", "misunderstood"],
+    ["ed", "overhear", "overheard"],
+    ["ed", "withdraw", "withdrew"],
+    ["ed", "flee", "fled"],
+    ["ed", "kneel", "knelt"],
+    ["ed", "spin", "spun"],
+    ["ed", "broadcast", "broadcast"],
+    ["ed", "permit", "permitted"],
+    ["ed", "extol", "extolled"],
+    ["ing", "extol", "extolling"],
+    ["s", "phenomenon", "phenomena"],
+    ["ed", "open", "opened"],
+    ["ed", "raining", "raining"],
+    ["ed", "study", "studied"],
+    ["s", "undergo", "undergoes"],
+    ["s", "glasses", "glasses"],
+    ["s", "businesswoman", "businesswomen"],
+    ["s", "child", "children"],
+    ["s", "box", "boxes"],
+    ["ing", "jog", "jogging"],
+    ["ing", "make", "making"],
+    [null, "go", "go"],
+  ])("applies %s to %s", (kind, word, expected) => {
+    expect(applyInflection(kind, word, [{ sg: "child", pl: "children" }])).toBe(expected);
   });
 });

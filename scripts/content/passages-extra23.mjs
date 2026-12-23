@@ -225,7 +225,7 @@ export const MORE_LISTENINGS23 = {
     ),
     L(
       "Welcome to our workshop on healthy habits at work. Today, we will talk about three things: how to sit correctly, how to drink enough water and why you should never skip lunch. At the end, there will be a short exercise that you can repeat at your desk every afternoon.",
-      "ברוכים הבאים לסדנה שלנו על הרגלים בריאים בעבודה. היום נדבר על שלושה דברים: איך לשבת נכון, איך לשתות מספיק מים ולמה אסור לדלג על ארוחת צהריים. בסוף תהיה תרגיל קצר שאפשר לחזור עליו ליד השולחן בכל אחר צהריים.",
+      "ברוכים הבאים לסדנה שלנו על הרגלים בריאים בעבודה. היום נדבר על שלושה דברים: איך לשבת נכון, איך לשתות מספיק מים ולמה אסור לדלג על ארוחת צהריים. בסוף יהיה תרגיל קצר שאפשר לחזור עליו ליד השולחן בכל אחר צהריים.",
       [["How many topics will they discuss?", "כמה נושאים ידונו?", ["Three", "Two", "Five", "Ten"], ["שלושה", "שניים", "חמישה", "עשרה"], "נאמר 'three things'."], ["What will happen at the end?", "מה יקרה בסוף?", ["A short exercise", "A test", "A lunch", "A film"], ["תרגיל קצר", "מבחן", "ארוחת צהריים", "סרט"], "נאמר 'a short exercise'."]],
     ),
     L(
@@ -250,7 +250,7 @@ export const MORE_LISTENINGS23 = {
     ),
     L(
       "Researchers have found that people who write down their goals are much more likely to reach them. It does not matter whether you use a notebook or a phone. What matters is that the goal is specific. Instead of saying I want to be healthier, say I will walk for twenty minutes every day.",
-      "חוקרים מצאו שאנשים שרושמים את המטרות שלהם הרבה יותר סבירים להשיג אותן. לא משנה אם משתמשים במחברת או בטלפון. מה שחשוב הוא שהמטרה תהיה מדויקת. במקום לומר אני רוצה להיות בריא יותר, אמרו אני אלך עשרים דקות כל יום.",
+      "חוקרים מצאו שאנשים שרושמים את המטרות שלהם בעלי סיכוי גבוה בהרבה להשיג אותן. לא משנה אם משתמשים במחברת או בטלפון. מה שחשוב הוא שהמטרה תהיה מדויקת. במקום לומר אני רוצה להיות בריא יותר, אמרו אני אלך עשרים דקות כל יום.",
       [["What helps people reach their goals?", "מה עוזר לאנשים להשיג מטרות?", ["Writing them down", "Telling friends", "Waiting", "Buying a phone"], ["לרשום אותן", "לספר לחברים", "לחכות", "לקנות טלפון"], "נאמר 'write down their goals'."], ["What should a goal be?", "איזו צריכה להיות מטרה?", ["Specific", "Big", "Secret", "Easy"], ["מדויקת", "גדולה", "סודית", "קלה"], "נאמר 'the goal is specific'."]],
     ),
     L(
@@ -275,7 +275,7 @@ export const MORE_LISTENINGS23 = {
     ),
     L(
       "I know the instructions look complicated, but the process is simple. First, plug in the device and wait for the green light. Second, download the application from the store. Third, follow the steps on the screen. If the light turns red at any time, unplug the device and start again.",
-      "אני יודע שההוראות נראות מסובכות, אבל התהליך פשוט. קודם חברו את המכשיר לחשמל וחכו לאור הירוק. שנית, הורידו את האפליקציה מהחנות. שלישית, עקבו אחרי השלבים במסך. אם האור הופך לאדום בכל שלב, נתקו את המכשיר והתחילו מחדש.",
+      "אני יודע שההוראות נראות מסובכות, אבל התהליך פשוט. קודם חברו את המכשיר לחשמל וחכו לאור הירוק. שנית, הורידו את האפליקציה מהחנות. שלישית, עקבו אחרי השלבים במסך. אם האור הופך לאדום בשלב כלשהו, נתקו את המכשיר והתחילו מחדש.",
       [["What should you wait for first?", "למה צריך לחכות קודם?", ["A green light", "A phone call", "A message", "A sound"], ["אור ירוק", "שיחת טלפון", "הודעה", "צליל"], "נאמר 'wait for the green light'."], ["What if the light turns red?", "מה אם האור הופך לאדום?", ["Unplug and start again", "Call a friend", "Wait an hour", "Buy a new one"], ["לנתק ולהתחיל מחדש", "להתקשר לחבר", "לחכות שעה", "לקנות חדש"], "נאמר 'unplug the device and start again'."]],
     ),
     L(

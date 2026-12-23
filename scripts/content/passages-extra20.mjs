@@ -46,7 +46,7 @@ export const MORE_READINGS20 = {
     R(
       "The Job Interview (ראיון העבודה)",
       "I prepared for the interview for a week, but when I sat in the room, my mind went blank. The manager noticed and asked me a simple question: what do you enjoy doing in your free time? I started to talk about cooking, and slowly I relaxed. In the end, they did not hire me because of my answers, but because I was honest about being nervous.",
-      "התכוננתי לראיון שבוע, אבל כשישבתי בחדר, המוח שלי התרוקן. המנהל שם לב ושאל שאלה פשוטה: מה אתה אוהב לעשות בזמן הפנוי? התחלתי לדבר על בישול, ולאט לאט נרגעתי. בסוף הם לא קיבלו אותי בגלל התשובות שלי, אלא בגלל שהייתי כן לגבי זה שאני לחוץ.",
+      "התכוננתי לראיון שבוע, אבל כשישבתי בחדר, המוח שלי התרוקן. המנהל שם לב ושאל שאלה פשוטה: מה אתה אוהב לעשות בזמן הפנוי? התחלתי לדבר על בישול, ולאט לאט נרגעתי. בסוף הם קיבלו אותי לא בגלל התשובות שלי, אלא בגלל שהייתי כן לגבי זה שאני לחוץ.",
       [["interview", "noun", "שיחה לפני קבלה לעבודה", "I have an interview today.", "ראיון"], ["honest", "adjective", "אומר את האמת", "She is an honest person.", "כן"]],
       [["What happened when he sat in the room?", "מה קרה כשהוא ישב בחדר?", ["His mind went blank", "He fell asleep", "He ran away", "He cried"], ["המוח שלו התרוקן", "הוא נרדם", "הוא ברח", "הוא בכה"], "כתוב 'my mind went blank'."], ["Why did they hire him?", "למה הם קיבלו אותו?", ["He was honest about being nervous", "He knew everything", "He was early", "He was rich"], ["הוא היה כן לגבי הלחץ שלו", "הוא ידע הכול", "הוא היה מוקדם", "הוא היה עשיר"], "כתוב 'because I was honest about being nervous'."]],
     ),
@@ -62,7 +62,7 @@ export const MORE_READINGS20 = {
       "The internet in our building stopped working on Tuesday and came back only on Thursday. At first I felt lost. I could not read the news, check the weather or watch anything. So I cleaned the apartment, called an old friend and finished a book that I had started two years ago. When the internet came back, I turned it on with less excitement than I expected.",
       "האינטרנט בבניין שלנו הפסיק לעבוד ביום שלישי וחזר רק ביום חמישי. בהתחלה הרגשתי אבוד. לא יכולתי לקרוא חדשות, לבדוק מזג אוויר או לצפות בשום דבר. אז ניקיתי את הדירה, התקשרתי לחבר ישן וסיימתי ספר שהתחלתי לפני שנתיים. כשהאינטרנט חזר, הדלקתי אותו בפחות התרגשות ממה שציפיתי.",
       [["lost", "adjective", "לא יודע מה לעשות", "I felt lost without it.", "אבוד"], ["excitement", "noun", "תחושה חזקה של שמחה", "She jumped with excitement.", "התרגשות"]],
-      [["How long was the internet down?", "כמה זמן האינטרנט היה מושבת?", ["Two days", "Two hours", "A week", "A month"], ["יומיים", "שעתיים", "שבוע", "חודש"], "כתוב 'stopped on Tuesday and came back only on Thursday'."], ["What did the writer do instead?", "מה הכותב עשה במקום?", ["Finished an old book", "Went on a trip", "Slept", "Watched TV"], ["סיים ספר ישן", "יצא לטיול", "ישן", "צפה בטלוויזיה"], "כתוב 'finished a book that I had started two years ago'."]],
+      [["How long was the internet down?", "כמה זמן האינטרנט היה מושבת?", ["Two days", "Two hours", "A week", "A month"], ["יומיים", "שעתיים", "שבוע", "חודש"], "כתוב 'on Tuesday and came back only on Thursday'."], ["What did the writer do instead?", "מה הכותב עשה במקום?", ["Finished an old book", "Went on a trip", "Slept", "Watched TV"], ["סיים ספר ישן", "יצא לטיול", "ישן", "צפה בטלוויזיה"], "כתוב 'finished a book that I had started two years ago'."]],
     ),
     R(
       "The Office Plant (הצמח במשרד)",

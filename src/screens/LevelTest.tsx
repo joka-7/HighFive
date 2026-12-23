@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLingo } from "../store/useLingo";
-import { loadLevelTest, passMark } from "../data/levelTest";
+import { LEVEL_TEST_LEVELS, loadLevelTest, passMark } from "../data/levelTest";
 import { nextLevel } from "../utils/levelProgress";
 import type { GemQuestion } from "../types";
 import QuizRunner from "../components/QuizRunner";
@@ -36,7 +36,7 @@ export default function LevelTest() {
     return (
       <div className="card center">
         <h2>אין עדיין מבחן לרמה {level}</h2>
-        <p className="muted">מבחן סוף רמה קיים כרגע לרמות A1 ו-A2.</p>
+        <p className="muted">מבחן סוף רמה קיים כרגע לרמות {LEVEL_TEST_LEVELS.join(", ")}.</p>
       </div>
     );
   }
@@ -70,7 +70,7 @@ export default function LevelTest() {
           {stage.score}/{total} נכון
         </h2>
         {passed ? (
-          <p>{upcoming ? `עברת את המבחן! עלית לרמה ${upcoming}.` : "עברת את המבחן!"}</p>
+          <p>{upcoming ? `עברתם את המבחן! עליתם לרמה ${upcoming}.` : "עברתם את המבחן!"}</p>
         ) : (
           <>
             <p>צריך {needed} תשובות נכונות כדי לעבור. כדאי לחזור על השיעורים ולנסות שוב.</p>
