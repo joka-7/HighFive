@@ -8,7 +8,7 @@ const L = (transcript, transcriptHe, questions) => ({ transcript, transcriptHe, 
 
 export const MORE_READINGS8 = {
   A1: [
-    R("Packing My Bag (אורז את התיק)",
+    R("A Heavy Bag (תיק כבד)",
       "I have a blue school bag. Inside there are books, pens and a small box for lunch. The bag is heavy on Mondays. I carry it on my back every day.",
       "יש לי תיק בית ספר כחול. בפנים יש ספרים, עטים וקופסה קטנה לארוחת הצהריים. התיק כבד בימי שני. אני נושא אותו על הגב כל יום.",
       [g("bag", "noun", "תיק", "A school bag.", "תיק"), g("heavy", "adjective", "כבד", "It is heavy.", "כבד"), g("carry", "verb", "לשאת, לסחוב", "I carry it.", "לשאת/לסחוב")],

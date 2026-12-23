@@ -181,7 +181,7 @@ export const MORE_READINGS10 = {
       ],
       [
         q("What is the writer's costume?", "מהי התחפושת של הכותב?", ["A cat", "A king", "A doctor", "A farmer"], ["חתול", "מלך", "רופא", "חקלאי"], 1, "כתוב 'I wear a king costume'."),
-        q("What is the little sister?", "מה אחותו הקטנה?", ["A cat", "A bird", "A dog", "A fish"], ["חתולה", "ציפור", "כלבה", "דג"], 0, "כתוב 'My little sister is a cat'."),
+        q("What costume does the little sister wear?", "למה אחותו הקטנה מתחפשת?", ["A cat", "A bird", "A dog", "A fish"], ["חתולה", "ציפור", "כלבה", "דג"], 0, "כתוב 'My little sister is a cat'."),
       ],
     ),
     R(
@@ -810,7 +810,7 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "Hello, team! soccer practice is on Thursday at five o'clock. Please bring your shoes and a bottle of water. We play on the big field behind the school. Do not be late!",
+      "Hello, team! Soccer practice is on Thursday at five o'clock. Please bring your shoes and a bottle of water. We play on the big field behind the school. Do not be late!",
       "שלום, קבוצה! אימון כדורגל ביום חמישי בחמש. בבקשה הביאו נעליים ובקבוק מים. אנחנו משחקים במגרש הגדול מאחורי בית הספר. אל תאחרו!",
       [
         q("When is the soccer practice?", "מתי אימון הכדורגל?", ["On Thursday at five", "On Monday at four", "On Friday at six", "On Sunday at nine"], ["ביום חמישי בחמש", "ביום שני בארבע", "ביום שישי בשש", "ביום ראשון בתשע"], 0, "נאמר 'on Thursday at five o'clock'."),
