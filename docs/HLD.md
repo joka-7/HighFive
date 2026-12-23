@@ -304,9 +304,9 @@ week over 41 weeks, using only words a C1 learner knows (`check-curated.mjs C1 -
 The 205 C1 speaking rounds (`c1-speaking.mjs`, one per grammar lesson) are written too.
 
 C1 is built the same way. CEFR-J has no C1 list, so `scripts/content/wordbank-extra29.mjs`
-holds 773 C1 words written for the level (formal and academic verbs, adjectives, nouns and adverbs
+holds 772 C1 words written for the level (formal and academic verbs, adjectives, nouns and adverbs
 that no earlier level teaches). With the 258 words C1 already had, the C1 course grows from 52 to
-207 days, taught in the order of `scripts/content/c1-order.mjs`.
+206 days, taught in the order of `scripts/content/c1-order.mjs`.
 The C1 readings and listenings are `scripts/content/passages-extra30.mjs` to `passages-extra38.mjs`
 (207 readings and 209 listenings, one list per round, wired into `READING_ROUNDS` and
 `LISTENING_ROUNDS` in `generate-content.mjs`).

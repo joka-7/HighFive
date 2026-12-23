@@ -68,7 +68,7 @@ export const MORE_READINGS26 = {
     R(
       "The Inventor in the Garage (ממציא במוסך)",
       "Many famous companies began in small garages. The founders had little money, but they had curiosity and long evenings. They tried, failed and tried again, until one idea worked. These stories encourage young people, but they also contain a lesson: success is rarely sudden, and it usually follows years of quiet work.",
-      "חברות מפורסמות רבות התחילו במוסכים קטנים. למייסדים היה מעט כסף, אבל היה להם סקרנות וערבים ארוכים. הם ניסו, נכשלו וניסו שוב, עד שרעיון אחד עבד. הסיפורים האלה מעודדים צעירים, אבל הם גם מכילים לקח: הצלחה היא לעיתים רחוקות פתאומית, והיא בדרך כלל באה אחרי שנים של עבודה שקטה.",
+      "חברות מפורסמות רבות התחילו במוסכים קטנים. למייסדים היה מעט כסף, אבל הייתה להם סקרנות וערבים ארוכים. הם ניסו, נכשלו וניסו שוב, עד שרעיון אחד עבד. הסיפורים האלה מעודדים צעירים, אבל הם גם מכילים לקח: הצלחה היא לעיתים רחוקות פתאומית, והיא בדרך כלל באה אחרי שנים של עבודה שקטה.",
       [["curiosity", "noun", "רצון לדעת", "Curiosity made him ask questions.", "סקרנות"], ["encourage", "verb", "לתת אומץ", "Teachers encourage students.", "לעודד"]],
       [["Where did many companies begin?", "איפה חברות רבות התחילו?", ["In small garages", "In banks", "In schools", "In offices"], ["במוסכים קטנים", "בבנקים", "בבתי ספר", "במשרדים"], "כתוב 'small garages'."], ["What is the lesson?", "מהו הלקח?", ["Success needs years of quiet work", "Money is everything", "Never try", "Work alone"], ["הצלחה דורשת שנים של עבודה שקטה", "כסף הוא הכול", "אל תנסו", "עבדו לבד"], "כתוב 'years of quiet work'."]],
     ),
@@ -138,7 +138,7 @@ export const MORE_READINGS26 = {
     R(
       "The Girl and the Fossil (הילדה והמאובן)",
       "At the age of twelve, a girl found a strange stone on a beach. It turned out to be the fossil of a creature that lived two hundred million years ago. Her discovery brought scientists from many countries, and she later became one of the most famous fossil hunters in history, despite never attending a university.",
-      "בגיל שתים עשרה ילדה מצאה אבן מוזרה על חוף. התברר שזה מאובן של יצור שחי לפני מאתיים מיליון שנה. התגלית שלה הביאה מדענים ממדינות רבות, והיא הפכה אחר כך לאחת מצייד המאובנים המפורסמים בהיסטוריה, למרות שמעולם לא למדה באוניברסיטה.",
+      "בגיל שתים עשרה ילדה מצאה אבן מוזרה על חוף. התברר שזה מאובן של יצור שחי לפני מאתיים מיליון שנה. התגלית שלה הביאה מדענים ממדינות רבות, והיא הפכה אחר כך לאחת מציידי המאובנים המפורסמים בהיסטוריה, למרות שמעולם לא למדה באוניברסיטה.",
       [["fossil", "noun", "שריד עתיק בתוך אבן", "He found a fossil of a fish.", "מאובן"], ["creature", "noun", "בעל חיים", "A strange creature lived here.", "יצור"]],
       [["How old was the girl?", "בת כמה הייתה הילדה?", ["Twelve", "Two", "Twenty", "Forty"], ["שתים עשרה", "שתיים", "עשרים", "ארבעים"], "כתוב 'age of twelve'."], ["What did she find?", "מה היא מצאה?", ["A fossil", "A coin", "A ring", "A map"], ["מאובן", "מטבע", "טבעת", "מפה"], "כתוב 'fossil of a creature'."]],
     ),
@@ -248,7 +248,7 @@ export const MORE_LISTENINGS26 = {
     ),
     L(
       "Today, we will look at how early people made fire. First, they rubbed two pieces of wood together until heat appeared. Later, they learned to strike a stone against metal and catch the sparks on dry grass. Fire changed everything: it gave warmth, protection and the possibility of cooking.",
-      "היום נבחן איך אנשים קדמונים הציתו אש. קודם הם שפשפו שני חתיכות עץ זו בזו עד שהופיע חום. מאוחר יותר למדו להכות אבן על מתכת ולתפוס את הניצוצות על עשב יבש. האש שינתה הכול: היא נתנה חום, הגנה ואפשרות לבשל.",
+      "היום נבחן איך אנשים קדמונים הציתו אש. קודם הם שפשפו שתי חתיכות עץ זו בזו עד שהופיע חום. מאוחר יותר למדו להכות אבן על מתכת ולתפוס את הניצוצות על עשב יבש. האש שינתה הכול: היא נתנה חום, הגנה ואפשרות לבשל.",
       [["How did early people make fire first?", "איך אנשים קדמונים הציתו אש קודם?", ["By rubbing wood", "With matches", "With a lighter", "With gas"], ["בשפשוף עץ", "בגפרורים", "במצית", "בגז"], "נאמר 'rubbed two pieces of wood'."], ["What did fire allow?", "מה האש אפשרה?", ["Cooking", "Flying", "Swimming", "Writing"], ["לבשל", "לעוף", "לשחות", "לכתוב"], "נאמר 'the possibility of cooking'."]],
     ),
     L(
@@ -283,7 +283,7 @@ export const MORE_LISTENINGS26 = {
     ),
     L(
       "To grow tomatoes at home, choose a sunny place and a large pot. Water them regularly, but do not let the soil become too wet. When the first flowers appear, gently shake the plant to help the pollen move. In about two months, you will enjoy tomatoes that taste better than any in the shop.",
-      "כדי לגדל עגבניות בבית, בחרו מקום שמשי וגביע גדול. השקו אותן באופן קבוע, אבל אל תתנו לאדמה להיות רטובה מדי. כשהפרחים הראשונים מופיעים, נערו בעדינות את הצמח כדי לעזור לאבקה לנוע. בעוד כחודשיים תיהנו מעגבניות שטעמן טוב מכל אלה שבחנות.",
+      "כדי לגדל עגבניות בבית, בחרו מקום שמשי ועציץ גדול. השקו אותן באופן קבוע, אבל אל תתנו לאדמה להיות רטובה מדי. כשהפרחים הראשונים מופיעים, נערו בעדינות את הצמח כדי לעזור לאבקה לנוע. בעוד כחודשיים תיהנו מעגבניות שטעמן טוב מכל אלה שבחנות.",
       [["Where should you grow them?", "איפה לגדל אותן?", ["A sunny place", "A dark room", "A cellar", "A shop"], ["מקום שמשי", "חדר חשוך", "מרתף", "חנות"], "נאמר 'a sunny place'."], ["When will you enjoy them?", "מתי תיהנו מהן?", ["In about two months", "In a day", "In a year", "In a week"], ["בעוד כחודשיים", "ביום", "בשנה", "בשבוע"], "נאמר 'about two months'."]],
     ),
     L(

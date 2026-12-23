@@ -19,7 +19,7 @@ describe("App onboarding-to-dashboard flow", () => {
   it("registers a new user via manual level pick and lands on the dashboard", () => {
     renderApp();
 
-    fireEvent.change(screen.getByPlaceholderText("השם שלך"), {
+    fireEvent.change(screen.getByPlaceholderText("השם שלכם"), {
       target: { value: "Dana" },
     });
     fireEvent.click(screen.getByRole("button", { name: /בואו נתחיל/ }));
@@ -35,7 +35,7 @@ describe("App onboarding-to-dashboard flow", () => {
 
   it("navigates from the dashboard to settings and back via the bottom nav", () => {
     renderApp();
-    fireEvent.change(screen.getByPlaceholderText("השם שלך"), {
+    fireEvent.change(screen.getByPlaceholderText("השם שלכם"), {
       target: { value: "Dana" },
     });
     fireEvent.click(screen.getByRole("button", { name: /בואו נתחיל/ }));

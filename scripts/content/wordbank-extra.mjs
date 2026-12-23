@@ -142,7 +142,7 @@ export const MORE_WORDS = {
     { word: "emerge", partOfSpeech: "verb", definition: "לצוץ — להופיע או להתגלות", example: "A new trend emerged.", translation: "לצוץ/להופיע" },
     { word: "persist", partOfSpeech: "verb", definition: "להתמיד או להימשך לאורך זמן", example: "The problem persists.", translation: "להתמיד/להימשך" },
     { word: "allocate", partOfSpeech: "verb", definition: "להקצות — לחלק משאבים למטרה", example: "Funds were allocated to schools.", translation: "להקצות" },
-    { word: "undergo", partOfSpeech: "verb", definition: "לעבור — להתנסות בתהליך", example: "He underwent surgery.", translation: "לעבור (תהליך)" },
+    { word: "undergo", partOfSpeech: "verb", definition: "לעבור — להתנסות בתהליך", example: "He had to undergo surgery.", translation: "לעבור (תהליך)" },
     { word: "phenomenon", partOfSpeech: "noun", definition: "תופעה — דבר שניתן לצפות בו", example: "A natural phenomenon.", translation: "תופעה" },
     { word: "variable", partOfSpeech: "noun", definition: "משתנה — גורם שיכול להשתנות", example: "Price is one variable.", translation: "משתנה" },
     { word: "component", partOfSpeech: "noun", definition: "רכיב — חלק ממכלול", example: "A key component of the engine.", translation: "רכיב" },

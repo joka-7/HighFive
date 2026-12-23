@@ -8,7 +8,7 @@ const L = (transcript, transcriptHe, questions) => ({ transcript, transcriptHe, 
 
 export const MORE_READINGS8 = {
   A1: [
-    R("Packing My Bag (אורז את התיק)",
+    R("A Heavy Bag (תיק כבד)",
       "I have a blue school bag. Inside there are books, pens and a small box for lunch. The bag is heavy on Mondays. I carry it on my back every day.",
       "יש לי תיק בית ספר כחול. בפנים יש ספרים, עטים וקופסה קטנה לארוחת הצהריים. התיק כבד בימי שני. אני נושא אותו על הגב כל יום.",
       [g("bag", "noun", "תיק", "A school bag.", "תיק"), g("heavy", "adjective", "כבד", "It is heavy.", "כבד"), g("carry", "verb", "לשאת, לסחוב", "I carry it.", "לשאת/לסחוב")],
@@ -92,13 +92,13 @@ export const MORE_READINGS8 = {
       ]),
   ],
   B1: [
-    R("Cooking for One (לבשל לאחד)",
-      "When I started living alone, cooking for just myself felt pointless. Gradually I learned to see it differently: a good meal is a way of caring for yourself. Now I light a candle, plate the food nicely, and enjoy my own company.",
-      "כשהתחלתי לגור לבד, לבשל רק בשביל עצמי הרגיש חסר טעם. בהדרגה למדתי לראות את זה אחרת: ארוחה טובה היא דרך לדאוג לעצמך. היום אני מדליק נר, מגיש את האוכל יפה בצלחת ונהנה מהחברה של עצמי.",
-      [g("pointless", "adjective", "חסר טעם, חסר תועלת", "It felt pointless.", "חסר טעם/חסר תועלת"), g("gradually", "adverb", "בהדרגה", "Gradually I learned.", "בהדרגה"), g("company", "noun", "חברה, נוכחות", "My own company.", "חברה/נוכחות")],
+    R("Giving Blood (תורמים דם)",
+      "A blood truck stopped outside my office last month, and a colleague asked me to go with her. I was nervous about the needle, but the nurse talked to me the whole time, and it was over in ten minutes. Afterwards they gave me juice and a biscuit. I have already written the next date in my diary.",
+      "בחודש שעבר ניידת תרומות דם עצרה מחוץ למשרד שלי, ועמיתה ביקשה ממני ללכת איתה. חששתי מהמחט, אבל האחות דיברה איתי כל הזמן, וזה נגמר תוך עשר דקות. אחר כך נתנו לי מיץ וביסקוויט. כבר רשמתי ביומן את התאריך הבא.",
+      [g("needle", "noun", "מחט", "I was nervous about the needle.", "מחט"), g("colleague", "noun", "עמית לעבודה", "A colleague asked me.", "עמית"), g("diary", "noun", "יומן", "It is in my diary.", "יומן")],
       [
-        q("How did cooking for one feel at first?", "איך הרגיש הבישול לאדם אחד בהתחלה?", ["Fun", "Pointless", "Easy", "Exciting"], ["כיפי", "חסר טעם", "קל", "מרגש"], 1, "'cooking for just myself felt pointless'."),
-        q("How does the writer see it now?", "איך הכותב רואה את זה עכשיו?", ["A chore", "A way of caring for yourself", "A waste", "A hobby only"], ["מטלה", "דרך לדאוג לעצמך", "בזבוז", "רק תחביב"], 1, "'a way of caring for yourself'."),
+        q("Why was the writer nervous?", "למה הכותב חשש?", ["Because of the needle", "Because of the nurse", "Because of work", "Because of the cost"], ["בגלל המחט", "בגלל האחות", "בגלל העבודה", "בגלל המחיר"], 0, "'I was nervous about the needle'."),
+        q("What did the writer do about the next time?", "מה עשה הכותב לגבי הפעם הבאה?", ["Forgot about it", "Wrote the date down", "Said no", "Asked for money"], ["שכח מזה", "רשם את התאריך", "סירב", "ביקש כסף"], 1, "'written the next date in my diary'."),
       ]),
     R("The Second-Hand Bookshop (חנות הספרים המשומשים)",
       "There is an old bookshop near my home where every book has already lived another life. I love finding notes in the margins left by strangers. Buying a used book feels like joining a quiet conversation that began long before me.",
@@ -364,7 +364,7 @@ export const MORE_LISTENINGS8 = {
         q("What does 'creeping determinism' erase?", "מה מוחק ״הדטרמיניזם הזוחל״?", ["The facts", "The genuine uncertainty people faced", "The ending", "The dates"], ["את העובדות", "את אי-הוודאות האמיתית שהאנשים התמודדו איתה", "את הסוף", "את התאריכים"], 1, "'erases the genuine uncertainty that the people involved actually faced'."),
       ]),
     L("Note how often a 'compromise' is mistaken for wisdom. Splitting the difference between a true claim and a false one does not yield a half-truth; it yields a confident error. Balance is a virtue between reasonable positions, not a substitute for judging which positions are reasonable.",
-      "שימו לב כמה פעמים ״פשרה״ נתפסת בטעות כחוכמה. מציאת נקודת אמצע בין טענה נכונה לטענה שקרית אינה מניבה חצי אמת; הוא מניב טעות בטוחה בעצמה. איזון הוא מעלה בין עמדות סבירות, לא תחליף לשיפוט אילו עמדות הן סבירות.",
+      "שימו לב כמה פעמים ״פשרה״ נתפסת בטעות כחוכמה. מציאת נקודת אמצע בין טענה נכונה לטענה שקרית אינה מניבה חצי אמת; היא מניבה טעות בטוחה בעצמה. איזון הוא מעלה בין עמדות סבירות, לא תחליף לשיפוט אילו עמדות הן סבירות.",
       [
         q("What does splitting the difference between true and false yield?", "מה מניבה נקודת אמצע בין נכון לשקרי?", ["A half-truth", "A confident error", "Wisdom", "Balance"], ["חצי אמת", "טעות בטוחה בעצמה", "חוכמה", "איזון"], 1, "'it yields a confident error'."),
         q("Balance is a virtue between what?", "איזון הוא מעלה בין מה?", ["Any positions", "Reasonable positions", "Numbers", "People"], ["כל עמדה שהיא", "עמדות סבירות", "מספרים", "אנשים"], 1, "'a virtue between reasonable positions'."),

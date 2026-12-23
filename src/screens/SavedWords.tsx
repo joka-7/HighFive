@@ -48,7 +48,7 @@ export default function SavedWords() {
         <div className="emoji-xl">⭐</div>
         <h2>אין מילים שמורות עדיין</h2>
         <p className="muted">
-          שמור מילים ממסך אוצר המילים כדי לחזור עליהן כאן.
+          שמרו מילים ממסך אוצר המילים כדי לחזור עליהן כאן.
         </p>
       </div>
     );
@@ -126,16 +126,16 @@ export default function SavedWords() {
               <div className="icon-row">
                 <button
                   className="icon-btn"
-                  aria-label={`השמע את המילה ${w.word}`}
+                  aria-label={`השמיעו את המילה ${w.word}`}
                   onClick={() => speak(w.word)}
                 >
                   <span aria-hidden="true">🔊</span>
                 </button>
                 <button
                   className="icon-btn"
-                  title={w.isMastered ? "סמן כלא נלמד" : "סמן כנלמד"}
+                  title={w.isMastered ? "סמנו כלא נלמד" : "סמנו כנלמד"}
                   aria-label={
-                    w.isMastered ? `סמן את ${w.word} כלא נלמד` : `סמן את ${w.word} כנלמד`
+                    w.isMastered ? `סמנו את ${w.word} כלא נלמד` : `סמנו את ${w.word} כנלמד`
                   }
                   aria-pressed={w.isMastered}
                   onClick={() => toggleMastered(w.id)}
@@ -144,8 +144,8 @@ export default function SavedWords() {
                 </button>
                 <button
                   className="icon-btn"
-                  title="מחק"
-                  aria-label={`מחק את ${w.word}`}
+                  title="מחקו"
+                  aria-label={`מחקו את ${w.word}`}
                   onClick={() =>
                     toggleSaveWord({
                       word: w.word,

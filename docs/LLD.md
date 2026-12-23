@@ -159,7 +159,9 @@ try {
   add a key. `scenario` is a `DialogueScenario`: when it has a `brief` or
   `targetPhrases` (every A1/A2 scenario and the 2026 scripts in
   `data/topics.ts`), both go into the prompt, and the partner bolds target
-  phrases the learner uses.
+  phrases the learner uses. The prompt asks
+  for the allowed vocabulary, but neither the reply nor the learner's message
+  is rejected for using other words.
 
 The first three fall back to `loadOfflineContent(level).{vocabulary,lessons,
 quizzes}`. Reading/Listening/Speaking pick from two bundled pools, in order:
@@ -485,7 +487,9 @@ plus a quarter-local index) and only the current quarter is downloaded.
   divides by five, each later pass starts one word further on, so a year still
   gets min(365, bank size) distinct day sets. Quizzes blank the word out of its
   example with `scripts/content-text.mjs`, which also finds phrases ("waiting
-  for", "can't stand").
+  for", "can't stand") and inflects the wrong options to match the answer's form. Several
+  random options often fit such a gap, so the question also carries the sentence's
+  Hebrew (`hintHe`), which `QuizRunner` shows before the learner answers.
 - **2026 curriculum:** `scripts/content/wordbank-2026.mjs` adds the Band I,
   Band II and Band III Core I words (`WORDS_2026`) and tags words earlier rounds
   already teach (`TAGS_2026`, applied by the generator's `enrichWord`; a word's

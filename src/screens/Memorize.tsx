@@ -121,7 +121,7 @@ export default function Memorize() {
         <div className="row-between">
           <span className="tag">{words.length} מילים מהשבוע</span>
           <button className="btn ghost small" onClick={() => setRevealed(new Set())}>
-            הסתר הכל
+            הסתירו הכל
           </button>
         </div>
         <p className="muted" style={{ marginTop: 8 }}>
@@ -149,7 +149,7 @@ export default function Memorize() {
                 </button>
                 <button
                   className="icon-btn"
-                  aria-label={`השמע את המילה ${w.word}`}
+                  aria-label={`השמיעו את המילה ${w.word}`}
                   onClick={() => speak(w.word)}
                 >
                   <span aria-hidden="true">🔊</span>

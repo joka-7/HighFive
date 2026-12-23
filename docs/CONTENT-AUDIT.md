@@ -99,12 +99,12 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
-| A1 | 868 | 2.1× | 182 | 1831 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1074 | 1.7× | 222 | 1883 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| A1 | 868 | 2.1× | 182 | 1830 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
+| A2 | 1074 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
-| B2 | 1049 | 1.7× | 212 | 1874 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
-| C1 | 1031 | 1.8× | 216 | 1787 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
-| C2 | 237 | 7.7× | 4 | 697 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| B2 | 1049 | 1.7× | 212 | 1879 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
+| C1 | 1030 | 1.8× | 216 | 1792 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
+| C2 | 237 | 7.7× | 4 | 696 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
 
@@ -118,8 +118,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | A2 | 827 | 227 | 0 | 0 | 20 |
 | B1 | 823 | 197 | 0 | 21 | 28 |
 | B2 | 839 | 120 | 0 | 18 | 72 |
-| C1 | 133 | 230 | 0 | 74 | 594 |
-| C2 | 27 | 9 | 0 | 1 | 200 |
+| C1 | 133 | 229 | 0 | 74 | 594 |
+| C2 | 27 | 10 | 0 | 1 | 199 |
 
 ### A1
 
@@ -155,7 +155,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 
 - **Two or more levels harder:** none
 - **Two or more levels easier:** eloquence (B2)
-- **In neither list:** ubiquitous, paradigm, juxtapose, esoteric, pragmatic, nuance, quintessential, obfuscate, tenuous, salient, anomaly, dichotomy, espouse, pernicious, eschew, sanguine, ameliorate, perfunctory, burgeon, capitulate, equivocal, intransigent, laconic, vicarious, untenable, circumspect, acerbic, acumen, antipathy, cacophony, camaraderie, capricious, clandestine, denigrate, disparate, ebullient, egregious, enigma, erudite, fastidious, garrulous, hegemony, iconoclast, impetuous, ineffable, nadir, panacea, pejorative, pithy, recalcitrant, sycophant, vociferous, abstruse, ennui, obstreperous, recondite, vitriolic, aplomb, apocryphal, bellicose, bombastic, churlish, contrite, effrontery, fatuous, insidious, intractable, mendacious, obdurate, nebulous, ostentatious, placate, precarious, proclivity, quagmire, parsimonious, iniquity, lugubrious, auspicious, banal, candour, cursory, dearth, debacle, decorum, deference, diatribe, dogmatic, elucidate, enmity, epitome, equanimity, fervent, furtive, galvanize, hackneyed, idyllic, cajole, acrimony, alacrity, anathema, assiduous, bourgeois, bucolic, cantankerous, cognizant, conflagration, denouement, dilettante, disabuse, effusive, enervate, equivocate, extol, facetious, fortuitous, grandiloquent, abscond, acclaim, adroit, affluent, aggrieved, ascetic, aspersion, avarice, bane, beleaguered, blithe, callow, connive, decorous, dogma, duplicity, epiphany, exonerate, expedient, abrogate, adumbrate, arrogate, castigate, coalesce, excoriate, expiate, foment, gainsay, inveigh, obviate, promulgate, repudiate, vacillate, abstemious, diaphanous, grandiose, inimical, insipid, mercurial, munificent, perspicacious, pusillanimous, querulous, sanctimonious, truculent, turgid, vapid, approbation, asperity, calumny, chicanery, obloquy, opprobrium, pariah, penchant, perfidy, platitude, rectitude, sagacity, veracity, zeal, aphorism, apotheosis, assail, beguile, bulwark, catharsis, chagrin, charlatan, conflate, conundrum, convivial, countenance, deleterious, demur, desultory, dissonance, draconian, endemic, evanescent, germane, gravitas, hubris
+- **In neither list:** ubiquitous, paradigm, juxtapose, esoteric, nuance, quintessential, obfuscate, tenuous, salient, anomaly, dichotomy, espouse, pernicious, eschew, sanguine, ameliorate, perfunctory, burgeon, capitulate, equivocal, intransigent, laconic, vicarious, untenable, circumspect, acerbic, acumen, antipathy, cacophony, camaraderie, capricious, clandestine, denigrate, disparate, ebullient, egregious, enigma, erudite, fastidious, garrulous, hegemony, iconoclast, impetuous, ineffable, nadir, panacea, pejorative, pithy, recalcitrant, sycophant, vociferous, abstruse, ennui, obstreperous, recondite, vitriolic, aplomb, apocryphal, bellicose, bombastic, churlish, contrite, effrontery, fatuous, insidious, intractable, mendacious, obdurate, nebulous, ostentatious, placate, precarious, proclivity, quagmire, parsimonious, iniquity, lugubrious, auspicious, banal, candour, cursory, dearth, debacle, decorum, deference, diatribe, dogmatic, elucidate, enmity, epitome, equanimity, fervent, furtive, galvanize, hackneyed, idyllic, cajole, acrimony, alacrity, anathema, assiduous, bourgeois, bucolic, cantankerous, cognizant, conflagration, denouement, dilettante, disabuse, effusive, enervate, equivocate, extol, facetious, fortuitous, grandiloquent, abscond, acclaim, adroit, affluent, aggrieved, ascetic, aspersion, avarice, bane, beleaguered, blithe, callow, connive, decorous, dogma, duplicity, epiphany, exonerate, expedient, abrogate, adumbrate, arrogate, castigate, coalesce, excoriate, expiate, foment, gainsay, inveigh, obviate, promulgate, repudiate, vacillate, abstemious, diaphanous, grandiose, inimical, insipid, mercurial, munificent, perspicacious, pusillanimous, querulous, sanctimonious, truculent, turgid, vapid, approbation, asperity, calumny, chicanery, obloquy, opprobrium, pariah, penchant, perfidy, platitude, rectitude, sagacity, veracity, zeal, aphorism, apotheosis, assail, beguile, bulwark, catharsis, chagrin, charlatan, conflate, conundrum, convivial, countenance, deleterious, demur, desultory, dissonance, draconian, endemic, evanescent, germane, gravitas, hubris
 
 
 ## Hand-written passages
@@ -165,10 +165,10 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | Level | Passages | Words per sentence | Above level | In neither list |
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
-| A2 | 430 | 10 | 1.2% | 1.6% |
-| B1 | 432 | 12.8 | 1% | 1.9% |
-| B2 | 413 | 14 | 0.2% | 2.4% |
-| C1 | 416 | 15.2 | 0.1% | 2.6% |
+| A2 | 430 | 10 | 1.2% | 1.2% |
+| B1 | 432 | 12.8 | 1% | 1.1% |
+| B2 | 413 | 14 | 0.2% | 1.8% |
+| C1 | 416 | 15.2 | 0.1% | 2.3% |
 | C2 | 60 | 17.9 | 0% | 6.4% |
 
 ## Words above the learner's level
@@ -182,37 +182,37 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A1 | grammar question | 1052 | 0 | none |
 | A1 | reading | 625 | 0 | none |
 | A1 | listening | 625 | 0 | none |
-| A1 | speaking | 1511 | 0 | none |
+| A1 | speaking | 1509 | 0 | none |
 | A2 | word example | 1074 | 0 | none |
 | A2 | daily quiz | 2016 | 0 | none |
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
 | A2 | listening | 580 | 0 | none |
-| A2 | speaking | 1871 | 0 | none |
+| A2 | speaking | 1870 | 0 | none |
 | B1 | word example | 1069 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B1 | daily quiz | 2017 | 7 | cables (1), calmly (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1), project (1) |
 | B1 | grammar question | 1038 | 5 | whereas (3), neither (2) |
-| B1 | reading | 581 | 39 | lower (3), recipe (3), cables (2), decades (2), neither (2), calmly (1), concrete (1), conductor (1) |
+| B1 | reading | 581 | 38 | recipe (4), lower (3), cables (2), decades (2), neither (2), calmly (1), concrete (1), conductor (1) |
 | B1 | listening | 581 | 67 | reminder (4), calmly (3), skip (3), clap (2), clapped (2), client (2), decades (2), erupted (2) |
-| B1 | speaking | 1854 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
+| B1 | speaking | 1853 | 13 | neither (3), whereas (2), cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1) |
 | B2 | word example | 1049 | 1 | carpenter (1) |
 | B2 | daily quiz | 2015 | 0 | none |
 | B2 | grammar question | 1041 | 0 | none |
 | B2 | reading | 572 | 8 | conditional (1), crumb (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 571 | 15 | carpenter (2), unplug (2), blisters (1), descent (1), enormously (1), expire (1), gadgets (1), norms (1) |
-| B2 | speaking | 1810 | 2 | carpenter (1), conditional (1) |
-| C1 | word example | 1031 | 0 | none |
+| B2 | speaking | 1800 | 2 | carpenter (1), conditional (1) |
+| C1 | word example | 1030 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
 | C1 | grammar question | 1054 | 0 | none |
 | C1 | reading | 572 | 5 | allotments (1), automating (1), echo (1), paradoxically (1), practitioners (1) |
 | C1 | listening | 574 | 4 | automate (1), automated (1), chronology (1), curator (1), scroll (1) |
-| C1 | speaking | 1798 | 0 | none |
+| C1 | speaking | 1793 | 0 | none |
 | C2 | word example | 237 | 0 | none |
 | C2 | daily quiz | 1825 | 0 | none |
 | C2 | grammar question | 1004 | 0 | none |
 | C2 | reading | 395 | 0 | none |
 | C2 | listening | 395 | 0 | none |
-| C2 | speaking | 279 | 0 | none |
+| C2 | speaking | 277 | 0 | none |
 
 ## Words taught at more than one level
 
@@ -236,7 +236,6 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 - drop: A1, A2
 - excited: A1, A2
 - explain: A2, B1
-- facilitate: B2, C1
 - favorite: A1, A2
 - feed: A1, B1
 - free: A1, A2
@@ -252,7 +251,6 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 - lose: A1, A2
 - money: A1, A2
 - notice: A2, B1
-- pragmatic: C1, C2
 - quiet: A1, A2
 - realize: A2, B1
 - recommend: A2, B1

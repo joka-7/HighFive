@@ -90,7 +90,7 @@ export default function App() {
         {needRefresh && <UpdateBanner onUpdate={applyUpdate} />}
         {!online && (
           <div className="banner" role="status">
-            📡 אין חיבור לאינטרנט — אפשר להמשיך עם התוכן Offline.
+            📡 אין חיבור לאינטרנט — אפשר להמשיך עם התוכן השמור במכשיר.
           </div>
         )}
         <Onboarding />
@@ -151,7 +151,7 @@ export default function App() {
       {needRefresh && <UpdateBanner onUpdate={applyUpdate} />}
       {!online && (
         <div className="banner" role="status">
-          📡 אין חיבור לאינטרנט — תוכן Offline זמין, אבל מאמן השיחה וסנכרון הענן
+          📡 אין חיבור לאינטרנט — התוכן השמור במכשיר זמין, אבל מאמן השיחה וסנכרון הענן
           לא יעבדו עד שהחיבור יחזור.
         </div>
       )}

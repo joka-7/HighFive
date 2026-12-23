@@ -111,7 +111,6 @@ export const MORE_WORDS29 = {
     { word: "decode", partOfSpeech: "verb", definition: "לפענח קוד", example: "The team decoded the secret message.", exampleHe: "הצוות פענח את ההודעה הסודית.", translation: "לפענח קוד" },
     { word: "dwindle", partOfSpeech: "verb", definition: "להצטמצם בהדרגה", example: "Our savings dwindled quickly.", exampleHe: "החסכונות שלנו התכווצו מהר.", translation: "להצטמצם" },
     { word: "embark", partOfSpeech: "verb", definition: "להתחיל מסע או פרויקט", example: "They embarked on a long journey.", exampleHe: "הם יצאו למסע ארוך.", translation: "לצאת" },
-    { word: "empower", partOfSpeech: "verb", definition: "לתת כוח או ביטחון", example: "Education empowers young people.", exampleHe: "חינוך מעצים צעירים.", translation: "להעצים" },
     { word: "enlighten", partOfSpeech: "verb", definition: "להסביר ולתת הבנה", example: "The lecture enlightened the audience.", exampleHe: "ההרצאה הנחילה הבנה לקהל.", translation: "להאיר עיניים" },
     { word: "entrench", partOfSpeech: "verb", definition: "לבסס חזק", example: "Old habits are deeply entrenched.", exampleHe: "הרגלים ישנים מושרשים עמוק.", translation: "לבסס" },
     { word: "fortify", partOfSpeech: "verb", definition: "לחזק להגנה", example: "They fortified the walls.", exampleHe: "הם ביצרו את החומות.", translation: "לבצר" },

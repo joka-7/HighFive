@@ -111,7 +111,7 @@ export const MORE_LISTENINGS4 = {
       [q("What does the app collect?", "מה האפליקציה אוספת?", ["Nothing", "Anonymised usage data", "Bank details", "Photos"], ["שום דבר", "נתוני שימוש אנונימיים", "פרטי בנק", "תמונות"], 1, "'collects usage data, but it's anonymised'."), q("What is the data used for?", "לשם מה משמשים הנתונים?", ["Selling", "Deciding which features to keep", "Advertising", "Nothing"], ["למכירה", "להחלטה אילו תכונות להשאיר", "לפרסום", "לשום דבר"], 1, "'which features to keep and which to drop'.")]),
     L("I'll give you the honest version. We can hit the deadline or we can hit the quality bar, but with the current team we probably can't do both. I'd rather slip a week than ship something we'll be apologizing for.",
       "אתן לכם את הגרסה הכנה. אנחנו יכולים לעמוד בדדליין או לעמוד ברף האיכות, אבל עם הצוות הנוכחי כנראה לא נוכל לעשות את שניהם. אני מעדיף לדחות בשבוע מאשר להוציא משהו שנצטרך להתנצל עליו.",
-      [q("What is the trade-off described?", "מהי הפשרה שמתוארת?", ["Cost vs speed", "Deadline vs quality", "Size vs weight", "Old vs new"], ["עלות מול מהירות", "דדליין מול איכות", "גודל מול משקל", "ישן מול חדש"], 1, "'hit the deadline or... the quality bar'."), q("What does the speaker prefer?", "מה הדובר מעדיף?", ["Ship on time", "Slip a week for quality", "Cancel", "Add no team"], ["להוציא בזמן", "לדחות בשבוע למען האיכות", "לבטל", "לא להוסיף אנשים לצוות"], 1, "'rather slip a week than ship something we'll be apologizing for'.")]),
+      [q("What is the trade-off described?", "מהי הפשרה שמתוארת?", ["Cost vs speed", "Deadline vs quality", "Size vs weight", "Old vs new"], ["עלות מול מהירות", "דדליין מול איכות", "גודל מול משקל", "ישן מול חדש"], 1, "'hit the deadline or... the quality bar'."), q("What does the speaker prefer?", "מה הדובר מעדיף?", ["Ship on time", "Slip a week for quality", "Cancel", "Add no one to the team"], ["להוציא בזמן", "לדחות בשבוע למען האיכות", "לבטל", "לא להוסיף אנשים לצוות"], 1, "'rather slip a week than ship something we'll be apologizing for'.")]),
   ],
   C1: [
     L("Let me add a caveat to the success story. The program worked, but it worked in one city, with a motivated team and generous funding. Whether it scales to places with none of those advantages is the question we still can't answer.",
@@ -157,13 +157,13 @@ export const MORE_SPEAKING4 = {
     { text: "I appreciate the feedback, even the critical parts.", translation: "אני מעריך את המשוב, גם את החלקים הביקורתיים." },
   ],
   C1: [
-    { text: "I'd rather under-promise and over-deliver.", translation: "אני מעדיף להבטיח פחות ולספק יותר." },
+    { text: "I'd rather under-promise and over-deliver.", translation: "אני מעדיפה להבטיח פחות ולספק יותר." },
     { text: "Let's separate what we know from what we assume.", translation: "בוא נפריד בין מה שאנחנו יודעים למה שאנחנו מניחים." },
     { text: "I see the merit in both approaches, honestly.", translation: "אני רואה את הערך בשתי הגישות, בכנות." },
     { text: "We should stress-test this before committing.", translation: "כדאי שנבחן את זה במצבי קיצון לפני שנתחייב." },
   ],
   C2: [
-    { text: "I'd caution against reading too much into a single data point.", translation: "הייתי מזהיר מפני הסקת יתר מנקודת נתונים בודדת." },
+    { text: "I'd caution against reading too much into a single data point.", translation: "הייתי מזהירה מפני הסקת יתר מנקודת נתונים בודדת." },
     { text: "The proposal is compelling, but its assumptions are doing a lot of work.", translation: "ההצעה משכנעת, אך ההנחות שבבסיסה נושאות בנטל כבד." },
     { text: "Let's not mistake the absence of objections for genuine agreement.", translation: "בוא לא נטעה בין היעדר התנגדויות להסכמה אמיתית." },
     { text: "I'd frame that as a tension to manage, not a problem to solve.", translation: "הייתי מציג זאת כמתח לניהול, לא כבעיה לפתרון." },

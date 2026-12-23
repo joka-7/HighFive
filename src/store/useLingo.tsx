@@ -390,7 +390,7 @@ export function LingoProvider({ children }: { children: ReactNode }) {
           {
             id: uid(),
             kind: "lesson",
-            label: `עברת את מבחן סוף רמה ${level} ועלית לרמה ${target}! 🎉`,
+            label: `עברתם את מבחן סוף רמה ${level} ועליתם לרמה ${target}! 🎉`,
             timestamp: Date.now(),
           },
           ...ml,
@@ -415,7 +415,7 @@ export function LingoProvider({ children }: { children: ReactNode }) {
         {
           id: uid(),
           kind: "lesson",
-          label: `עלית לרמה ${target}! 🎉`,
+          label: `עליתם לרמה ${target}! 🎉`,
           timestamp: Date.now(),
         },
         ...ml,

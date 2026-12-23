@@ -1875,7 +1875,7 @@ export const A2_GRAMMAR = [
     [
       gap("Cheese ___ made from milk.", ["is", "are", "be", "does"], 0, "cheese ביחיד: Cheese is made from milk."),
       gap("These shoes ___ made of leather.", ["is", "are", "am", "does"], 1, "shoes ברבים: These shoes are made of leather."),
-      gap("soccer is ___ in many countries.", ["play", "plays", "played", "playing"], 2, "אחרי is בסביל באה הצורה השלישית: soccer is played in many countries."),
+      gap("Soccer is ___ in many countries.", ["play", "plays", "played", "playing"], 2, "אחרי is בסביל באה הצורה השלישית: Soccer is played in many countries."),
     ],
   ),
   lesson(

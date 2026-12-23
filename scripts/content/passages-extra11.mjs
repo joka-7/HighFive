@@ -458,7 +458,7 @@ export const MORE_READINGS11 = {
       ],
       [
         q("Where does the bird sit?", "איפה הציפור יושבת?", ["Near the window", "On the roof", "On a tree", "On the door"], ["ליד החלון", "על הגג", "על עץ", "על הדלת"], 0, "כתוב 'sits near my window'."),
-        q("What does the writer give the bird?", "מה הכותב נותן לציפור?", ["A little bread", "Water", "A fish", "An apple"], ["קצת לחם", "מים", "דג", "תפוח"], 0, "כתוב 'I put a little bread on the window'."),
+        q("What does the writer give the bird?", "מה הכותב נותן לציפור?", ["A little bread", "Water", "A fish", "An apple"], ["קצת לחם", "מים", "דג", "תפוח"], 0, "כתוב 'I put a little bread near the window'."),
       ],
     ),
     R(

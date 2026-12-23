@@ -65,7 +65,7 @@ export default function Vocabulary() {
       <div className="row-between mb-3">
         <span className="tag">מילות היום · רמה {level}</span>
         <button className="btn small accent" onClick={() => setDayOffset((o) => o + 1)}>
-          🔄 רענן
+          🔄 רעננו
         </button>
       </div>
 
