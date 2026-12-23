@@ -412,11 +412,11 @@ export const MORE_LISTENINGS9 = {
       ],
     ),
     L(
-      "Welcome to the museum. Photography is allowed, but please do not touch the pictures. The last rooms close half an hour before the main entrance.",
-      "ברוכים הבאים למוזיאון. מותר לצלם, אבל נא לא לגעת בתמונות. החדרים האחרונים נסגרים חצי שעה לפני הכניסה הראשית.",
+      "Hi everyone. On Friday our class has a cake sale to raise money for the school library. Please bring one cake or a box of cookies. Each piece will cost three shekels.",
+      "שלום לכולם. ביום שישי הכיתה שלנו עורכת מכירת עוגות כדי לאסוף כסף לספריית בית הספר. בבקשה הביאו עוגה אחת או קופסת עוגיות. כל חתיכה תעלה שלושה שקלים.",
       [
-        q("What is not allowed?", "מה אסור?", ["Photography", "Touching the pictures", "Bags", "Talking"], ["צילום", "לגעת בתמונות", "תיקים", "דיבור"], 1, "נאמר 'please do not touch the pictures'."),
-        q("When do the last rooms close?", "מתי נסגרים החדרים האחרונים?", ["At the same time", "Half an hour earlier", "An hour earlier", "Later"], ["באותו זמן", "חצי שעה קודם", "שעה קודם", "מאוחר יותר"], 1, "נאמר 'half an hour before the main entrance'."),
+        q("Why is the class selling cakes?", "למה הכיתה מוכרת עוגות?", ["For a trip", "For the school library", "For a party", "For a teacher"], ["בשביל טיול", "בשביל ספריית בית הספר", "בשביל מסיבה", "בשביל מורה"], 1, "נאמר 'to raise money for the school library'."),
+        q("How much will each piece cost?", "כמה תעלה כל חתיכה?", ["One shekel", "Three shekels", "Five shekels", "Ten shekels"], ["שקל אחד", "שלושה שקלים", "חמישה שקלים", "עשרה שקלים"], 1, "נאמר 'Each piece will cost three shekels'."),
       ],
     ),
     L(

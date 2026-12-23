@@ -165,7 +165,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | Level | Passages | Words per sentence | Above level | In neither list |
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
-| A2 | 430 | 10.1 | 1.2% | 1.6% |
+| A2 | 430 | 10 | 1.2% | 1.6% |
 | B1 | 432 | 12.8 | 1% | 1.9% |
 | B2 | 61 | 15 | 0.8% | 3.6% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
