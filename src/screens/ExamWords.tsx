@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { useLingo } from "../store/useLingo";
 import { speak } from "../services/tts";
-import { loadPrefs, savePrefs } from "../services/prefs";
 import { daysUntilExam } from "../utils/examDate";
 import { buildMemorizationQuiz } from "../utils/memorize";
 import type { GemQuestion } from "../types";
@@ -20,23 +19,18 @@ function countdownLabel(days: number): string {
 // Words the learner types in for an upcoming exam. They are ordinary saved
 // words flagged `isExam`, so they enter the spaced-repetition queue at once.
 export default function ExamWords() {
-  const { progress, savedWords, isWordSaved, toggleSaveWord, completeQuiz } = useLingo();
+  const { progress, savedWords, isWordSaved, toggleSaveWord, completeQuiz, setExamDate } =
+    useLingo();
   const [word, setWord] = useState("");
   const [translation, setTranslation] = useState("");
   const [example, setExample] = useState("");
   const [error, setError] = useState<string | null>(null);
-  const [examDate, setExamDate] = useState(() => loadPrefs().examDate);
   const [questions, setQuestions] = useState<GemQuestion[] | null>(null);
   const [result, setResult] = useState<{ score: number; total: number } | null>(null);
 
   const examWords = savedWords.filter((w) => w.isExam);
   const level = progress?.currentLevel ?? "A1";
-
-  function changeExamDate(value: string) {
-    const next = value === "" ? null : value;
-    setExamDate(next);
-    savePrefs({ ...loadPrefs(), examDate: next });
-  }
+  const examDate = progress?.examDate ?? null;
 
   function startQuiz() {
     setResult(null);
@@ -107,7 +101,7 @@ export default function ExamWords() {
             className="input"
             type="date"
             value={examDate ?? ""}
-            onChange={(e) => changeExamDate(e.target.value)}
+            onChange={(e) => setExamDate(e.target.value === "" ? null : e.target.value)}
           />
         </label>
         {examDate && (

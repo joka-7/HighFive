@@ -104,6 +104,8 @@ export interface UserProgress {
   dailyLessonCompletedText: string; // date key — prevents multiple daily claims
   /** Per-level course position (see utils/course.ts); absent until a first lesson is finished. */
   courses?: CourseByLevel;
+  /** Local date (YYYY-MM-DD) of the learner's exam; absent when none is set. Synced with the rest of progress. */
+  examDate?: string;
 }
 
 /** A word the learner has seen in the app (vocabulary screen or saved). */
