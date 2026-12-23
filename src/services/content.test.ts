@@ -57,12 +57,15 @@ describe("content service — offline fallbacks (no AI key)", () => {
   });
 });
 
-describe("content service — dialogue vocabulary guard", () => {
-  it("answers a learner who writes a word outside the taught vocabulary", async () => {
+describe("content service — dialogue vocabulary", () => {
+  it.each([
+    ["the learner", "I wnat a croissant", "Hello! Nice to see you."],
+    ["the partner", "Hello", "Would you like a croissant?"],
+  ])("keeps the reply when %s uses a word not yet taught", async (_who, message, partnerReply) => {
     vi.mocked(isAIReady).mockReturnValue(true);
-    vi.mocked(complete).mockResolvedValue('{"reply":"Hello! Nice to see you.","corrections":null}');
-    const reply = await generateDialogueReply("A1", { en: "Ordering at a cafe" }, [], "I wnat a croissant", []);
-    expect(reply.reply).toBe("Hello! Nice to see you.");
+    vi.mocked(complete).mockResolvedValue(JSON.stringify({ reply: partnerReply, corrections: null }));
+    const reply = await generateDialogueReply("A1", { en: "Ordering at a cafe" }, [], message, []);
+    expect(reply.reply).toBe(partnerReply);
   });
 });
 
