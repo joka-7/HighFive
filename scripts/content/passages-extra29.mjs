@@ -52,8 +52,8 @@ export const MORE_READINGS29 = {
       [["How were soldiers paid?", "איך חיילים קיבלו שכר?", ["With salt", "With gold", "With bread", "With land"], ["במלח", "בזהב", "בלחם", "באדמה"], "כתוב 'paid with it'."], ["What was salt used for?", "למה שימש מלח?", ["Preserving food", "Building", "Writing", "Painting"], ["שימור אוכל", "בנייה", "כתיבה", "צביעה"], "כתוב 'preserve food'."]],
     ),
     R(
-      "Why We Procrastinate (למה אנחנו דוחים)",
-      "Everyone knows the feeling of leaving an important task until the last moment. Psychologists explain that we do not avoid work because we are lazy, but because we want to avoid unpleasant feelings, such as fear of failure. Breaking a big task into very small steps makes it feel less frightening and helps us begin.",
+      "Why We Put Things Off (למה אנחנו דוחים לאחר כך)",
+      "Everyone has felt the urge to procrastinate, leaving an important task until the last moment. Psychologists explain that we do not avoid work because we are lazy, but because we want to avoid unpleasant feelings, such as fear of failure. Breaking a big task into very small steps makes it feel less frightening and helps us begin.",
       "כולם מכירים את ההרגשה של השארת משימה חשובה לרגע האחרון. פסיכולוגים מסבירים שאנחנו לא נמנעים מעבודה כי אנחנו עצלנים אלא כי אנחנו רוצים להימנע מרגשות לא נעימים, כמו פחד מכישלון. פירוק משימה גדולה לצעדים קטנים מאוד גורם לה להרגיש פחות מפחידה ועוזר לנו להתחיל.",
       [["procrastinate", "verb", "לדחות משימה", "Do not procrastinate.", "לדחות"], ["task", "noun", "עבודה שיש לעשות", "The task is difficult.", "משימה"]],
       [["Why do we avoid work?", "למה אנחנו נמנעים מעבודה?", ["To avoid unpleasant feelings", "Because of laziness", "Because of noise", "Because of money"], ["כדי להימנע מרגשות לא נעימים", "מעצלות", "מרעש", "מכסף"], "כתוב 'avoid unpleasant feelings'."], ["What helps us begin?", "מה עוזר לנו להתחיל?", ["Small steps", "Coffee", "Sleep", "A deadline"], ["צעדים קטנים", "קפה", "שינה", "מועד אחרון"], "כתוב 'very small steps'."]],
