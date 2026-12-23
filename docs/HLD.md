@@ -297,9 +297,9 @@ themed order of `scripts/content/b2-order.mjs`.
 The B2 grammar syllabus (`scripts/content/b2-grammar.mjs`) is written for 205 days, five lessons a
 week over 41 weeks, using only words a B2 learner knows (`check-curated.mjs B2 --lessons`);
 `wordbank-extra28.mjs` adds the twenty everyday and grammar-term words those lessons needed.
-The 205 B2 speaking rounds (`b2-speaking.mjs`, one per grammar lesson) are written too.
+The 205 B2 speaking rounds (`b2-speaking.mjs`, one per grammar lesson) are written too. Reading and listening pools hold 206 passages each (`passages-extra23`–`29`).
 
-A1, A2 and B1 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
+A1, A2, B1 and B2 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
 `offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
 questions. 16 right answers (`LEVEL_TEST_PASS_RATIO` in `data/levelTest.ts`) move the learner
