@@ -129,6 +129,12 @@ describe("diffForUpload", () => {
       expected: { upserts: {}, deletes: {}, profile: ["progress"] },
     },
     {
+      name: "setting the exam date uploads the progress field",
+      before: state({ progress: progress(10) }),
+      after: state({ progress: { ...progress(10), examDate: "2027-01-15" } }),
+      expected: { upserts: {}, deletes: {}, profile: ["progress"] },
+    },
+    {
       name: "learned words are keyed by their word",
       before: state(),
       after: state({ learnedWords: { cat: { word: "cat", translation: "חתול", level: "A1", firstSeenAt: 1 } } }),

@@ -228,7 +228,8 @@ function isProgress(v: unknown): v is UserProgress {
     isString(v.currentLevel) &&
     isNumber(v.points) &&
     isNumber(v.streak) &&
-    (v.courses === undefined || isValidCourses(v.courses))
+    (v.courses === undefined || isValidCourses(v.courses)) &&
+    (v.examDate === undefined || isString(v.examDate))
   );
 }
 

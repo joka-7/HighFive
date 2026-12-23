@@ -404,3 +404,15 @@ describe("useLingo — bounded quiz history", () => {
     expect(result.current.quizHistory[0]!.topic).toBe("topic 1004");
   });
 });
+
+describe("useLingo — setExamDate", () => {
+  it("sets the exam date on progress and clears it with null", () => {
+    const result = renderRegisteredLingo();
+
+    act(() => result.current.setExamDate("2027-01-15"));
+    expect(result.current.progress!.examDate).toBe("2027-01-15");
+
+    act(() => result.current.setExamDate(null));
+    expect(result.current.progress).not.toHaveProperty("examDate");
+  });
+});

@@ -397,6 +397,8 @@ HighFive/
 │   │   ├── Dashboard.tsx
 │   │   ├── DialogueCoach.test.tsx
 │   │   ├── DialogueCoach.tsx
+│   │   ├── ExamWords.test.tsx
+│   │   ├── ExamWords.tsx
 │   │   ├── LevelTest.test.tsx
 │   │   ├── LevelTest.tsx
 │   │   ├── Listening.tsx
@@ -406,6 +408,7 @@ HighFive/
 │   │   ├── Progress.tsx
 │   │   ├── Reading.tsx
 │   │   ├── Review.tsx
+│   │   ├── SavedWords.test.tsx
 │   │   ├── SavedWords.tsx
 │   │   ├── Settings.integration.test.tsx
 │   │   ├── Settings.modelPicker.test.tsx
@@ -465,6 +468,8 @@ HighFive/
 │   │   ├── daily.ts
 │   │   ├── dailyCache.test.ts
 │   │   ├── dailyCache.ts
+│   │   ├── examDate.test.ts
+│   │   ├── examDate.ts
 │   │   ├── json.test.ts
 │   │   ├── json.ts
 │   │   ├── levelProgress.test.ts
