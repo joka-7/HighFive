@@ -4,9 +4,9 @@
 
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-/** A word and its regular inflections: -s, -es, -ed, -ing, and the -e (-d, -ing) and -y spelling rules. */
+/** A word and its inflections: -s, -es, -ed, -ing, the spelling rules, and the irregular pasts. */
 function inflections(word) {
-  const forms = [word, `${word}s`, `${word}es`, `${word}ed`, `${word}ing`];
+  const forms = [word, `${word}s`, `${word}es`, `${word}ed`, `${word}ing`, applyInflection("ed", word), applyInflection("ing", word)];
   if (word.endsWith("e")) forms.push(`${word}d`, `${word.slice(0, -1)}ing`);
   if (word.endsWith("y")) forms.push(`${word.slice(0, -1)}ies`, `${word.slice(0, -1)}ied`);
   return forms;

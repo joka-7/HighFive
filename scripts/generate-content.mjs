@@ -323,6 +323,8 @@ function inflectionKind(lemma, form) {
   const f = form.toLowerCase();
   if (f === base) return "";
   if (IRREGULAR_PLURALS.some((p) => p.sg === base && p.pl === f)) return "s";
+  // An irregular past ("withdrew"), so the distractors take the past too.
+  if (applyInflection("ed", base) === f) return "ed";
   const trimmed = base.slice(0, -1);
   const kinds = [
     ["s", `${base}s`], ["es", `${base}es`], ["ies", `${trimmed}ies`], ["ed", `${base}ed`],
