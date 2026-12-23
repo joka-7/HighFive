@@ -153,7 +153,7 @@ export const MORE_WORDS4 = {
     { word: "enervate", partOfSpeech: "verb", definition: "להתיש, לרוקן מכוח", example: "The heat enervated us.", translation: "להתיש" },
     { word: "equivocate", partOfSpeech: "verb", definition: "להתחמק בדיבור דו-משמעי", example: "Stop equivocating.", translation: "להתחמק/לדבר דו-משמעית" },
     { word: "extol", partOfSpeech: "verb", definition: "להלל, לשבח מאוד", example: "They often extol his virtues.", translation: "להלל/לשבח" },
-    { word: "facetious", partOfSpeech: "adjective", definition: "מתלוצץ שלא במקום", example: "A facetious comment.", translation: "התלוצצות/לא רציני" },
+    { word: "facetious", partOfSpeech: "adjective", definition: "מתלוצץ שלא במקום", example: "A facetious comment.", translation: "מתלוצץ/לא רציני" },
     { word: "fortuitous", partOfSpeech: "adjective", definition: "מקרי, ולרוב בר-מזל", example: "A fortuitous meeting.", translation: "מקרי/בר-מזל" },
     { word: "grandiloquent", partOfSpeech: "adjective", definition: "מליצי ומנופח בלשונו", example: "A grandiloquent speech.", translation: "מליצי/נמלץ" },
     { word: "idiosyncrasy", partOfSpeech: "noun", definition: "מוזרות או תכונה ייחודית לאדם", example: "One of his idiosyncrasies.", translation: "מוזרות/תכונה ייחודית" },

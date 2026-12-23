@@ -34,7 +34,7 @@ export const LEVEL_MOVES = {
     { word: "fluctuate", partOfSpeech: "verb", definition: "להשתנות, לנוע מעלה ומטה", example: "Prices fluctuate daily.", translation: "להשתנות/לנוע", exampleHe: "המחירים משתנים מדי יום." },
     { word: "induce", partOfSpeech: "verb", definition: "לגרום, לשדל", example: "Induce sleep.", translation: "לגרום/לשדל", exampleHe: "להביא לשינה." },
     { word: "denote", partOfSpeech: "verb", definition: "לציין או לסמן משמעות", example: "Red denotes danger.", translation: "לציין/לסמן", exampleHe: "אדום מסמל סכנה." },
-    { word: "mediate", partOfSpeech: "verb", definition: "לתווך בין צדדים", example: "Mediate the dispute.", translation: "לתווך", exampleHe: "גשר על המחלוקת." },
+    { word: "mediate", partOfSpeech: "verb", definition: "לתווך בין צדדים", example: "Mediate the dispute.", translation: "לתווך", exampleHe: "תווכו במחלוקת." },
     { word: "stipulate", partOfSpeech: "verb", definition: "לקבוע במפורש בתנאי", example: "The contract stipulates a deadline.", translation: "לקבוע במפורש/להתנות", exampleHe: "החוזה קובע מועד אחרון." },
     { word: "substantiate", partOfSpeech: "verb", definition: "לבסס בראיות", example: "Substantiate your argument.", translation: "לבסס/להוכיח", exampleHe: "בסס את הטיעון שלך." },
     { word: "correlation", partOfSpeech: "noun", definition: "מתאם בין שני דברים", example: "A strong correlation.", translation: "מתאם", exampleHe: "מתאם חזק." },
