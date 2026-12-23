@@ -200,7 +200,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | B2 | grammar question | 1041 | 0 | none |
 | B2 | reading | 396 | 7 | conditional (1), ego (1), indefinitely (1), limitless (1), remotely (1), resent (1), scrolling (1) |
 | B2 | listening | 395 | 7 | carpenter (2), enormously (1), norms (1), notable (1), patchy (1), scrutiny (1) |
-| B2 | speaking | 1045 | 2 | carpenter (1), cons (1) |
+| B2 | speaking | 1810 | 2 | carpenter (1), conditional (1) |
 | C1 | word example | 258 | 0 | none |
 | C1 | daily quiz | 1825 | 0 | none |
 | C1 | grammar question | 923 | 0 | none |
