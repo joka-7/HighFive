@@ -103,7 +103,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | A2 | 1074 | 1.7× | 222 | 1881 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
 | B2 | 1049 | 1.7× | 212 | 1879 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
-| C1 | 1030 | 1.8× | 216 | 1792 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
+| C1 | 1030 | 1.8× | 216 | 1795 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
 | C2 | 237 | 7.7× | 4 | 696 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
@@ -283,7 +283,7 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 | A2 | 414 |
 | B1 | 115 |
 | B2 | 69 |
-| C1 | 142 |
+| C1 | 143 |
 | C2 | 4 |
 
 ## Rules CI enforces
