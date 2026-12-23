@@ -63,7 +63,7 @@ export const B1_ORDER = [
     words: ["amazing","enjoyable","enthusiastic","encouraging","hopeful","horrible","relaxing","scary","shocking","stressful","tiring","terrific","unbelievable","awful","dramatic","impressive","memorable","mysterious","magnificent","painless"],
   },
   {
-    theme: "Character and behaviour",
+    theme: "Character and behavior",
     themeHe: "אופי והתנהגות",
     words: ["careless","competitive","talkative","talented","ambitious","aggressive","selfish","dishonest","humble","mature","bold","cautious","conscious","cruel","fluent","genuine","capable","casual","decent","delicate","elegant","generous","independent","reasonable","reliable","sensitive","strict"],
   },
@@ -155,7 +155,7 @@ export const B1_ORDER = [
   {
     theme: "Big ideas 1",
     themeHe: "רעיונות גדולים 1",
-    words: ["purpose","opportunity","advantage","society","environment","behaviour","attitude","result","situation","benefit","method","reason","goal","skill","knowledge","success","failure","decision","solution","opinion","advice","progress","effort","confidence","pressure","relationship","communication","culture","tradition","generation","career","salary","customer","product","service","quality","achievement","responsibility","ability","experience","concern"],
+    words: ["purpose","opportunity","advantage","society","environment","behavior","attitude","result","situation","benefit","method","reason","goal","skill","knowledge","success","failure","decision","solution","opinion","advice","progress","effort","confidence","pressure","relationship","communication","culture","tradition","generation","career","salary","customer","product","service","quality","achievement","responsibility","ability","experience","concern"],
   },
   {
     theme: "Big ideas 2",

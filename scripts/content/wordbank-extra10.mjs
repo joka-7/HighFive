@@ -128,7 +128,7 @@ export const MORE_WORDS10 = {
     { word: "cognitive", partOfSpeech: "adjective", definition: "הקשור לחשיבה ולתפיסה", example: "Sleep affects cognitive performance.", exampleHe: "שינה משפיעה על ביצועים קוגניטיביים.", translation: "קוגניטיבי" },
     { word: "colloquial", partOfSpeech: "adjective", definition: "לשון דיבור יומיומית", example: "That phrase is very colloquial.", exampleHe: "הביטוי הזה מאוד דיבורי.", translation: "דיבורי" },
     { word: "compound", partOfSpeech: "verb", definition: "להחמיר מצב קיים", example: "Delays compound the problem.", exampleHe: "עיכובים מחמירים את הבעיה.", translation: "להחמיר" },
-    { word: "condone", partOfSpeech: "verb", definition: "לקבל בשתיקה התנהגות פסולה", example: "We cannot condone such behaviour.", exampleHe: "איננו יכולים להשלים עם התנהגות כזאת.", translation: "להשלים עם" },
+    { word: "condone", partOfSpeech: "verb", definition: "לקבל בשתיקה התנהגות פסולה", example: "We cannot condone such behavior.", exampleHe: "איננו יכולים להשלים עם התנהגות כזאת.", translation: "להשלים עם" },
     { word: "constrain", partOfSpeech: "verb", definition: "להגביל את מרחב הפעולה", example: "Budgets constrain our choices.", exampleHe: "התקציב מגביל את הבחירות שלנו.", translation: "להגביל" },
     { word: "contingency", partOfSpeech: "noun", definition: "מצב אפשרי שמתכוננים אליו", example: "We need a contingency plan.", exampleHe: "אנחנו צריכים תוכנית מגירה.", translation: "מקרה חירום" },
     { word: "converge", partOfSpeech: "verb", definition: "להתכנס לנקודה או לדעה אחת", example: "The two theories converge here.", exampleHe: "שתי התיאוריות מתכנסות כאן.", translation: "להתכנס" },

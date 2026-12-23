@@ -19,7 +19,7 @@ export const MORE_WORDS2 = {
     { word: "game", partOfSpeech: "noun", definition: "משחק עם חוקים", example: "Let's play a game.", translation: "משחק" },
     { word: "music", partOfSpeech: "noun", definition: "צלילים שמנגנים או שרים", example: "I love this music.", translation: "מוזיקה" },
     { word: "song", partOfSpeech: "noun", definition: "יצירה ששרים", example: "Sing me a song.", translation: "שיר" },
-    { word: "color", partOfSpeech: "noun", definition: "גוון כמו אדום או כחול", example: "What's your favourite color?", translation: "צבע" },
+    { word: "color", partOfSpeech: "noun", definition: "גוון כמו אדום או כחול", example: "What's your favorite color?", translation: "צבע" },
     { word: "animal", partOfSpeech: "noun", definition: "יצור חי שאינו צמח", example: "A lion is a big animal.", translation: "חיה" },
     { word: "horse", partOfSpeech: "noun", definition: "חיה גדולה שרוכבים עליה", example: "The horse is fast.", translation: "סוס" },
     { word: "cow", partOfSpeech: "noun", definition: "חיה שנותנת חלב", example: "The cow eats grass.", translation: "פרה" },

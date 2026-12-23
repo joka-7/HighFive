@@ -181,7 +181,7 @@ export const MORE_READINGS16 = {
       ],
       [
         q("How hot will it be on Tuesday?", "כמה חם יהיה ביום שלישי?", ["Forty degrees","Thirty degrees","Twenty degrees","Fifty degrees"], ["ארבעים מעלות","שלושים מעלות","עשרים מעלות","חמישים מעלות"], 0, "כתוב 'forty degrees on Tuesday'."),
-        q("Why do they close the curtains?", "למה הם סוגרים את הווילונות?", ["To keep the rooms cool","To sleep in the day","Because of the noise","To hide from the neighbours"], ["כדי לשמור על החדרים קרירים","כדי לישון ביום","בגלל הרעש","כדי להסתתר מהשכנים"], 0, "כתוב 'to keep the rooms cool'."),
+        q("Why do they close the curtains?", "למה הם סוגרים את הווילונות?", ["To keep the rooms cool","To sleep in the day","Because of the noise","To hide from the neighbors"], ["כדי לשמור על החדרים קרירים","כדי לישון ביום","בגלל הרעש","כדי להסתתר מהשכנים"], 0, "כתוב 'to keep the rooms cool'."),
       ],
     ),
     R(

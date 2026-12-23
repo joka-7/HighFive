@@ -129,7 +129,7 @@ export const MORE_WORDS7 = {
     { word: "dismay", partOfSpeech: "noun", definition: "מורת רוח מהולה בחרדה", example: "To my dismay.", translation: "מורת רוח/חרדה" },
     { word: "disposition", partOfSpeech: "noun", definition: "נטייה או מזג", example: "A cheerful disposition.", translation: "נטייה/מזג" },
     { word: "empirical", partOfSpeech: "adjective", definition: "אמפירי, מבוסס תצפית", example: "Empirical evidence.", translation: "אמפירי/ניסיוני" },
-    { word: "erratic", partOfSpeech: "adjective", definition: "לא יציב, הפכפך", example: "Erratic behaviour.", translation: "לא יציב/הפכפך" },
+    { word: "erratic", partOfSpeech: "adjective", definition: "לא יציב, הפכפך", example: "Erratic behavior.", translation: "לא יציב/הפכפך" },
     { word: "exemplary", partOfSpeech: "adjective", definition: "מופתי, ראוי לחיקוי", example: "Exemplary conduct.", translation: "מופתי/למופת" },
   ],
   C2: [

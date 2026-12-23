@@ -38,7 +38,7 @@ export const MORE_WORDS3 = {
     { word: "thirsty", partOfSpeech: "adjective", definition: "צמא, רוצה לשתות", example: "Are you thirsty?", translation: "צמא" },
     { word: "sick", partOfSpeech: "adjective", definition: "חולה, לא מרגיש טוב", example: "She is sick today.", translation: "חולה" },
     { word: "famous", partOfSpeech: "adjective", definition: "מפורסם, מוכר לרבים", example: "A famous singer.", translation: "מפורסם" },
-    { word: "favourite", partOfSpeech: "adjective", definition: "האהוב ביותר", example: "My favourite book.", translation: "אהוב/מועדף" },
+    { word: "favorite", partOfSpeech: "adjective", definition: "האהוב ביותר", example: "My favorite book.", translation: "אהוב/מועדף" },
     { word: "enjoy", partOfSpeech: "verb", definition: "ליהנות ממשהו", example: "I enjoy swimming.", translation: "ליהנות" },
     { word: "hurry", partOfSpeech: "verb", definition: "למהר", example: "Hurry, we're late!", translation: "למהר" },
     { word: "worry", partOfSpeech: "verb", definition: "לדאוג, לחשוש", example: "Don't worry about it.", translation: "לדאוג" },

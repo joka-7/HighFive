@@ -196,8 +196,8 @@ export const MORE_READINGS11 = {
       ],
     ),
     R(
-      "My Favourite Song (השיר האהוב עליי)",
-      "I have a favourite song. It is about a little bird and a big blue sky. I listen to it every morning on my phone. My mother sings it with me in the kitchen.",
+      "My Favorite Song (השיר האהוב עליי)",
+      "I have a favorite song. It is about a little bird and a big blue sky. I listen to it every morning on my phone. My mother sings it with me in the kitchen.",
       "יש לי שיר אהוב. הוא על ציפור קטנה ושמיים כחולים גדולים. אני מקשיב לו כל בוקר בטלפון. אמא שלי שרה אותו איתי במטבח.",
       [
         g("song", "noun", "מוזיקה עם מילים", "I like this song.", "שיר"),
@@ -672,16 +672,16 @@ export const MORE_READINGS11 = {
       ],
     ),
     R(
-      "My Favourite Day (היום האהוב עליי)",
-      "My favourite day is Friday. In the morning I go to the market with my father. In the afternoon my mother cooks a big dinner. In the evening we all sit at one table.",
+      "My Favorite Day (היום האהוב עליי)",
+      "My favorite day is Friday. In the morning I go to the market with my father. In the afternoon my mother cooks a big dinner. In the evening we all sit at one table.",
       "היום האהוב עליי הוא יום שישי. בבוקר אני הולך לשוק עם אבא. אחר הצהריים אמא שלי מבשלת ארוחת ערב גדולה. בערב כולנו יושבים ליד שולחן אחד.",
       [
-        g("favourite", "adjective", "האהוב ביותר", "Friday is my favourite day.", "אהוב"),
+        g("favorite", "adjective", "האהוב ביותר", "Friday is my favorite day.", "אהוב"),
         g("table", "noun", "רהיט לאכול עליו", "We sit at one table.", "שולחן"),
         g("family", "noun", "אמא, אבא וילדים", "All our family sits together.", "משפחה"),
       ],
       [
-        q("What is the favourite day?", "מהו היום האהוב?", ["Friday", "Monday", "Sunday", "Tuesday"], ["שישי", "שני", "ראשון", "שלישי"], 0, "כתוב 'My favourite day is Friday'."),
+        q("What is the favorite day?", "מהו היום האהוב?", ["Friday", "Monday", "Sunday", "Tuesday"], ["שישי", "שני", "ראשון", "שלישי"], 0, "כתוב 'My favorite day is Friday'."),
         q("What does the writer do in the morning?", "מה הכותב עושה בבוקר?", ["He goes to the market", "He goes to school", "He sleeps", "He plays"], ["הוא הולך לשוק", "הוא הולך לבית הספר", "הוא ישן", "הוא משחק"], 0, "כתוב 'I go to the market with my father'."),
       ],
     ),
@@ -848,11 +848,11 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "I am a student. My school is near the park. I walk to school with my friend every morning. We have six lessons every day. My favourite lesson is music.",
+      "I am a student. My school is near the park. I walk to school with my friend every morning. We have six lessons every day. My favorite lesson is music.",
       "אני תלמיד. בית הספר שלי ליד הפארק. אני הולך לבית הספר עם החבר שלי בכל בוקר. יש לנו שישה שיעורים בכל יום. השיעור האהוב עליי הוא מוזיקה.",
       [
         q("How does the speaker go to school?", "איך הדובר מגיע לבית הספר?", ["He walks", "He takes a bus", "He runs", "He takes a taxi"], ["הוא הולך ברגל", "הוא נוסע באוטובוס", "הוא רץ", "הוא נוסע במונית"], 0, "נאמר 'I walk to school'."),
-        q("What is his favourite lesson?", "מהו השיעור האהוב עליו?", ["Music", "Science", "Math", "Sport"], ["מוזיקה", "מדעים", "חשבון", "ספורט"], 0, "נאמר 'My favourite lesson is music'."),
+        q("What is his favorite lesson?", "מהו השיעור האהוב עליו?", ["Music", "Science", "Math", "Sport"], ["מוזיקה", "מדעים", "חשבון", "ספורט"], 0, "נאמר 'My favorite lesson is music'."),
       ],
     ),
     L(
@@ -936,7 +936,7 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "Hello, class. Today in our lesson we make posters. Take a big piece of paper and a pencil. Draw your favourite animal. Then use a red pen. Have fun!",
+      "Hello, class. Today in our lesson we make posters. Take a big piece of paper and a pencil. Draw your favorite animal. Then use a red pen. Have fun!",
       "שלום, כיתה. היום בשיעור אנחנו מכינים כרזות. קחו דף נייר גדול ועיפרון. ציירו את החיה האהובה עליכם. אחר כך השתמשו בעט אדום. תהנו!",
       [
         q("What do they make?", "מה הם מכינים?", ["Posters", "Cakes", "Cards", "Hats"], ["כרזות", "עוגות", "כרטיסי ברכה", "כובעים"], 0, "נאמר 'we make posters'."),

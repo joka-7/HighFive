@@ -14,4 +14,6 @@ export const LEVEL_OVERRIDES = {
   // Common in beginner materials; CEFR-J rates them B2 and B1.
   friendly: "A2",
   fresh: "A2",
+  // The CEFR-J list spells it "tyre"; the app uses the American spelling.
+  tire: "A2",
 };

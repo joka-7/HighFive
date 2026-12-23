@@ -36,7 +36,7 @@ export const MORE_WORDS5 = {
     { word: "cook", partOfSpeech: "verb", definition: "להכין אוכל", example: "I cook every evening.", translation: "לבשל" },
     { word: "cross", partOfSpeech: "verb", definition: "לחצות", example: "Cross the road carefully.", translation: "לחצות" },
     { word: "dance", partOfSpeech: "verb", definition: "לרקוד", example: "They danced all night.", translation: "לרקוד" },
-    { word: "dream", partOfSpeech: "verb", definition: "לחלום", example: "I dream of travelling.", translation: "לחלום" },
+    { word: "dream", partOfSpeech: "verb", definition: "לחלום", example: "I dream of traveling.", translation: "לחלום" },
     { word: "drive", partOfSpeech: "verb", definition: "לנהוג", example: "She drives to work.", translation: "לנהוג" },
     { word: "enter", partOfSpeech: "verb", definition: "להיכנס", example: "Enter the room quietly.", translation: "להיכנס" },
     { word: "fall", partOfSpeech: "verb", definition: "ליפול", example: "Be careful not to fall.", translation: "ליפול" },
@@ -144,6 +144,6 @@ export const MORE_WORDS5 = {
     { word: "callow", partOfSpeech: "adjective", definition: "בוסר, צעיר וחסר ניסיון", example: "A callow youth.", translation: "בוסר/חסר ניסיון" },
     { word: "cessation", partOfSpeech: "noun", definition: "הפסקה, חדילה", example: "A cessation of hostilities.", translation: "הפסקה/חדילה" },
     { word: "connive", partOfSpeech: "verb", definition: "לקשור קשר, או לעצום עין מרשע", example: "They connived to deceive him.", translation: "לקשור קשר/לעצום עין" },
-    { word: "decorous", partOfSpeech: "adjective", definition: "הולם, מנומס ומכובד", example: "Decorous behaviour.", translation: "הולם/מנומס" },
+    { word: "decorous", partOfSpeech: "adjective", definition: "הולם, מנומס ומכובד", example: "Decorous behavior.", translation: "הולם/מנומס" },
   ],
 };

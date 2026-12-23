@@ -84,7 +84,7 @@ the course day.
 when a cloze answer does not fit its blank's number (`clozeMisfits`), when a Hebrew-labelled
 distractor shares a comma- or slash-separated meaning with the answer
 (`overlappingDistractors`), when a day, month or acronym such as `OK`, `CD` or `DVD` is
-written in the wrong case (`capitalizationIssues`), when a word's example has fewer than
+written in the wrong case (`capitalizationIssues`), when a British spelling appears (`britishSpellings`; all content is American English), when a word's example has fewer than
 three words (`fragmentExamples`), and when a day's reading and listening share most of their
 content words (`overlappingDays`). Words whose definition only repeats the translation
 (`tautologicalWords`) are listed under "For review" and not gated. The generator avoids the
@@ -100,7 +100,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | Level | Unique words | Each word shown | Grammar topics | Unique quiz questions | Unique daily readings | Readings shown / written | Listenings shown / written | Speaking sentences shown / written |
 |---|---|---|---|---|---|---|---|---|
 | A1 | 875 | 2.1× | 182 | 1820 | 365 / 365 | 260 / 260 | 260 / 260 | 40 / 42 |
-| A2 | 1075 | 1.7× | 222 | 1879 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
+| A2 | 1075 | 1.7× | 222 | 1880 | 365 / 365 | 215 / 215 | 215 / 215 | 40 / 42 |
 | B1 | 1073 | 1.7× | 6 | 1880 | 365 / 365 | 37 / 37 | 36 / 36 | 40 / 42 |
 | B2 | 264 | 6.9× | 7 | 793 | 264 / 365 | 31 / 31 | 30 / 30 | 40 / 42 |
 | C1 | 258 | 7.1× | 11 | 770 | 258 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
@@ -116,7 +116,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 |---|---|---|---|---|---|
 | A1 | 805 | 46 | 0 | 0 | 24 |
 | A2 | 828 | 227 | 0 | 0 | 20 |
-| B1 | 828 | 196 | 0 | 21 | 28 |
+| B1 | 827 | 197 | 0 | 21 | 28 |
 | B2 | 103 | 83 | 0 | 8 | 70 |
 | C1 | 34 | 80 | 0 | 8 | 136 |
 | C2 | 27 | 9 | 0 | 1 | 200 |
@@ -165,7 +165,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | Level | Passages | Words per sentence | Above level | In neither list |
 |---|---|---|---|---|
 | A1 | 520 | 6.8 | 1.8% | 0.7% |
-| A2 | 430 | 10 | 1.2% | 1.7% |
+| A2 | 430 | 10 | 1.2% | 1.6% |
 | B1 | 73 | 11.2 | 1.9% | 1.9% |
 | B2 | 61 | 15.1 | 0.8% | 3.8% |
 | C1 | 60 | 16 | 0.4% | 4.5% |
@@ -188,7 +188,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | A2 | grammar question | 1048 | 0 | none |
 | A2 | reading | 580 | 0 | none |
 | A2 | listening | 580 | 0 | none |
-| A2 | speaking | 1873 | 0 | none |
+| A2 | speaking | 1872 | 0 | none |
 | B1 | word example | 1073 | 8 | cables (1), calmly (1), erupted (1), media (1), peaches (1), plaster (1), ramp (1), scar (1) |
 | B1 | daily quiz | 2017 | 9 | cables (1), calmly (1), erupted (1), explodes (1), exploding (1), explosive (1), media (1), plaster (1) |
 | B1 | grammar question | 817 | 0 | none |
@@ -237,7 +237,7 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 - excited: A1, A2
 - explain: A2, B1
 - facilitate: B2, C1
-- favourite: A1, A2
+- favorite: A1, A2
 - feed: A1, B1
 - free: A1, A2
 - full: A1, A2

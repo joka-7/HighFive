@@ -127,7 +127,7 @@ export const MORE_READINGS9 = {
         g("paint", "noun", "החומר הצבעוני שמורחים", "The paint is gone.", "צבע"),
       ],
       [
-        q("Who gave the bicycle to the writer?", "מי נתן לכותב את האופניים?", ["A friend", "The grandfather", "The father", "A neighbour"], ["חבר", "הסבא", "האבא", "שכן"], 1, "כתוב 'My grandfather gave me his old bicycle'."),
+        q("Who gave the bicycle to the writer?", "מי נתן לכותב את האופניים?", ["A friend", "The grandfather", "The father", "A neighbor"], ["חבר", "הסבא", "האבא", "שכן"], 1, "כתוב 'My grandfather gave me his old bicycle'."),
         q("How long did the writer ride it?", "כמה זמן הכותב רכב עליהם?", ["Two years", "Six years", "Twelve years", "One year"], ["שנתיים", "שש שנים", "שתים עשרה שנים", "שנה"], 1, "כתוב 'I rode it for six years'."),
       ],
     ),
@@ -163,12 +163,12 @@ export const MORE_READINGS9 = {
     ),
     R(
       "The Quiet Carriage (הקרון השקט)",
-      "Some trains have a carriage where phone calls are not allowed. At first it sounds like a small detail, but for many travellers it is the only quiet hour of the day. Interestingly, passengers there rarely need to enforce the rule — the shared expectation does the work. It is a good example of how a simple agreement can change behaviour without any punishment.",
+      "Some trains have a carriage where phone calls are not allowed. At first it sounds like a small detail, but for many travelers it is the only quiet hour of the day. Interestingly, passengers there rarely need to enforce the rule — the shared expectation does the work. It is a good example of how a simple agreement can change behavior without any punishment.",
       "בחלק מהרכבות יש קרון שבו אסור לדבר בטלפון. בהתחלה זה נשמע כמו פרט קטן, אבל עבור נוסעים רבים זו השעה השקטה היחידה ביום. מעניין שהנוסעים שם כמעט אף פעם לא צריכים לאכוף את הכלל — הציפייה המשותפת עושה את העבודה. זו דוגמה טובה לאיך הסכמה פשוטה יכולה לשנות התנהגות בלי שום ענישה.",
       [
         g("allow", "verb", "לאפשר, לתת רשות", "Calls are not allowed.", "לאפשר"),
         g("shared", "adjective", "משותף לכמה אנשים", "A shared expectation.", "משותף"),
-        g("behaviour", "noun", "הדרך שבה אנשים מתנהגים", "It changes behaviour.", "התנהגות"),
+        g("behavior", "noun", "הדרך שבה אנשים מתנהגים", "It changes behavior.", "התנהגות"),
       ],
       [
         q("What is special about that carriage?", "מה מיוחד בקרון הזה?", ["It is cheaper", "Phone calls are not allowed", "It has more seats", "It is faster"], ["הוא זול יותר", "אסור לדבר בטלפון", "יש בו יותר מושבים", "הוא מהיר יותר"], 1, "כתוב 'phone calls are not allowed'."),
@@ -193,7 +193,7 @@ export const MORE_READINGS9 = {
   B2: [
     R(
       "The Myth of Multitasking (המיתוס של ריבוי משימות)",
-      "Research consistently shows that what we call multitasking is really rapid switching between tasks, and every switch carries a cost. The brain needs time to reload the context it just abandoned, so a person answering messages while writing a report finishes both more slowly and less accurately. Organisations that protect blocks of uninterrupted time tend to report better output with fewer hours. The implication is uncomfortable: availability and productivity often pull in opposite directions.",
+      "Research consistently shows that what we call multitasking is really rapid switching between tasks, and every switch carries a cost. The brain needs time to reload the context it just abandoned, so a person answering messages while writing a report finishes both more slowly and less accurately. Organizations that protect blocks of uninterrupted time tend to report better output with fewer hours. The implication is uncomfortable: availability and productivity often pull in opposite directions.",
       "מחקרים מראים באופן עקבי שמה שאנחנו מכנים ריבוי משימות הוא למעשה מעבר מהיר בין משימות, ולכל מעבר יש מחיר. המוח זקוק לזמן כדי לטעון מחדש את ההקשר שזה עתה נטש, ולכן אדם שעונה להודעות בזמן כתיבת דוח מסיים את שניהם לאט יותר ובדיוק נמוך יותר. ארגונים ששומרים על מקטעי זמן ללא הפרעה נוטים לדווח על תפוקה טובה יותר בפחות שעות. המסקנה לא נוחה: זמינות ופרודוקטיביות מושכות לרוב לכיוונים מנוגדים.",
       [
         g("switch", "noun", "מעבר בין דברים", "Every switch carries a cost.", "מעבר"),
@@ -202,7 +202,7 @@ export const MORE_READINGS9 = {
       ],
       [
         q("What is multitasking, according to the text?", "מהו ריבוי משימות לפי הטקסט?", ["Doing two things at once", "Rapid switching between tasks", "Working faster", "Delegating work"], ["עשיית שני דברים בו זמנית", "מעבר מהיר בין משימות", "עבודה מהירה יותר", "האצלת עבודה"], 1, "כתוב 'really rapid switching between tasks'."),
-        q("What do organisations gain by protecting focus time?", "מה מרוויחים ארגונים ששומרים על זמן מרוכז?", ["More meetings", "Better output with fewer hours", "Lower salaries", "Faster replies"], ["יותר פגישות", "תפוקה טובה יותר בפחות שעות", "משכורות נמוכות יותר", "מענה מהיר יותר"], 1, "כתוב 'better output with fewer hours'."),
+        q("What do organizations gain by protecting focus time?", "מה מרוויחים ארגונים ששומרים על זמן מרוכז?", ["More meetings", "Better output with fewer hours", "Lower salaries", "Faster replies"], ["יותר פגישות", "תפוקה טובה יותר בפחות שעות", "משכורות נמוכות יותר", "מענה מהיר יותר"], 1, "כתוב 'better output with fewer hours'."),
       ],
     ),
     R(
@@ -243,7 +243,7 @@ export const MORE_READINGS9 = {
         g("expand", "verb", "לגדול ולהתרחב", "Projects expand indefinitely.", "להתרחב"),
       ],
       [
-        q("What happens to projects without a deadline?", "מה קורה לפרויקטים בלי מועד יעד?", ["They improve", "They tend to expand indefinitely", "They are cancelled", "They cost less"], ["הם משתפרים", "הם נוטים להתרחב ללא סוף", "הם מבוטלים", "הם עולים פחות"], 1, "כתוב 'expand indefinitely'."),
+        q("What happens to projects without a deadline?", "מה קורה לפרויקטים בלי מועד יעד?", ["They improve", "They tend to expand indefinitely", "They are canceled", "They cost less"], ["הם משתפרים", "הם נוטים להתרחב ללא סוף", "הם מבוטלים", "הם עולים פחות"], 1, "כתוב 'expand indefinitely'."),
         q("What actually damages quality?", "מה באמת פוגע באיכות?", ["Any limit", "A limit set without regard to the work", "Large teams", "Long projects"], ["כל מגבלה", "מגבלה שנקבעת בלי התחשבות בעבודה", "צוותים גדולים", "פרויקטים ארוכים"], 1, "כתוב 'a limit set without regard to the work involved'."),
       ],
     ),
@@ -428,10 +428,10 @@ export const MORE_LISTENINGS9 = {
       ],
     ),
     L(
-      "My neighbour leaves for work before six every morning, so the building is quiet after that. I used to find it strange, but now I like the early hours too.",
+      "My neighbor leaves for work before six every morning, so the building is quiet after that. I used to find it strange, but now I like the early hours too.",
       "השכן שלי יוצא לעבודה לפני שש כל בוקר, ולכן הבניין שקט אחרי זה. פעם זה נראה לי מוזר, אבל עכשיו גם אני אוהב את השעות המוקדמות.",
       [
-        q("When does the neighbour leave?", "מתי השכן יוצא?", ["After seven", "Before six", "At noon", "At night"], ["אחרי שבע", "לפני שש", "בצהריים", "בלילה"], 1, "נאמר 'before six every morning'."),
+        q("When does the neighbor leave?", "מתי השכן יוצא?", ["After seven", "Before six", "At noon", "At night"], ["אחרי שבע", "לפני שש", "בצהריים", "בלילה"], 1, "נאמר 'before six every morning'."),
         q("How does the speaker feel now?", "איך מרגיש הדובר עכשיו?", ["Annoyed", "Likes the early hours", "Tired", "Worried"], ["מוטרד", "אוהב את השעות המוקדמות", "עייף", "מודאג"], 1, "נאמר 'now I like the early hours too'."),
       ],
     ),
@@ -602,7 +602,7 @@ export const MORE_SPEAKING9 = {
   ],
   C1: [
     { text: "Quick action averted a much larger problem.", translation: "פעולה מהירה מנעה בעיה גדולה בהרבה." },
-    { text: "I cannot condone that kind of behaviour.", translation: "אני לא יכול להשלים עם התנהגות כזאת." },
+    { text: "I cannot condone that kind of behavior.", translation: "אני לא יכול להשלים עם התנהגות כזאת." },
     { text: "Budget limits constrain what we can promise.", translation: "מגבלות תקציב מגבילות את מה שנוכל להבטיח." },
     { text: "The two arguments converge on the same point.", translation: "שני הטיעונים מתכנסים לאותה נקודה." },
   ],

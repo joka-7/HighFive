@@ -266,7 +266,7 @@ export const WORD_BANKS = {
     { word: "advantage", partOfSpeech: "noun", definition: "יתרון — דבר חיובי שמסייע", example: "Speaking English is an advantage.", translation: "יתרון" },
     { word: "society", partOfSpeech: "noun", definition: "חברה — קבוצת אנשים שחיים יחד", example: "Technology changes society.", translation: "חברה" },
     { word: "environment", partOfSpeech: "noun", definition: "הסביבה — הטבע שמסביבנו", example: "We must protect the environment.", translation: "סביבה" },
-    { word: "behaviour", partOfSpeech: "noun", definition: "התנהגות — איך מישהו פועל", example: "His behaviour was strange.", translation: "התנהגות" },
+    { word: "behavior", partOfSpeech: "noun", definition: "התנהגות — איך מישהו פועל", example: "His behavior was strange.", translation: "התנהגות" },
     { word: "attitude", partOfSpeech: "noun", definition: "גישה — דרך החשיבה כלפי משהו", example: "She has a positive attitude.", translation: "גישה/יחס" },
     { word: "manage", partOfSpeech: "verb", definition: "להצליח להתמודד או לנהל", example: "He manages a small team.", translation: "לנהל/להסתדר" },
     { word: "provide", partOfSpeech: "verb", definition: "לספק — לתת מה שצריך", example: "The hotel provides breakfast.", translation: "לספק" },

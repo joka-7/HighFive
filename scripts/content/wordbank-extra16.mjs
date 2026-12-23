@@ -53,7 +53,7 @@ export const MORE_WORDS16 = {
     { word: "o'clock", partOfSpeech: "adverb", definition: "מילה שאומרים אחרי מספר כדי לומר מה השעה", example: "It is seven o'clock.", exampleHe: "השעה שבע בדיוק.", translation: "בדיוק (שעה עגולה)" },
     { word: "a.m.", partOfSpeech: "adverb", definition: "לפני הצהריים", example: "School starts at eight a.m.", exampleHe: "בית הספר מתחיל בשמונה בבוקר.", translation: "לפני הצהריים" },
     { word: "p.m.", partOfSpeech: "adverb", definition: "אחרי הצהריים או בערב", example: "The shop closes at six p.m.", exampleHe: "החנות נסגרת בשש אחר הצהריים.", translation: "אחר הצהריים, בערב" },
-    { word: "CD", partOfSpeech: "noun", definition: "דיסק עם מוזיקה", example: "I have a CD of my favourite songs.", exampleHe: "יש לי דיסק עם השירים האהובים עליי.", translation: "דיסק" },
+    { word: "CD", partOfSpeech: "noun", definition: "דיסק עם מוזיקה", example: "I have a CD of my favorite songs.", exampleHe: "יש לי דיסק עם השירים האהובים עליי.", translation: "דיסק" },
     { word: "DVD", partOfSpeech: "noun", definition: "דיסק עם סרט", example: "We watch a DVD on Friday night.", exampleHe: "אנחנו רואים דיסק עם סרט בליל שישי.", translation: "די.וי.די" },
     { word: "CD player", partOfSpeech: "noun", definition: "מכשיר שמנגן דיסקים", example: "The CD player is on the shelf.", exampleHe: "נגן הדיסקים על המדף.", translation: "נגן דיסקים" },
     { word: "mobile", partOfSpeech: "adjective", definition: "נייד, אפשר לקחת אותו איתך", example: "I have a mobile phone.", exampleHe: "יש לי טלפון נייד.", translation: "נייד" },

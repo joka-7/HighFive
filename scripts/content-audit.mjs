@@ -350,6 +350,14 @@ export function tautologicalWords(entries) {
   return entries.filter((e) => normalizeEntryText(e.definition ?? "") === normalizeEntryText(e.translation ?? "")).map((e) => e.word);
 }
 
+// British spellings the app doesn't use; every text is American English.
+const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?)\b/gi;
+
+/** British spellings in a text, lowercased and without repeats. */
+export function britishSpellings(text) {
+  return [...new Set((String(text).match(BRITISH_SPELLINGS) ?? []).map((w) => w.toLowerCase()))];
+}
+
 const STOP_WORDS = new Set(["the", "and", "that", "this", "with", "have", "from", "they", "there", "their", "what", "were", "when", "will", "your", "about", "would", "could"]);
 
 /** Jaccard overlap of the content words of two texts, 0..1. */
@@ -374,6 +382,7 @@ function qualityViolations(level, q) {
   return [
     ...q.clozeMisfits.map((m) => `${level} cloze answer does not fit the blank: ${m}`),
     ...q.overlappingDistractors.map((m) => `${level} distractor shares a meaning with the answer: ${m}`),
+    ...q.britishSpelling.map((m) => `${level} British spelling: ${m}`),
     ...q.capitalization.map((m) => `${level} wrong capitalization: ${m}`),
     ...q.fragments.map((m) => `${level} ${m}`),
     ...q.overlappingDays.map((d) => `${level} day ${d}: reading and listening are nearly the same text`),
