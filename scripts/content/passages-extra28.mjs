@@ -24,7 +24,7 @@ export const MORE_READINGS28 = {
       [["Why was the hill bare?", "למה הגבעה הייתה חשופה?", ["Trees were cut for firewood", "A fire", "A flood", "A war"], ["כרתו עצים להסקה", "שריפה", "שיטפון", "מלחמה"], "כתוב 'cut bare for firewood'."], ["What returned?", "מה חזר?", ["Springs and birds", "Cars", "Shops", "Snow"], ["מעיינות וציפורים", "מכוניות", "חנויות", "שלג"], "כתוב 'springs have returned'."]],
     ),
     R(
-      "The Doctor Who Listened (הרופא שהקשיב)",
+      "Dr. Lev's Method (השיטה של ד״ר לב)",
       "Patients often said that Dr. Lev was not the quickest doctor, but he was the only one who listened. He let people finish their sentences and asked about their lives, not only their pains. Research supports his method: doctors who listen carefully find the cause of problems more often, and their patients follow the treatment more faithfully.",
       "מטופלים אמרו לעיתים קרובות שד״ר לב אינו הרופא המהיר ביותר, אבל הוא היחיד שהקשיב. הוא נתן לאנשים לסיים את המשפטים שלהם ושאל על חייהם, לא רק על הכאבים. מחקרים תומכים בשיטה שלו: רופאים שמקשיבים היטב מוצאים את סיבת הבעיות לעיתים קרובות יותר, והמטופלים שלהם ממלאים אחר הטיפול בנאמנות רבה יותר.",
       [["patient", "noun", "אדם שמקבל טיפול רפואי", "The patient is waiting.", "מטופל"], ["treatment", "noun", "טיפול לרפא מחלה", "The treatment worked.", "טיפול"]],
@@ -80,7 +80,7 @@ export const MORE_READINGS28 = {
       [["How long a walk is good?", "איזו הליכה טובה?", ["Thirty minutes a day", "Five minutes", "Five hours", "A week"], ["שלושים דקות ביום", "חמש דקות", "חמש שעות", "שבוע"], "כתוב 'thirty minutes a day'."], ["What do thinkers say?", "מה הוגים אומרים?", ["Best ideas come while walking", "They hate walking", "They walk fast", "They run"], ["הרעיונות הטובים באים בהליכה", "הם שונאים הליכה", "הם הולכים מהר", "הם רצים"], "כתוב 'best ideas come while walking'."]],
     ),
     R(
-      "Learning from Failure (לומדים מכישלון)",
+      "The Inventor's Ten Thousand Ways (עשרת אלפי הדרכים של הממציא)",
       "A well-known inventor once said that he had not failed ten thousand times, but had found ten thousand ways that did not work. This view changes how we see mistakes. Instead of signs of weakness, they become steps toward the answer. Companies that accept mistakes openly tend to be more creative than those that punish them.",
       "ממציא מפורסם אמר פעם שהוא לא נכשל עשרת אלפים פעמים אלא מצא עשרת אלפים דרכים שלא עובדות. התפיסה הזאת משנה את האופן שבו אנחנו רואים טעויות. במקום סימנים לחולשה הן הופכות לצעדים לקראת התשובה. חברות שמקבלות טעויות בגלוי נוטות להיות יצירתיות יותר מאלה שמענישות עליהן.",
       [["weakness", "noun", "חוסר כוח", "Fear is a weakness.", "חולשה"], ["punish", "verb", "לתת עונש", "Do not punish the child.", "להעניש"]],
@@ -171,7 +171,7 @@ export const MORE_READINGS28 = {
       [["What is the problem?", "מהי הבעיה?", ["Cheap clothes are thrown away", "Clothes are expensive", "No clothes", "Too few shops"], ["בגדים זולים נזרקים", "בגדים יקרים", "אין בגדים", "מעט חנויות"], "כתוב 'easy to throw away'."], ["What do shoppers now do?", "מה קונים עושים עכשיו?", ["Buy fewer, better items", "Buy more", "Stop wearing", "Sell"], ["קונים פחות פריטים טובים יותר", "קונים יותר", "מפסיקים ללבוש", "מוכרים"], "כתוב 'buy fewer items, choose better quality'."]],
     ),
     R(
-      "The Night Shift (משמרת הלילה)",
+      "While the City Sleeps (בזמן שהעיר ישנה)",
       "While the city sleeps, thousands of people work through the night: nurses, bakers, drivers and guards. Their lives run against the clock of the sun, and their bodies often suffer. Yet many say that they enjoy the quiet and the feeling of keeping the world running. Without them, the morning would not be the same.",
       "בזמן שהעיר ישנה אלפי אנשים עובדים כל הלילה: אחיות, אופים, נהגים ושומרים. חייהם נעים נגד שעון השמש, וגופם סובל לעיתים קרובות. ובכל זאת רבים אומרים שהם נהנים מהשקט ומההרגשה שהם מחזיקים את העולם בתנועה. בלעדיהם הבוקר לא היה אותו דבר.",
       [["guard", "noun", "מי ששומר על מקום", "The guard stood at the gate.", "שומר"], ["suffer", "verb", "לחוות כאב או קושי", "He suffers from headaches.", "לסבול"]],
