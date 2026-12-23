@@ -602,7 +602,7 @@ export const MORE_SPEAKING9 = {
   ],
   C1: [
     { text: "Quick action averted a much larger problem.", translation: "פעולה מהירה מנעה בעיה גדולה בהרבה." },
-    { text: "I cannot condone that kind of behavior.", translation: "אני לא יכול להשלים עם התנהגות כזאת." },
+    { text: "I cannot condone that kind of behavior.", translation: "אני לא יכולה להשלים עם התנהגות כזאת." },
     { text: "Budget limits constrain what we can promise.", translation: "מגבלות תקציב מגבילות את מה שנוכל להבטיח." },
     { text: "The two arguments converge on the same point.", translation: "שני הטיעונים מתכנסים לאותה נקודה." },
   ],

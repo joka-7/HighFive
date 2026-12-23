@@ -158,13 +158,13 @@ export const MORE_SPEAKING3 = {
     { text: "Could we find a compromise that works for both sides?", translation: "נוכל למצוא פשרה שמתאימה לשני הצדדים?" },
   ],
   C1: [
-    { text: "I'd frame it slightly differently, if I may.", translation: "הייתי מנסח את זה קצת אחרת, אם יורשה לי." },
+    { text: "I'd frame it slightly differently, if I may.", translation: "הייתי מנסחת את זה קצת אחרת, אם יורשה לי." },
     { text: "There's a tension here we shouldn't gloss over.", translation: "יש כאן מתח שאסור לנו לטשטש." },
     { text: "Let's not let the perfect be the enemy of the good.", translation: "בוא לא ניתן למושלם להיות אויב של הטוב." },
     { text: "I'm cautiously optimistic, but I'd hedge my bets.", translation: "אני אופטימי בזהירות, אבל הייתי מפזר את ההימורים." },
   ],
   C2: [
-    { text: "I'd be loath to draw a sweeping conclusion from one case.", translation: "הייתי נרתע מלהסיק מסקנה גורפת ממקרה אחד." },
+    { text: "I'd be loath to draw a sweeping conclusion from one case.", translation: "הייתי נרתעת מלהסיק מסקנה גורפת ממקרה אחד." },
     { text: "The argument is seductive precisely because it's so simple.", translation: "הטיעון מפתה דווקא משום שהוא כה פשוט." },
     { text: "We'd do well to distinguish correlation from mere coincidence.", translation: "מוטב שנבחין בין מתאם לבין צירוף מקרים גרידא." },
     { text: "I take the point, but it strikes me as somewhat overstated.", translation: "אני מקבל את הנקודה, אך היא נראית לי מוגזמת במקצת." },

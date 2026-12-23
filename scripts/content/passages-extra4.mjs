@@ -157,13 +157,13 @@ export const MORE_SPEAKING4 = {
     { text: "I appreciate the feedback, even the critical parts.", translation: "אני מעריך את המשוב, גם את החלקים הביקורתיים." },
   ],
   C1: [
-    { text: "I'd rather under-promise and over-deliver.", translation: "אני מעדיף להבטיח פחות ולספק יותר." },
+    { text: "I'd rather under-promise and over-deliver.", translation: "אני מעדיפה להבטיח פחות ולספק יותר." },
     { text: "Let's separate what we know from what we assume.", translation: "בוא נפריד בין מה שאנחנו יודעים למה שאנחנו מניחים." },
     { text: "I see the merit in both approaches, honestly.", translation: "אני רואה את הערך בשתי הגישות, בכנות." },
     { text: "We should stress-test this before committing.", translation: "כדאי שנבחן את זה במצבי קיצון לפני שנתחייב." },
   ],
   C2: [
-    { text: "I'd caution against reading too much into a single data point.", translation: "הייתי מזהיר מפני הסקת יתר מנקודת נתונים בודדת." },
+    { text: "I'd caution against reading too much into a single data point.", translation: "הייתי מזהירה מפני הסקת יתר מנקודת נתונים בודדת." },
     { text: "The proposal is compelling, but its assumptions are doing a lot of work.", translation: "ההצעה משכנעת, אך ההנחות שבבסיסה נושאות בנטל כבד." },
     { text: "Let's not mistake the absence of objections for genuine agreement.", translation: "בוא לא נטעה בין היעדר התנגדויות להסכמה אמיתית." },
     { text: "I'd frame that as a tension to manage, not a problem to solve.", translation: "הייתי מציג זאת כמתח לניהול, לא כבעיה לפתרון." },
