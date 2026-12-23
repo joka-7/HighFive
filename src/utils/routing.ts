@@ -17,6 +17,7 @@ const SCREENS: readonly Screen[] = [
   "calendar",
   "missions",
   "memorize",
+  "exam",
   "leveltest",
 ] as const;
 
