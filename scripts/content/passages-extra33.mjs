@@ -247,7 +247,7 @@ export const MORE_LISTENINGS33 = {
     ),
     L(
       "To conclude, let me offer three principles for living with technology. First, choose tools that serve your goals, rather than goals that serve your tools. Second, protect time away from screens, because attention is limited. Third, remember that behind every device are people, and that kindness online matters just as much as kindness in person.",
-      "לסיום, תנו לי להציע שלושה עקרונות לחיים עם טכנולוגיה. ראשית, בחרו כלים ששירתו את מטרותיכם, ולא מטרות ששירתו את הכלים שלכם. שנית, שמרו על זמן הרחק ממסכים, כי הקשב מוגבל. שלישית, זכרו שמאחורי כל מכשיר יש אנשים, וחסד ברשת חשוב בדיוק כמו חסד פנים אל פנים.",
+      "לסיום, תנו לי להציע שלושה עקרונות לחיים עם טכנולוגיה. ראשית, בחרו כלים שישרתו את מטרותיכם, ולא מטרות שישרתו את הכלים שלכם. שנית, שמרו על זמן הרחק ממסכים, כי הקשב מוגבל. שלישית, זכרו שמאחורי כל מכשיר יש אנשים, וחסד ברשת חשוב בדיוק כמו חסד פנים אל פנים.",
       [["How many principles are offered?", "כמה עקרונות?", ["Three", "Two", "Five", "Ten"], ["שלושה", "שניים", "חמישה", "עשרה"], "נאמר 'three principles'."], ["What is limited?", "מה מוגבל?", ["Attention", "Time to sleep", "Money", "Screens"], ["קשב", "זמן שינה", "כסף", "מסכים"], "נאמר 'attention is limited'."]],
     ),
   ],
