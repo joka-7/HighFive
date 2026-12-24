@@ -34,6 +34,21 @@ describe("buildMemorizationQuiz", () => {
     }
   });
 
+  it.each([
+    ["an identical translation", "למחוק", "למחוק"],
+    ["a shared meaning", "להגביל/לתחום", "להגביל"],
+    ["a meaning that differs only by a note", "להפיץ (מידע)", "לפזר, להפיץ"],
+  ])("never offers two options that answer the question: %s", (_case, first, second) => {
+    const pool = words(8).map((w, i) => (i < 2 ? { ...w, translation: [first, second][i]! } : w));
+    const synonyms = (option: string) => ["word0", "word1", first, second].includes(option);
+
+    for (let seed = 0; seed < 50; seed++) {
+      for (const q of buildMemorizationQuiz(pool, seed)) {
+        expect(q.options.filter(synonyms).length).toBeLessThanOrEqual(1);
+      }
+    }
+  });
+
   it("asks in both directions", () => {
     const quiz = buildMemorizationQuiz(words(20), 7);
     expect(quiz.some((q) => q.question.startsWith("What does"))).toBe(true);

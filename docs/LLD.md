@@ -561,7 +561,8 @@ plus a quarter-local index) and only the current quarter is downloaded.
   B2), one without shows at every level.
 - **`Memorize`** ("שינון") — loads the words of the last five course days
   (`reviewWindow` in `utils/course.ts`), shows them as a tap-to-reveal self-test list, then
-  runs `buildMemorizationQuiz` (`utils/memorize.ts`) through `QuizRunner` and
+  runs `buildMemorizationQuiz` (`utils/memorize.ts`), which never offers two words
+  whose translations share a meaning, through `QuizRunner` and
   scores it as the `Memorization` quiz topic, which completes the mission.
 - **`DailyLesson`** — phases `reading → quiz → done`; fetches today's lesson,
   shows the Hebrew explanation, runs the 3-question quiz, then `completeLesson`.
