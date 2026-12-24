@@ -40,7 +40,7 @@ export const MORE_READINGS32 = {
       "The Printing of Maps (הדפסת מפות)",
       "Early maps were works of art as well as tools, drawn by hand and decorated with ships and sea monsters. As explorers returned with accurate measurements, mapmakers corrected their errors. Yet every map, even a modern one, reflects a point of view: what to include, what to leave out and where to place the center.",
       "מפות מוקדמות היו יצירות אמנות וגם כלים, צוירו ביד וקושטו בספינות ובמפלצות ים. כשחוקרים חזרו עם מדידות מדויקות, יוצרי מפות תיקנו את טעויותיהם. ובכל זאת, כל מפה, גם מודרנית, משקפת נקודת מבט: מה לכלול, מה להשאיר בחוץ ואיפה למקם את המרכז.",
-      [["accurate", "adjective", "מדויק", "An accurate report.", "מדויק"], ["decorated", "verb", "קישט", "She decorated the room.", "קושטו"]],
+      [["accurate", "adjective", "מדויק", "An accurate report.", "מדויק"], ["decorated", "verb", "קישט", "She decorated the room.", "קישט"]],
       [["How were early maps made?", "איך נעשו מפות מוקדמות?", ["Drawn by hand", "Printed by machine", "Photographed", "Carved in stone"], ["צוירו ביד", "הודפסו במכונה", "צולמו", "נחצבו באבן"], "כתוב 'drawn by hand'."], ["What does every map reflect?", "מה כל מפה משקפת?", ["A point of view", "A mistake", "A color", "A sound"], ["נקודת מבט", "טעות", "צבע", "צליל"], "כתוב 'a point of view'."]],
     ),
     R(
@@ -89,7 +89,7 @@ export const MORE_READINGS32 = {
       "Craftsmanship (אומנות)",
       "In a world of mass production, handmade objects have acquired a new value. A craftsman may spend days shaping a single chair, adjusting each curve until it feels right. Buyers pay more for such work not only for its quality but for the sense that a person's skill and patience are held in the object.",
       "בעולם של ייצור המוני, חפצים בעבודת יד רכשו ערך חדש. בעל מלאכה עשוי להקדיש ימים לעיצוב כיסא אחד, ולהתאים כל עיקול עד שהוא מרגיש נכון. קונים משלמים יותר על עבודה כזאת לא רק בגלל איכותה אלא בגלל התחושה שמיומנותו וסבלנותו של אדם טמונות בחפץ.",
-      [["craftsman", "noun", "אדם שמכין דברים ביד במיומנות", "The craftsman made a table.", "בעל מלאכה"], ["acquired", "verb", "קיבל", "She acquired new skills.", "רכשו"]],
+      [["craftsman", "noun", "אדם שמכין דברים ביד במיומנות", "The craftsman made a table.", "בעל מלאכה"], ["acquired", "verb", "קיבל", "She acquired new skills.", "רכש"]],
       [["What have handmade objects acquired?", "מה חפצים בעבודת יד רכשו?", ["A new value", "A low price", "A bad name", "A big size"], ["ערך חדש", "מחיר נמוך", "שם רע", "גודל גדול"], "כתוב 'a new value'."], ["Why do buyers pay more?", "למה קונים משלמים יותר?", ["Skill and patience are held in it", "It is large", "It is shiny", "It is cheap"], ["מיומנות וסבלנות טמונות בו", "הוא גדול", "הוא נוצץ", "הוא זול"], "כתוב 'skill and patience'."]],
     ),
     R(
