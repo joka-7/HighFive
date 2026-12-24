@@ -68,7 +68,7 @@ export const MORE_READINGS31 = {
       "The Aging Population (האוכלוסייה המזדקנת)",
       "In many countries, people are living longer and having fewer children. As a result, the proportion of older citizens is rising, and fewer workers support each retired person. Governments face hard choices: raise the retirement age, increase taxes or welcome more immigrants. None of these options is popular, but doing nothing is likely to be worse.",
       "במדינות רבות אנשים חיים יותר ומביאים פחות ילדים. כתוצאה מכך שיעור האזרחים המבוגרים עולה, ופחות עובדים תומכים בכל פנסיונר. ממשלות ניצבות בפני בחירות קשות: להעלות את גיל הפרישה, להגדיל מסים או לקבל יותר מהגרים. אף אחת מהאפשרויות אינה פופולרית, אבל לא לעשות דבר כנראה גרוע יותר.",
-      [["retired", "adjective", "מי שהפסיק לעבוד בגיל מבוגר", "My father is retired.", "פורש"], ["immigrants", "noun", "אנשים שעוברים למדינה אחרת", "Immigrants built the city.", "מהגרים"]],
+      [["retired", "adjective", "מי שהפסיק לעבוד בגיל מבוגר", "My father is retired.", "בפנסיה"], ["immigrants", "noun", "אנשים שעוברים למדינה אחרת", "Immigrants built the city.", "מהגרים"]],
       [["Why is the proportion of older citizens rising?", "למה שיעור המבוגרים עולה?", ["People live longer and have fewer children", "People move", "Wars", "Laws"], ["אנשים חיים יותר ומביאים פחות ילדים", "אנשים עוברים", "מלחמות", "חוקים"], "כתוב 'living longer and having fewer children'."], ["Which is NOT mentioned as an option?", "מה לא מוזכר כאפשרות?", ["Closing schools", "Raising retirement age", "Increasing taxes", "Welcoming immigrants"], ["לסגור בתי ספר", "להעלות גיל פרישה", "להגדיל מסים", "לקבל מהגרים"], "לא מוזכר 'closing schools'."]],
     ),
     R(

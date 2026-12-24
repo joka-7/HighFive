@@ -46,7 +46,7 @@ export const MORE_WORDS30 = {
     { word: "truncate", partOfSpeech: "verb", definition: "לקצר על ידי חיתוך", example: "The article was truncated to fit the page.", exampleHe: "המאמר קוצר כדי להיכנס לעמוד.", translation: "לקצץ" },
     { word: "whet", partOfSpeech: "verb", definition: "לחדד תיאבון או סקרנות", example: "The trailer whetted my appetite for the film.", exampleHe: "הטריילר עורר את תיאבוני לסרט.", translation: "לחדד" },
     { word: "wrest", partOfSpeech: "verb", definition: "לקחת בכוח", example: "They wrested control from the old guard.", exampleHe: "הם חטפו את השליטה מידי ההנהגה הוותיקה.", translation: "לחלץ בכוח" },
-    { word: "abet", partOfSpeech: "verb", definition: "לסייע בביצוע מעשה לא חוקי", example: "He was charged with abetting the crime.", exampleHe: "הוא הואשם בסיוע לפשע.", translation: "לסייע לפשע" },
+    { word: "abet", partOfSpeech: "verb", definition: "לסייע בביצוע מעשה לא חוקי", example: "He refused to abet the crime.", exampleHe: "הוא סירב לסייע לפשע.", translation: "לסייע לפשע" },
     { word: "accost", partOfSpeech: "verb", definition: "לפנות אל זר בצורה פתאומית", example: "A man accosted her in the street.", exampleHe: "אדם פנה אליה ברחוב בפתאומיות.", translation: "לפנות בפתאומיות" },
     { word: "adulterate", partOfSpeech: "verb", definition: "לקלקל בהוספת חומר גרוע", example: "The oil was adulterated with water.", exampleHe: "השמן זוהם בתוספת מים.", translation: "לקלקל בתערובת" },
     { word: "alienate", partOfSpeech: "verb", definition: "לגרום למישהו להרגיש זר", example: "His rudeness alienated his friends.", exampleHe: "גסות רוחו הרחיקה ממנו את חבריו.", translation: "להרחיק" },

@@ -89,7 +89,7 @@ export const MORE_READINGS2 = {
     R("The Decline of Repair (שקיעת התיקון)",
       "There was a time when a broken radio was opened, diagnosed and mended. Today many devices are sealed shut, cheaper to replace than to repair. Something is lost in this beyond landfill: the quiet competence of understanding the things we own, and the dignity of fixing rather than discarding.",
       "היה זמן שבו רדיו מקולקל נפתח, אובחן ותוקן. כיום מכשירים רבים אטומים לחלוטין, וזול יותר להחליף אותם מאשר לתקן. משהו הולך לאיבוד בתהליך הזה, מעבר להטמנת הפסולת: הכשירות השקטה שבהבנת החפצים שבבעלותנו, והכבוד שבתיקון במקום השלכה.",
-      [g("diagnosed", "verb", "אובחן, זוהתה תקלתו", "Diagnosed the fault.", "אובחן"), g("sealed", "verb", "אטום, סגור הרמטית", "A sealed box.", "אטום"), g("dignity", "noun", "כבוד, ערך", "Human dignity.", "כבוד/יוקרה")],
+      [g("diagnosed", "verb", "אובחן, זוהתה תקלתו", "Diagnosed the fault.", "אובחן"), g("sealed", "verb", "אטום, סגור הרמטית", "A sealed box.", "אטום"), g("dignity", "noun", "כבוד, ערך", "Human dignity.", "כבוד")],
       [q("How were broken radios once treated?", "כיצד טיפלו פעם במכשירי רדיו מקולקלים?", ["Replaced", "Opened and mended", "Thrown away", "Ignored"], ["החליפו אותם", "פתחו ותיקנו אותם", "זרקו אותם", "התעלמו מהם"], 1, "'opened, diagnosed and mended'."), q("What does the writer say is lost?", "מה, לדברי הכותב, הולך לאיבוד?", ["Money", "Competence and the dignity of fixing", "Time", "Radios"], ["כסף", "הכשירות והכבוד שבתיקון", "זמן", "מכשירי רדיו"], 1, "'the quiet competence... and the dignity of fixing'.")]),
   ],
   C2: [

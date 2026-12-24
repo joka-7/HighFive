@@ -19,7 +19,7 @@ export const MORE_READINGS34 = {
       "The Importance of Wetlands (חשיבותם של ביצות)",
       "Wetlands are often seen as useless land, yet they perform essential tasks. They absorb floodwater, clean polluted streams and provide homes for countless birds and fish. In many regions, however, wetlands have been drained to make room for farms and towns, and scientists now warn that their loss makes floods more severe.",
       "ביצות נתפסות לעיתים קרובות כאדמה חסרת תועלת, אבל הן מבצעות משימות חיוניות. הן סופגות מי שיטפון, מנקות נחלים מזוהמים ומספקות בתים לאינספור ציפורים ודגים. באזורים רבים, עם זאת, ביצות יובשו כדי לפנות מקום לחוות ולעיירות, ומדענים מזהירים כעת שאובדנן מחמיר שיטפונות.",
-      [["absorb", "verb", "לספוג", "Towels absorb water.", "לספוג"], ["drained", "verb", "הוציא מים", "They drained the pond.", "יובשו"]],
+      [["absorb", "verb", "לספוג", "Towels absorb water.", "לספוג"], ["drained", "verb", "הוציא מים", "They drained the pond.", "ניקז"]],
       [["What do wetlands absorb?", "מה ביצות סופגות?", ["Floodwater", "Sunlight", "Noise", "Heat only"], ["מי שיטפון", "אור שמש", "רעש", "רק חום"], "כתוב 'absorb floodwater'."], ["What does their loss cause?", "מה אובדנן גורם?", ["More severe floods", "Cleaner water", "More birds", "Cooler air"], ["שיטפונות חמורים יותר", "מים נקיים יותר", "יותר ציפורים", "אוויר קריר יותר"], "כתוב 'floods more severe'."]],
     ),
     R(
