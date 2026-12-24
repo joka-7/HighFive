@@ -32,7 +32,7 @@ export const MORE_READINGS35 = {
     R(
       "A Career Change at Fifty (שינוי קריירה בגיל חמישים)",
       "At fifty, a banker decided to become a teacher. Friends warned him that he would earn less and start again at the bottom. Yet he felt that his old life had little meaning for him. After two difficult years, he says that he has never been more satisfied, and that the money he lost was worth the peace he gained.",
-      "בגיל חמישים בנקאי החליט להיות מורה. חברים הזהירו אותו שהוא ירוויח פחות ויתחיל מחדש מלמטה. ובכל זאת הוא הרגיש שלחייו הישנים יש מעט משמעות עבורו. אחרי שנתיים קשות הוא אומר שמעולם לא היה מרוצה יותר, ושהכסף שאיבד היה שווה את השלווה שהרוויח.",
+      "בגיל חמישים בנקאי החליט להיות מורה. חברים הזהירו אותו שהוא ירוויח פחות ויתחיל מחדש מלמטה. ובכל זאת הוא הרגיש שלחייו הישנים היו מעט משמעות עבורו. אחרי שנתיים קשות הוא אומר שמעולם לא היה מרוצה יותר, ושהכסף שאיבד היה שווה את השלווה שהרוויח.",
       [["warned", "verb", "הזהיר", "She warned us.", "הזהירו"], ["satisfied", "adjective", "מרוצה", "He is satisfied.", "מרוצה"]],
       [["What did the banker decide?", "מה הבנקאי החליט?", ["To become a teacher", "To retire", "To travel", "To buy a shop"], ["להיות מורה", "לפרוש", "לנסוע", "לקנות חנות"], "כתוב 'become a teacher'."], ["How does he feel now?", "איך הוא מרגיש עכשיו?", ["More satisfied than ever", "Sorry", "Tired", "Poor"], ["מרוצה מתמיד", "מצטער", "עייף", "עני"], "כתוב 'never been more satisfied'."]],
     ),
@@ -111,7 +111,7 @@ export const MORE_READINGS35 = {
       "Whether in a small village or a great city, the market remains a place where economy and culture meet. Traders call out their prices, customers bargain and news travels from stall to stall. Even in an age of online shopping, many people prefer markets because they offer something a screen cannot: the noise, the smell and the human exchange.",
       "בין אם בכפר קטן ובין אם בעיר גדולה, השוק נשאר מקום שבו כלכלה ותרבות נפגשות. סוחרים קוראים את מחיריהם, לקוחות מתמקחים וחדשות עוברות מדוכן לדוכן. גם בעידן הקניות המקוונות, אנשים רבים מעדיפים שווקים כי הם מציעים משהו שמסך לא יכול: הרעש, הריח והחליפין האנושי.",
       [["bargain", "verb", "להתמקח", "They bargain over the price.", "להתמקח"], ["stall", "noun", "דוכן בשוק", "A fruit stall.", "דוכן"]],
-      [["What meets in a market?", "מה נפגש בשוק?", ["Economy and culture", "War and peace", "Rain and sun", "Day and night"], ["כלכלה ותרבות", "מלחמה ושלום", "גשם ושמש", "יום ולילה"], "כתוב 'economy and culture meet'."], ["Why do people prefer markets?", "למה מעדיפים שווקים?", ["The noise, smell and human exchange", "Lower prices", "Shorter queues", "New goods"], ["הרעש, הריח והחליפין האנושי", "מחירים נמוכים", "תורים קצרים", "סחורות חדשות"], "כתוב 'noise, smell, human exchange'."]],
+      [["What meets in a market?", "מה נפגש בשוק?", ["Economy and culture", "War and peace", "Rain and sun", "Day and night"], ["כלכלה ותרבות", "מלחמה ושלום", "גשם ושמש", "יום ולילה"], "כתוב 'economy and culture meet'."], ["Why do people prefer markets?", "למה מעדיפים שווקים?", ["The noise, smell and human exchange", "Lower prices", "Shorter queues", "New goods"], ["הרעש, הריח והחליפין האנושי", "מחירים נמוכים", "תורים קצרים", "סחורות חדשות"], "כתוב 'the noise, the smell and the human exchange'."]],
     ),
     R(
       "Burnout (שחיקה)",
@@ -130,7 +130,7 @@ export const MORE_READINGS35 = {
     R(
       "Cultural Misunderstandings (אי הבנות תרבותיות)",
       "A gesture that is polite in one country may be rude in another. A nod can mean agreement in one culture and mere politeness in another, and silence may signal thought or disapproval. Travelers who learn the basics of local customs avoid many embarrassing moments, and those who show humility are usually forgiven the rest.",
-      "מחווה שמנומסת במדינה אחת עלולה להיות גסה באחרת. הנהון יכול לאמר הסכמה בתרבות אחת ורק נימוס באחרת, ושתיקה יכולה לסמן מחשבה או אי הסכמה. נוסעים שלומדים את יסודות המנהגים המקומיים נמנעים מרגעים מביכים רבים, ומי שמראה ענווה בדרך כלל מקבל מחילה על השאר.",
+      "מחווה שמנומסת במדינה אחת עלולה להיות גסה באחרת. הנהון יכול להביע הסכמה בתרבות אחת ורק נימוס באחרת, ושתיקה יכולה לסמן מחשבה או אי הסכמה. נוסעים שלומדים את יסודות המנהגים המקומיים נמנעים מרגעים מביכים רבים, ומי שמראה ענווה בדרך כלל מקבל מחילה על השאר.",
       [["nod", "noun", "תנועת ראש", "She gave a nod.", "הנהון"], ["humility", "noun", "צניעות", "He showed humility.", "ענווה"]],
       [["What may a gesture be?", "מה מחווה יכולה להיות?", ["Polite in one country, rude in another", "Always polite", "Always rude", "Meaningless"], ["מנומסת במקום אחד, גסה באחר", "תמיד מנומסת", "תמיד גסה", "חסרת משמעות"], "כתוב 'polite in one country... rude in another'."], ["What is usually forgiven?", "מה בדרך כלל מקבל מחילה?", ["Mistakes made with humility", "Anger", "Noise", "Lies"], ["טעויות בענווה", "כעס", "רעש", "שקרים"], "כתוב 'show humility are usually forgiven'."]],
     ),
@@ -170,7 +170,7 @@ export const MORE_LISTENINGS35 = {
     ),
     L(
       "When I first moved abroad, I was shocked by how direct people were. In my own culture, we say no gently, with many words. Here, a single word was enough. At first, I took it as rudeness. Over time, I understood that for them, directness was a form of respect: it saved time and left no room for confusion.",
-      "כשעברתי לראשונה לחו\"ל, הוזעקתי מכמה ישירים אנשים היו. בתרבות שלי אנחנו אומרים לא בעדינות, בהרבה מילים. כאן מילה אחת הספיקה. בהתחלה ראיתי בזה גסות. עם הזמן הבנתי שבעיניהם ישירות הייתה סוג של כבוד: היא חסכה זמן ולא השאירה מקום לבלבול.",
+      "כשעברתי לראשונה לחו\"ל, נדהמתי עד כמה אנשים היו ישירים. בתרבות שלי אנחנו אומרים לא בעדינות, בהרבה מילים. כאן מילה אחת הספיקה. בהתחלה ראיתי בזה גסות. עם הזמן הבנתי שבעיניהם ישירות הייתה סוג של כבוד: היא חסכה זמן ולא השאירה מקום לבלבול.",
       [["What shocked him?", "מה הזעזע אותו?", ["How direct people were", "The food", "The weather", "The prices"], ["כמה ישירים אנשים היו", "האוכל", "מזג האוויר", "המחירים"], "נאמר 'how direct people were'."], ["What did he understand later?", "מה הבין אחר כך?", ["Directness was respect", "People were rude", "People were angry", "People were poor"], ["ישירות היא כבוד", "אנשים גסים", "אנשים כועסים", "אנשים עניים"], "נאמר 'directness was a form of respect'."]],
     ),
     L(
@@ -185,7 +185,7 @@ export const MORE_LISTENINGS35 = {
     ),
     L(
       "Good morning. Today's tour of the old city will last about three hours. We will begin at the main gate, walk through the market and finish at the viewpoint on the hill. Please wear comfortable shoes, because the streets are steep and uneven. There will be a short break for coffee halfway through.",
-      "בוקר טוב. הסיור היום בעיר העתיקה ייארך כשלוש שעות. נתחיל בשער הראשי, נלך דרך השוק ונסיים בנקודת התצפית על הגבעה. אנא נעלו נעליים נוחות, כי הרחובות תלולים ולא ישרים. תהיה הפסקה קצרה לקפה באמצע.",
+      "בוקר טוב. הסיור היום בעיר העתיקה ייארך כשלוש שעות. נתחיל בשער הראשי, נלך דרך השוק ונסיים בנקודת התצפית על הגבעה. אנא נעלו נעליים נוחות, כי הרחובות תלולים ומשובשים. תהיה הפסקה קצרה לקפה באמצע.",
       [["How long is the tour?", "כמה זמן הסיור?", ["About three hours", "One hour", "All day", "Ten minutes"], ["כשלוש שעות", "שעה", "כל היום", "עשר דקות"], "נאמר 'about three hours'."], ["What should visitors wear?", "מה ללבוש?", ["Comfortable shoes", "Warm hats", "Formal clothes", "Swimming clothes"], ["נעליים נוחות", "כובעים חמים", "בגדים רשמיים", "בגדי ים"], "נאמר 'comfortable shoes'."]],
     ),
     L(
@@ -195,7 +195,7 @@ export const MORE_LISTENINGS35 = {
     ),
     L(
       "Travel agents say that the most popular destinations this year are not famous cities but small villages. Visitors want quiet, local food and a chance to walk in the countryside. Some villages are struggling with the new attention, and they ask visitors to respect the residents' privacy and to avoid leaving rubbish behind.",
-      "סוכני נסיעות אומרים שהיעדים הפופולריים ביותר השנה אינם ערים מפורסמות אלא כפרים קטנים. מבקרים רוצים שקט, אוכל מקומי והזדמנות ללכת בכפר. כפרים מסוימים מתקשים עם תשומת הלב החדשה, ומבקשים ממבקרים לכבד את פרטיות התושבים ולא להשאיר אשפה מאחור.",
+      "סוכני נסיעות אומרים שהיעדים הפופולריים ביותר השנה אינם ערים מפורסמות אלא כפרים קטנים. מבקרים רוצים שקט, אוכל מקומי והזדמנות לטייל באזור הכפרי. כפרים מסוימים מתקשים עם תשומת הלב החדשה, ומבקשים ממבקרים לכבד את פרטיות התושבים ולא להשאיר אשפה מאחור.",
       [["What are popular this year?", "מה פופולרי?", ["Small villages", "Big cities", "Islands", "Deserts"], ["כפרים קטנים", "ערים גדולות", "איים", "מדבריות"], "נאמר 'small villages'."], ["What do villages ask?", "מה כפרים מבקשים?", ["Respect privacy and avoid rubbish", "Bring money", "Stay longer", "Take photos"], ["לכבד פרטיות ולא להשאיר אשפה", "להביא כסף", "להישאר יותר", "לצלם"], "נאמר 'respect... avoid leaving rubbish'."]],
     ),
     L(
@@ -215,7 +215,7 @@ export const MORE_LISTENINGS35 = {
     ),
     L(
       "The best advice I ever received about working with others was very simple: assume good intentions. When a colleague makes a mistake or sends a short email, it is easy to imagine the worst. But most of the time, people are busy, not unkind. Choosing to assume the best has saved me from many unnecessary quarrels.",
-      "העצה הטובה ביותר שקיבלתי על עבודה עם אחרים הייתה פשוטה מאוד: להניח כוונות טובות. כשעמית עושה טעות או שולח מייל קצר, קל לדמיין את הגרוע ביותר. אבל רוב הזמן אנשים עסוקים, לא לא אדיבים. הבחירה להניח את הטוב ביותר חסכה ממני ריבים מיותרים רבים.",
+      "העצה הטובה ביותר שקיבלתי על עבודה עם אחרים הייתה פשוטה מאוד: להניח כוונות טובות. כשעמית עושה טעות או שולח מייל קצר, קל לדמיין את הגרוע ביותר. אבל רוב הזמן אנשים עסוקים, לא חסרי אדיבות. הבחירה להניח את הטוב ביותר חסכה ממני ריבים מיותרים רבים.",
       [["What is the advice?", "מהי העצה?", ["Assume good intentions", "Argue early", "Work alone", "Answer fast"], ["להניח כוונות טובות", "להתווכח מוקדם", "לעבוד לבד", "להשיב מהר"], "נאמר 'assume good intentions'."], ["What did it save him from?", "ממה זה חסך?", ["Unnecessary quarrels", "Work", "Cost", "Sleep"], ["ריבים מיותרים", "עבודה", "עלות", "שינה"], "נאמר 'unnecessary quarrels'."]],
     ),
     L(
