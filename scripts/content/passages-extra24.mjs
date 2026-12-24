@@ -179,7 +179,7 @@ export const MORE_READINGS24 = {
     ),
     R(
       "Zero Waste Kitchen (מטבח בלי פסולת)",
-      "Maya keeps a box in her freezer for vegetable ends and bones. When it is full, she turns them into soup. Stale bread becomes breakfast, and orange peel is used to clean the sink. She says that her family now throws away less than one bag of rubbish a week, and her grocery bills have dropped.",
+      "Maya keeps a box in her freezer for vegetable ends and bones. When it is full, she turns them into soup. Stale bread becomes breakfast, and orange peel is used to clean the sink. She says that her family now throws away less than one bag of trash a week, and her grocery bills have dropped.",
       "מאיה שומרת קופסה במקפיא לקצוות ירקות ועצמות. כשהיא מלאה היא הופכת אותם למרק. לחם ישן הופך לארוחת בוקר, וקליפת תפוז משמשת לניקוי הכיור. היא אומרת שהמשפחה שלה זורקת עכשיו פחות משקית זבל אחת בשבוע, וחשבונות המכולת שלה ירדו.",
       [["stale", "adjective", "לא טרי", "The bread was stale.", "ישן (לחם)"], ["peel", "noun", "הקליפה החיצונית של פרי", "She threw away the banana peel.", "קליפה"]],
       [["What does Maya keep in the freezer?", "מה מאיה שומרת במקפיא?", ["Vegetable ends and bones", "Ice cream", "Bread", "Fish"], ["קצוות ירקות ועצמות", "גלידה", "לחם", "דגים"], "כתוב 'vegetable ends and bones'."], ["What happened to her bills?", "מה קרה לחשבונות שלה?", ["They dropped", "They rose", "They stayed", "They disappeared"], ["הם ירדו", "הם עלו", "הם נשארו", "הם נעלמו"], "כתוב 'grocery bills have dropped'."]],

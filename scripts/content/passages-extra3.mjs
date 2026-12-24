@@ -45,7 +45,7 @@ export const MORE_READINGS3 = {
   ],
   B2: [
     R("The Skill of Saying No (האומנות של לומר לא)",
-      "Many of us say yes too easily — to favours, meetings, and projects — and then resent the lack of time we are left with. Learning to decline politely is not selfish; it is what makes our yes meaningful. A calendar full of reluctant agreements helps no one.",
+      "Many of us say yes too easily — to favors, meetings, and projects — and then resent the lack of time we are left with. Learning to decline politely is not selfish; it is what makes our yes meaningful. A calendar full of reluctant agreements helps no one.",
       "רבים מאיתנו אומרים כן בקלות רבה מדי — לבקשות טובה, לפגישות ולפרויקטים — ואז חשים טינה על המחסור בזמן שנשאר לנו. ללמוד לסרב בנימוס זה לא אנוכיות; זה מה שנותן משמעות ל״כן״ שלנו. יומן מלא בהסכמות שניתנו בחוסר רצון לא עוזר לאף אחד.",
       [g("resent", "verb", "לחוש טינה או מרירות", "I resent the demand.", "לחוש טינה"), g("decline", "verb", "לסרב בנימוס", "Decline the offer.", "לסרב"), g("reluctant", "adjective", "מהסס, לא מרצון", "A reluctant yes.", "מהסס")],
       [q("What problem does the text describe?", "איזו בעיה הטקסט מתאר?", ["Saying no too much", "Saying yes too easily", "Working too little", "Being rude"], ["לומר לא יותר מדי", "לומר כן בקלות רבה מדי", "לעבוד מעט מדי", "להיות גס רוח"], 1, "'say yes too easily... resent the lack of time'."), q("Why is saying no valuable?", "למה יש ערך בלומר לא?", ["It is selfish", "It makes our yes meaningful", "It saves money", "It impresses others"], ["זה אנוכי", "זה נותן משמעות ל״כן״ שלנו", "זה חוסך כסף", "זה מרשים אחרים"], 1, "'what makes our yes meaningful'.")]),

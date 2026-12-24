@@ -661,7 +661,7 @@ export const MORE_READINGS13 = {
       "The summer vacation ends and school starts again. I pack my bag with new books and pencils. I am a little sad, but I want to see my friends. On the first morning I wear my new shoes and run to the bus.",
       "חופשת הקיץ נגמרת ובית הספר מתחיל שוב. אני אורזת את התיק עם ספרים ועפרונות חדשים. אני קצת עצובה, אבל אני רוצה לראות את החברים שלי. בבוקר הראשון אני נועלת את הנעליים החדשות שלי ורצה לאוטובוס.",
       [
-        g("holiday", "noun", "זמן בלי לימודים", "The summer vacation ends.", "חופשה"),
+        g("vacation", "noun", "זמן בלי בית ספר או עבודה", "We go to the sea on vacation.", "חופשה"),
         g("pack", "verb", "לארוז", "I pack my bag.", "לארוז"),
         g("shoe", "noun", "מה שנועלים על הרגליים", "I wear my new shoes.", "נעל"),
       ],

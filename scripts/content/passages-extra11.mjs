@@ -678,7 +678,7 @@ export const MORE_READINGS11 = {
       [
         g("favorite", "adjective", "האהוב ביותר", "Friday is my favorite day.", "אהוב"),
         g("table", "noun", "רהיט לאכול עליו", "We sit at one table.", "שולחן"),
-        g("family", "noun", "אמא, אבא וילדים", "All our family sits together.", "משפחה"),
+        g("dinner", "noun", "הארוחה הגדולה בערב", "We eat dinner at seven.", "ארוחת ערב"),
       ],
       [
         q("What is the favorite day?", "מהו היום האהוב?", ["Friday", "Monday", "Sunday", "Tuesday"], ["שישי", "שני", "ראשון", "שלישי"], 0, "כתוב 'My favorite day is Friday'."),

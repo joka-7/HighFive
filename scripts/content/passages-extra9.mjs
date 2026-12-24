@@ -221,7 +221,7 @@ export const MORE_READINGS9 = {
     ),
     R(
       "Gardens in the Middle of the City (גינות בלב העיר)",
-      "Community gardens are often promoted as a source of fresh vegetables, but their harvest is usually modest. Their greater value seems to lie elsewhere. Neighbours who would otherwise pass one another in silence begin to share tools, advice and responsibility for a patch of ground. Some cities have noticed that streets near these gardens feel safer and better cared for. The tomatoes, it appears, are partly an excuse for people to meet.",
+      "Community gardens are often promoted as a source of fresh vegetables, but their harvest is usually modest. Their greater value seems to lie elsewhere. Neighbors who would otherwise pass one another in silence begin to share tools, advice and responsibility for a patch of ground. Some cities have noticed that streets near these gardens feel safer and better cared for. The tomatoes, it appears, are partly an excuse for people to meet.",
       "גינות קהילתיות מוצגות לא פעם כמקור לירקות טריים, אבל היבול שלהן בדרך כלל צנוע. נראה שהערך הגדול יותר שלהן נמצא במקום אחר. שכנים שהיו חולפים זה ליד זה בשתיקה מתחילים לחלוק כלים, עצות ואחריות לחלקת אדמה. בכמה ערים שמו לב שהרחובות שליד הגינות האלה מרגישים בטוחים ומטופחים יותר. מסתבר שהעגבניות הן במידה מסוימת תירוץ לאנשים להיפגש.",
       [
         g("community", "noun", "קהילה, אנשים שחיים יחד", "A community garden.", "קהילה"),
@@ -230,7 +230,7 @@ export const MORE_READINGS9 = {
       ],
       [
         q("What is said about the harvest?", "מה נאמר על היבול?", ["It is usually modest", "It feeds the whole city", "It is sold abroad", "It never grows"], ["הוא בדרך כלל צנוע", "הוא מזין את כל העיר", "הוא נמכר לחו״ל", "הוא אף פעם לא צומח"], 0, "כתוב 'their harvest is usually modest'."),
-        q("Where does the greater value seem to lie?", "היכן נראה שנמצא הערך הגדול יותר?", ["In cheaper food", "In connections between neighbours", "In higher rents", "In new tools"], ["באוכל זול יותר", "בקשרים בין שכנים", "בשכר דירה גבוה יותר", "בכלים חדשים"], 1, "כתוב 'begin to share tools, advice and responsibility'."),
+        q("Where does the greater value seem to lie?", "היכן נראה שנמצא הערך הגדול יותר?", ["In cheaper food", "In connections between neighbors", "In higher rents", "In new tools"], ["באוכל זול יותר", "בקשרים בין שכנים", "בשכר דירה גבוה יותר", "בכלים חדשים"], 1, "כתוב 'begin to share tools, advice and responsibility'."),
       ],
     ),
     R(

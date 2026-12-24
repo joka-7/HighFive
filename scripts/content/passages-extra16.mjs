@@ -930,7 +930,7 @@ export const MORE_READINGS16 = {
       "אתמול חזרתי הביתה מבית הספר וגיליתי שהמפתח שלי לא בתיק. אף אחד לא היה בבית, והתחיל לרדת גשם. דפקתי על הדלת של השכנה הזקנה שלנו בקומה הראשונה. היא נתנה לי תה חם ועוגיות, והכנתי שיעורי בית ליד שולחן המטבח שלה. בחמש אמא שלי הגיעה הביתה. עכשיו השכנה שלנו שומרת בשבילנו מפתח נוסף.",
       [
         g("knock", "verb", "להכות בדלת כדי שיפתחו", "I knocked on the door.", "לדפוק"),
-        g("lock", "verb", "לסגור עם מפתח", "I was locked out of the house.", "לנעול"),
+        g("key", "noun", "חפץ שפותח דלת", "I lost my key.", "מפתח"),
       ],
       [
         q("What was not in the writer's bag?", "מה לא היה בתיק של הכותב?", ["The key","The phone","The homework","The lunch"], ["המפתח","הטלפון","שיעורי הבית","האוכל לצהריים"], 0, "כתוב 'my key was not in my bag'."),
@@ -968,7 +968,7 @@ export const MORE_READINGS16 = {
       "On school days my alarm rings at half past six. First I wash my face and brush my teeth. Then I get dressed and make my bed. At seven I eat breakfast with my brother, usually cereal with milk and a banana. I leave the house at twenty past seven. On Friday and Saturday I sleep until nine!",
       "בימי לימודים השעון המעורר שלי מצלצל בשש וחצי. קודם אני שוטף פנים ומצחצח שיניים. אחר כך אני מתלבש ומסדר את המיטה. בשבע אני אוכל ארוחת בוקר עם אחי, בדרך כלל דגני בוקר עם חלב ובננה. אני יוצא מהבית בשבע ועשרים. בשישי ובשבת אני ישן עד תשע!",
       [
-        g("routine", "noun", "מה שעושים כל יום באותו סדר", "My morning routine is short.", "שגרה"),
+        g("alarm", "noun", "שעון שמעיר אותך", "My alarm rings at six.", "שעון מעורר"),
         g("cereal", "noun", "דגני בוקר שאוכלים עם חלב", "I eat cereal with milk.", "דגני בוקר"),
         g("get dressed", "verb", "לשים בגדים", "I get dressed after I wash.", "להתלבש"),
       ],
@@ -1119,7 +1119,7 @@ export const MORE_READINGS16 = {
       "ברוכים הבאים למלון גרין היל. ארוחת הבוקר מוגשת בחדר האוכל משבע עד עשר. הבריכה פתוחה משמונה בבוקר עד שמונה בערב. נא לקחת מגבת לבריכה מהדלפק, לא מהחדר. נא לשמור על שקט אחרי אחת עשרה בלילה. חובה לפנות את החדר עד השעה שתים עשרה ביום האחרון.",
       [
         g("serve", "verb", "לתת אוכל או שתייה לאנשים", "Lunch is served at one.", "להגיש"),
-        g("rule", "noun", "מה שמותר ומה שאסור", "Please read the hotel rules.", "חוק, כלל"),
+        g("towel", "noun", "בד לייבוש הגוף", "Take a towel to the pool.", "מגבת"),
       ],
       [
         q("Where should guests get a pool towel?", "מאיפה האורחים צריכים לקחת מגבת לבריכה?", ["From the desk","From their room","From the pool","From the dining room"], ["מהדלפק","מהחדר שלהם","מהבריכה","מחדר האוכל"], 0, "כתוב 'take a pool towel from the desk, not from your room'."),
@@ -1455,7 +1455,7 @@ export const MORE_READINGS16 = {
       "Last month my phone showed me that I used it for six hours every day. I couldn't believe it! I decided to make a new rule: no phone at dinner and no phone in bed. The first week was hard, and I felt bored. But now I read more, I sleep better, and I talk with my family at dinner.",
       "בחודש שעבר הטלפון שלי הראה לי שהשתמשתי בו שש שעות בכל יום. לא האמנתי! החלטתי לעשות כלל חדש: בלי טלפון בארוחת הערב ובלי טלפון במיטה. השבוע הראשון היה קשה, והרגשתי משועמם. אבל עכשיו אני קורא יותר, ישן טוב יותר ומדבר עם המשפחה שלי בארוחת הערב.",
       [
-        g("screen", "noun", "החלק של הטלפון או המחשב שרואים בו תמונות", "The screen of my phone is big.", "מסך"),
+        g("bored", "adjective", "לא מעניין לך", "I feel bored at home.", "משועמם"),
         g("rule", "noun", "מה שמותר ומה שאסור", "I made a new rule.", "כלל"),
         g("believe", "verb", "לחשוב שמשהו נכון", "I couldn't believe it!", "להאמין"),
       ],

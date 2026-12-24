@@ -110,7 +110,7 @@ export const C2_GRAMMAR = [
     [
       gap("If I had known, I ___ you.", ["would have told", "would tell", "will tell", "told"], 0, "תנאי בעבר: would have + הצורה השלישית"),
       gap("If she ___ more time, she would learn a new language.", ["had", "has", "would have", "will have"], 0, "תנאי דמיוני בהווה: עבר."),
-      gap("If it rains, we ___ the picnic.", ["will cancel", "would cancel", "cancelled", "had cancelled"], 0, "תנאי אמיתי: will."),
+      gap("If it rains, we ___ the picnic.", ["will cancel", "would cancel", "canceled", "had canceled"], 0, "תנאי אמיתי: will."),
     ],
   ),
   lesson(
@@ -587,7 +587,7 @@ export const C2_GRAMMAR = [
     "סיבה: because of, due to, since, as. תוצאה: therefore, consequently, as a result, hence, thus. Prices rose; consequently, demand fell.",
     [
       gap("Prices rose; ___, demand fell.", ["consequently", "although", "despite", "whereas"], 0, "תוצאה."),
-      gap("The flight was cancelled ___ the storm.", ["due to", "due of", "because", "as if"], 0, "due to + שם עצם."),
+      gap("The flight was canceled ___ the storm.", ["due to", "due of", "because", "as if"], 0, "due to + שם עצם."),
       gap("He was late; ___, he missed the start.", ["therefore", "however", "although", "unless"], 0, "תוצאה."),
     ],
   ),
