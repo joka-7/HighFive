@@ -154,7 +154,7 @@ export const MORE_READINGS34 = {
 export const MORE_LISTENINGS34 = {
   C1: [
     L(
-      "Good morning, and welcome to our nature reserve. Please stay on the marked paths, because the grass on either side is home to nesting birds. Dogs must be kept on a lead at all times. If you are lucky, you may see deer in the early morning near the lake. We ask all visitors to take their rubbish home.",
+      "Good morning, and welcome to our nature reserve. Please stay on the marked paths, because the grass on either side is home to nesting birds. Dogs must be kept on a lead at all times. If you are lucky, you may see deer in the early morning near the lake. We ask all visitors to take their trash home.",
       "בוקר טוב, וברוכים הבאים לשמורת הטבע שלנו. אנא הישארו בשבילים המסומנים, כי העשב משני הצדדים הוא בית לציפורים מקננות. כלבים חייבים להישאר ברצועה בכל עת. אם יתמזל מזלכם, תוכלו לראות איילים בבוקר מוקדם ליד האגם. אנו מבקשים מכל המבקרים לקחת איתם את האשפה הביתה.",
       [["Why stay on paths?", "למה להישאר בשבילים?", ["Birds nest in the grass", "It is muddy", "It is dark", "It is cold"], ["ציפורים מקננות בעשב", "בוצי", "חשוך", "קר"], "נאמר 'home to nesting birds'."], ["Where may deer be seen?", "איפה אפשר לראות איילים?", ["Near the lake", "At the gate", "In the car park", "On the roof"], ["ליד האגם", "בשער", "בחניה", "על הגג"], "נאמר 'near the lake'."]],
     ),

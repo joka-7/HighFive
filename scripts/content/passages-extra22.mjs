@@ -191,7 +191,7 @@ export const MORE_READINGS22 = {
       "An Unexpected Visitor (אורח לא צפוי)",
       "One evening there was a knock on my door, and an old man I did not know stood there. He said that he had lived in my apartment fifty years ago and had passed by to look at the building. I invited him in for tea. He walked from room to room, touching the walls, and told me stories that made my small kitchen feel like a museum.",
       "בערב אחד נשמעה דפיקה בדלת שלי, ושם עמד אדם זקן שלא הכרתי. הוא אמר שגר בדירה שלי לפני חמישים שנה ועבר ליד כדי להסתכל על הבניין. הזמנתי אותו להיכנס לתה. הוא עבר מחדר לחדר, נגע בקירות וסיפר לי סיפורים שהפכו את המטבח הקטן שלי למוזיאון.",
-      [["visitor", "noun", "מי שמבקר", "We had a visitor.", "אורח"], ["museum", "noun", "מקום עם דברים ישנים", "We went to the museum.", "מוזיאון"]],
+      [["invite", "verb", "לבקש ממישהו לבוא", "We invite friends for dinner.", "להזמין"], ["museum", "noun", "מקום עם דברים ישנים", "We went to the museum.", "מוזיאון"]],
       [["Who knocked on the door?", "מי דפק בדלת?", ["An old man", "A neighbor", "A child", "The police"], ["זקן", "שכן", "ילד", "המשטרה"], "כתוב 'an old man I did not know'."], ["Why did he come?", "למה הוא בא?", ["He had lived there fifty years ago", "He was lost", "He sold things", "He needed help"], ["הוא גר שם לפני חמישים שנה", "הוא הלך לאיבוד", "הוא מכר דברים", "הוא צריך עזרה"], "כתוב 'lived in my apartment fifty years ago'."]],
     ),
     R(
@@ -268,7 +268,7 @@ export const MORE_LISTENINGS22 = {
       [["What is special about today?", "מה מיוחד בהיום?", ["The last day of school", "A holiday", "A concert", "A test"], ["היום האחרון בבית הספר", "חג", "קונצרט", "מבחן"], "נאמר 'the last day of school'."], ["When will they see each other again?", "מתי הם יתראו שוב?", ["In September", "Tomorrow", "In June", "In winter"], ["בספטמבר", "מחר", "ביוני", "בחורף"], "נאמר 'See you in September'."]],
     ),
     L(
-      "My neighbor invited us for dinner, and we brought a cake. When we arrived, she told us that she did not eat sweets. We were embarrassed, but her husband took a big piece and said that he would eat for two. We laughed, and the evening became one of the nicest in years.",
+      "My neighbor invited us for dinner, and we brought a cake. When we arrived, she told us that she did not eat candy. We were embarrassed, but her husband took a big piece and said that he would eat for two. We laughed, and the evening became one of the nicest in years.",
       "השכנה שלי הזמינה אותנו לארוחת ערב, והבאנו עוגה. כשהגענו, היא אמרה לנו שהיא לא אוכלת מתוקים. היינו נבוכים, אבל בעלה לקח חתיכה גדולה ואמר שיאכל בשביל שניים. צחקנו, והערב הפך לאחד הנעימים בשנים.",
       [["What did they bring?", "מה הם הביאו?", ["A cake", "Flowers", "Wine", "Bread"], ["עוגה", "פרחים", "יין", "לחם"], "נאמר 'we brought a cake'."], ["What did the husband do?", "מה הבעל עשה?", ["Took a big piece", "Left", "Refused", "Cried"], ["לקח חתיכה גדולה", "עזב", "סירב", "בכה"], "נאמר 'took a big piece'."]],
     ),

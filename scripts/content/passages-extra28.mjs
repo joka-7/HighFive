@@ -137,10 +137,10 @@ export const MORE_READINGS28 = {
     ),
     R(
       "Recycling Around the World (מיחזור ברחבי העולם)",
-      "Some countries recycle more than half of their waste, while others recycle almost nothing. The difference lies not in wealth but in habit and law. Where sorting is made easy, with clear bins and fines for ignoring the rules, people join in. A small act, repeated by millions, turns rubbish into new bottles, paper and clothes.",
+      "Some countries recycle more than half of their waste, while others recycle almost nothing. The difference lies not in wealth but in habit and law. Where sorting is made easy, with clear bins and fines for ignoring the rules, people join in. A small act, repeated by millions, turns trash into new bottles, paper and clothes.",
       "יש מדינות שממחזרות יותר ממחצית הפסולת שלהן, ואחרות כמעט לא ממחזרות כלום. ההבדל אינו בעושר אלא בהרגל ובחוק. כשמיון נעשה קל, עם פחים ברורים וקנסות על התעלמות מהכללים, אנשים מצטרפים. מעשה קטן, שחוזרים עליו מיליונים, הופך זבל לבקבוקים, נייר ובגדים חדשים.",
       [["waste", "noun", "דברים שזורקים", "Reduce your waste.", "פסולת"], ["fine", "noun", "כסף שמשלמים כעונש", "He paid a fine.", "קנס"]],
-      [["What explains the difference?", "מה מסביר את ההבדל?", ["Habit and law", "Wealth", "Weather", "Size"], ["הרגל וחוק", "עושר", "מזג אוויר", "גודל"], "כתוב 'habit and law'."], ["What can rubbish become?", "מה זבל יכול להפוך?", ["New bottles, paper and clothes", "Gold", "Food", "Houses"], ["בקבוקים, נייר ובגדים חדשים", "זהב", "אוכל", "בתים"], "כתוב 'new bottles, paper and clothes'."]],
+      [["What explains the difference?", "מה מסביר את ההבדל?", ["Habit and law", "Wealth", "Weather", "Size"], ["הרגל וחוק", "עושר", "מזג אוויר", "גודל"], "כתוב 'habit and law'."], ["What can trash become?", "מה זבל יכול להפוך?", ["New bottles, paper and clothes", "Gold", "Food", "Houses"], ["בקבוקים, נייר ובגדים חדשים", "זהב", "אוכל", "בתים"], "כתוב 'new bottles, paper and clothes'."]],
     ),
     R(
       "The First Day at a New School (היום הראשון בבית ספר חדש)",
