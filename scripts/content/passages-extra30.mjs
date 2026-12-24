@@ -131,7 +131,7 @@ export const MORE_READINGS30 = {
       "A Century of Vaccines (מאה שנות חיסונים)",
       "Before vaccines, diseases such as smallpox killed or disabled millions of people each year. A vaccine trains the body to recognize a germ without suffering the illness itself. Thanks to widespread vaccination, smallpox has been eliminated, and other diseases have become rare in countries where most people are protected.",
       "לפני החיסונים מחלות כמו אבעבועות שחורות הרגו או הנכו מיליוני אנשים בכל שנה. חיסון מאמן את הגוף לזהות חיידק בלי לסבול מהמחלה עצמה. בזכות חיסון נרחב, האבעבועות השחורות הוכחדו, ומחלות אחרות נעשו נדירות במדינות שבהן רוב האנשים מוגנים.",
-      [["eliminated", "verb", "הוסר לחלוטין", "The disease was eliminated.", "הוכחד"], ["widespread", "adjective", "נפוץ בהרבה מקומות", "There is widespread support.", "נרחב"]],
+      [["eliminated", "verb", "הוסר לחלוטין", "The disease was eliminated.", "חוסל"], ["widespread", "adjective", "נפוץ בהרבה מקומות", "There is widespread support.", "נרחב"]],
       [["What does a vaccine do?", "מה חיסון עושה?", ["Trains the body to recognize a germ", "Cures all", "Stops pain", "Makes sleep"], ["מאמן את הגוף לזהות חיידק", "מרפא הכול", "עוצר כאב", "גורם לשינה"], "כתוב 'trains the body to recognize'."], ["What happened to smallpox?", "מה קרה לאבעבועות השחורות?", ["It was eliminated", "It grew", "It changed", "It stayed"], ["הוכחדו", "גדלו", "השתנו", "נשארו"], "כתוב 'has been eliminated'."]],
     ),
     R(
