@@ -902,9 +902,9 @@ function buildLevel(level, levelIdx) {
     const questions = genDistinct(() => GEN[topic.key](rng, ctx), 3);
     lessons.push({ title: topic.title, explanation: topic.explanation, questions });
   }
-  // The written A1, A2, B1, B2 and C1 syllabi take the first course days; later days keep
+  // The written A1–C2 syllabi take the first course days; later days keep
   // the generated rotation until their weeks are written.
-  const written = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B2_GRAMMAR, C1: C1_GRAMMAR, C2: C2_GRAMMAR }[level] ?? [];
+  const written = writtenSyllabus(level) ?? [];
   written.forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
@@ -943,11 +943,20 @@ function buildLevel(level, levelIdx) {
 // learner up a level (src/data/levelTest.ts has the pass mark).
 const LEVEL_TEST_GRAMMAR = 12;
 const LEVEL_TEST_WORDS = 8;
-const WRITTEN_SYLLABUS = { A1: () => A1_GRAMMAR, A2: () => A2_GRAMMAR, B1: () => B1_GRAMMAR, B2: () => B2_GRAMMAR, C1: () => C1_GRAMMAR };
+const WRITTEN_SYLLABUS = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B2_GRAMMAR, C1: C1_GRAMMAR, C2: C2_GRAMMAR };
+
+// Most syllabi are written with the answer first, so the options are reordered here.
+function writtenSyllabus(level) {
+  return WRITTEN_SYLLABUS[level]?.map((l, d) => ({
+    ...l,
+    questions: l.questions.map((q, n) => shuffleOptions(q, rngFrom(`${level}:grammar:${d}:${n}`))),
+  }));
+}
 
 function buildLevelTest(level, vocabulary) {
-  const written = WRITTEN_SYLLABUS[level]?.();
-  if (!written) return null;
+  const written = writtenSyllabus(level);
+  // C2 is the top level, so there is nothing for a test to move the learner up to.
+  if (!written || level === "C2") return null;
   const rng = rngFrom(`${level}:level-test`);
   const used = new Set();
   const step = written.length / LEVEL_TEST_GRAMMAR;

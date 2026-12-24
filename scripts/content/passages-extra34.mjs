@@ -241,7 +241,7 @@ export const MORE_LISTENINGS34 = {
     L(
       "To conclude our series on the natural world, I would like to share a simple idea. We often talk about protecting nature as if it were something separate from us. But we are part of it: the air we breathe and the water we drink pass through forests, rivers and oceans. Taking care of them is a way of taking care of ourselves.",
       "לסיום הסדרה שלנו על עולם הטבע, אני רוצה לחלוק רעיון פשוט. אנחנו מדברים לעיתים קרובות על הגנה על הטבע כאילו הוא משהו נפרד מאיתנו. אבל אנחנו חלק ממנו: האוויר שאנחנו נושמים והמים שאנחנו שותים עוברים דרך יערות, נהרות ואוקיינוסים. הטיפול בהם הוא דרך לטפל בעצמנו.",
-      [["What do we often forget?", "מה אנחנו שוכחים?", ["We are part of nature", "Nature is big", "Nature is old", "Nature is cold"], ["אנחנו חלק מהטבע", "הטבע גדול", "הטבע ישן", "הטבע קר"], "נאמר 'we are part of it'."], ["What passes through forests and rivers?", "מה עובר דרך יערות ונהרות?", ["The air and water we use", "Money", "Cars", "Cities"], ["האוויר והמים שלנו", "כסף", "מכוניות", "ערים"], "נאמר 'air we breathe, water we drink'."]],
+      [["What do we often forget?", "מה אנחנו שוכחים?", ["We are part of nature", "Nature is big", "Nature is old", "Nature is cold"], ["אנחנו חלק מהטבע", "הטבע גדול", "הטבע ישן", "הטבע קר"], "נאמר 'we are part of it'."], ["What passes through forests and rivers?", "מה עובר דרך יערות ונהרות?", ["The air and water we use", "Money", "Cars", "Cities"], ["האוויר והמים שלנו", "כסף", "מכוניות", "ערים"], "נאמר 'the air we breathe and the water we drink'."]],
     ),
   ],
 };
