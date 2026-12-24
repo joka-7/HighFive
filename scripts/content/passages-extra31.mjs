@@ -74,14 +74,14 @@ export const MORE_READINGS31 = {
     R(
       "Why Public Libraries Matter (למה ספריות ציבוריות חשובות)",
       "Public libraries offer far more than books. They provide free internet access, quiet places to study and classes for people learning a new skill. For those who cannot afford a computer or a private tutor, a library may be the only doorway to opportunity. When councils cut library budgets, the people hurt most are often those who most need help.",
-      "ספריות ציבוריות מציעות הרבה יותר מספרים. הן מספקות גישה חופשית לאינטרנט, מקומות שקטים ללימוד וקורסים לאנשים שלומדים מיומנות חדשה. למי שלא יכול להרשות לעצמו מחשב או מורה פרטי, ספרייה עשויה להיות הפתח היחיד להזדמנות. כשמועצות מקצצות בתקציבי ספריות, מי שנפגע יותר הם לעיתים קרובות אלה שזקוקים לעזרה יותר.",
+      "ספריות ציבוריות מציעות הרבה יותר מספרים. הן מספקות גישה חופשית לאינטרנט, מקומות שקטים ללימוד וקורסים לאנשים שלומדים מיומנות חדשה. למי שלא יכול להרשות לעצמו מחשב או מורה פרטי, ספרייה עשויה להיות הפתח היחיד להזדמנות. כשמועצות מקצצות בתקציבי ספריות, מי שנפגע יותר מכול הם לעיתים קרובות אלה שזקוקים לעזרה יותר מכול.",
       [["opportunity", "noun", "סיכוי לעשות משהו טוב", "It was a great opportunity.", "הזדמנות"], ["tutor", "noun", "מורה פרטי", "She has a math tutor.", "מורה פרטי"]],
       [["What do libraries provide besides books?", "מה ספריות מספקות מלבד ספרים?", ["Free internet and classes", "Food", "Cars", "Jobs"], ["אינטרנט חופשי וקורסים", "אוכל", "מכוניות", "עבודות"], "כתוב 'free internet access... classes'."], ["Who is hurt most by cuts?", "מי נפגע הכי הרבה מקיצוצים?", ["Those who most need help", "Rich people", "Teachers", "Councils"], ["מי שזקוק יותר לעזרה", "עשירים", "מורים", "מועצות"], "כתוב 'most need help'."]],
     ),
     R(
       "The Happiness Paradox (פרדוקס האושר)",
       "Surveys reveal a puzzle: in wealthy countries, people are not much happier than they were fifty years ago, despite far greater income. Researchers suggest that we quickly get used to what we have and compare ourselves with those around us. Lasting satisfaction seems to come less from earning more than from relationships and a sense of control over our lives.",
-      "סקרים חושפים חידה: במדינות עשירות אנשים אינם מאושרים בהרבה מלפני חמישים שנה, למרות הכנסה גבוהה בהרבה. חוקרים מציעים שאנחנו מתרגלים מהר למה שיש לנו ומשווים את עצמנו לסובבים אותנו. נראה ששביעות רצון מתמשכת באה פחות מהרוויח יותר ויותר מקשרים ותחושת שליטה בחיינו.",
+      "סקרים חושפים חידה: במדינות עשירות אנשים אינם מאושרים בהרבה מלפני חמישים שנה, למרות הכנסה גבוהה בהרבה. חוקרים מציעים שאנחנו מתרגלים מהר למה שיש לנו ומשווים את עצמנו לסובבים אותנו. נראה ששביעות רצון מתמשכת באה פחות מלהרוויח יותר ויותר מקשרים ותחושת שליטה בחיינו.",
       [["puzzle", "noun", "דבר שקשה להבין", "It is a puzzle.", "חידה"], ["lasting", "adjective", "נמשך זמן רב", "A lasting peace.", "מתמשך"]],
       [["What do surveys reveal?", "מה סקרים חושפים?", ["People are not much happier than before", "People are poorer", "People are angrier", "People are older"], ["אנשים לא מאושרים בהרבה", "אנשים עניים", "אנשים כועסים", "אנשים מבוגרים"], "כתוב 'not much happier'."], ["What gives lasting satisfaction?", "מה נותן שביעות רצון מתמשכת?", ["Relationships and control", "Money", "Fame", "Size"], ["קשרים ושליטה", "כסף", "תהילה", "גודל"], "כתוב 'relationships and a sense of control'."]],
     ),
@@ -170,7 +170,7 @@ export const MORE_LISTENINGS31 = {
     ),
     L(
       "Our guest today is an economist who studies how cities change. She explains that when a new train line opens, nearby property prices usually rise within months. Shops and cafes follow, attracting even more residents. But there is a hidden cost: long-time inhabitants may no longer afford to live in the neighborhood they helped to build.",
-      "האורח שלנו היום הוא כלכלן שחוקר איך ערים משתנות. הוא מסביר שכשקו רכבת חדש נפתח, מחירי הנדל\"ן בסביבה עולים בדרך כלל תוך חודשים. חנויות ובתי קפה מגיעים אחריו, ומושכים עוד יותר תושבים. אבל יש עלות נסתרת: תושבים ותיקים עלולים לא להרשות לעצמם יותר לגור בשכונה שעזרו לבנות.",
+      "האורחת שלנו היום היא כלכלנית שחוקרת איך ערים משתנות. היא מסבירה שכשקו רכבת חדש נפתח, מחירי הנדל\"ן בסביבה עולים בדרך כלל תוך חודשים. חנויות ובתי קפה מגיעים אחריו, ומושכים עוד יותר תושבים. אבל יש עלות נסתרת: תושבים ותיקים עלולים לא להרשות לעצמם יותר לגור בשכונה שעזרו לבנות.",
       [["What happens when a train line opens?", "מה קורה כשקו רכבת נפתח?", ["Property prices rise", "Prices fall", "Shops close", "Streets empty"], ["מחירי נדל\"ן עולים", "מחירים יורדים", "חנויות נסגרות", "רחובות מתרוקנים"], "נאמר 'property prices usually rise'."], ["What is the hidden cost?", "מהי העלות הנסתרת?", ["Long-time residents may leave", "Trains are late", "Noise", "Pollution"], ["תושבים ותיקים עלולים לעזוב", "רכבות מאחרות", "רעש", "זיהום"], "נאמר 'no longer afford to live'."]],
     ),
     L(
@@ -216,7 +216,7 @@ export const MORE_LISTENINGS31 = {
     L(
       "Today I want to explain the idea of supply and demand. When many people want something that is scarce, its price goes up. When there is plenty of it and few buyers, the price falls. This simple principle explains why umbrellas cost more in the rain, and why concert tickets can suddenly become so expensive.",
       "היום אני רוצה להסביר את רעיון ההיצע והביקוש. כשאנשים רבים רוצים משהו שדל, המחיר שלו עולה. כשיש ממנו הרבה ומעט קונים, המחיר יורד. העיקרון הפשוט הזה מסביר למה מטריות עולות יותר בגשם, ולמה כרטיסים לקונצרט יכולים פתאום להיות יקרים כל כך.",
-      [["What happens when many want something scarce?", "מה קורה כשרבים רוצים משהו דל?", ["The price goes up", "The price falls", "It disappears", "It is free"], ["המחיר עולה", "המחיר יורד", "זה נעלם", "זה חינם"], "נאמר 'the price goes up'."], ["What example is given?", "איזו דוגמה ניתנה?", ["Umbrellas in the rain", "Bread", "Cars", "Houses"], ["מטריות בגשם", "לחם", "מכוניות", "בתים"], "נאמר 'umbrellas cost more in the rain'."]],
+      [["What happens when many want something scarce?", "מה קורה כשרבים רוצים משהו דל?", ["The price goes up", "The price falls", "It disappears", "It is free"], ["המחיר עולה", "המחיר יורד", "זה נעלם", "זה חינם"], "נאמר 'its price goes up'."], ["What example is given?", "איזו דוגמה ניתנה?", ["Umbrellas in the rain", "Bread", "Cars", "Houses"], ["מטריות בגשם", "לחם", "מכוניות", "בתים"], "נאמר 'umbrellas cost more in the rain'."]],
     ),
     L(
       "Dear listeners, a short message from your local library. Starting next month, we will open on Sundays, and we are launching a free class for adults who wish to improve their computer skills. Places are limited, so please register at the desk or by phone. We look forward to seeing you among the books.",
@@ -240,7 +240,7 @@ export const MORE_LISTENINGS31 = {
     ),
     L(
       "Good morning. I would like to remind everyone that the company picnic will be held next Friday, weather permitting. Please inform us about any food allergies by Wednesday so that the caterers can prepare suitable dishes. Families are welcome, and there will be games for children as well as a short talk by our director.",
-      "בוקר טוב. אני רוצה להזכיר לכולם שפיקניק החברה ייערך ביום שישי הבא, אם מזג האוויר יאפשר. אנא עדכנו אותנו על אלרגיות למזון עד יום רביעי כדי שהקייטרינג יוכל להכין מנות מתאימות. משפחות מוזמנות, ויהיו משחקים לילדים וגם דברי הנחיית מנהל קצרים.",
+      "בוקר טוב. אני רוצה להזכיר לכולם שפיקניק החברה ייערך ביום שישי הבא, אם מזג האוויר יאפשר. אנא עדכנו אותנו על אלרגיות למזון עד יום רביעי כדי שהקייטרינג יוכל להכין מנות מתאימות. משפחות מוזמנות, ויהיו משחקים לילדים וגם דברים קצרים מפי המנהל שלנו.",
       [["When is the picnic?", "מתי הפיקניק?", ["Next Friday", "Tomorrow", "Next month", "Wednesday"], ["ביום שישי הבא", "מחר", "בחודש הבא", "ביום רביעי"], "נאמר 'next Friday'."], ["What should people report by Wednesday?", "מה לדווח עד רביעי?", ["Food allergies", "Names of guests", "Cars", "Money"], ["אלרגיות למזון", "שמות אורחים", "מכוניות", "כסף"], "נאמר 'food allergies by Wednesday'."]],
     ),
     L(

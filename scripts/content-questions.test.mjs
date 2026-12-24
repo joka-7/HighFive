@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { shuffleOptions } from "./content-questions.mjs";
 
@@ -45,5 +47,19 @@ describe("content-questions", () => {
 
       expect("optionsHe" in shuffleOptions(english, sequence(0.3))).toBe(false);
     });
+  });
+});
+
+describe("generated grammar answers", () => {
+  const offline = (file) => JSON.parse(readFileSync(join(process.cwd(), "src/data/offline", file), "utf8"));
+  const firstShare = (questions) => questions.filter((q) => q.correctIndex === 0).length / questions.length;
+
+  it.each(["a1", "a2", "b1", "b2", "c1"])("does not put most %s lesson answers first", (level) => {
+    const questions = [1, 2, 3, 4].flatMap((n) => offline(`${level}.q${n}.json`).lessons.flatMap((l) => l.questions));
+    expect(firstShare(questions)).toBeLessThan(0.35);
+  });
+
+  it.each(["A1", "A2", "B1", "B2", "C1"])("does not put most %s level-test answers first", (level) => {
+    expect(firstShare(offline("level-test.json")[level].questions)).toBeLessThan(0.5);
   });
 });
