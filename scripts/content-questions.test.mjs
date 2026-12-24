@@ -54,7 +54,7 @@ describe("generated grammar answers", () => {
   const offline = (file) => JSON.parse(readFileSync(join(process.cwd(), "src/data/offline", file), "utf8"));
   const firstShare = (questions) => questions.filter((q) => q.correctIndex === 0).length / questions.length;
 
-  it.each(["a1", "a2", "b1", "b2", "c1"])("does not put most %s lesson answers first", (level) => {
+  it.each(["a1", "a2", "b1", "b2", "c1", "c2"])("does not put most %s lesson answers first", (level) => {
     const questions = [1, 2, 3, 4].flatMap((n) => offline(`${level}.q${n}.json`).lessons.flatMap((l) => l.questions));
     expect(firstShare(questions)).toBeLessThan(0.35);
   });

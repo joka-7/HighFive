@@ -98,9 +98,9 @@ export const C2_GRAMMAR = [
     "Review: aspect in context (חזרה: היבטים)",
     "מחזור: הבחירה בין פשוט, ממושך ומושלם תלויה במה שרוצים להדגיש: אירוע, תהליך או תוצאה. I have been reading the book (תהליך) לעומת I have read the book (תוצאה).",
     [
-      gap("I ___ the book, so I can tell you the ending.", ["have read", "have been reading", "was reading", "read"], 0, "תוצאה: הווה מושלם."),
-      gap("My eyes hurt because I ___ at the screen all day.", ["have been looking", "have looked", "look", "had look"], 0, "הסבר למצב עכשווי: מושלם ממושך."),
-      gap("This time next week, we ___ at the beach.", ["will be working", "will work", "work", "have worked"], 0, "פעולה שתתרחש בזמן מסוים: עתיד ממושך."),
+      gap("I ___ the book, so I can tell you the ending.", ["have read", "have been reading", "am reading", "had read"], 0, "תוצאה: הווה מושלם."),
+      gap("My eyes hurt because I ___ at the screen all day.", ["have been looking", "was look", "look", "had look"], 0, "הסבר למצב עכשווי: מושלם ממושך."),
+      gap("This time next week, we ___ on the beach.", ["will be relaxing", "will relax", "relax", "have relaxed"], 0, "פעולה שתתרחש בזמן מסוים: עתיד ממושך."),
     ],
   ),
   // --- Week 2: review of conditionals and inversion ---------------------------
@@ -393,7 +393,7 @@ export const C2_GRAMMAR = [
     "Perfect and passive short clauses (פסוקיות מושלמות וסבילות)",
     "having + הצורה השלישית מראה שהפעולה קדמה: Having finished the report, she went home. צורה סבילה: Built in 1900, the house is still strong. Given more time, I would agree.",
     [
-      gap("___ the report, she went home.", ["Having finished", "Finishing", "Finished to", "To have finish"], 0, "פעולה שקדמה."),
+      gap("___ the report, she went home.", ["Having finished", "Having finish", "Finished to", "To have finish"], 0, "פעולה שקדמה."),
       gap("___ in 1900, the house is still strong.", ["Built", "Building", "Having build", "To build"], 0, "צורה סבילה."),
       gap("___ more time, I would agree.", ["Given", "Giving", "Gave", "Give"], 0, "Given = If I were given."),
     ],
@@ -420,7 +420,7 @@ export const C2_GRAMMAR = [
     "Review: short clauses (חזרה: פסוקיות מקוצרות)",
     "מחזור: ing, מושלם, סביל ומשפט מוחלט. בדקו תמיד שהנושא ברור וזהה.",
     [
-      gap("___ her keys, she called a friend.", ["Having lost", "Losing", "Lost to", "Lose"], 0, "פעולה שקדמה: having lost."),
+      gap("___ her keys, she called a friend.", ["Having lost", "Having lose", "Lost to", "Lose"], 0, "פעולה שקדמה: having lost."),
       gap("The meeting ___ over, everyone left.", ["being", "was", "has", "is"], 0, "משפט מוחלט."),
       gap("___ by the noise, he could not sleep.", ["Disturbed", "Disturbing", "Disturb", "To disturb"], 0, "צורה סבילה: הוא הוטרד."),
     ],
@@ -467,7 +467,7 @@ export const C2_GRAMMAR = [
     "מחזור: פועל לשם עצם, תואר לשם עצם, ושם עצם מסכם. כתיבה ברמה גבוהה משתמשת בשמות עצם כדי להפוך משפטים לקצרים וצפופים.",
     [
       gap("The ___ of the road was delayed.", ["opening", "open", "openly", "opens"], 0, "שם עצם."),
-      gap("Her ___ to help was clear.", ["ability", "able", "able to", "enable"], 0, "willing → willingness."),
+      gap("Her ___ to help was clear.", ["ability", "able", "able to", "enable"], 0, "able → ability."),
       gap("They argued for hours. This ___ tired everyone.", ["argument", "argue", "arguing to", "argued"], 0, "this argument."),
     ],
   ),
@@ -707,7 +707,7 @@ export const C2_GRAMMAR = [
     "משמיטים מילים שחוזרות: She opened the door and (she) walked in. He can sing but (he) can't dance. אפשר להשמיט נושא ועוזר אם הם זהים.",
     [
       pick("Which version leaves words out correctly?", "איזו גרסה נכונה?", ["She opened the door and walked in.", "She opened the door and she walked she in.", "Opened she the door and walked.", "She and door opened walked in."], 0, "משמיטים she."),
-      gap("He can sing but ___ dance.", ["can't", "doesn't", "isn't", "hasn't"], 0, "השמטת הנושא."),
+      gap("He can sing but ___ dance.", ["can't", "can't to", "not can", "don't"], 0, "השמטת הנושא."),
       gap("We bought some bread and ___ some cheese.", ["also", "also of", "too of", "either"], 0, "הוספה."),
     ],
   ),
@@ -742,8 +742,8 @@ export const C2_GRAMMAR = [
     "Review: leaving words out and substitution (חזרה: השמטה)",
     "מחזור: השמטה, so ו-do so, תשובות קצרות ותגיות. המטרה: לדבר בקצרה בלי לאבד הבנה.",
     [
-      gap("Is he coming? I ___ not.", ["hope", "think", "am", "have"], 0, "I hope not."),
-      gap("She likes tea; I prefer ___.", ["coffee", "that of", "it", "one of"], 0, "השמטת הפועל."),
+      gap("Is he coming? I ___ not.", ["hope", "am", "have", "will"], 0, "I hope not."),
+      gap("She likes tea; I prefer ___.", ["coffee", "that of", "to", "one of"], 0, "השמטת הפועל."),
       gap("They won, ___ they?", ["didn't", "did", "won't", "weren't"], 0, "tag שלילי."),
     ],
   ),
@@ -752,7 +752,7 @@ export const C2_GRAMMAR = [
     "Reporting verbs with that (פעלי דיווח)",
     "פעלי דיווח מראים עמדה: He claimed that, she argued that, they admitted that, he denied that, we agreed that. claim מרמז שאולי לא נכון, admit מרמז שלא נעים.",
     [
-      gap("He ___ that he had never seen it.", ["denied", "advised", "reminded", "asked"], 0, "denied that."),
+      gap("He ___ that he had ever seen it.", ["denied", "advised", "reminded", "asked"], 0, "denied that."),
       gap("She ___ that the plan was unfair.", ["argued", "ordered", "allowed", "forgot"], 0, "argued that."),
       gap("They ___ that they had made a mistake.", ["admitted", "refused", "promised to", "suggested"], 0, "admitted that."),
     ],
@@ -972,7 +972,7 @@ export const C2_GRAMMAR = [
     "Review: word formation (חזרה: בניית מילים)",
     "מחזור: תחיליות, סופיות, שורשים וזוגות. כשפוגשים מילה חדשה, פצלו אותה לחלקים וחפשו משמעות.",
     [
-      gap("He ___ the size of the task.", ["underestimated", "respected", "described", "predicted"], 0, "underestimate."),
+      gap("He ___ the size of the task.", ["underestimated", "respected", "described", "disagreed"], 0, "underestimate."),
       gap("She is a ___ worker.", ["careful", "care", "carefully", "carelessly"], 0, "תואר."),
       pick("What does the verb 'transport' mean?", "מה פירוש הפועל transport?", ["to carry things from place to place", "to say what will happen", "to write about something", "to look at something"], 0, "לשאת."),
     ],
@@ -1007,7 +1007,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Warm and cold writing (כתיבה חמה וקרה)",
-    "אותו תוכן יכול להישמע קר או חם לפי המילים: I regret to inform you ... (קר ורשמי). I'm sorry to tell you ... (חם יותר). Well, that went well! אחרי כישלון הוא בא להגיד את ההפך.",
+    "אותו תוכן יכול להישמע קר או חם לפי המילים: I regret to inform you ... (קר ורשמי). I'm sorry to tell you ... (חם יותר). אם אומרים Well, that went well! אחרי כישלון, הכוונה הפוכה.",
     [
       pick("Which sentence sounds the warmest?", "איזה משפט נשמע חם ביותר?", ["I'm so glad you could come.", "Your visit is noted.", "You came.", "Visit recorded."], 0, "חם."),
       gap("I ___ to inform you that the job has been filled.", ["regret", "enjoy", "wish of", "love"], 0, "regret to inform = רשמי."),
@@ -1111,7 +1111,7 @@ export const C2_GRAMMAR = [
     "מחזור: פסיק, נקודה-פסיק, נקודותיים, גרש ופסקאות. פיסוק טוב הוא הקול של הכותב.",
     [
       pick("Which sentence is correct?", "איזה משפט נכון?", ["The teacher's desk was empty.", "The teachers desk's was empty.", "The teacher desk's was empty.", "The teachers' desks' empty."], 0, "גרש."),
-      gap("It was cold; ___ we stayed in.", ["so", "but", "or if", "although"], 0, "תוצאה."),
+      gap("It was cold, ___ we stayed in.", ["so", "but", "or if", "although"], 0, "תוצאה."),
       pick("Which sentence is written correctly?", "איזה משפט כתוב נכון?", ["After lunch, we went home.", "After, lunch we went home.", "After lunch we, went home.", "After lunch we went, home."], 0, "פסיק אחרי פתיח."),
     ],
   ),
@@ -1130,7 +1130,7 @@ export const C2_GRAMMAR = [
     "חזרה: משפטי הדגשה, סביל, פסוקיות קצרות ושם עצם. כך כותבים טקסט צפוף וברור.",
     [
       gap("It was my sister ___ found the answer.", ["who", "which", "what", "whose"], 0, "הדגשה."),
-      gap("___ the report, she went home.", ["Having finished", "Finishing to", "To finish", "Finish"], 0, "פסוקית מושלמת."),
+      gap("___ the report, she went home.", ["Having finished", "Having finish", "Finishes", "Finish"], 0, "פסוקית מושלמת."),
       gap("The report ___ by next week.", ["will have been finished", "will finish", "finished", "is finish"], 0, "סביל בעתיד מושלם."),
     ],
   ),
