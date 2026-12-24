@@ -326,7 +326,7 @@ export const B1_GRAMMAR = [
     "פעולה קצרה (עבר פשוט) קוטעת פעולה ארוכה (עבר ממושך): I was walking home when I saw an accident. While I was walking, I saw an accident.",
     [
       gap("I was walking home when I ___ an accident.", ["saw", "was seeing", "had seen", "see"], 0, "הפעולה הקצרה: saw."),
-      gap("While she ___ TV, the phone rang.", ["was watching", "watched", "had watched", "watches"], 0, "הפעולה הארוכה: was watching."),
+      gap("While she ___ TV, the phone rang.", ["was watching", "is watching", "had watched", "watches"], 0, "הפעולה הארוכה: was watching."),
       gap("They were playing soccer ___ it started to rain.", ["when", "while", "because", "so"], 0, "פעולה קצרה אחרי when: when it started."),
     ],
   ),
@@ -370,7 +370,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "Polite questions about plans (שאלות מנומסות)",
-    "עתיד ממושך משמש לשאול בנימוס על תוכניות: Will you be using the car tonight? (אני צריך אותה). It sounds more polite than Are you going to use the car?",
+    "עתיד ממושך משמש לשאול בנימוס על תוכניות: Will you be using the car tonight? (אני צריך אותה). זה נשמע מנומס יותר מ־ Are you going to use the car?",
     [
       gap("___ you be using the car tonight?", ["Will", "Did", "Have", "Are"], 0, "שאלה מנומסת: Will you be using."),
       gap("Will you be ___ the computer this afternoon?", ["using", "use", "used", "uses"], 0, "will be + ing: using."),
@@ -412,7 +412,7 @@ export const B1_GRAMMAR = [
     [
       gap("The train ___ at six tomorrow.", ["leaves", "will leaving", "left", "leaving"], 0, "לוח זמנים: הווה פשוט leaves."),
       gap("The shop ___ at nine on Monday.", ["opens", "opened", "opening", "will opening"], 0, "לוח זמנים: opens."),
-      gap("What time ___ the movie start tonight?", ["does", "did", "is", "will"], 0, "שאלה בהווה פשוט: What time does the movie start?"),
+      gap("What time ___ the movie start tonight?", ["does", "did", "is", "do"], 0, "שאלה בהווה פשוט: What time does the movie start?"),
     ],
   ),
   lesson(
@@ -468,7 +468,7 @@ export const B1_GRAMMAR = [
     [
       gap("If it ___ tomorrow, I will stay home.", ["rains", "rained", "would rain", "rain"], 0, "אפשרי: if + הווה פשוט: rains."),
       gap("If I ___ a bird, I would fly over the sea.", ["were", "am", "will be", "would be"], 0, "דמיוני: were."),
-      pick("Which sentence is not real?", "איזה משפט הוא דמיוני?", ["If I won a lot of money, I would buy a boat.", "If I win, I will buy a boat.", "If I win a lot of money, I buy a boat.", "If I will win, I buy a boat."], 0, "if + עבר פשוט + would הוא תנאי שני."),
+      pick("Which sentence is about a dream, not a real plan?", "איזה משפט מתאר חלום ולא תוכנית אמיתית?", ["If I won a lot of money, I would buy a boat.", "If I win, I will buy a boat.", "If I win a lot of money, I buy a boat.", "If I will win, I buy a boat."], 0, "if + עבר פשוט + would הוא תנאי שני."),
     ],
   ),
   lesson(
@@ -599,7 +599,7 @@ export const B1_GRAMMAR = [
     "unless פירושו אם לא: Unless you hurry, you will be late = If you don't hurry, you will be late. אחרי unless אין שלילה נוספת.",
     [
       gap("___ you hurry, you will be late.", ["Unless", "If", "When", "Because"], 0, "unless = אם לא."),
-      gap("I won't go ___ you come with me.", ["unless", "if", "when", "because"], 0, "אלא אם כן: unless."),
+      gap("I don't like going alone. I won't go ___ you come with me.", ["unless", "if", "when", "because"], 0, "אלא אם כן: unless."),
       gap("She will not win ___ she tries.", ["unless", "if", "because", "while"], 0, "אלא אם כן היא תנסה."),
     ],
   ),
@@ -616,7 +616,7 @@ export const B1_GRAMMAR = [
     "In case (למקרה ש)",
     "in case פירושו למקרה ש: Take an umbrella in case it rains. הוא לא אומר ש-it will rain, אלא שהפעולה היא הכנה. אחריו הווה פשוט.",
     [
-      gap("Take an umbrella ___ it rains.", ["in case", "unless", "when", "because of"], 0, "למקרה ש: in case."),
+      gap("Take an umbrella ___ it rains.", ["in case", "unless", "so", "because of"], 0, "למקרה ש: in case."),
       gap("I will write it down in case I ___.", ["forget", "will forget", "forgot", "forgetting"], 0, "אחרי in case הווה פשוט: forget."),
       gap("She took a map in case she ___ lost.", ["got", "gets", "will get", "getting"], 0, "בעבר: got."),
     ],
@@ -852,7 +852,7 @@ export const B1_GRAMMAR = [
     [
       pick("In which sentence can we leave out 'that'?", "באיזה משפט אפשר להשמיט את that?", ["The bag that I bought is red.", "The man that lives here is kind.", "The dog that barks is mine.", "The girl that sings is my sister."], 0, "ב-that I bought, that הוא מושא ואפשר להשמיט."),
       gap("The movie ___ was funny. (without that)", ["we saw", "saw we", "what we saw", "where we saw"], 0, "משמיטים את that: The movie we saw."),
-      pick("In which sentence must we keep 'who'?", "באיזה משפט חייבים להשאיר את who?", ["The woman who lives here is kind.", "The woman I met is kind.", "The woman we know is kind.", "The woman you saw is kind."], 0, "who הוא הנושא ולכן חייב להישאר."),
+      pick("In which sentence must we keep 'who'?", "באיזה משפט חייבים להשאיר את who?", ["The woman who lives here is kind.", "The woman who I met is kind.", "The woman who we know is kind.", "The woman who you saw is kind."], 0, "who הוא הנושא ולכן חייב להישאר."),
     ],
   ),
   lesson(
@@ -1376,7 +1376,7 @@ export const B1_GRAMMAR = [
     [
       gap("You ___ bring food. We have plenty.", ["needn't", "mustn't", "can't", "don't must"], 0, "לא צריך: needn't."),
       gap("I ___ to buy some milk.", ["need", "needn't", "mustn't", "must"], 0, "צריך: need to."),
-      gap("She doesn't ___ to come early.", ["need", "needn't", "must", "have"], 0, "אחרי doesn't בא need to."),
+      gap("She doesn't ___ to come early.", ["need", "needn't", "must", "should"], 0, "אחרי doesn't בא need to."),
     ],
   ),
   lesson(
@@ -1384,8 +1384,8 @@ export const B1_GRAMMAR = [
     "needn't have + צורה שלישית: עשיתי משהו, אבל לא היה צורך. I needn't have taken an umbrella. It didn't rain.",
     [
       pick("Which sentence means I took an umbrella, but it was not necessary?", "איזה משפט אומר שלקחתי מטריה אבל לא היה צורך?", ["I needn't have taken an umbrella.", "I mustn't have taken an umbrella.", "I can't have taken an umbrella.", "I should have taken an umbrella."], 0, "needn't have = עשיתי, אבל לא היה צורך."),
-      gap("We ___ have hurried. The train was late.", ["needn't", "mustn't", "can't", "don't"], 0, "אחרי have + צורה שלישית: needn't have hurried."),
-      gap("She ___ have cooked so much food.", ["needn't", "mustn't", "can't", "doesn't"], 0, "needn't have cooked."),
+      gap("We ___ have hurried. The train was late.", ["needn't", "mustn't", "haven't", "don't"], 0, "אחרי have + צורה שלישית: needn't have hurried."),
+      gap("She ___ have cooked so much food.", ["needn't", "mustn't", "don't", "doesn't"], 0, "needn't have cooked."),
     ],
   ),
 
@@ -1617,7 +1617,7 @@ export const B1_GRAMMAR = [
     "Where does the adverb go? (מיקום תואר הפועל)",
     "תואר פועל של אופן בא בסוף אחרי המושא: He reads the book quickly. תדירות (often, always) בא לפני הפועל הראשי: She often goes to the beach.",
     [
-      pick("Which sentence is correct? (quickly)", "איזה משפט נכון?", ["He reads the book quickly.", "He reads quickly the book.", "He quickly reads the book.", "Quickly he the book reads."], 0, "אופן בא אחרי המושא."),
+      pick("Which sentence is correct? (quickly)", "איזה משפט נכון?", ["He reads the book quickly.", "He reads quickly the book.", "He reads the quickly book.", "Quickly he the book reads."], 0, "אופן בא אחרי המושא."),
       pick("Which sentence is correct? (often)", "איזה משפט נכון?", ["She often goes to the beach.", "She goes often to the beach.", "Often she to the beach goes.", "She goes to often the beach."], 0, "often לפני הפועל."),
       pick("Which sentence is correct? (always)", "איזה משפט נכון?", ["They always eat lunch together.", "They eat always lunch together.", "They eat lunch always together.", "Always they lunch eat together."], 0, "always לפני הפועל."),
     ],
@@ -1757,7 +1757,7 @@ export const B1_GRAMMAR = [
     "Review: phrasal verbs 2 (חזרה)",
     "run out of = שנגמר, get along with = להסתדר, put off = לדחות, carry on = להמשיך, break down = להתקלקל, turn up = להופיע.",
     [
-      pick("Which means to make a later plan?", "איזה אומר לדחות?", ["put off", "put on", "put away", "put in"], 0, "put off = לדחות."),
+      pick("Which means to do something at a later time?", "איזה אומר לדחות?", ["put off", "put on", "put away", "put in"], 0, "put off = לדחות."),
       pick("Which means to stop working? (a machine)", "איזה אומר להתקלקל?", ["break down", "break up", "break in", "break off"], 0, "break down = להתקלקל."),
       gap("We have no sugar. We ran ___ of it.", ["out", "off", "up", "away"], 0, "run out of."),
     ],
@@ -1775,7 +1775,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "Despite (despite)",
-    "despite אומר אותו דבר כמו although, אבל אחריהם בא שם עצם או ing: Despite the rain, we played soccer. She went to work despite being sick.",
+    "despite אומר אותו דבר כמו although, אבל אחריו בא שם עצם או ing: Despite the rain, we played soccer. She went to work despite being sick.",
     [
       gap("___ the rain, we played soccer.", ["Despite", "Although", "Because", "However"], 0, "Despite + שם עצם."),
       gap("She went to work despite ___ sick.", ["being", "be", "she", "to be"], 0, "despite + ing."),
@@ -1962,7 +1962,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "Negative sentence, positive tag (משפט שלילי, זנב חיובי)",
-    "אחרי משפט שלילי מוסיפים זנב חיובי: She isn't here, is she? You don't eat meat, do you? בסוף השאלה הקול עולה.",
+    "אחרי משפט שלילי מוסיפים זנב חיובי: She isn't here, is she? You don't eat meat, do you? הקול עולה בסוף כששואלים באמת, ויורד כשרק מבקשים אישור.",
     [
       gap("She isn't here, ___?", ["is she", "isn't she", "does she", "is it"], 0, "isn't → is she."),
       gap("You don't like fish, ___?", ["do you", "don't you", "are you", "did you"], 0, "don't → do you."),
@@ -2004,7 +2004,7 @@ export const B1_GRAMMAR = [
     [
       gap("I was cooking when the phone ___.", ["rang", "was ringing", "has rung", "rings"], 0, "פעולה קצרה שהפריעה: rang."),
       gap("She had already left when I ___.", ["arrived", "was arriving", "have arrived", "arrive"], 0, "עבר פשוט אחרי עבר מושלם: arrived."),
-      gap("While we ___ TV, the lights went out.", ["were watching", "watched", "have watched", "watch"], 0, "פעולה באמצע: were watching."),
+      gap("While we ___ TV, the lights went out.", ["were watching", "are watching", "have watched", "watch"], 0, "פעולה באמצע: were watching."),
     ],
   ),
   lesson(
@@ -2040,7 +2040,7 @@ export const B1_GRAMMAR = [
     [
       gap("You ___ wear a seat belt. It's the law.", ["must", "might", "needn't", "may"], 0, "חוק: must."),
       gap("It's not far. You ___ take a taxi.", ["needn't", "mustn't", "can't", "don't to"], 0, "לא צריך: needn't."),
-      gap("He isn't answering. He ___ be sleeping.", ["might", "should", "has", "does"], 0, "אולי: might be sleeping."),
+      gap("He isn't answering. He ___ be sleeping.", ["might", "is", "has", "does"], 0, "אולי: might be sleeping."),
     ],
   ),
 

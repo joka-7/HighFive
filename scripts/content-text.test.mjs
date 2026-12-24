@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyInflection, blankWordInText, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, canInflect, wordFormInText } from "./content-text.mjs";
 
 describe("content-text", () => {
   describe("wordFormInText", () => {
@@ -49,7 +49,10 @@ describe("applyInflection", () => {
     ["ed", "permit", "permitted"],
     ["ed", "extol", "extolled"],
     ["ing", "extol", "extolling"],
+    ["ed", "uphold", "upheld"],
+    ["ed", "compel", "compelled"],
     ["s", "phenomenon", "phenomena"],
+    ["s", "shelf", "shelves"],
     ["ed", "open", "opened"],
     ["ed", "raining", "raining"],
     ["ed", "study", "studied"],
@@ -63,5 +66,21 @@ describe("applyInflection", () => {
     [null, "go", "go"],
   ])("applies %s to %s", (kind, word, expected) => {
     expect(applyInflection(kind, word, [{ sg: "child", pl: "children" }])).toBe(expected);
+  });
+});
+
+describe("canInflect", () => {
+  it.each([
+    ["s", "table", "noun", true],
+    ["s", "credit card", "noun", true],
+    ["s", "advice", "noun", false],
+    ["s", "olive oil", "noun", false],
+    ["s", "Thursday", "noun", false],
+    [null, "advice", "noun", true],
+    ["s", "bring", "verb", true],
+    ["s", "wake up", "verb", false],
+    ["ing", "good", "adjective", true],
+  ])("for ending %s on %s (%s) is %s", (kind, word, partOfSpeech, expected) => {
+    expect(canInflect(kind, word, partOfSpeech)).toBe(expected);
   });
 });

@@ -212,6 +212,6 @@ export const MORE_WORDS12 = {
     { word: "explanation", partOfSpeech: "noun", definition: "הסבר", example: "Thank you for the clear explanation.", exampleHe: "תודה על ההסבר הברור.", translation: "הסבר" },
     { word: "expression", partOfSpeech: "noun", definition: "ביטוי, או הבעת פנים", example: "\"Break a leg\" is an English expression.", exampleHe: "\"Break a leg\" הוא ביטוי באנגלית.", translation: "ביטוי, הבעה" },
     { word: "extra", partOfSpeech: "adjective", definition: "נוסף, יותר מהרגיל", example: "Bring an extra shirt.", exampleHe: "הבא חולצה נוספת.", translation: "נוסף, אקסטרה" },
-    { word: "extremely", partOfSpeech: "adverb", definition: "מאוד מאוד, בצורה קיצונית", example: "It is extremely hot today.", exampleHe: "חם מאוד מאוד היום.", translation: "מאוד, קיצונית" },
+    { word: "extremely", partOfSpeech: "adverb", definition: "מאוד מאוד, בצורה קיצונית", example: "It is extremely hot today.", exampleHe: "חם מאוד מאוד היום.", translation: "מאוד מאוד, באופן קיצוני" },
   ],
 };

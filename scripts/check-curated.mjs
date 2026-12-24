@@ -7,7 +7,7 @@
 // learner who has studied the level's word cards but nothing else. Exits 1
 // when an item is over the tolerance, i.e. when the app would skip it and
 // fall back to generated text. `--from N` only checks items from index N on.
-// `--lessons` instead checks the written A1 or A2 grammar lessons: each must have no
+// `--lessons` instead checks the level's written grammar lessons: each must have no
 // unknown word at all, or the app would skip to the next lesson and break the
 // syllabus order.
 

@@ -38,12 +38,12 @@ export const A1_ORDER = [
   {
     theme: "Food I eat",
     themeHe: "אוכל",
-    words: ["food","milk","bread","egg","fish","rice","chicken","meat","sugar","salt","cheese","butter","soup","cake","salad","fruit","vegetable","chocolate","ice","pizza","sandwich","candy","honey","eggs","corn","snack","breakfast","lunch","dinner","bean","beef","cookie","hamburger","ice cream","meal","yogurt","burger","turkey","coke"],
+    words: ["food","milk","bread","egg","fish","rice","chicken","meat","sugar","salt","cheese","butter","soup","cake","salad","fruit","vegetable","chocolate","ice","pizza","sandwich","candy","honey","corn","snack","breakfast","lunch","dinner","bean","beef","cookie","hamburger","ice cream","meal","yogurt","burger","turkey","coke"],
   },
   {
     theme: "Fruit & vegetables",
     themeHe: "פירות וירקות",
-    words: ["apple","banana","tomato","potato","lemon","grape","carrot","onion","orange","apples"],
+    words: ["apple","banana","tomato","potato","lemon","grape","carrot","onion","orange"],
   },
   {
     theme: "Drinks & the table",
@@ -58,7 +58,7 @@ export const A1_ORDER = [
   {
     theme: "Clothes",
     themeHe: "בגדים",
-    words: ["shoe","shirt","hat","dress","coat","sock","jacket","skirt","glove","scarf","sweater","belt","shorts","shoes","lace","clothes","apron","cap","cloth","jeans","jewelry","pants","pocket","ribbon","T-shirt","glasses"],
+    words: ["shoe","shirt","hat","dress","coat","sock","jacket","skirt","glove","scarf","sweater","belt","shorts","lace","clothes","apron","cap","cloth","jeans","jewelry","pants","pocket","ribbon","T-shirt","glasses"],
   },
   {
     theme: "Colors & shapes",
@@ -98,7 +98,7 @@ export const A1_ORDER = [
   {
     theme: "Places in town",
     themeHe: "מקומות בעיר",
-    words: ["city","street","shop","park","zoo","farm","town","village","road","station","airport","hotel","restaurant","cafe","hospital","library","museum","market","office","bookstore","building","church","palace","store","subway","supermarket","temple","theater","tower","café","site"],
+    words: ["city","street","shop","park","zoo","farm","town","village","road","station","airport","hotel","restaurant","cafe","hospital","library","museum","market","office","bookstore","building","church","palace","store","subway","supermarket","temple","theater","tower","site"],
   },
   {
     theme: "Transport & travel",
@@ -133,7 +133,7 @@ export const A1_ORDER = [
   {
     theme: "Little words & adverbs",
     themeHe: "מילים קטנות ותואר פועל",
-    words: ["here","there","very","also","maybe","near","often","always","sometimes","never","above","almost","along","already","away","before","behind","below","bottom","down","front","later","middle","only","quickly","really","side","soon","still","then","too","top","usually","else","each other","have to","ours","hers","yourself","due","following","of course"],
+    words: ["here","there","very","also","maybe","near","often","always","sometimes","never","above","almost","along","already","away","before","behind","under","between","next to","after","below","bottom","down","front","later","middle","only","quickly","really","side","soon","still","then","too","top","usually","else","each other","have to","ours","hers","yourself","due","following","of course"],
   },
   {
     theme: "Phrases",

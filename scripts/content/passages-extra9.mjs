@@ -193,16 +193,16 @@ export const MORE_READINGS9 = {
   B2: [
     R(
       "Why Waiting Feels So Long (למה ההמתנה מרגישה ארוכה כל כך)",
-      "The time we spend waiting is rarely measured by the clock alone. Studies of queues show that people who have nothing to do, or who do not know how long the delay will be, consistently overestimate how long they have waited. This is why many services now display an estimated time or give customers something to look at. The queue itself may move no faster, yet complaints often fall. Managing a wait, in other words, is partly a matter of managing uncertainty.",
+      "The time we spend waiting is rarely measured by the clock alone. Studies of lines show that people who have nothing to do, or who do not know how long the delay will be, consistently overestimate how long they have waited. This is why many services now display an estimated time or give customers something to look at. The line itself may move no faster, yet complaints often fall. Managing a wait, in other words, is partly a matter of managing uncertainty.",
       "את הזמן שאנחנו מבלים בהמתנה רק לעיתים רחוקות מודד השעון לבדו. מחקרים על תורים מראים שאנשים שאין להם מה לעשות, או שאינם יודעים כמה זמן יימשך העיכוב, מעריכים באופן עקבי שחיכו יותר ממה שחיכו בפועל. לכן שירותים רבים מציגים היום זמן משוער או נותנים ללקוחות משהו להסתכל עליו. התור עצמו אולי לא מתקדם מהר יותר, ובכל זאת מספר התלונות יורד לא פעם. במילים אחרות, ניהול המתנה הוא במידה מסוימת ניהול של אי-ודאות.",
       [
-        g("queue", "noun", "תור של אנשים שמחכים", "The queue is long.", "תור"),
+        g("line", "noun", "תור של אנשים שמחכים", "The line is long.", "תור"),
         g("delay", "noun", "עיכוב, זמן המתנה", "There is a long delay.", "עיכוב"),
         g("estimated", "adjective", "משוער, מוערך", "The estimated time is ten minutes.", "משוער"),
       ],
       [
-        q("Who tends to overestimate their waiting time?", "מי נוטה להעריך ביתר את זמן ההמתנה?", ["People who arrive early", "People with nothing to do", "People who know the delay", "People in short queues"], ["מי שמגיעים מוקדם", "מי שאין להם מה לעשות", "מי שיודעים כמה יימשך העיכוב", "מי שעומדים בתורים קצרים"], 1, "כתוב 'people who have nothing to do'."),
-        q("What often happens when an estimated time is shown?", "מה קורה לא פעם כשמציגים זמן משוער?", ["The queue moves faster", "Prices go up", "Complaints fall", "More people leave"], ["התור מתקדם מהר יותר", "המחירים עולים", "מספר התלונות יורד", "יותר אנשים עוזבים"], 2, "כתוב 'complaints often fall'."),
+        q("Who tends to overestimate their waiting time?", "מי נוטה להעריך ביתר את זמן ההמתנה?", ["People who arrive early", "People with nothing to do", "People who know the delay", "People in short lines"], ["מי שמגיעים מוקדם", "מי שאין להם מה לעשות", "מי שיודעים כמה יימשך העיכוב", "מי שעומדים בתורים קצרים"], 1, "כתוב 'people who have nothing to do'."),
+        q("What often happens when an estimated time is shown?", "מה קורה לא פעם כשמציגים זמן משוער?", ["The line moves faster", "Prices go up", "Complaints fall", "More people leave"], ["התור מתקדם מהר יותר", "המחירים עולים", "מספר התלונות יורד", "יותר אנשים עוזבים"], 2, "כתוב 'complaints often fall'."),
       ],
     ),
     R(
@@ -265,7 +265,7 @@ export const MORE_READINGS9 = {
     ),
     R(
       "Restoring, Not Rebuilding (לשמר, לא לבנות מחדש)",
-      "Conservation architecture rests on an uncomfortable premise: that a building's flaws may carry as much meaning as its finest features. A wall rebuilt to modern standards is technically superior and historically mute. Practitioners therefore distinguish between repairs that keep a structure standing and interventions that quietly erase its biography. Where the line falls is contested, which is precisely why the discipline demands judgement rather than rules.",
+      "Conservation architecture rests on an uncomfortable premise: that a building's flaws may carry as much meaning as its finest features. A wall rebuilt to modern standards is technically superior and historically mute. Practitioners therefore distinguish between repairs that keep a structure standing and interventions that quietly erase its biography. Where the line falls is contested, which is precisely why the discipline demands judgment rather than rules.",
       "אדריכלות שימור נשענת על הנחה לא נוחה: שפגמיו של מבנה עשויים לשאת משמעות רבה כמו תכונותיו המשובחות ביותר. קיר שנבנה מחדש לפי תקנים מודרניים עדיף טכנית ואילם היסטורית. לכן אנשי המקצוע מבחינים בין תיקונים ששומרים על המבנה עומד לבין התערבויות שמוחקות בשקט את הביוגרפיה שלו. היכן עובר הקו שנוי במחלוקת, וזו בדיוק הסיבה שהתחום דורש שיקול דעת ולא כללים.",
       [
         g("premise", "noun", "הנחת יסוד", "An uncomfortable premise.", "הנחת יסוד"),
@@ -274,7 +274,7 @@ export const MORE_READINGS9 = {
       ],
       [
         q("What is the field's uncomfortable premise?", "מהי הנחת היסוד הלא נוחה של התחום?", ["Old buildings are unsafe", "Flaws can carry as much meaning as fine features", "Modern standards are wrong", "Repairs are always harmful"], ["מבנים ישנים אינם בטוחים", "פגמים יכולים לשאת משמעות כמו תכונות משובחות", "תקנים מודרניים שגויים", "תיקונים תמיד מזיקים"], 1, "כתוב 'flaws may carry as much meaning'."),
-        q("Why does the discipline demand judgement?", "למה התחום דורש שיקול דעת?", ["Rules are expensive", "The line between repair and erasure is contested", "There are no experts", "Buildings differ in size"], ["כללים יקרים", "הקו בין תיקון למחיקה שנוי במחלוקת", "אין מומחים", "מבנים נבדלים בגודל"], 1, "כתוב 'Where the line falls is contested'."),
+        q("Why does the discipline demand judgment?", "למה התחום דורש שיקול דעת?", ["Rules are expensive", "The line between repair and erasure is contested", "There are no experts", "Buildings differ in size"], ["כללים יקרים", "הקו בין תיקון למחיקה שנוי במחלוקת", "אין מומחים", "מבנים נבדלים בגודל"], 1, "כתוב 'Where the line falls is contested'."),
       ],
     ),
     R(
@@ -314,11 +314,11 @@ export const MORE_READINGS9 = {
       [
         g("archive", "noun", "אוסף מסמכים היסטורי", "Every archive is an argument.", "ארכיון"),
         g("suppression", "noun", "השתקה או דיכוי", "Absence read as suppression.", "דיכוי"),
-        g("rigour", "noun", "קפדנות מתודולוגית", "Rigour consists in refusing.", "קפדנות"),
+        g("rigor", "noun", "קפדנות מתודולוגית", "Rigour consists in refusing.", "קפדנות"),
       ],
       [
         q("Why is an archive called an argument?", "למה ארכיון מכונה טיעון?", ["It is written by scholars", "What was kept was chosen", "It contains debates", "It is often wrong"], ["הוא נכתב על ידי חוקרים", "מה שנשמר נבחר", "הוא מכיל ויכוחים", "הוא לרוב שגוי"], 1, "כתוב 'what was kept was chosen'."),
-        q("What does rigour consist in, per the text?", "במה מתבטאת הקפדנות לפי הטקסט?", ["Resolving the ambiguity", "Refusing to pretend it is resolved", "Collecting more sources", "Avoiding gaps"], ["ביישוב העמימות", "בסירוב להעמיד פנים שהיא יושבה", "באיסוף מקורות נוספים", "בהימנעות מפערים"], 1, "כתוב 'refusing to pretend it has been resolved'."),
+        q("What does rigor consist in, per the text?", "במה מתבטאת הקפדנות לפי הטקסט?", ["Resolving the ambiguity", "Refusing to pretend it is resolved", "Collecting more sources", "Avoiding gaps"], ["ביישוב העמימות", "בסירוב להעמיד פנים שהיא יושבה", "באיסוף מקורות נוספים", "בהימנעות מפערים"], 1, "כתוב 'refusing to pretend it has been resolved'."),
       ],
     ),
     R(
@@ -496,7 +496,7 @@ export const MORE_LISTENINGS9 = {
       ],
     ),
     L(
-      "The council published the raw data alongside its conclusions, which is still unusual. Two independent groups reanalysed it and reached slightly different estimates, yet the direction of the finding held. Transparency did not settle the argument; it improved it.",
+      "The council published the raw data alongside its conclusions, which is still unusual. Two independent groups reanalyzed it and reached slightly different estimates, yet the direction of the finding held. Transparency did not settle the argument; it improved it.",
       "המועצה פרסמה את הנתונים הגולמיים לצד המסקנות, וזה עדיין דבר לא שגרתי. שתי קבוצות עצמאיות ניתחו אותם מחדש והגיעו להערכות שונות במקצת, אך כיוון הממצא נותר בעינו. השקיפות לא סיימה את הוויכוח; היא שיפרה אותו.",
       [
         q("What was unusual about the publication?", "מה היה לא שגרתי בפרסום?", ["It was late", "The raw data was included", "It was short", "It was anonymous"], ["הוא איחר", "הנתונים הגולמיים נכללו", "הוא היה קצר", "הוא היה אנונימי"], 1, "נאמר 'published the raw data alongside its conclusions'."),
@@ -517,7 +517,7 @@ export const MORE_LISTENINGS9 = {
       "What struck me about the exhibition was the curator's restraint. Almost nothing was explained, and the labels gave only dates. Visitors were left to do the interpretive work themselves, which some found frustrating and others found unusually respectful.",
       "מה שהרשים אותי בתערוכה היה האיפוק של האוצר. כמעט שום דבר לא הוסבר, והתוויות נתנו רק תאריכים. המבקרים נותרו לעשות את עבודת הפרשנות בעצמם, מה שחלקם מצאו מתסכל ואחרים מצאו מכבד באופן חריג.",
       [
-        q("What characterised the curator's approach?", "מה איפיין את גישת האוצר?", ["Detailed explanation", "Restraint", "Loud design", "Chronology"], ["הסבר מפורט", "איפוק", "עיצוב רועש", "כרונולוגיה"], 1, "נאמר 'the curator's restraint'."),
+        q("What characterized the curator's approach?", "מה איפיין את גישת האוצר?", ["Detailed explanation", "Restraint", "Loud design", "Chronology"], ["הסבר מפורט", "איפוק", "עיצוב רועש", "כרונולוגיה"], 1, "נאמר 'the curator's restraint'."),
         q("How did visitors react?", "איך הגיבו המבקרים?", ["All were pleased", "Reactions were divided", "All complained", "Nobody noticed"], ["כולם היו מרוצים", "התגובות היו חלוקות", "כולם התלוננו", "איש לא שם לב"], 1, "נאמר 'some found frustrating and others found unusually respectful'."),
       ],
     ),

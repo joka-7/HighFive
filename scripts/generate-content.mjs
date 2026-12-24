@@ -61,7 +61,7 @@ import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
 import { GRAMMAR_2026, GRAMMAR_2026_RULES, SKILL_QUIZ_2026 } from "./content/exercises-2026.mjs";
-import { applyInflection, blankWordInText, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, canInflect, wordFormInText } from "./content-text.mjs";
 import { translationsShareMeaning } from "./content-audit.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
@@ -372,9 +372,11 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
         ? contextNote
         : null;
   const distinct = distractorPool.filter((d) => !translationsShareMeaning(wordTranslation(d, today, bank), w.translation));
-  const samePos = distinct.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
-  const pool = samePos.length >= 3 ? samePos : distinct;
   const kind = inflectionKind(w.word, form);
+  const samePos = distinct.filter(
+    (d) => findInBank(bank, d)?.partOfSpeech === w.partOfSpeech && canInflect(kind, d, w.partOfSpeech),
+  );
+  const pool = samePos.length >= 3 ? samePos : distinct;
   const lemmaOf = new Map([[form, w.word]]);
   const picked = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 3);
   const distractors = picked.map((d) => {
@@ -447,8 +449,16 @@ function buildProgressiveReading(day, vocabulary, bank, level, rng, listening = 
   return { title, text, textHe, glossary, questions: [q1, q2] };
 }
 
+const bankIndexes = new WeakMap();
+
+/** The entry for `word`; the index is built once per bank, since each question looks up every distractor. */
+function findInBank(bank, word) {
+  if (!bankIndexes.has(bank)) bankIndexes.set(bank, new Map(bank.map((b) => [b.word, b])));
+  return bankIndexes.get(bank).get(word);
+}
+
 function wordTranslation(opt, today, bank) {
-  const hit = today.find((b) => b.word === opt) ?? bank.find((b) => b.word === opt);
+  const hit = today.find((b) => b.word === opt) ?? findInBank(bank, opt);
   return hit ? hit.translation : opt;
 }
 
@@ -514,7 +524,7 @@ function buildMeaningMcq(rng, w, bank) {
 
 /** "Which word means <Hebrew>?" — the options are English words of the same part of speech when possible. */
 function buildReverseMcq(rng, w, today, bank, distractorPool) {
-  const samePos = distractorPool.filter((d) => bank.find((b) => b.word === d)?.partOfSpeech === w.partOfSpeech);
+  const samePos = distractorPool.filter((d) => findInBank(bank, d)?.partOfSpeech === w.partOfSpeech);
   const pick = (pool) => pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 6);
   const samePosPicked = samePos.length >= 3 ? pick(samePos) : [];
   const distractors = samePosPicked.length >= 3 ? samePosPicked : pick(distractorPool);
@@ -633,13 +643,13 @@ const GEN = {
     const subj = pick(rng, ["She", "He", "The teacher", "My friend"]);
     return mcq(
       rng,
-      `'${subj} ___ every day.' — choose the correct form of "${v.base}".`,
+      `'${subj} ___ ${v.rest} every day.' — choose the present simple of "${v.base}".`,
       v.third,
       [v.base, v.ing, v.past, v.pp],
       `עם גוף שלישי יחיד (${subj}) הפועל מקבל סיומת: ${v.third}.`,
       ["to " + v.base, "does " + v.base],
       {
-        questionHe: `'${subj} ___ every day.' — בחרו את הצורה הנכונה של "${v.base}" (${v.he}).`,
+        questionHe: `'${subj} ___ ${v.rest} every day.' — בחרו את צורת ההווה הפשוט של "${v.base}" (${v.he}).`,
         optionHe: (opt) => opt,
       },
     );
@@ -661,15 +671,16 @@ const GEN = {
   },
   pastParticiple(rng, ctx) {
     const v = pick(rng, ctx.verbs);
+    const sentence = v.perfect ?? `I have already ___ ${v.rest}.`;
     return mcq(
       rng,
-      `'I have ___ it.' — past participle of "${v.base}"?`,
+      `'${sentence}' — past participle of "${v.base}"?`,
       v.pp,
       [v.past, v.base, v.ing],
       `ב-Present Perfect משתמשים ב-past participle: ${v.pp}.`,
       ["to " + v.base, "having " + v.base],
       {
-        questionHe: `'I have ___ it.' — מה ה-past participle של "${v.base}" (${v.he})?`,
+        questionHe: `'${sentence}' — מה ה-past participle של "${v.base}" (${v.he})?`,
         optionHe: (opt) => opt,
       },
     );
@@ -680,11 +691,12 @@ const GEN = {
       rng,
       `Choose the correct article: '___ ${n.noun}'.`,
       n.art,
-      ["a", "an", "the", "—"],
+      // "the" is not offered: with no context it would be right too.
+      ["a", "an", "—", "two"],
       n.art === "an"
         ? `'${n.noun}' מתחילה בצליל תנועה, לכן 'an'.`
         : `'${n.noun}' מתחילה בצליל עיצור, לכן 'a'.`,
-      ["some", "any"],
+      [],
       {
         questionHe: `בחרו את ה-article הנכון: '___ ${n.noun}'.`,
         optionHe: (opt) => opt,
@@ -693,15 +705,21 @@ const GEN = {
   },
   comparatives(rng, ctx) {
     const a = pick(rng, ctx.adjs);
+    const wrongEnding = (ending) => a.adj.replace(/e$/, "") + ending;
+    const long = a.comp.startsWith("more ");
+    const asked =
+      ctx.superlatives && rng() < 0.5
+        ? { form: "superlative", he: "ההפלגה", answer: a.sup, near: a.comp }
+        : { form: "comparative", he: "ההשוואה", answer: a.comp, near: a.sup };
     return mcq(
       rng,
-      `What is the comparative form of "${a.adj}" (${a.he})?`,
-      a.comp,
-      ["more " + a.adj, "most " + a.adj, a.sup],
-      `צורת ההשוואה של ${a.adj} היא ${a.comp}.`,
-      [a.adj + "er", a.adj + "est"],
+      `What is the ${asked.form} form of "${a.adj}" (${a.he})?`,
+      asked.answer,
+      [asked.near, ...(long ? [wrongEnding("er"), wrongEnding("est")] : [`more ${a.adj}`, `most ${a.adj}`])],
+      `צורת ${asked.he} של ${a.adj} היא ${asked.answer}.`,
+      [],
       {
-        questionHe: `מה צורת ההשוואה (comparative) של "${a.adj}" (${a.he})?`,
+        questionHe: `מה צורת ${asked.he} (${asked.form}) של "${a.adj}" (${a.he})?`,
         optionHe: (opt) => opt,
       },
     );
@@ -715,12 +733,17 @@ const GEN = {
   },
   plurals(rng, ctx) {
     const n = pick(rng, ctx.plurals);
+    const rule = n.pl.endsWith("ies")
+      ? "עיצור ואחריו y: ה-y מתחלפת ב-ies"
+      : n.pl.endsWith("ves")
+        ? "ה-f מתחלפת ב-ves"
+        : "צורה חריגה, לא תוספת s";
     return mcq(
       rng,
       `What is the plural of "${n.sg}" (${n.he})?`,
       n.pl,
       [n.sg + "s", n.sg + "es"],
-      `הרבים של ${n.sg} הוא ${n.pl} (צורה חריגה — לא רק תוספת s).`,
+      `הרבים של ${n.sg} הוא ${n.pl} (${rule}).`,
       [n.pl + "s", n.sg + "ren"],
       {
         questionHe: `מה הרבים של "${n.sg}" (${n.he})?`,
@@ -747,16 +770,17 @@ const GEN = {
     );
   },
   presentContinuous(rng, ctx) {
-    const v = pick(rng, ctx.verbs);
+    // "see" is not used in the continuous in its basic meaning.
+    const v = pick(rng, ctx.verbs.filter((x) => x.base !== "see"));
     return mcq(
       rng,
-      `'She is ___ now.' — the -ing form of "${v.base}"?`,
+      `'She is ___ ${v.rest} now.' — the -ing form of "${v.base}"?`,
       v.ing,
       [v.base + "ing", v.base, v.third],
       `צורת ה-ing של ${v.base} היא ${v.ing}.`,
       ["to " + v.base, v.base + "ed"],
       {
-        questionHe: `'She is ___ now.' — מה צורת ה-ing של "${v.base}" (${v.he})?`,
+        questionHe: `'She is ___ ${v.rest} now.' — מה צורת ה-ing של "${v.base}" (${v.he})?`,
         optionHe: (opt) => opt,
       },
     );
@@ -781,26 +805,15 @@ const GEN = {
       },
     ]),
   ),
-  vocabMeaning(rng, ctx) {
-    const w = pick(rng, ctx.words);
-    const others = shuffle(
-      rng,
-      ctx.words.filter((x) => !translationsShareMeaning(x.translation, w.translation)),
-    )
-      .slice(0, 5)
-      .map((x) => x.translation);
-    return mcq(
-      rng,
-      `What does "${w.word}" mean?`,
-      w.translation,
-      others,
-      formatExplanation(w),
-      ["שולחן", "דלת", "חלון"],
-      {
-        questionHe: `מה הפירוש של "${w.word}"?`,
-        optionHe: (opt) => opt,
-      },
-    );
+  vocabMeaning(rng, ctx, topic) {
+    const words = topic.partsOfSpeech ? ctx.words.filter((w) => topic.partsOfSpeech.includes(w.partOfSpeech)) : ctx.words;
+    const w = pick(rng, words);
+    const q = buildMeaningMcq(rng, w, ctx.words);
+    return {
+      ...q,
+      question: `"${w.example}" — what does "${w.word}" mean?`,
+      questionHe: `"${w.example}" — מה הפירוש של "${w.word}"?`,
+    };
   },
 };
 
@@ -808,7 +821,9 @@ const GEN = {
 // Each topic has a Hebrew explanation (shown in the lesson) and a generator key.
 function curriculum(levelIdx) {
   const base = [
-    { key: "vocabMeaning", title: "Vocabulary in Context (אוצר מילים בהקשר)", explanation: "בשיעור זה נתרגל מילים שימושיות ברמה שלך. לכל מילה יש תרגום, הגדרה ומשפט דוגמה. נסו לזכור לא רק את התרגום אלא גם איך משתמשים במילה במשפט." },
+    { key: "vocabMeaning", title: "Vocabulary in Context (אוצר מילים בהקשר)", explanation: "בשיעור זה נתרגל מילים שימושיות ברמה שלך. כל מילה מופיעה בתוך משפט. קראו קודם את המשפט כולו, ונסו לזכור לא רק את התרגום אלא גם איך משתמשים במילה." },
+  ];
+  const basicPrepositions = [
     { key: "prepositions", title: "Prepositions (מילות יחס)", explanation: "מילות יחס (in, on, at, to, for) מחברות בין מילים ומציינות מקום, זמן או כיוון. שימו לב: 'in' לערים ולתקופות, 'on' למשטחים ולימים, 'at' לשעה מדויקת ולמקום נקודתי." },
   ];
   const byLevel = [
@@ -846,7 +861,8 @@ function curriculum(levelIdx) {
     // C1
     [
       { key: "vocabMeaning", title: "Advanced Lexis (אוצר מילים מתקדם)", explanation: "ברמה זו הדגש הוא על דיוק ועל גוון (nuance). מילים כמו 'mitigate' או 'inherent' מאפשרות להביע רעיונות מורכבים בקצרה ובדייקנות." },
-      { key: "vocabMeaning", title: "Connectors & Register (מילות קישור ומשלב)", explanation: "מילים כמו nevertheless, albeit, notwithstanding מעלות את המשלב של הטקסט. שליטה בהן מבדילה כתיבה שוטפת מכתיבה מתקדמת." },
+      { key: "prepositions", title: "Prepositions in Fixed Phrases (מילות יחס בצירופים קבועים)", explanation: "ברמה הזו מילת היחס היא חלק מהצירוף, ולרוב אי אפשר לנחש אותה מהעברית: consistent with, exempt from, prone to, contingent on. לומדים כל צירוף כיחידה אחת." },
+      { key: "vocabMeaning", partsOfSpeech: ["adverb", "conjunction", "preposition"], title: "Connectors & Register (מילות קישור ומשלב)", explanation: "מילים כמו nevertheless, albeit, notwithstanding מעלות את המשלב של הטקסט. שליטה בהן מבדילה כתיבה שוטפת מכתיבה מתקדמת." },
       { key: "inversion", title: "Inversion (היפוך תחבירי)", explanation: "בכתיבה רשמית פותחים משפט בביטוי שלילי או מגביל כדי להדגיש: Not only..., Rarely..., Under no circumstances.... אחריו בא פועל עזר לפני הנושא: Not only did she win." },
       { key: "participleClauses", title: "Participle Clauses (פסוקיות בינוני)", explanation: "פסוקית בינונית מקצרת משפט סיבה או זמן: Having finished... (פעולה שקדמה), Faced with... (סביל), Walking home... (בו-זמנית). הנושא שלה זהה לנושא המשפט הראשי." },
       { key: "reportingVerbs", title: "Advanced Reporting Verbs (פעלי דיווח מתקדמים)", explanation: "בכתיבה ובדיון מחליפים את say ו-think בפעלים מדויקים: acknowledge, allege, attribute X to Y, emphasize, urge sb to. לכל פועל מבנה קבוע משלו." },
@@ -858,10 +874,12 @@ function curriculum(levelIdx) {
     // C2
     [
       { key: "vocabMeaning", title: "Precision & Nuance (דיוק וגוון)", explanation: "ברמת C2 ההבדל הוא בין מילה נכונה למילה מדויקת. שליטה במילים כמו 'ubiquitous' או 'tenuous' מעידה על שליטה כמעט-ילידית." },
+      { key: "prepositions", title: "Prepositions in Fixed Phrases (מילות יחס בצירופים קבועים)", explanation: "צירופים קבועים במשלב גבוה, שבהם מילת היחס נקבעת לפי הצירוף: tantamount to, devoid of, steeped in, at odds with. לומדים כל צירוף כיחידה אחת." },
       { key: "vocabMeaning", title: "Idiomatic & Formal Lexis (אוצר מילים גבוה)", explanation: "ברמה הגבוהה ביותר משלבים מילים נדירות ומדויקות כמו 'quintessential' או 'cogent' באופן טבעי וללא מאמץ ניכר." },
     ],
   ];
-  return [...byLevel[levelIdx], ...base];
+  // From B1 up each level has its own topic of fixed preposition combinations.
+  return [...byLevel[levelIdx], ...base, ...(levelIdx < 2 ? basicPrepositions : [])];
 }
 
 const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER, B1: B1_ORDER, B2: B2_ORDER, C1: C1_ORDER, C2: C2_ORDER };
@@ -875,11 +893,12 @@ function buildLevel(level, levelIdx) {
     verbs: VERBS.filter((v) => v.lvl <= levelIdx),
     adjs: ADJECTIVES.filter((a) => a.lvl <= levelIdx),
     nouns: ARTICLE_NOUNS.filter((n) => (n.lvl ?? 0) <= levelIdx),
-    preps: PREP_ITEMS.filter((p) => (p.lvl ?? 0) <= levelIdx),
+    preps: PREP_ITEMS.filter((p) => (p.lvl ?? 0) <= levelIdx && (levelIdx < 2 || (p.lvl ?? 0) >= 2)),
     plurals: IRREGULAR_PLURALS,
     countNouns: COUNT_NOUNS,
     modals: MODAL_ITEMS,
     words: allWords,
+    superlatives: levelIdx >= 2,
   };
   const topics = curriculum(levelIdx);
 
@@ -899,7 +918,7 @@ function buildLevel(level, levelIdx) {
   for (let d = 0; d < DAYS; d++) {
     const topic = topics[d % topics.length];
     const rng = rngFrom(`${level}:lesson:${d}`);
-    const questions = genDistinct(() => GEN[topic.key](rng, ctx), 3);
+    const questions = genDistinct(() => GEN[topic.key](rng, ctx, topic), 3);
     lessons.push({ title: topic.title, explanation: topic.explanation, questions });
   }
   // The written A1–C2 syllabi take the first course days; later days keep

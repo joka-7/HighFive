@@ -60,15 +60,67 @@ export const IRREGULAR_PAST = {
   spread: "spread", stand: "stood", steal: "stole", stick: "stuck", strike: "struck", swim: "swam",
   swing: "swung", tear: "tore", throw: "threw", wake: "woke", wear: "wore", lay: "laid",
   misunderstand: "misunderstood", overhear: "overheard", withdraw: "withdrew", flee: "fled", kneel: "knelt",
-  spin: "spun", broadcast: "broadcast",
+  spin: "spun", broadcast: "broadcast", uphold: "upheld", partake: "partook", withhold: "withheld",
 };
 
-const LATIN_PLURALS = { phenomenon: "phenomena", criterion: "criteria" };
+const UNUSUAL_PLURALS = {
+  phenomenon: "phenomena", criterion: "criteria", crisis: "crises", hypothesis: "hypotheses", thesis: "theses",
+  antithesis: "antitheses", shelf: "shelves", bookshelf: "bookshelves", half: "halves", life: "lives",
+  loaf: "loaves", thief: "thieves", wife: "wives", person: "people",
+};
 
 const PLURAL_ONLY = new Set(["clothes", "glasses", "goods", "headphones", "jeans", "news", "pants", "scissors", "shorts", "stairs", "sunglasses"]);
 
+// Taught nouns that have no natural plural, so "advices" must never be offered as an option.
+const UNCOUNTABLE = new Set(
+  `acclaim accommodation acrimony acumen advertising advice agriculture alacrity alcohol altruism anarchy anger animosity
+  antipathy apathy aplomb approbation ardor assistance athletics austerity autumn avarice bacon baggage baseball basketball badminton
+  beef behavior benevolence bigotry biology blood boredom bravado bread brevity broccoli bureaucracy butter cacophony camaraderie
+  camping candor care cash cattle censorship certainty chagrin charisma charm chaos chemistry chess chocolate clemency climbing
+  clothing coal cogency coke comfort commerce compassion compensation complicity conformity confusion consent consternation
+  consumption contempt continuity cooking cooperation corn cotton countryside courage creativity credibility credulity curiosity
+  currency cycling cynicism damage dancing danger darkness daylight decadence decorum deference democracy depression destruction
+  deterioration devotion dignity diligence diplomacy disdain dismay dissent dissonance diversity dogma dominance drama duplicity dust
+  earth east education effrontery efficacy efficiency electricity eloquence eminence empathy emphasis endurance enjoyment enmity
+  ennui entertainment enthusiasm environment equanimity equipment equity erosion espionage essence evidence evolution excitement
+  exercise expertise exploitation faith fame farming fast fatigue fear feedback fervency fervor fidelity finesse fire fishing fish
+  fitness flair flour flu fog food forbearance foresight fortitude freedom friction frost fruition fun furniture futility
+  gambling garbage gardening garlic gas generosity geography gist gold golf government grammar grass gravitas grief ground growth
+  guilt gymnastics hair handwriting happiness hardware harmony haste health hearing heat heating hegemony heritage hesitation hiking
+  hindsight history hockey homework honesty honey horror hospitality hostility hubris humor hunger hunting hygiene
+  hypocrisy ice ignorance imagination immigration immunity importance income independence inertia inflation information
+  infrastructure ingenuity iniquity injustice ink insolence insurance integrity intelligence internet intuition jam jargon jazz
+  jewelry jogging journalism joy juice justice kinship laughter lassitude largesse leather legislation legitimacy leisure
+  lettuce leverage levity lightning literacy loneliness luck luggage lunchtime luxury lyrics magic mail make-up malaise malice
+  marriage math mathematics means meat mediocrity melancholy mercy merchandise mettle midnight milk minutiae misery mobility momentum
+  money monopoly morale motion mud music mustard mythology naivete nature navigation neglect news nonchalance noon north nostalgia
+  nutrition oblivion obloquy obscurity offspring oil opprobrium opportunism oppression optimism originality orthodoxy pageantry panic
+  parlance participation pasta patience patronage paucity peace penchant people pepper perfidy perfume permission perseverance
+  personnel persuasion philanthropy photography pity planning pleasure plenty plethora pluralism polish politics pollution
+  popcorn popularity populace pork practice prestige pride privacy probity production proficiency progress pronunciation
+  protection provenance prowess proximity psychology punctuation racism rain rancor recognition reconciliation recreation
+  recourse rectitude recycling rehabilitation relaxation relevance reliance relief religion remorse research resilience respite
+  restraint retribution revenge rhetoric rice rigor rugby safety sagacity sailing salmon salt sanctity sand scarcity scenery
+  schoolwork scrutiny seafood sense serendipity sheep shampoo shipping shopping shrimp sightseeing silence silver simplicity
+  singing skateboarding skating skepticism skiing slang snow snowboarding soap soccer society software solace solidarity solitude
+  south sovereignty spaghetti speculation spelling spinach spite sport squalor stability staff stagnation statistics steam
+  storage strength stuff success sugar sunlight sunrise sunset sunshine supper supremacy surfing surveillance sustenance swimming
+  sympathy synergy tea teamwork technology tennis terrorism thirst thunder time timing toast toothpaste torpor tourism traffic
+  training transport trepidation trivia trouble truth tumult turmoil tyranny umbrage unrest upbringing veracity verisimilitude
+  viability vigilance violence vitality vitriol vocabulary volleyball volume vulnerability walking wariness weather
+  welfare west wheat wilderness wildlife wind wisdom wool worship wrath writing yoga yogurt youth zeal`.split(/\s+/),
+);
+
+/** Whether `word` can take the ending `kind` (see `applyInflection`) and still be English a learner should see. */
+export function canInflect(kind, word, partOfSpeech) {
+  if (!kind) return true;
+  if (partOfSpeech === "verb") return !word.includes(" ");
+  if (partOfSpeech === "noun") return !UNCOUNTABLE.has(word.split(" ").at(-1)) && !/^[A-Z]/.test(word);
+  return true;
+}
+
 // Longer verbs that double their last letter; short consonant-vowel-consonant ones follow the rule below.
-const DOUBLING = new Set(["admit", "begin", "commit", "control", "demur", "deter", "embed", "extol", "incur", "occur", "permit", "prefer", "refer", "regret", "transfer", "transmit", "underpin"]);
+const DOUBLING = new Set(["abet", "admit", "begin", "commit", "compel", "concur", "confer", "control", "defer", "demur", "deter", "dispel", "eavesdrop", "embed", "extol", "incur", "infer", "occur", "permit", "prefer", "propel", "refer", "regret", "remit", "repel", "sidestep", "submit", "transfer", "transmit", "underpin"]);
 
 const doubled = (word) =>
   DOUBLING.has(word) || /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(word) ? `${word}${word.at(-1)}` : word;
@@ -84,7 +136,7 @@ export function applyInflection(kind, word, irregularPlurals = []) {
   if (kind === "s" || kind === "es" || kind === "ies") {
     const irregular = irregularPlurals.find((p) => p.sg === word);
     if (irregular) return irregular.pl;
-    if (Object.hasOwn(LATIN_PLURALS, word)) return LATIN_PLURALS[word];
+    if (Object.hasOwn(UNUSUAL_PLURALS, word)) return UNUSUAL_PLURALS[word];
     if (PLURAL_ONLY.has(word)) return word;
     if (word.endsWith("man") && word !== "human") return `${word.slice(0, -3)}men`;
     if (consonantY) return `${word.slice(0, -1)}ies`;

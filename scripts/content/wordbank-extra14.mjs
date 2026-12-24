@@ -65,7 +65,7 @@ export const MORE_WORDS14 = {
     { word: "racket", partOfSpeech: "noun", definition: "מחבט (טניס)", example: "I need a new tennis racket.", exampleHe: "אני צריך מחבט טניס חדש.", translation: "מחבט" },
     { word: "raincoat", partOfSpeech: "noun", definition: "מעיל גשם", example: "Take your raincoat, it's raining.", exampleHe: "קחי את מעיל הגשם, יורד גשם.", translation: "מעיל גשם" },
     { word: "raise", partOfSpeech: "verb", definition: "להרים", example: "Raise your hand if you know the answer.", exampleHe: "הרם יד אם אתה יודע את התשובה.", translation: "להרים" },
-    { word: "rather", partOfSpeech: "adverb", definition: "די, או מעדיף (would rather)", example: "I'd rather stay at home tonight.", exampleHe: "אני מעדיף להישאר בבית הערב.", translation: "די, מעדיף" },
+    { word: "rather", partOfSpeech: "adverb", definition: "די, או מעדיף (would rather)", example: "I'd rather stay at home tonight.", exampleHe: "אני מעדיף להישאר בבית הערב.", translation: "די; (would rather) להעדיף" },
     { word: "reach", partOfSpeech: "verb", definition: "להגיע, להושיט יד ולהגיע", example: "I can't reach the top shelf.", exampleHe: "אני לא מגיע למדף העליון.", translation: "להגיע" },
     { word: "receive", partOfSpeech: "verb", definition: "לקבל", example: "Did you receive my message?", exampleHe: "קיבלת את ההודעה שלי?", translation: "לקבל" },
     { word: "recently", partOfSpeech: "adverb", definition: "לאחרונה", example: "I recently started learning guitar.", exampleHe: "לאחרונה התחלתי ללמוד גיטרה.", translation: "לאחרונה" },
