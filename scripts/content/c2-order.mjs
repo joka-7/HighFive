@@ -13,7 +13,7 @@ export const C2_ORDER = [
   {
     theme: "Verbs 2",
     themeHe: "פעלים 2",
-    words: ["expunge", "forestall", "garner", "gravitate", "harangue", "ingratiate", "languish", "lambast", "loathe", "malign", "mollify", "palliate", "pander", "perpetrate", "proscribe", "propitiate", "recant", "redress", "remonstrate", "resuscitate", "revile", "satiate", "transgress", "truncate", "whet", "wrest", "abet", "accost", "adulterate", "alienate", "allay", "apportion", "chastise", "deluge", "dissuade", "ensnare", "impugn", "inculcate", "mar", "pillage", "begrudge", "bewilder", "brandish", "castrate", "chafe", "cleave", "cull", "daunt", "deign", "disgorge", "embellish", "encumber", "entreat", "expound", "fathom", "heed", "implore", "lacerate", "loiter", "malinger", "muse", "peruse", "pervert", "rejuvenate", "reproach", "shun", "stem", "trivialize", "underscore", "usher", "winnow", "writhe"],
+    words: ["expunge", "forestall", "garner", "gravitate", "harangue", "ingratiate", "languish", "lambast", "loathe", "malign", "mollify", "palliate", "pander", "perpetrate", "proscribe", "propitiate", "recant", "redress", "remonstrate", "resuscitate", "revile", "satiate", "transgress", "truncate", "whet", "wrest", "abet", "accost", "adulterate", "alienate", "allay", "apportion", "chastise", "deluge", "dissuade", "ensnare", "impugn", "inculcate", "mar", "pillage", "begrudge", "bewilder", "brandish", "vitiate", "chafe", "cleave", "cull", "daunt", "deign", "disgorge", "embellish", "encumber", "entreat", "expound", "fathom", "heed", "implore", "lacerate", "loiter", "malinger", "muse", "peruse", "pervert", "rejuvenate", "reproach", "shun", "stem", "trivialize", "underscore", "usher", "winnow", "writhe"],
   },
   {
     theme: "Adjectives 1",

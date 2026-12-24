@@ -64,7 +64,7 @@ export const C2_GRAMMAR = [
     [
       gap("In the novel, the hero ___ the city in the morning and never returns.", ["leaves", "left", "has left", "is leaving"], 0, "הווה סיפורי בסקירת ספר: הווה פשוט."),
       gap("She ___ always telling us what to do!", ["is", "does", "has", "was"], 0, "is always telling: ביקורת בהווה ממושך."),
-      gap("Prices ___ so sharply that many families can't cope.", ["have increased", "increased", "increase", "were increasing"], 0, "תוצאה שחשובה עכשיו: הווה מושלם."),
+      gap("Prices ___ so sharply that many families can't cope.", ["have increased", "had increased", "increase", "were increasing"], 0, "תוצאה שחשובה עכשיו: הווה מושלם."),
     ],
   ),
   lesson(
@@ -301,7 +301,7 @@ export const C2_GRAMMAR = [
     "Given and new information (ישן וחדש)",
     "משפט בנוי מידע ידוע בהתחלה ומידע חדש בסוף: We bought a house. The house has a large garden. בסוף המשפט שמים את המידע החשוב והארוך.",
     [
-      pick("Which sentence puts the new information at the end?", "איזה משפט שם את החדש בסוף?", ["My neighbor owns a dog that never stops barking.", "A dog that never stops barking is owned by my neighbor.", "Owns a neighbor my dog.", "The dog is my neighbor's that never barks."], 0, "הידוע בהתחלה."),
+      pick("We know the neighbor. Which sentence puts the new information at the end?", "אנחנו מכירים את השכן. איזה משפט שם את החדש בסוף?", ["My neighbor owns a dog that never stops barking.", "A dog that never stops barking is owned by my neighbor.", "Owns a neighbor my dog.", "The dog is my neighbor's that never barks."], 0, "השכן ידוע ולכן הוא בהתחלה, והחדש בסוף."),
       gap("She bought a car. ___ car was very old.", ["The", "A", "An", "Some"], 0, "ידוע: the."),
       gap("There ___ a problem with the plan.", ["is", "are", "have", "does"], 0, "מציגים מידע חדש עם there."),
     ],
@@ -430,7 +430,7 @@ export const C2_GRAMMAR = [
     "From verbs to nouns (מפועל לשם עצם)",
     "בכתיבה רשמית הופכים פעולה לשם עצם: They decided quickly becomes Their quick decision. לדוגמה decide הופך ל-decision ו-arrive הופך ל-arrival. The government banned smoking, and the ban caused anger.",
     [
-      gap("The ___ of the new rule caused anger.", ["arrival", "arrive", "arrived", "arriving to"], 0, "שם עצם אחרי the."),
+      gap("The ___ of the new rule caused anger.", ["announcement", "announce", "announced", "announcing to"], 0, "שם עצם אחרי the."),
       gap("Her quick ___ surprised everyone.", ["decision", "decide", "decided", "deciding"], 0, "תואר + שם עצם."),
       gap("The ___ of the building took two years.", ["construction", "construct", "constructing", "constructs"], 0, "שם עצם של construct."),
     ],
@@ -754,7 +754,7 @@ export const C2_GRAMMAR = [
     [
       gap("He ___ that he had ever seen it.", ["denied", "advised", "reminded", "asked"], 0, "denied that."),
       gap("She ___ that the plan was unfair.", ["argued", "ordered", "allowed", "forgot"], 0, "argued that."),
-      gap("They ___ that they had made a mistake.", ["admitted", "refused", "promised to", "suggested"], 0, "admitted that."),
+      gap("They ___ that they had made a mistake.", ["admitted", "refused", "promised to", "wanted"], 0, "admitted that."),
     ],
   ),
   lesson(
@@ -918,7 +918,7 @@ export const C2_GRAMMAR = [
     "בחלק מהפעלים אפשר לשים את המושא באמצע: turn the light off או turn off the light. עם כינוי חובה באמצע: turn it off. בחלק אי אפשר: look after the children, look after them.",
     [
       gap("Please turn ___ off.", ["it", "off it", "of it", "the it"], 0, "כינוי באמצע."),
-      gap("She looks ___ her grandmother.", ["after", "up", "out", "on to"], 0, "look after."),
+      gap("She looks ___ her little brother while their mother works.", ["after", "by", "of", "in to"], 0, "look after."),
       gap("He put ___ on.", ["it", "on it", "up it", "off it"], 0, "put it on."),
     ],
   ),
@@ -1019,7 +1019,7 @@ export const C2_GRAMMAR = [
     "מחזור: מילים רשמיות, קיצורים, נימוס וטון. לפני שכותבים שאלו: מי הקורא ומה המטרה?",
     [
       pick("Which word is more formal than 'buy'?", "איזו מילה רשמית מ-buy?", ["purchase", "get", "pick up", "grab"], 0, "purchase."),
-      gap("___ you mind closing the door?", ["Would", "Do", "Are", "Will to"], 0, "Would you mind."),
+      gap("___ you mind closing the door?", ["Would", "Can", "Are", "Will to"], 0, "Would you mind."),
       gap("We ___ to announce a new plan.", ["are pleased", "pleased", "are pleasing", "please"], 0, "are pleased to."),
     ],
   ),
