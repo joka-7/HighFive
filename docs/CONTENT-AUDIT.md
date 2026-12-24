@@ -104,7 +104,7 @@ A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per l
 | B1 | 1069 | 1.7× | 221 | 1878 | 365 / 365 | 216 / 216 | 216 / 216 | 40 / 42 |
 | B2 | 1049 | 1.7× | 212 | 1879 | 365 / 365 | 207 / 207 | 206 / 206 | 40 / 42 |
 | C1 | 1030 | 1.8× | 216 | 1792 | 365 / 365 | 207 / 207 | 209 / 209 | 40 / 42 |
-| C2 | 237 | 7.7× | 4 | 696 | 237 / 365 | 30 / 30 | 30 / 30 | 40 / 42 |
+| C2 | 599 | 3× | 124 | 1762 | 365 / 365 | 149 / 149 | 149 / 149 | 40 / 42 |
 
 Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).
 
@@ -119,7 +119,7 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 | B1 | 823 | 197 | 0 | 21 | 28 |
 | B2 | 839 | 120 | 0 | 18 | 72 |
 | C1 | 133 | 229 | 0 | 74 | 594 |
-| C2 | 27 | 10 | 0 | 1 | 199 |
+| C2 | 69 | 26 | 0 | 10 | 494 |
 
 ### A1
 
@@ -154,8 +154,8 @@ Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`)
 ### C2
 
 - **Two or more levels harder:** none
-- **Two or more levels easier:** eloquence (B2)
-- **In neither list:** ubiquitous, paradigm, juxtapose, esoteric, nuance, quintessential, obfuscate, tenuous, salient, anomaly, dichotomy, espouse, pernicious, eschew, sanguine, ameliorate, perfunctory, burgeon, capitulate, equivocal, intransigent, laconic, vicarious, untenable, circumspect, acerbic, acumen, antipathy, cacophony, camaraderie, capricious, clandestine, denigrate, disparate, ebullient, egregious, enigma, erudite, fastidious, garrulous, hegemony, iconoclast, impetuous, ineffable, nadir, panacea, pejorative, pithy, recalcitrant, sycophant, vociferous, abstruse, ennui, obstreperous, recondite, vitriolic, aplomb, apocryphal, bellicose, bombastic, churlish, contrite, effrontery, fatuous, insidious, intractable, mendacious, obdurate, nebulous, ostentatious, placate, precarious, proclivity, quagmire, parsimonious, iniquity, lugubrious, auspicious, banal, candour, cursory, dearth, debacle, decorum, deference, diatribe, dogmatic, elucidate, enmity, epitome, equanimity, fervent, furtive, galvanize, hackneyed, idyllic, cajole, acrimony, alacrity, anathema, assiduous, bourgeois, bucolic, cantankerous, cognizant, conflagration, denouement, dilettante, disabuse, effusive, enervate, equivocate, extol, facetious, fortuitous, grandiloquent, abscond, acclaim, adroit, affluent, aggrieved, ascetic, aspersion, avarice, bane, beleaguered, blithe, callow, connive, decorous, dogma, duplicity, epiphany, exonerate, expedient, abrogate, adumbrate, arrogate, castigate, coalesce, excoriate, expiate, foment, gainsay, inveigh, obviate, promulgate, repudiate, vacillate, abstemious, diaphanous, grandiose, inimical, insipid, mercurial, munificent, perspicacious, pusillanimous, querulous, sanctimonious, truculent, turgid, vapid, approbation, asperity, calumny, chicanery, obloquy, opprobrium, pariah, penchant, perfidy, platitude, rectitude, sagacity, veracity, zeal, aphorism, apotheosis, assail, beguile, bulwark, catharsis, chagrin, charlatan, conflate, conundrum, convivial, countenance, deleterious, demur, desultory, dissonance, draconian, endemic, evanescent, germane, gravitas, hubris
+- **Two or more levels easier:** bewilder (B2), heed (A1), muse (B2), stem (B1), usher (B2), temperate (B2), eloquence (B2), benevolence (B2), diligence (B1), haven (B1)
+- **In neither list:** juxtapose, obfuscate, espouse, eschew, ameliorate, burgeon, capitulate, denigrate, placate, elucidate, galvanize, cajole, disabuse, enervate, equivocate, extol, abscond, connive, exonerate, abrogate, adumbrate, arrogate, castigate, coalesce, excoriate, expiate, foment, gainsay, inveigh, obviate, promulgate, repudiate, vacillate, assail, beguile, conflate, countenance, demur, abdicate, adjudicate, aggrandize, annihilate, arraign, attenuate, belittle, consecrate, contravene, corroborate, efface, encapsulate, enunciate, exculpate, exhort, expunge, forestall, garner, harangue, languish, lambast, loathe, malign, mollify, palliate, pander, perpetrate, propitiate, recant, redress, satiate, transgress, truncate, whet, wrest, abet, accost, allay, apportion, chastise, deluge, dissuade, ensnare, impugn, inculcate, mar, pillage, begrudge, vitiate, chafe, cleave, deign, disgorge, embellish, entreat, expound, fathom, implore, lacerate, malinger, peruse, pervert, rejuvenate, shun, trivialize, underscore, winnow, writhe, ubiquitous, esoteric, quintessential, tenuous, salient, pernicious, sanguine, perfunctory, equivocal, intransigent, laconic, vicarious, untenable, circumspect, acerbic, capricious, clandestine, disparate, ebullient, egregious, erudite, fastidious, garrulous, impetuous, ineffable, pejorative, pithy, recalcitrant, vociferous, abstruse, obstreperous, recondite, vitriolic, apocryphal, bellicose, bombastic, churlish, contrite, fatuous, insidious, intractable, mendacious, obdurate, nebulous, ostentatious, precarious, parsimonious, lugubrious, auspicious, banal, cursory, dogmatic, fervent, furtive, hackneyed, idyllic, assiduous, bourgeois, bucolic, cantankerous, cognizant, effusive, facetious, fortuitous, grandiloquent, adroit, affluent, aggrieved, ascetic, beleaguered, blithe, callow, decorous, expedient, abstemious, diaphanous, grandiose, inimical, insipid, mercurial, munificent, perspicacious, pusillanimous, querulous, sanctimonious, truculent, turgid, vapid, convivial, deleterious, desultory, draconian, endemic, evanescent, germane, anachronistic, audacious, beneficent, censorious, circuitous, cloying, corpulent, craven, dauntless, deferential, dilatory, disingenuous, efficacious, equanimous, fecund, felicitous, feral, fickle, florid, guileless, hedonistic, immutable, impassive, impecunious, implacable, importunate, impudent, inane, intrepid, inveterate, irascible, lackadaisical, licentious, limpid, loquacious, meretricious, morose, nefarious, obsequious, pallid, pellucid, penurious, petulant, phlegmatic, plaintive, pliant, prescient, prodigal, prolix, propitious, puerile, pugnacious, quixotic, redolent, sagacious, salubrious, sardonic, scurrilous, sedulous, servile, soporific, stoic, strident, sycophantic, torpid, tractable, unctuous, venal, vexatious, wanton, wily, mawkish, noxious, paltry, peremptory, polemical, pompous, portentous, pretentious, prodigious, profligate, pungent, rancid, raucous, reverent, scant, sheepish, slovenly, staid, sullen, tangential, trite, undulating, veracious, vindictive, virulent, waspish, winsome, xenophobic, ineluctably, vicariously, perfunctorily, stridently, ruthlessly, assiduously, ardently, stoically, obliquely, cursorily, grudgingly, unabashedly, pointedly, forthwith, heretofore, ostentatiously, sporadically, tangibly, ubiquitously, vehemently, wholeheartedly, apathetically, paradigm, nuance, anomaly, dichotomy, acumen, antipathy, cacophony, camaraderie, enigma, hegemony, iconoclast, nadir, panacea, sycophant, ennui, aplomb, effrontery, proclivity, quagmire, iniquity, candour, dearth, debacle, decorum, deference, diatribe, enmity, epitome, equanimity, acrimony, alacrity, anathema, conflagration, denouement, dilettante, acclaim, aspersion, avarice, bane, dogma, duplicity, epiphany, approbation, asperity, calumny, chicanery, obloquy, opprobrium, pariah, penchant, perfidy, platitude, rectitude, sagacity, veracity, zeal, aphorism, apotheosis, bulwark, catharsis, chagrin, charlatan, conundrum, dissonance, gravitas, hubris, animosity, aversion, bigotry, bravado, candor, caprice, cogency, complicity, credulity, fervor, fortitude, futility, gist, guise, idyll, insolence, largesse, levity, malaise, mettle, misnomer, nemesis, nonchalance, oblivion, obscurity, paragon, paucity, plethora, polemic, probity, provenance, rancor, reverie, rigor, serendipity, sinecure, solace, squalor, subterfuge, tenet, tirade, torpor, travesty, vagary, vestige, vicissitude, vitriol, adage, bastion, behemoth, cabal, cognoscenti, doyen, dross, fiat, foible, harbinger, hiatus, juggernaut, lacuna, leitmotif, modicum, oeuvre, parlance, pecuniary, raconteur, sobriquet, stalemate, veneer, zeitgeist, umbrage, abyss, allure, bedlam, boon, cadence, chasm, conclave, cornucopia, demeanor, fanfare, fervency, gamut, hallmark, heyday, inkling, linchpin, mainstay, mantle, mire, naivete, onslaught, pageantry, pittance, precept, purview, retinue, scourge, skepticism, surfeit, tapestry, tribulation, trepidation, vendetta, vigil, wrath
 
 
 ## Hand-written passages
@@ -169,7 +169,7 @@ All hand-written readings and listening transcripts, shown or not. "Above level"
 | B1 | 432 | 12.8 | 1% | 1.1% |
 | B2 | 413 | 14 | 0.2% | 1.8% |
 | C1 | 416 | 15.2 | 0.1% | 2.3% |
-| C2 | 60 | 17.9 | 0% | 6.4% |
+| C2 | 298 | 14.9 | 0% | 2.8% |
 
 ## Words above the learner's level
 
@@ -207,12 +207,12 @@ Every sentence a learner sees, checked word by word: a word counts when the list
 | C1 | reading | 572 | 5 | allotments (1), automating (1), echo (1), paradoxically (1), practitioners (1) |
 | C1 | listening | 574 | 4 | automate (1), automated (1), chronology (1), curator (1), scroll (1) |
 | C1 | speaking | 1793 | 0 | none |
-| C2 | word example | 237 | 0 | none |
+| C2 | word example | 599 | 0 | none |
 | C2 | daily quiz | 1825 | 0 | none |
-| C2 | grammar question | 1004 | 0 | none |
-| C2 | reading | 395 | 0 | none |
-| C2 | listening | 395 | 0 | none |
-| C2 | speaking | 277 | 0 | none |
+| C2 | grammar question | 1049 | 0 | none |
+| C2 | reading | 514 | 0 | none |
+| C2 | listening | 514 | 0 | none |
+| C2 | speaking | 1060 | 0 | none |
 
 ## Words taught at more than one level
 
@@ -284,7 +284,7 @@ Words whose definition only repeats the translation. Quiz explanations leave the
 | B1 | 115 |
 | B2 | 69 |
 | C1 | 142 |
-| C2 | 4 |
+| C2 | 69 |
 
 ## Rules CI enforces
 

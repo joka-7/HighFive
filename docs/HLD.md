@@ -311,6 +311,13 @@ The C1 readings and listenings are `scripts/content/passages-extra30.mjs` to `pa
 (207 readings and 209 listenings, one list per round, wired into `READING_ROUNDS` and
 `LISTENING_ROUNDS` in `generate-content.mjs`).
 
+C2 is the top level. `scripts/content/wordbank-extra30.mjs` to `wordbank-extra33.mjs` add 362 C2 words
+(599 in total), so the C2 course runs 120 days in the order of `scripts/content/c2-order.mjs`.
+The C2 grammar syllabus (`c2-grammar.mjs`, 24 weeks of five lessons) and the 120 speaking rounds
+(`c2-speaking.mjs`) use only words a C2 learner knows (`check-curated.mjs C2 --lessons`).
+The C2 readings and listenings are `passages-extra39.mjs` to `passages-extra43.mjs` (119 readings
+and 119 listenings). C2 has no level test, since there is no level above it.
+
 A1, A2, B1, B2 and C1 end with a level test (`screens/LevelTest.tsx`, reached from the progress screen):
 20 questions written by `buildLevelTest` in `scripts/generate-content.mjs` into
 `offline/level-test.json`, 12 grammar questions spread over the written syllabus and 8 word
