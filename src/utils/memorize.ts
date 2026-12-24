@@ -28,6 +28,33 @@ function shuffle<T>(rng: () => number, arr: T[]): T[] {
   return a;
 }
 
+/** A Hebrew translation can list several meanings, with a clarifying note in brackets. */
+function meanings(translation: string): string[] {
+  return translation
+    .replace(/\(.*?\)/g, "")
+    .split(/[,;/]/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+/**
+ * Three words to offer beside `answer`. None shares a meaning with it or with
+ * another pick, which would make a second option right; a list full of
+ * synonyms therefore yields fewer than three.
+ */
+function pickDistractors(rng: () => number, words: GemWord[], answer: GemWord): GemWord[] {
+  const used = new Set(meanings(answer.translation));
+  const picked: GemWord[] = [];
+  for (const candidate of shuffle(rng, words)) {
+    const own = meanings(candidate.translation);
+    if (candidate.word === answer.word || own.some((m) => used.has(m))) continue;
+    own.forEach((m) => used.add(m));
+    picked.push(candidate);
+    if (picked.length === 3) break;
+  }
+  return picked;
+}
+
 /**
  * Build the memorization quiz over `words`. Returns an empty list when there
  * aren't enough distinct words to make a fair 4-option question.
@@ -44,10 +71,7 @@ export function buildMemorizationQuiz(words: GemWord[], seed: number): GemQuesti
     const toHebrew = i % 2 === 0;
     const side = (x: GemWord) => (toHebrew ? x.translation : x.word);
     const correct = side(w);
-    const distractors = shuffle(
-      rng,
-      usable.filter((o) => side(o) !== correct),
-    ).slice(0, 3);
+    const distractors = pickDistractors(rng, usable, w);
     const options = shuffle(rng, [correct, ...distractors.map(side)]);
 
     return {
