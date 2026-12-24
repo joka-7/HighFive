@@ -62,7 +62,7 @@ import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
 import { GRAMMAR_2026, GRAMMAR_2026_RULES, SKILL_QUIZ_2026 } from "./content/exercises-2026.mjs";
 import { applyInflection, blankWordInText, canInflect, wordFormInText } from "./content-text.mjs";
-import { translationsShareMeaning } from "./content-audit.mjs";
+import { translationsShareMeaning } from "./content-rules.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";

@@ -1,35 +1,27 @@
 import { describe, expect, it } from "vitest";
 import {
-  BEGIN_MARKER,
-  END_MARKER,
   aboveLevelWords,
   buildIrregulars,
+  britishEverydayWords,
   britishSpellings,
   capitalizationIssues,
   cefrLevelOf,
   clozeMisfits,
   contentOverlap,
-  crossLevelDuplicates,
   exampleHasWord,
   fragmentExamples,
   incompleteWords,
   lemmaCandidates,
-  levelFit,
   namesIn,
   overlappingDays,
   overlappingDistractors,
   mergeCefrIndexes,
   parseCefrCsv,
-  passageStats,
-  renderReport,
-  repetition,
-  replaceGenerated,
-  tautologicalWords,
   tokenize,
   translationsShareMeaning,
   violations,
   withOverrides,
-} from "./content-audit.mjs";
+} from "./content-rules.mjs";
 
 const irregulars = buildIrregulars(
   [
@@ -49,7 +41,7 @@ const cefr = new Map([
   ["mitigate", "C1"],
 ]);
 
-describe("content-audit", () => {
+describe("content-rules", () => {
   describe("parseCefrCsv", () => {
     it.each([
       { name: "reads headword and level, skipping the header", csv: "headword,pos,CEFR\nhouse,noun,A1", expected: [["house", "A1"]] },
@@ -143,20 +135,6 @@ describe("content-audit", () => {
     });
   });
 
-  describe("levelFit", () => {
-    it("sorts words into same, one off, two or more harder or easier, and unlisted", () => {
-      const fit = levelFit(["study", "go", "mitigate", "zyx", "reveal"], "B1", cefr, irregulars);
-
-      expect(fit).toEqual({
-        same: 0,
-        near: 2,
-        harder: [{ word: "mitigate", ref: "C1" }],
-        easier: [{ word: "go", ref: "A1" }],
-        unlisted: ["zyx"],
-      });
-    });
-  });
-
   describe("withOverrides", () => {
     it("replaces a listed level and leaves the original index untouched", () => {
       const merged = withOverrides(cefr, { mitigate: "B2", brandnew: "A2" });
@@ -190,30 +168,6 @@ describe("content-audit", () => {
     });
   });
 
-  describe("passageStats", () => {
-    it.each([
-      {
-        name: "counts sentences, tokens above the level and tokens no list has",
-        texts: ["Children go. We mitigate zyx."],
-        expected: { passages: 1, avgSentenceWords: 2.5, abovePct: 20, unlistedPct: 40 },
-      },
-      { name: "reports zeros for no passages", texts: [], expected: { passages: 0, avgSentenceWords: 0, abovePct: 0, unlistedPct: 0 } },
-    ])("$name", ({ texts, expected }) => {
-      expect(passageStats(texts, "A2", cefr, irregulars)).toEqual(expected);
-    });
-  });
-
-  describe("crossLevelDuplicates", () => {
-    it("lists words taught at two or more levels, in word order, ignoring case and repeats within a level", () => {
-      const duplicates = crossLevelDuplicates({ A1: ["book", "Cook", "book"], A2: ["cook", "book"], B1: ["goal"] });
-
-      expect(duplicates).toEqual([
-        { word: "book", levels: ["A1", "A2"] },
-        { word: "cook", levels: ["A1", "A2"] },
-      ]);
-    });
-  });
-
   describe("incompleteWords", () => {
     it("names the empty fields of each incomplete entry and skips complete ones", () => {
       const complete = { word: "a", partOfSpeech: "n", definition: "d", example: "e", translation: "t" };
@@ -221,89 +175,6 @@ describe("content-audit", () => {
       expect(incompleteWords([complete, { ...complete, word: "b", example: " ", translation: "" }])).toEqual([
         { word: "b", missing: ["example", "translation"] },
       ]);
-    });
-  });
-
-  describe("repetition", () => {
-    it.each([
-      { items: ["a", "b", "a", "a"], expected: { total: 4, unique: 2, perItem: 2 } },
-      { items: [], expected: { total: 0, unique: 0, perItem: 0 } },
-    ])("summarises $items", ({ items, expected }) => {
-      expect(repetition(items)).toEqual(expected);
-    });
-  });
-
-  const level = (overrides = {}) => ({
-    level: "A1",
-    words: { total: 10, unique: 5, perItem: 2 },
-    grammarTopics: 3,
-    quizQuestions: { total: 10, unique: 8, perItem: 1.3 },
-    dailyReadings: { total: 10, unique: 10, perItem: 1 },
-    handWritten: {
-      readings: { written: 2, shown: 1, hidden: ["Reading: Lost"] },
-      listenings: { written: 1, shown: 1, hidden: [] },
-      speaking: { written: 4, shown: 4 },
-    },
-    fit: { same: 3, near: 1, harder: [], easier: [], unlisted: ["zyx"] },
-    passages: { passages: 3, avgSentenceWords: 6, abovePct: 1, unlistedPct: 2 },
-    incomplete: [],
-    examplesMissingWord: [],
-    aboveLevel: { byKind: [], items: [] },
-    ...overrides,
-  });
-
-  describe("violations", () => {
-    it.each([
-      { name: "is empty when every rule holds", levels: [level()], expected: [] },
-      {
-        name: "names each incomplete entry and each example without its word",
-        levels: [
-          level({
-            incomplete: [{ word: "b", missing: ["example"] }],
-            examplesMissingWord: [{ word: "cat", example: "The car is red." }],
-          }),
-        ],
-        expected: ['A1 "b": missing example', 'A1 "cat": example does not use the word: The car is red.'],
-      },
-      {
-        name: "names each sentence above the level at A1 and A2",
-        levels: [level({ aboveLevel: { byKind: [], items: [{ kind: "reading", text: "We study…", words: ["study"] }] } })],
-        expected: ['A1 reading: "We study…" uses words above A1: study'],
-      },
-      {
-        name: "reports sentences above the level from B1 up without failing CI",
-        levels: [level({ level: "B1", aboveLevel: { byKind: [], items: [{ kind: "reading", text: "We mitigate…", words: ["mitigate"] }] } })],
-        expected: [],
-      },
-    ])("$name", ({ levels, expected }) => {
-      expect(violations({ levels, duplicates: [] })).toEqual(expected);
-    });
-  });
-
-  describe("renderReport", () => {
-    it.each([
-      { name: "says the CI rules pass", levels: [level()], expected: "All pass." },
-      {
-        name: "lists each CI rule that breaks",
-        levels: [level({ incomplete: [{ word: "b", missing: ["example"] }] })],
-        expected: '- A1 "b": missing example',
-      },
-    ])("$name", ({ levels, expected }) => {
-      const report = renderReport({ levels, duplicates: [] });
-
-      expect(report.slice(report.indexOf("## Rules CI enforces"))).toContain(expected);
-    });
-  });
-
-  describe("replaceGenerated", () => {
-    it("rewrites only the region between the markers", () => {
-      const document = `# Title\nProse.\n${BEGIN_MARKER}\nold\n${END_MARKER}\nAfter.\n`;
-
-      expect(replaceGenerated(document, "new")).toBe(`# Title\nProse.\n${BEGIN_MARKER}\nnew\n${END_MARKER}\nAfter.\n`);
-    });
-
-    it("fails loudly when the markers are missing", () => {
-      expect(() => replaceGenerated("# No markers", "new")).toThrow("markers");
     });
   });
 });
@@ -365,10 +236,8 @@ describe("britishSpellings", () => {
   it.each([
     ["My favourite colour is grey.", ["favourite", "colour", "grey"]],
     ["She realised the neighbours were travelling.", ["realised", "neighbours", "travelling"]],
-    ["We watched a film at the cinema in a flat.", ["film", "cinema", "flat"]],
-    ["We watched a movie at the movie theater in an apartment.", []],
+    ["He used good judgement about the tumour.", ["judgement", "tumour"]],
     ["My favorite color is gray.", []],
-    ["My bike had a flat tire.", []],
     ["She realized the neighbors were traveling and practiced math.", []],
     ["That is realistic and an analysis.", []],
   ])("checks %s", (text, expected) => {
@@ -376,23 +245,25 @@ describe("britishSpellings", () => {
   });
 });
 
+describe("britishEverydayWords", () => {
+  it.each([
+    ["We watched a film at the cinema in a flat.", ["film", "cinema", "flat"]],
+    ["We watched a movie at the movie theater in an apartment.", []],
+    ["My bike had a flat tire.", []],
+  ])("checks %s", (text, expected) => {
+    expect(britishEverydayWords(text)).toEqual(expected);
+  });
+});
+
 describe("fragmentExamples", () => {
   it.each([
     ["a two-word fragment", { word: "friday", example: "On Friday." }, 1],
     ["a short full sentence", { word: "friday", example: "We swim on Friday." }, 0],
+    ["a phrase without end punctuation", { word: "friday", example: "Dinner on Friday" }, 1],
+    ["a phrase without a capital", { word: "friday", example: "dinner on Friday." }, 1],
     ["a missing example", { word: "friday" }, 1],
   ])("checks %s", (_label, entry, expected) => {
     expect(fragmentExamples([entry])).toHaveLength(expected);
-  });
-});
-
-describe("tautologicalWords", () => {
-  it("lists words whose definition repeats the translation", () => {
-    const entries = [
-      { word: "dad", definition: "אבא.", translation: "אבא" },
-      { word: "kid", definition: "ילד בדיבור", translation: "ילד" },
-    ];
-    expect(tautologicalWords(entries)).toEqual(["dad"]);
   });
 });
 
@@ -426,14 +297,59 @@ describe("exampleHasWord and lemmaCandidates spelling rules", () => {
   });
 });
 
-describe("violations quality rules", () => {
-  const quality = { britishSpelling: [], clozeMisfits: [], overlappingDistractors: [], capitalization: [], fragments: [], tautologies: [], overlappingDays: [] };
-  const level = (name, q) => ({ level: name, incomplete: [], examplesMissingWord: [], aboveLevel: { items: [] }, quality: { ...quality, ...q } });
+describe("violations", () => {
+  const cleanQuality = { britishSpelling: [], britishWords: [], clozeMisfits: [], overlappingDistractors: [], capitalization: [], fragments: [], overlappingDays: [] };
+  const level = (name, { quality = {}, ...problems } = {}) => ({
+    level: name,
+    incomplete: [],
+    examplesMissingWord: [],
+    aboveLevel: [],
+    quality: { ...cleanQuality, ...quality },
+    ...problems,
+  });
 
-  it("fails A1 and A2 on quality problems but only reports them at B1", () => {
-    const found = violations({
-      levels: [level("A1", { capitalization: ['"friday" (Friday)'], overlappingDays: [4] }), level("B1", { capitalization: ["x"] })],
-    });
-    expect(found).toEqual(['A1 wrong capitalization: "friday" (Friday)', "A1 day 4: reading and listening are nearly the same text"]);
+  it.each([
+    { name: "is empty when every rule holds", levels: [level("A1"), level("C2")], expected: [] },
+    {
+      name: "names each incomplete entry and each example without its word",
+      levels: [level("A1", { incomplete: [{ word: "b", missing: ["example"] }], examplesMissingWord: [{ word: "cat", example: "The car is red." }] })],
+      expected: ['A1 "b": missing example', 'A1 "cat": example does not use the word: The car is red.'],
+    },
+    {
+      name: "fails sentences above the level only at A1 and A2",
+      levels: [
+        level("A1", { aboveLevel: [{ kind: "reading", text: "We study…", words: ["study"] }] }),
+        level("B1", { aboveLevel: [{ kind: "reading", text: "We mitigate…", words: ["mitigate"] }] }),
+      ],
+      expected: ['A1 reading: "We study…" uses words above A1: study'],
+    },
+    {
+      name: "fails British words and near-identical passages only at A1 and A2",
+      levels: [level("A1", { quality: { britishWords: ["film"], overlappingDays: [4] } }), level("B1", { quality: { britishWords: ["film"], overlappingDays: [4] } })],
+      expected: ["A1 British word: film", "A1 day 4: reading and listening are nearly the same text"],
+    },
+    {
+      name: "fails question and wording problems at every level",
+      levels: [
+        level("C1", {
+          quality: {
+            britishSpelling: ["rumour"],
+            fragments: ['"x": example is a fragment: y'],
+            clozeMisfits: ["two ___"],
+            overlappingDistractors: ["q"],
+            capitalization: ['"friday" (Friday)'],
+          },
+        }),
+      ],
+      expected: [
+        "C1 British spelling: rumour",
+        'C1 "x": example is a fragment: y',
+        "C1 cloze answer does not fit the blank: two ___",
+        "C1 distractor shares a meaning with the answer: q",
+        'C1 wrong capitalization: "friday" (Friday)',
+      ],
+    },
+  ])("$name", ({ levels, expected }) => {
+    expect(violations(levels)).toEqual(expected);
   });
 });

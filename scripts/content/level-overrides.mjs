@@ -1,7 +1,7 @@
 // The app's own level decisions where CEFR-J 1.5 disagrees with what learners
 // meet at that stage. CEFR-J was built from Japanese learners' course books,
 // so a few basic words come out several levels too high (foot = B1,
-// friendly = B2). Each entry was reviewed by hand; the content audit uses
+// friendly = B2). Each entry was reviewed by hand; the content rules use
 // these levels in place of the list's when it checks sentences.
 
 export const LEVEL_OVERRIDES = {
