@@ -234,7 +234,7 @@ export const MORE_READINGS15 = {
       [
         g("forest", "noun", "מקום עם הרבה עצים", "We walked in the forest.", "יער"),
         g("river", "noun", "מים שזורמים", "The guesthouse is near a river.", "נהר"),
-        g("holiday", "noun", "חופשה", "It was the best vacation.", "חופשה"),
+        g("vacation", "noun", "זמן בלי בית ספר או עבודה", "We went to the north on vacation.", "חופשה"),
       ],
       [
         q("Where did the family stay?", "איפה המשפחה התארחה?", ["In a small guesthouse", "In a big hotel", "In a car", "At a friend's house"], ["בבית הארחה קטן", "במלון גדול", "במכונית", "אצל חבר"], 0, "כתוב 'a small guesthouse'."),
@@ -442,7 +442,7 @@ export const MORE_READINGS15 = {
       "For Purim I decided to dress up as a pirate. My mother made me a red scarf, and my father made me a black hat. At school there was a party, and a boy dressed as a banana made everyone laugh. He was funnier than me, but I did not mind, because I had a great time anyway.",
       "בפורים החלטתי להתחפש לפיראט. אמא שלי הכינה לי צעיף אדום, ואבא שלי הכין לי כובע שחור. בבית הספר הייתה מסיבה, וילד שהתחפש לבננה הצחיק את כולם. הוא היה מצחיק ממני, אבל לא הפריע לי, כי נהניתי בכל מקרה.",
       [
-        g("costume", "noun", "בגדים מיוחדים של דמות", "My costume is red and black.", "תחפושת"),
+        g("dress up", "verb", "ללבוש בגדים מיוחדים", "Children dress up on Purim.", "להתחפש"),
         g("pirate", "noun", "שודד ים", "I dressed up as a pirate.", "פיראט"),
         g("scarf", "noun", "בד על הצוואר", "My mother made me a scarf.", "צעיף"),
       ],

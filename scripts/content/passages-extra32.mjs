@@ -217,7 +217,7 @@ export const MORE_LISTENINGS32 = {
       [["Where did he get books?", "מאין הוא השיג ספרים?", ["The library", "A shop", "A friend", "A market"], ["הספרייה", "חנות", "חבר", "שוק"], "נאמר 'borrowed them from the library'."], ["What is his job today?", "מה עבודתו היום?", ["Writer", "Teacher", "Doctor", "Driver"], ["כותב", "מורה", "רופא", "נהג"], "נאמר 'work as a writer'."]],
     ),
     L(
-      "This evening's concert features an orchestra of young musicians from across the region. The program begins with a short piece by a living composer, followed by a famous symphony. There will be an interval of twenty minutes, during which refreshments will be served in the hall. Please switch off your mobile phones before the music begins.",
+      "This evening's concert features an orchestra of young musicians from across the region. The program begins with a short piece by a living composer, followed by a famous symphony. There will be an interval of twenty minutes, during which refreshments will be served in the hall. Please switch off your cell phones before the music begins.",
       "הקונצרט הערב כולל תזמורת של מוזיקאים צעירים מכל האזור. התוכנית מתחילה ביצירה קצרה של מלחין חי, ואחריה סימפוניה מפורסמת. תהיה הפסקה של עשרים דקות, שבמהלכה יוגשו כיבודים באולם. אנא כבו את הטלפונים הניידים לפני תחילת המוזיקה.",
       [["Who plays tonight?", "מי מנגן הערב?", ["Young musicians", "Old teachers", "A single singer", "Children only"], ["מוזיקאים צעירים", "מורים מבוגרים", "זמר יחיד", "ילדים בלבד"], "נאמר 'young musicians'."], ["How long is the interval?", "כמה זמן ההפסקה?", ["Twenty minutes", "Five minutes", "One hour", "Ten minutes"], ["עשרים דקות", "חמש דקות", "שעה", "עשר דקות"], "נאמר 'twenty minutes'."]],
     ),

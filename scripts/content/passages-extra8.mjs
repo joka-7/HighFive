@@ -50,10 +50,10 @@ export const MORE_READINGS8 = {
       ]),
   ],
   A2: [
-    R("The Power Cut (הפסקת חשמל)",
+    R("The Power Outage (הפסקת חשמל)",
       "Last night the power went out during a storm. The whole house was suddenly dark. We lit some candles and played cards together. Strangely, it became one of the nicest evenings we had had in months.",
       "אתמול בלילה החשמל נפל בזמן סערה. כל הבית נהיה פתאום חשוך. הדלקנו כמה נרות ושיחקנו יחד בקלפים. באופן מוזר, זה הפך לאחד הערבים הכי נעימים שהיו לנו מזה חודשים.",
-      [g("power cut", "noun", "הפסקת חשמל", "A sudden power cut.", "הפסקת חשמל"), g("candle", "noun", "נר", "Light a candle.", "נר"), g("strangely", "adverb", "באופן מוזר", "Strangely nice.", "באופן מוזר")],
+      [g("dark", "adjective", "בלי אור", "The room is dark at night.", "חשוך"), g("candle", "noun", "נר", "Light a candle.", "נר"), g("strangely", "adverb", "באופן מוזר", "Strangely nice.", "באופן מוזר")],
       [
         q("Why did the power go out?", "למה החשמל נפל?", ["A fault", "During a storm", "No reason", "Repairs"], ["תקלה", "בזמן סערה", "בלי סיבה", "תיקונים"], 1, "'the power went out during a storm'."),
         q("What did the family do?", "מה המשפחה עשתה?", ["Slept", "Lit candles and played cards", "Left the house", "Watched TV"], ["ישנה", "הדליקה נרות ושיחקה בקלפים", "יצאה מהבית", "צפתה בטלוויזיה"], 1, "'We lit some candles and played cards'."),
@@ -93,7 +93,7 @@ export const MORE_READINGS8 = {
   ],
   B1: [
     R("Giving Blood (תורמים דם)",
-      "A blood truck stopped outside my office last month, and a colleague asked me to go with her. I was nervous about the needle, but the nurse talked to me the whole time, and it was over in ten minutes. Afterwards they gave me juice and a biscuit. I have already written the next date in my diary.",
+      "A blood truck stopped outside my office last month, and a colleague asked me to go with her. I was nervous about the needle, but the nurse talked to me the whole time, and it was over in ten minutes. Afterwards they gave me juice and a cookie. I have already written the next date in my diary.",
       "בחודש שעבר ניידת תרומות דם עצרה מחוץ למשרד שלי, ועמיתה ביקשה ממני ללכת איתה. חששתי מהמחט, אבל האחות דיברה איתי כל הזמן, וזה נגמר תוך עשר דקות. אחר כך נתנו לי מיץ וביסקוויט. כבר רשמתי ביומן את התאריך הבא.",
       [g("needle", "noun", "מחט", "I was nervous about the needle.", "מחט"), g("colleague", "noun", "עמית לעבודה", "A colleague asked me.", "עמית"), g("diary", "noun", "יומן", "It is in my diary.", "יומן")],
       [
@@ -103,7 +103,7 @@ export const MORE_READINGS8 = {
     R("The Second-Hand Bookshop (חנות הספרים המשומשים)",
       "There is an old bookshop near my home where every book has already lived another life. I love finding notes in the margins left by strangers. Buying a used book feels like joining a quiet conversation that began long before me.",
       "ליד הבית שלי יש חנות ספרים ישנה שבה כל ספר כבר חי חיים אחרים. אני אוהב למצוא הערות בשוליים שהשאירו אנשים זרים. קניית ספר משומש מרגישה כמו הצטרפות לשיחה שקטה שהתחילה הרבה לפניי.",
-      [g("second-hand", "adjective", "יד שנייה, משומש", "A second-hand book.", "יד שנייה/משומש"), g("margin", "noun", "שוליים", "Notes in the margins.", "שוליים"), g("stranger", "noun", "זר, אדם לא מוכר", "Left by strangers.", "זר")],
+      [g("used", "adjective", "שכבר היה בשימוש", "I bought a used bike.", "משומש"), g("margin", "noun", "שוליים", "Notes in the margins.", "שוליים"), g("stranger", "noun", "זר, אדם לא מוכר", "Left by strangers.", "זר")],
       [
         q("What does the writer love finding?", "מה הכותב אוהב למצוא?", ["New books", "Notes in the margins", "Cheap prices", "Maps"], ["ספרים חדשים", "הערות בשוליים", "מחירים זולים", "מפות"], 1, "'finding notes in the margins'."),
         q("Buying a used book feels like what?", "למה דומה קניית ספר משומש?", ["Wasting money", "Joining a quiet conversation", "A risk", "A chore"], ["לבזבוז כסף", "להצטרפות לשיחה שקטה", "לסיכון", "למטלה"], 1, "'joining a quiet conversation'."),
@@ -111,7 +111,7 @@ export const MORE_READINGS8 = {
     R("Walking the Dog at Dawn (מטייל עם הכלב עם שחר)",
       "My dog wakes me at five, whether I like it or not. At first I resented those early walks. Now I treasure them: the empty streets, the cool air, the city before it remembers to be busy. He gave me the mornings I never knew I wanted.",
       "הכלב שלי מעיר אותי בחמש, בין אם אני רוצה ובין אם לא. בהתחלה התמרמרתי על הטיולים המוקדמים האלה. היום אני מוקיר אותם: הרחובות הריקים, האוויר הקריר, העיר לפני שהיא נזכרת להיות עמוסה. הוא נתן לי את הבקרים שלא ידעתי שאני רוצה.",
-      [g("dawn", "noun", "שחר, עלות השחר", "Walk at dawn.", "שחר"), g("resent", "verb", "לכעוס על, להתמרמר", "I resented it.", "להתמרמר על"), g("treasure", "verb", "להוקיר, לאהוב מאוד", "I treasure them.", "להוקיר")],
+      [g("empty", "adjective", "בלי אנשים או דברים", "The street is empty.", "ריק"), g("resent", "verb", "לכעוס על, להתמרמר", "I resented it.", "להתמרמר על"), g("treasure", "verb", "להוקיר, לאהוב מאוד", "I treasure them.", "להוקיר")],
       [
         q("When does the dog wake the writer?", "מתי הכלב מעיר את הכותב?", ["At seven", "At five", "At noon", "At dawn-plus"], ["בשבע", "בחמש", "בצהריים", "קצת אחרי עלות השחר"], 1, "'wakes me at five'."),
         q("How does the writer feel about the walks now?", "מה הכותב מרגיש כלפי הטיולים עכשיו?", ["Annoyed", "Treasures them", "Bored", "Tired"], ["מתעצבן", "מוקיר אותם", "משועמם", "עייף"], 1, "'Now I treasure them'."),
@@ -119,7 +119,7 @@ export const MORE_READINGS8 = {
     R("Learning an Instrument as an Adult (ללמוד נגינה בגיל מבוגר)",
       "I started learning the piano at forty. My fingers are slow and my progress is humbling. But there is a special freedom in being a beginner again, with nothing to prove and everything to discover. I play badly, and I love it.",
       "התחלתי ללמוד פסנתר בגיל ארבעים. האצבעות שלי איטיות וההתקדמות שלי מלמדת אותי ענווה. אבל יש חופש מיוחד בלהיות שוב מתחיל, בלי שום דבר להוכיח ועם הכול לגלות. אני מנגן רע, ואני אוהב את זה.",
-      [g("instrument", "noun", "כלי נגינה", "Learn an instrument.", "כלי נגינה"), g("humbling", "adjective", "מצניע, מלמד ענווה", "A humbling progress.", "מצניע/מלמד ענווה"), g("beginner", "noun", "מתחיל", "A beginner again.", "מתחיל")],
+      [g("freedom", "noun", "היכולת לעשות מה שרוצים", "A hobby gives me freedom.", "חופש"), g("humbling", "adjective", "מצניע, מלמד ענווה", "A humbling progress.", "מצניע/מלמד ענווה"), g("beginner", "noun", "מתחיל", "A beginner again.", "מתחיל")],
       [
         q("When did the writer start the piano?", "מתי הכותב התחיל לנגן בפסנתר?", ["At twenty", "At forty", "As a child", "At sixty"], ["בגיל עשרים", "בגיל ארבעים", "בילדות", "בגיל שישים"], 1, "'started learning the piano at forty'."),
         q("What is special about being a beginner?", "מה מיוחד בלהיות מתחיל?", ["It is fast", "Freedom, with nothing to prove", "It is easy", "It is cheap"], ["זה מהיר", "חופש, בלי שום דבר להוכיח", "זה קל", "זה זול"], 1, "'nothing to prove and everything to discover'."),
@@ -163,7 +163,7 @@ export const MORE_READINGS8 = {
     R("Loss Aversion (סלידה מהפסד)",
       "Experiments show that losing ten dollars hurts roughly twice as much as gaining ten dollars pleases. This asymmetry quietly steers our choices, making us cling to what we have and shy away from worthwhile risks. Understanding the bias does not remove it, but it can loosen its grip.",
       "ניסויים מראים שהפסד של עשרה דולרים כואב בערך פי שניים ממה שרווח של עשרה דולרים משמח. חוסר הסימטריה הזה מכוון בשקט את הבחירות שלנו, גורם לנו להיאחז במה שיש לנו ולהירתע מסיכונים שכדאי לקחת. הבנת ההטיה אינה מעלימה אותה, אבל היא יכולה לרופף את אחיזתה.",
-      [g("aversion", "noun", "סלידה, רתיעה", "Loss aversion.", "סלידה/רתיעה"), g("asymmetry", "noun", "אי-סימטריה, חוסר איזון", "This asymmetry.", "אי-סימטריה"), g("cling", "verb", "להיאחז, להיצמד", "Cling to what we have.", "להיאחז")],
+      [g("bias", "noun", "נטייה לא הוגנת לכיוון אחד", "This bias affects our choices.", "הטיה"), g("asymmetry", "noun", "אי-סימטריה, חוסר איזון", "This asymmetry.", "אי-סימטריה"), g("cling", "verb", "להיאחז, להיצמד", "Cling to what we have.", "להיאחז")],
       [
         q("How much more does a loss hurt than a gain pleases?", "בכמה הפסד כואב יותר ממה שרווח משמח?", ["The same", "Roughly twice as much", "Half as much", "Ten times"], ["באותה מידה", "בערך פי שניים", "חצי", "פי עשרה"], 1, "'twice as much as gaining ten dollars pleases'."),
         q("What does understanding the bias do?", "מה עושה ההבנה של ההטיה?", ["Removes it", "Can loosen its grip", "Makes it worse", "Nothing"], ["מעלימה אותה", "יכולה לרופף את אחיזתה", "מחמירה אותה", "כלום"], 1, "'it can loosen its grip'."),

@@ -46,7 +46,7 @@ export const MORE_READINGS27 = {
     ),
     R(
       "The Football Match in the Rain (משחק הכדורגל בגשם)",
-      "The match was supposed to be cancelled because of the storm, but both teams decided to play. The field turned into mud, and nobody could run properly. Players slid, fell and laughed more than they played. The final score was seven to six, and everyone agreed that it was the most fun they had ever had on a field.",
+      "The match was supposed to be canceled because of the storm, but both teams decided to play. The field turned into mud, and nobody could run properly. Players slid, fell and laughed more than they played. The final score was seven to six, and everyone agreed that it was the most fun they had ever had on a field.",
       "המשחק היה אמור להתבטל בגלל הסערה, אבל שתי הקבוצות החליטו לשחק. המגרש הפך לבוץ, ואף אחד לא יכול היה לרוץ כראוי. שחקנים החליקו, נפלו וצחקו יותר ממה ששיחקו. התוצאה הסופית הייתה שבע שש, והכול הסכימו שזה היה הכי כיף שהיה להם אי פעם על מגרש.",
       [["mud", "noun", "אדמה רטובה", "My boots were full of mud.", "בוץ"], ["slide", "verb", "לזוז בקלות על משטח חלק", "He slid on the ice.", "להחליק"]],
       [["What happened to the field?", "מה קרה למגרש?", ["It became mud", "It froze", "It burned", "It flooded"], ["הוא הפך לבוץ", "הוא קפא", "הוא נשרף", "הוא הוצף"], "כתוב 'turned into mud'."], ["What was the score?", "מה הייתה התוצאה?", ["Seven to six", "Zero to zero", "One to two", "Ten to nine"], ["שבע שש", "אפס אפס", "אחד שניים", "עשר תשע"], "כתוב 'seven to six'."]],
@@ -273,9 +273,9 @@ export const MORE_LISTENINGS27 = {
       [["What is the best gift, she said?", "מהי המתנה הטובה ביותר לדבריה?", ["Time", "Money", "Toys", "Books"], ["זמן", "כסף", "צעצועים", "ספרים"], "נאמר 'the best gift is time'."], ["What did they do every Friday?", "מה הם עשו כל יום שישי?", ["Went for a walk", "Went shopping", "Cooked", "Watched television"], ["הלכו לטייל", "הלכו לקניות", "בישלו", "צפו בטלוויזיה"], "נאמר 'took me for a walk'."]],
     ),
     L(
-      "This is a reminder to all residents: from next month, rubbish will be collected on Tuesday and Friday, not on Monday. Please put your bins outside before seven in the morning. Bins with broken lids will not be collected, so check them carefully. Thank you for helping to keep our street clean.",
+      "This is a reminder to all residents: from next month, trash will be collected on Tuesday and Friday, not on Monday. Please put your bins outside before seven in the morning. Bins with broken lids will not be collected, so check them carefully. Thank you for helping to keep our street clean.",
       "זו תזכורת לכל התושבים: מהחודש הבא הזבל ייאסף בימי שלישי ושישי ולא ביום שני. אנא הוציאו את הפחים לפני שבע בבוקר. פחים עם מכסים שבורים לא ייאספו, אז בדקו אותם בקפידה. תודה על שמירה על ניקיון הרחוב שלנו.",
-      [["When will rubbish be collected?", "מתי הזבל ייאסף?", ["Tuesday and Friday", "Monday", "Sunday", "Every day"], ["שלישי ושישי", "שני", "ראשון", "כל יום"], "נאמר 'Tuesday and Friday'."], ["Which bins will not be collected?", "אילו פחים לא ייאספו?", ["With broken lids", "Full ones", "Blue ones", "Heavy ones"], ["עם מכסים שבורים", "מלאים", "כחולים", "כבדים"], "נאמר 'broken lids will not be collected'."]],
+      [["When will trash be collected?", "מתי הזבל ייאסף?", ["Tuesday and Friday", "Monday", "Sunday", "Every day"], ["שלישי ושישי", "שני", "ראשון", "כל יום"], "נאמר 'Tuesday and Friday'."], ["Which bins will not be collected?", "אילו פחים לא ייאספו?", ["With broken lids", "Full ones", "Blue ones", "Heavy ones"], ["עם מכסים שבורים", "מלאים", "כחולים", "כבדים"], "נאמר 'broken lids will not be collected'."]],
     ),
     L(
       "I have never been good at drawing, but last year, I joined an evening art class for adults. At first, my pictures looked like those of a five-year-old. The teacher said that the point was not to draw well, but to look carefully. I now notice details that I never saw before.",
