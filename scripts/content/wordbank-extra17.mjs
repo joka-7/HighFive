@@ -101,7 +101,7 @@ export const MORE_WORDS17 = {
     { word: "likely", partOfSpeech: "adjective", definition: "סביר, כנראה יקרה", example: "It is likely to rain tomorrow.", exampleHe: "סביר שירד גשם מחר.", translation: "סביר" },
     { word: "kindly", partOfSpeech: "adverb", definition: "בטוב לב, בנחמדות", example: "A woman kindly showed us the way.", exampleHe: "אישה הראתה לנו בטוב לב את הדרך.", translation: "בטוב לב" },
     { word: "junior", partOfSpeech: "adjective", definition: "של הצעירים, בדרגה נמוכה יותר", example: "My brother plays in the junior team.", exampleHe: "אחי משחק בקבוצת הנוער.", translation: "צעיר, זוטר" },
-    { word: "senior", partOfSpeech: "adjective", definition: "בכיר, או של המבוגרים", example: "She is a senior doctor at the hospital.", exampleHe: "היא רופאה בכירה בבית החולים.", translation: "בכיר, ותיק" },
+    { word: "senior", partOfSpeech: "adjective", definition: "בכיר בתפקיד, או קשור לאנשים מבוגרים", example: "She is a senior doctor at the hospital.", exampleHe: "היא רופאה בכירה בבית החולים.", translation: "בכיר, ותיק" },
     { word: "remote", partOfSpeech: "adjective", definition: "רחוק ומבודד", example: "They live in a remote village in the mountains.", exampleHe: "הם גרים בכפר נידח בהרים.", translation: "מרוחק, נידח" },
     { word: "human", partOfSpeech: "adjective", definition: "אנושי, של בני אדם", example: "The human body needs water.", exampleHe: "גוף האדם צריך מים.", translation: "אנושי, של בני אדם" },
     { word: "soft", partOfSpeech: "adjective", definition: "רך, נעים למגע", example: "This blanket is so soft.", exampleHe: "השמיכה הזאת כל כך רכה.", translation: "רך" },

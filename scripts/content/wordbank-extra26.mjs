@@ -96,7 +96,7 @@ export const MORE_WORDS26 = {
     { word: "interpretation", partOfSpeech: "noun", definition: "הסבר למשמעות", example: "Each reader has a different interpretation.", exampleHe: "לכל קורא יש פרשנות שונה.", translation: "פרשנות" },
     { word: "interpreter", partOfSpeech: "noun", definition: "מי שמתרגם בעל פה", example: "The interpreter helped us talk to the guests.", exampleHe: "המתורגמן עזר לנו לדבר עם האורחים.", translation: "מתורגמן" },
     { word: "interruption", partOfSpeech: "noun", definition: "הפסקה פתאומית", example: "Sorry for the interruption.", exampleHe: "סליחה על ההפרעה.", translation: "הפרעה" },
-    { word: "inventor", partOfSpeech: "noun", definition: "מי שמצא מכשיר חדש", example: "He was the inventor of the telephone.", exampleHe: "הוא היה ממציא הטלפון.", translation: "ממציא" },
+    { word: "inventor", partOfSpeech: "noun", definition: "מי שהמציא מכשיר חדש", example: "He was the inventor of the telephone.", exampleHe: "הוא היה ממציא הטלפון.", translation: "ממציא" },
     { word: "investment", partOfSpeech: "noun", definition: "כסף שמשקיעים כדי להרוויח", example: "A house is a good investment.", exampleHe: "בית הוא השקעה טובה.", translation: "השקעה" },
     { word: "investigator", partOfSpeech: "noun", definition: "מי שבודק פשעים או מקרים", example: "The investigator found new evidence.", exampleHe: "החוקר מצא ראיות חדשות.", translation: "חוקר" },
     { word: "journalism", partOfSpeech: "noun", definition: "כתיבה לעיתונים וחדשות", example: "She studied journalism at college.", exampleHe: "היא למדה עיתונאות במכללה.", translation: "עיתונאות" },

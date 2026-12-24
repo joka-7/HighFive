@@ -31,7 +31,7 @@ export const LEVEL_MOVES = {
     { word: "correlate", partOfSpeech: "verb", definition: "להראות קשר או מתאם", example: "The two factors correlate.", translation: "להראות מתאם", exampleHe: "יש מתאם בין שני הגורמים." },
     { word: "adhere", partOfSpeech: "verb", definition: "לדבוק, לציית לכללים", example: "All members must adhere to the rules.", translation: "לדבוק/לציית", exampleHe: "כל החברים חייבים לדבוק בכללים." },
     { word: "embody", partOfSpeech: "verb", definition: "לגלם, לבטא במוחשי", example: "She embodies kindness.", translation: "לגלם", exampleHe: "היא מגלמת טוב לב." },
-    { word: "fluctuate", partOfSpeech: "verb", definition: "לעלות ולרדת כל הזמן", example: "Prices fluctuate daily.", translation: "להשתנות/לתנוד", exampleHe: "המחירים משתנים מדי יום." },
+    { word: "fluctuate", partOfSpeech: "verb", definition: "לעלות ולרדת כל הזמן", example: "Prices fluctuate daily.", translation: "להשתנות/להתנודד", exampleHe: "המחירים משתנים מדי יום." },
     { word: "induce", partOfSpeech: "verb", definition: "לגרום, לשדל", example: "Warm milk can induce sleep.", translation: "לגרום/לשדל", exampleHe: "חלב חם יכול לגרום לשינה." },
     { word: "denote", partOfSpeech: "verb", definition: "לציין או לסמן משמעות", example: "On the map, red denotes danger.", translation: "לציין/לסמן", exampleHe: "במפה, אדום מציין סכנה." },
     { word: "mediate", partOfSpeech: "verb", definition: "לתווך בין צדדים", example: "A neighbor offered to mediate the dispute.", translation: "לתווך", exampleHe: "שכן הציע לתווך במחלוקת." },

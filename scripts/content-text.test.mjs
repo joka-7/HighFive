@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyInflection, blankWordInText, canInflect, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, canInflect, opensSentence, wordFormInText } from "./content-text.mjs";
 
 describe("content-text", () => {
   describe("wordFormInText", () => {
@@ -32,6 +32,17 @@ describe("content-text", () => {
     ])("blanks $word in “$text”", ({ text, word, blanked }) => {
       expect(blankWordInText(text, word)).toBe(blanked);
     });
+  });
+});
+
+describe("opensSentence", () => {
+  it.each([
+    { sentence: "___, how are you?", expected: true },
+    { sentence: "\"___!\" he said.", expected: true },
+    { sentence: "I am here. ___ up!", expected: true },
+    { sentence: "I ___ here.", expected: false },
+  ])("returns $expected for $sentence", ({ sentence, expected }) => {
+    expect(opensSentence(sentence)).toBe(expected);
   });
 });
 

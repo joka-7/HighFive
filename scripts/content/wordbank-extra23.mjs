@@ -60,7 +60,7 @@ export const MORE_WORDS23 = {
     { word: "interfere", partOfSpeech: "verb", definition: "להתערב במשהו שלא קשור אליך", example: "Please don't interfere in our plans.", exampleHe: "בבקשה אל תתערבי בתוכניות שלנו.", translation: "להתערב" },
     { word: "justify", partOfSpeech: "verb", definition: "להסביר למה משהו נכון או הוגן", example: "Nothing can justify such behavior.", exampleHe: "שום דבר לא יכול להצדיק התנהגות כזאת.", translation: "להצדיק" },
     { word: "kneel", partOfSpeech: "verb", definition: "לרדת על הברכיים", example: "He had to kneel to tie his shoe.", exampleHe: "הוא נאלץ לכרוע כדי לקשור את הנעל.", translation: "לכרוע" },
-    { word: "lack", partOfSpeech: "verb", definition: "לא להיות מספיק ממשהו", example: "Many villages lack clean water.", exampleHe: "בהרבה כפרים חסרים מים נקיים.", translation: "להיות חסר" },
+    { word: "lack", partOfSpeech: "verb", definition: "כשאין לך מספיק ממשהו", example: "Many villages lack clean water.", exampleHe: "בהרבה כפרים חסרים מים נקיים.", translation: "לסבול ממחסור ב-" },
     { word: "leak", partOfSpeech: "verb", definition: "לאבד נוזל דרך חור", example: "The roof leaks when it rains.", exampleHe: "הגג דולף כשיורד גשם.", translation: "לדלוף" },
     { word: "lean", partOfSpeech: "verb", definition: "להישען על משהו", example: "She leaned on the wall.", exampleHe: "היא נשענה על הקיר.", translation: "להישען" },
     { word: "load", partOfSpeech: "verb", definition: "לשים דברים בתוך רכב או מכונה", example: "They loaded the boxes into the truck.", exampleHe: "הם העמיסו את הקופסאות על המשאית.", translation: "להעמיס" },

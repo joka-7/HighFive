@@ -134,7 +134,7 @@ export const MORE_WORDS7 = {
   ],
   C2: [
     { word: "epiphany", partOfSpeech: "noun", definition: "התגלות, רגע של הארה פתאומית", example: "She had an epiphany while walking home.", translation: "התגלות/הארה" },
-    { word: "euphemism", partOfSpeech: "noun", definition: "לשון נקייה, ביטוי ממתן", example: "\"Passed away\" is a euphemism for \"died.\"", translation: "לשון נקייה/המעטה" },
+    { word: "euphemism", partOfSpeech: "noun", definition: "ביטוי מעודן במקום ביטוי קשה", example: "\"Passed away\" is a euphemism for \"died.\"", translation: "לשון נקייה" },
     { word: "exonerate", partOfSpeech: "verb", definition: "לזכות מאשמה", example: "The evidence exonerated him.", translation: "לזכות מאשמה" },
     { word: "expedient", partOfSpeech: "adjective", definition: "מועיל ותכליתי (לא בהכרח מוסרי)", example: "Delaying the vote was politically expedient.", translation: "מועיל/כדאי לשעתו" },
   ],

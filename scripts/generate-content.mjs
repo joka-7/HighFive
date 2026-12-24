@@ -61,7 +61,7 @@ import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
 import { GRAMMAR_2026, GRAMMAR_2026_RULES, SKILL_QUIZ_2026 } from "./content/exercises-2026.mjs";
-import { applyInflection, blankWordInText, canInflect, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, canInflect, opensSentence, wordFormInText } from "./content-text.mjs";
 import { translationsShareMeaning } from "./content-rules.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
@@ -376,11 +376,17 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
   const samePos = distinct.filter(
     (d) => findInBank(bank, d)?.partOfSpeech === w.partOfSpeech && canInflect(kind, d, w.partOfSpeech),
   );
-  const pool = samePos.length >= 3 ? samePos : distinct;
+  // "Thursday" or "TV" as the only capitalized option would give itself away.
+  const capitalized = /^[A-Z]/.test(w.word)
+    ? bank.filter((b) => /^[A-Z]/.test(b.word) && b.partOfSpeech === w.partOfSpeech && !translationsShareMeaning(b.translation, w.translation)).map((b) => b.word)
+    : [];
+  const pool = [capitalized, samePos, distinct].find((words) => words.length >= 3) ?? distinct;
   const lemmaOf = new Map([[form, w.word]]);
   const picked = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 3);
   const distractors = picked.map((d) => {
-    const shown = applyInflection(kind, d, IRREGULAR_PLURALS);
+    // A lone capital letter would point at the answer.
+    const inflected = applyInflection(kind, d, IRREGULAR_PLURALS);
+    const shown = opensSentence(sentence) ? inflected[0].toUpperCase() + inflected.slice(1) : inflected;
     lemmaOf.set(shown, d);
     return shown;
   });
@@ -736,7 +742,7 @@ const GEN = {
     const rule = n.pl.endsWith("ies")
       ? "עיצור ואחריו y: ה-y מתחלפת ב-ies"
       : n.pl.endsWith("ves")
-        ? "ה-f מתחלפת ב-ves"
+        ? `הסיומת ${n.sg.endsWith("fe") ? "fe" : "f"} מתחלפת ב-ves`
         : "צורה חריגה, לא תוספת s";
     return mcq(
       rng,
@@ -838,14 +844,14 @@ function curriculum(levelIdx) {
     // A2
     [
       { key: "pastSimple", title: "Past Simple (עבר פשוט)", explanation: "עבר פשוט מתאר פעולה שהסתיימה בעבר. שימו לב לפעלים החריגים הנפוצים: buy→bought, think→thought, find→found." },
-      { key: "comparatives", title: "Comparatives (יחסת השוואה)", explanation: "להשוואה בין שניים: שם תואר קצר מקבל -er (bigger), שם תואר ארוך מקבל 'more' לפניו (more expensive). יש חריגים: good→better, bad→worse." },
-      { key: "quantifier", title: "Much / Many (כמת)", explanation: "עם שמות עצם שאינם נספרים משתמשים ב-'much' (much water), ועם שמות עצם נספרים ברבים ב-'many' (many books)." },
+      { key: "comparatives", title: "Comparatives (דרגת ההשוואה)", explanation: "להשוואה בין שניים: שם תואר קצר מקבל -er (bigger), שם תואר ארוך מקבל 'more' לפניו (more expensive). יש חריגים: good→better, bad→worse." },
+      { key: "quantifier", title: "Much / Many (כמתים)", explanation: "עם שמות עצם שאינם נספרים משתמשים ב-'much' (much water), ועם שמות עצם נספרים ברבים ב-'many' (many books)." },
       { key: "presentSimple3rd", title: "Present Simple Review (חזרה על הווה פשוט)", explanation: "תזכורת: עם he/she/it הפועל מקבל -s/-es. שאלות ושלילה נבנות עם do/does." },
       { key: "prepositions", title: "Prepositions of Time & Place (מילות יחס)", explanation: "'in' לערים, חודשים ושנים; 'on' לימים ולמשטחים; 'at' לשעה מדויקת ולמקום נקודתי." },
     ],
     // B1
     [
-      { key: "pastParticiple", title: "Present Perfect (הווה מושלם)", explanation: "הווה מושלם (have/has + V3) מתאר פעולה מהעבר עם קשר להווה. ה-past participle של פעלים חריגים שונה מהעבר הפשוט: see→saw→seen, write→wrote→written." },
+      { key: "pastParticiple", title: "Present Perfect (הווה מושלם)", explanation: "הווה מושלם (have/has + V3) מתאר פעולה מהעבר עם קשר להווה. אצל חלק מהפעלים החריגים ה-past participle שונה מהעבר הפשוט (see→saw→seen), ואצל אחרים הם זהים (make→made→made)." },
       { key: "comparatives", title: "Comparatives & Superlatives (השוואה והפלגה)", explanation: "השוואה בין שניים: -er / more. הפלגה (הטוב ביותר מכולם): -est / most, עם 'the': the biggest, the most important." },
       { key: "modals", title: "Modal Verbs (פעלים מודאליים)", explanation: "פעלי עזר מודאליים משנים את משמעות הפועל: can (יכולת), should (המלצה), must (הכרח), might (אפשרות), mustn't (איסור)." },
       { key: "prepositions", title: "Dependent Prepositions (מילות יחס קבועות)", explanation: "פעלים ושמות תואר רבים מתחברים למילת יחס קבועה: good at, wait for, depend on, interested in. כדאי ללמוד את הצירוף כולו כיחידה אחת." },
@@ -867,7 +873,7 @@ function curriculum(levelIdx) {
       { key: "participleClauses", title: "Participle Clauses (פסוקיות בינוני)", explanation: "פסוקית בינונית מקצרת משפט סיבה או זמן: Having finished... (פעולה שקדמה), Faced with... (סביל), Walking home... (בו-זמנית). הנושא שלה זהה לנושא המשפט הראשי." },
       { key: "reportingVerbs", title: "Advanced Reporting Verbs (פעלי דיווח מתקדמים)", explanation: "בכתיבה ובדיון מחליפים את say ו-think בפעלים מדויקים: acknowledge, allege, attribute X to Y, emphasize, urge sb to. לכל פועל מבנה קבוע משלו." },
       { key: "subjunctive", title: "The Subjunctive (מבנה ה-Subjunctive)", explanation: "להמלצה דחופה: It is essential/vital/imperative that + נושא + פועל בסיס, גם בגוף שלישי: It is essential that the government provide..." },
-      { key: "causative", title: "The Causative (have / get something done)", explanation: "have/get + מושא + V3 מתאר שירות שמישהו אחר עושה עבורנו: We had the roof repaired. They got the system tested." },
+      { key: "causative", title: "The Causative (have / get something done)", explanation: "have/get + מושא + V3 מתאר פעולה שמישהו אחר עושה עבורנו (We had the roof repaired) או דבר רע שקרה לנו (He had his phone stolen)." },
       { key: "modalsDeduction", title: "Modals of Deduction in the Past (מודאלים של הסקה בעבר)", explanation: "must have + V3 (בטוח שקרה), can't have + V3 (בטוח שלא קרה), might/may have + V3 (ייתכן), should have + V3 (ביקורת: היה צריך)." },
       { key: "collocations", title: "Collocations & Idioms (צירופים וניבים)", explanation: "צירופים קבועים משדרגים את אוצר המילים בחיבור ובדיון: pose a threat to, bridge the gap, play a pivotal role, a double-edged sword, take for granted." },
     ],

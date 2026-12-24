@@ -42,6 +42,11 @@ export function blankWordInText(text, word) {
   return text.replace(new RegExp(`(?<![\\w'-])${escapeRegExp(form)}(?![\\w'-])`, "i"), "___");
 }
 
+/** Whether the "___" in `sentence` starts it, or starts a later sentence in it. */
+export function opensSentence(sentence) {
+  return /(?:^|[.!?]\s+)["'“]?___/.test(sentence);
+}
+
 export const IRREGULAR_PAST = {
   go: "went", do: "did", eat: "ate", drink: "drank", see: "saw", make: "made", take: "took", come: "came",
   give: "gave", run: "ran", sleep: "slept", write: "wrote", read: "read", buy: "bought", bring: "brought",

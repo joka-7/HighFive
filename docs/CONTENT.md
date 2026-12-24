@@ -78,7 +78,8 @@ the course day.
 definition, example and translation, and its example uses it (`incompleteWords`,
 `exampleHasWord`). The check also fails when a cloze answer does not fit its blank's number
 (`clozeMisfits`), when a Hebrew-labelled distractor shares a comma- or slash-separated
-meaning with the answer (`overlappingDistractors`), when a day, month or acronym such as
+meaning with the answer (`overlappingDistractors`), when the answer is the only option
+with a capital letter (`capitalGiveaways`), when a day, month or acronym such as
 `OK`, `CD` or `DVD` is written in the wrong case (`capitalizationIssues`), when a British
 spelling appears (`britishSpellings`; all content is American English), and when a word's
 example is not a full sentence (`fragmentExamples`).

@@ -4,6 +4,7 @@ import {
   buildIrregulars,
   britishEverydayWords,
   britishSpellings,
+  capitalGiveaways,
   capitalizationIssues,
   cefrLevelOf,
   clozeMisfits,
@@ -220,6 +221,16 @@ describe("overlappingDistractors", () => {
   });
 });
 
+describe("capitalGiveaways", () => {
+  it.each([
+    { name: "flags an answer that is the only capitalized option", options: ["Somehow", "rarely"], expected: ["___ he won. → Somehow"] },
+    { name: "passes options that are all capitalized", options: ["Somehow", "Rarely"], expected: [] },
+    { name: "passes lowercase options", options: ["somehow", "rarely"], expected: [] },
+  ])("$name", ({ options, expected }) => {
+    expect(capitalGiveaways([{ question: "___ he won.", options, correctIndex: 0 }])).toEqual(expected);
+  });
+});
+
 describe("capitalizationIssues", () => {
   it.each([
     ["friday", ["Friday"]],
@@ -298,7 +309,7 @@ describe("exampleHasWord and lemmaCandidates spelling rules", () => {
 });
 
 describe("violations", () => {
-  const cleanQuality = { britishSpelling: [], britishWords: [], clozeMisfits: [], overlappingDistractors: [], capitalization: [], fragments: [], overlappingDays: [] };
+  const cleanQuality = { britishSpelling: [], britishWords: [], clozeMisfits: [], overlappingDistractors: [], capitalGiveaways: [], capitalization: [], fragments: [], overlappingDays: [] };
   const level = (name, { quality = {}, ...problems } = {}) => ({
     level: name,
     incomplete: [],
@@ -337,6 +348,7 @@ describe("violations", () => {
             fragments: ['"x": example is a fragment: y'],
             clozeMisfits: ["two ___"],
             overlappingDistractors: ["q"],
+            capitalGiveaways: ["___ he won. → Somehow"],
             capitalization: ['"friday" (Friday)'],
           },
         }),
@@ -346,6 +358,7 @@ describe("violations", () => {
         'C1 "x": example is a fragment: y',
         "C1 cloze answer does not fit the blank: two ___",
         "C1 distractor shares a meaning with the answer: q",
+        "C1 only the answer is capitalized: ___ he won. → Somehow",
         'C1 wrong capitalization: "friday" (Friday)',
       ],
     },

@@ -105,7 +105,7 @@ export const MORE_WORDS2 = {
     { word: "deduce", partOfSpeech: "verb", definition: "להסיק מתוך עובדות", example: "We can deduce the cause.", translation: "להסיק" },
     { word: "exceed", partOfSpeech: "verb", definition: "לעבור את הגבול או הכמות", example: "Costs exceeded the budget.", translation: "לחרוג/לעבור" },
     { word: "facilitate", partOfSpeech: "verb", definition: "להקל ולסייע לתהליך", example: "Good tools facilitate the learning process.", translation: "להקל/לאפשר" },
-    { word: "integrate", partOfSpeech: "verb", definition: "לחבר חלקים או אנשים לכלל אחד", example: "We need to integrate the new staff into the team.", translation: "לשלב/לשלוב" },
+    { word: "integrate", partOfSpeech: "verb", definition: "לחבר חלקים או אנשים לכלל אחד", example: "We need to integrate the new staff into the team.", translation: "לשלב/להטמיע" },
     { word: "transition", partOfSpeech: "noun", definition: "מעבר בין מצבים", example: "The transition from school to work can be hard.", translation: "מעבר" },
   ],
   C1: [
@@ -136,7 +136,7 @@ export const MORE_WORDS2 = {
   ],
   C2: [
     { word: "aplomb", partOfSpeech: "noun", definition: "קור רוח וביטחון עצמי", example: "She handled it with aplomb.", translation: "קור רוח/ביטחון" },
-    { word: "apocryphal", partOfSpeech: "adjective", definition: "בדוי, מסופק מבחינת אמיתותו", example: "The story about the apple is probably apocryphal.", translation: "בדוי/מפוקפק" },
+    { word: "apocryphal", partOfSpeech: "adjective", definition: "על סיפור: ידוע, אבל כנראה לא נכון", example: "The story about the apple is probably apocryphal.", translation: "בדוי/מפוקפק" },
     { word: "arcane", partOfSpeech: "adjective", definition: "נסתר ומובן למעטים", example: "The game has arcane rules that nobody remembers.", translation: "נסתר/חתום" },
     { word: "bellicose", partOfSpeech: "adjective", definition: "תוקפני ולוחמני", example: "The leader's bellicose rhetoric alarmed his neighbors.", translation: "תוקפני/לוחמני" },
     { word: "bombastic", partOfSpeech: "adjective", definition: "מנופח ומליצי ללא תוכן", example: "Nobody was moved by his bombastic speech.", translation: "מנופח/מליצי" },

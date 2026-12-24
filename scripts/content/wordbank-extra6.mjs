@@ -145,7 +145,7 @@ export const MORE_WORDS6 = {
   ],
   C2: [
     { word: "cynicism", partOfSpeech: "noun", definition: "ציניות, חוסר אמון בכוונות אחרים", example: "Broken promises feed public cynicism.", translation: "ציניות" },
-    { word: "demise", partOfSpeech: "noun", definition: "קץ, מות או חדלון", example: "The war led to the demise of the empire.", translation: "קץ/חדלון" },
+    { word: "demise", partOfSpeech: "noun", definition: "קץ, מוות או חדלון", example: "The war led to the demise of the empire.", translation: "קץ/חדלון" },
     { word: "disparage", partOfSpeech: "verb", definition: "לזלזל, להמעיט בערך", example: "He disparaged their efforts.", translation: "לזלזל/להמעיט" },
     { word: "dogma", partOfSpeech: "noun", definition: "דוגמה, עיקר אמונה נוקשה", example: "The scientist refused to accept any dogma.", translation: "דוגמה/עיקר אמונה" },
     { word: "duplicity", partOfSpeech: "noun", definition: "דו-פרצופיות, מרמה", example: "The spy was accused of duplicity.", translation: "דו-פרצופיות/מרמה" },

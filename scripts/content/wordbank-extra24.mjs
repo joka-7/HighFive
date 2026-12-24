@@ -176,7 +176,7 @@ export const MORE_WORDS24 = {
     { word: "suspicious", partOfSpeech: "adjective", definition: "מרגיש שמשהו לא בסדר, או שגורם לאחרים לחשוד", example: "The police were suspicious of his story.", exampleHe: "המשטרה חשדה בסיפור שלו.", translation: "חשדן/חשוד" },
     { word: "sympathetic", partOfSpeech: "adjective", definition: "מבין את הצער של אחרים", example: "She was kind and sympathetic.", exampleHe: "היא הייתה אדיבה וגילתה הבנה.", translation: "מגלה הבנה/אוהד" },
     { word: "technical", partOfSpeech: "adjective", definition: "קשור לציוד ולמכונות", example: "We have a technical problem.", exampleHe: "יש לנו בעיה טכנית.", translation: "טכני" },
-    { word: "tender", partOfSpeech: "adjective", definition: "רך ואוהב", example: "The meat was soft and tender.", exampleHe: "הבשר היה רך ועסיסי.", translation: "רך" },
+    { word: "tender", partOfSpeech: "adjective", definition: "רך וקל ללעיסה; גם: עדין ואוהב", example: "The meat was soft and tender.", exampleHe: "הבשר היה רך ונימוח.", translation: "רך" },
     { word: "terrifying", partOfSpeech: "adjective", definition: "מפחיד מאוד", example: "It was a terrifying storm.", exampleHe: "זו הייתה סערה מפחידה מאוד.", translation: "מפחיד" },
     { word: "thoughtful", partOfSpeech: "adjective", definition: "חושב על אחרים", example: "It was a thoughtful gift.", exampleHe: "זו הייתה מתנה מתחשבת.", translation: "מתחשב" },
     { word: "thrilled", partOfSpeech: "adjective", definition: "שמח מאוד", example: "I'm thrilled to see you.", exampleHe: "אני נרגש מאוד לראות אותך.", translation: "נרגש" },

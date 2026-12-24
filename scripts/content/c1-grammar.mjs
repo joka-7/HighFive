@@ -510,7 +510,7 @@ export const C1_GRAMMAR = [
   ),
   lesson(
     "Reduced adverb clauses (פסוקיות זמן וסיבה מקוצרות)",
-    "אפשר לקצר פסוקית כשאין שינוי נושא: When asked, he refused (= When he was asked). Once cleaned, the room looked new. If necessary, call me. Where possible, use public transport.",
+    "אפשר לקצר פסוקית כשהנושא זהה: When asked, he refused (= When he was asked). Once cleaned, the room looked new. יש גם ביטויים קבועים שבהם מושמט it is: If necessary, call me. Where possible, use public transport.",
     [
       gap("When ___, he refused to answer.", ["asked", "asking", "ask", "to ask"], 0, "When asked = When he was asked."),
       gap("If ___, call me at any time.", ["necessary", "necessity", "needing", "need to"], 0, "If necessary."),
@@ -584,7 +584,7 @@ export const C1_GRAMMAR = [
   ),
   lesson(
     "Review: modals of speculation (חזרה: הסקה)",
-    "בחרו לפי הביטחון שלכם: must (בטוח), can't (בטוח שלא), might (אולי). לעבר הוסיפו have + צורה שלישית. should have ו-needn't have מבקרים פעולה שנעשתה.",
+    "בחרו לפי הביטחון שלכם: must (בטוח), can't (בטוח שלא), might (אולי). לעבר הוסיפו have + צורה שלישית. should have = היה צריך לעשות, אבל לא נעשה. needn't have = נעשה, אבל לא היה צורך.",
     [
       gap("The lights are on. They ___ be at home.", ["must", "can't", "needn't", "won't"], 0, "ביטחון גבוה."),
       gap("She ___ have taken my keys. They are in her bag.", ["must", "can't", "needn't", "wouldn't"], 0, "המפתחות אצלה: must have taken."),
@@ -1779,7 +1779,7 @@ export const C1_GRAMMAR = [
   ),
   lesson(
     "Other prefixes (תחיליות נוספות)",
-    "תחיליות נוספות: שוב (return, repeat), יותר מדי (overweight), לפני (prepare) וביחד (cooperate). כך אפשר להבין מילים חדשות.",
+    "עוד התחלות נפוצות: האותיות re בתחילת המילה = שוב או בחזרה (repeat, return), ו-over = יותר מדי (overweight). כך אפשר להבין מילים חדשות.",
     [
       gap("I did not hear you. Please ___ the answer.", ["repeat","overweight","prepare","cooperate"], 0, "repeat = לומר שוב."),
       gap("The box is ___ and I am not able to lift it.", ["overweight", "light", "small", "empty"], 0, "overweight = כבד מדי."),

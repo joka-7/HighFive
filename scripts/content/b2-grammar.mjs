@@ -342,7 +342,7 @@ export const B2_GRAMMAR = [
     "Be about to, be due to, be to (עומד ל)",
     "be about to: על סף פעולה (The train is about to leave). be due to: לפי לוח זמנים (The plane is due to land at six). be to: תוכנית רשמית (The president is to visit next week).",
     [
-      gap("Hurry up! The movie is ___ to start.", ["about", "will", "soon", "must"], 0, "על סף: about to."),
+      gap("Hurry up! The movie is ___ to start.", ["about", "will", "near", "must"], 0, "על סף: about to."),
       gap("The plane is ___ to land at six.", ["due", "will", "soon", "must"], 0, "לפי לוח זמנים: due to."),
       gap("The president ___ to visit our school next week.", ["is", "will", "does", "be"], 0, "תוכנית רשמית: is to visit."),
     ],
@@ -378,7 +378,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Past perfect continuous (עבר מושלם ממושך)",
-    "עבר מושלם ממושך (had been + ing) מסביר פעולה ארוכה שקדמה לעבר ושהייתה בתוצאה: His eyes were red because he had been crying. We had been waiting for an hour when the bus came.",
+    "עבר מושלם ממושך (had been + ing) מתאר פעולה ממושכת שהתרחשה לפני רגע מסוים בעבר, ולעיתים מסביר מה רואים באותו רגע: His eyes were red because he had been crying. We had been waiting for an hour when the bus came.",
     [
       gap("His eyes were red because he ___ crying.", ["had been", "has been", "had", "is"], 0, "had been crying."),
       gap("We ___ for an hour when the bus finally came.", ["had been waiting", "were wait", "waited", "have waited"], 0, "המשך לפני האירוע: עבר מושלם ממושך."),
@@ -575,7 +575,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "When the tense stays the same (מתי הזמן לא משתנה)",
-    "אם הדברים עדיין נכונים, או שהדיווח מיד, אפשר להשאיר את הזמן: She said that the earth goes around the sun. The teacher says that the test is on Friday. אחרי say בהווה לא משנים זמן.",
+    "אם הדברים עדיין נכונים, או שהדיווח מיידי, אפשר להשאיר את הזמן: She said that the earth goes around the sun. The teacher says that the test is on Friday. אחרי say בהווה לא משנים זמן.",
     [
       gap("The teacher says that the test ___ on Friday.", ["is", "was", "had been", "would be"], 0, "say בהווה: ללא שינוי."),
       pick("Which sentence is correct for a fact that is always true?", "איזה משפט נכון לעובדה שתמיד נכונה?", ["He said that water boils at 100 degrees.", "He said that water had boiled at 100 degrees.", "He said that water would boil at 100 degrees.", "He said that water boiling at 100 degrees."], 0, "עובדה כללית נשארת בהווה."),
@@ -622,7 +622,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Ask and want to know (ask ו-wonder)",
-    "ask מדווח שאלה: He asked what I wanted. אפשר גם wanted to know או wondered: She wanted to know where I had been. He wondered if it would rain. שימו לב: ask for + שם עצם (ask for help).",
+    "כך מדווחים על שאלה עם ask: He asked what I wanted. אפשר גם wanted to know או wondered: She wanted to know where I had been. He wondered if it would rain. שימו לב: ask for + שם עצם (ask for help).",
     [
       gap("She wanted to ___ where I had been.", ["know", "knew", "asked", "known"], 0, "wanted to know."),
       gap("He wondered ___ it would rain.", ["if", "that", "what", "do"], 0, "wondered if."),
@@ -1170,7 +1170,7 @@ export const B2_GRAMMAR = [
     "Perfect participle: having done (having + צורה שלישית)",
     "having + צורה שלישית מציין שהפעולה הראשונה הסתיימה קודם: Having finished the work, she went home. Having lived there for years, he knew every street.",
     [
-      gap("___ the work, she went home.", ["Having finished", "Finish", "Finished", "To finish"], 0, "פעולה שהסתיימה קודם."),
+      gap("___ the work, she went home.", ["Having finished", "Finish", "Finished", "Have finished"], 0, "פעולה שהסתיימה קודם."),
       gap("___ lived there for years, he knew every street.", ["Having", "Be", "Had", "Having been"], 0, "Having lived."),
       gap("___ eaten, we went for a walk.", ["Having", "Being", "Have", "To have"], 0, "Having eaten."),
     ],

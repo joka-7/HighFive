@@ -20,7 +20,7 @@ export const MORE_WORDS8 = {
     { word: "frog", partOfSpeech: "noun", definition: "חיה קטנה שקופצת", example: "A frog jumps.", translation: "צפרדע" },
     { word: "bee", partOfSpeech: "noun", definition: "חרק שמייצר דבש", example: "The bee is very busy.", translation: "דבורה" },
     { word: "tooth", partOfSpeech: "noun", definition: "אחת מהשיניים בפה", example: "Brush every tooth.", translation: "שן" },
-    { word: "lip", partOfSpeech: "noun", definition: "השפה סביב הפה", example: "My lip hurts.", translation: "שפה" },
+    { word: "lip", partOfSpeech: "noun", definition: "אחד משני החלקים הרכים שמסביב לפה", example: "My lip hurts.", translation: "שפה" },
     { word: "shoulder", partOfSpeech: "noun", definition: "החלק בין הצוואר ליד", example: "My shoulder hurts.", translation: "כתף" },
     { word: "lamp", partOfSpeech: "noun", definition: "מכשיר תאורה", example: "Turn on the lamp.", translation: "מנורה" },
     { word: "desk", partOfSpeech: "noun", definition: "שולחן כתיבה", example: "My books are on the desk.", translation: "שולחן כתיבה" },
@@ -179,7 +179,7 @@ export const MORE_WORDS8 = {
     { word: "magnitude", partOfSpeech: "noun", definition: "עוצמה או סדר גודל", example: "Nobody understood the magnitude of the problem.", translation: "עוצמה/סדר גודל" },
     { word: "objective", partOfSpeech: "noun", definition: "מטרה או יעד", example: "Our main objective is to reduce costs.", translation: "מטרה/יעד" },
     { word: "discourse", partOfSpeech: "noun", definition: "שיח או דיון", example: "Social media has changed public discourse.", translation: "שיח/דיון" },
-    { word: "criterion", partOfSpeech: "noun", definition: "אמת מידה יחידה", example: "Price is not the only criterion.", translation: "קריטריון/אמת מידה", contextNote: "צורת הרבים: criteria." },
+    { word: "criterion", partOfSpeech: "noun", definition: "דבר שלפיו שופטים או מחליטים", example: "Price is not the only criterion.", translation: "קריטריון/אמת מידה", contextNote: "צורת הרבים: criteria." },
   ],
   C1: [
     { word: "accentuate", partOfSpeech: "verb", definition: "להדגיש, להבליט", example: "The dress accentuates her figure.", translation: "להדגיש/להבליט" },

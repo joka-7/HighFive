@@ -1384,8 +1384,8 @@ export const B1_GRAMMAR = [
     "needn't have + צורה שלישית: עשיתי משהו, אבל לא היה צורך. I needn't have taken an umbrella. It didn't rain.",
     [
       pick("Which sentence means I took an umbrella, but it was not necessary?", "איזה משפט אומר שלקחתי מטריה אבל לא היה צורך?", ["I needn't have taken an umbrella.", "I mustn't have taken an umbrella.", "I can't have taken an umbrella.", "I should have taken an umbrella."], 0, "needn't have = עשיתי, אבל לא היה צורך."),
-      gap("We ___ have hurried. The train was late.", ["needn't", "mustn't", "haven't", "don't"], 0, "אחרי have + צורה שלישית: needn't have hurried."),
-      gap("She ___ have cooked so much food.", ["needn't", "mustn't", "don't", "doesn't"], 0, "needn't have cooked."),
+      gap("We ___ have hurried. The train was late.", ["needn't", "mustn't", "haven't", "don't"], 0, "לא היה צורך למהר: needn't have hurried."),
+      gap("She ___ have cooked so much food. Nobody was hungry.", ["needn't", "hasn't", "don't", "doesn't"], 0, "needn't have cooked."),
     ],
   ),
 
@@ -1718,10 +1718,10 @@ export const B1_GRAMMAR = [
 
   // --- Week 36: phrasal verbs 2 -----------------------------------------------
   lesson(
-    "Run out of (run out of)",
-    "run out of = שנגמר לנו משהו: We have run out of milk. The car ran out of gas.",
+    "Run out of (כשמשהו נגמר)",
+    "run out of = כשמשהו נגמר לנו: We have run out of milk. The car ran out of gas.",
     [
-      gap("We have run ___ of milk.", ["out", "off", "up", "away"], 0, "run out of = שנגמר."),
+      gap("We have run ___ of milk.", ["out", "off", "up", "away"], 0, "run out of = נגמר לנו משהו."),
       gap("The car ran ___ of gas.", ["out", "off", "up", "away"], 0, "run out of."),
       gap("I'm sorry, we ran ___ of time.", ["out", "off", "up", "away"], 0, "run out of."),
     ],
@@ -1755,7 +1755,7 @@ export const B1_GRAMMAR = [
   ),
   lesson(
     "Review: phrasal verbs 2 (חזרה)",
-    "run out of = שנגמר, get along with = להסתדר, put off = לדחות, carry on = להמשיך, break down = להתקלקל, turn up = להופיע.",
+    "run out of = להישאר בלי משהו, get along with = להסתדר, put off = לדחות, carry on = להמשיך, break down = להתקלקל, turn up = להופיע.",
     [
       pick("Which means to do something at a later time?", "איזה אומר לדחות?", ["put off", "put on", "put away", "put in"], 0, "put off = לדחות."),
       pick("Which means to stop working? (a machine)", "איזה אומר להתקלקל?", ["break down", "break up", "break in", "break off"], 0, "break down = להתקלקל."),

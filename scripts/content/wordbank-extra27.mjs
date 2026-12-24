@@ -101,7 +101,7 @@ export const MORE_WORDS27 = {
     { word: "rival", partOfSpeech: "noun", definition: "מתחרה", example: "The two teams are old rivals.", exampleHe: "שתי הקבוצות הן יריבות ותיקות.", translation: "יריב" },
     { word: "roommate", partOfSpeech: "noun", definition: "מי שגר איתך באותו חדר או באותה דירה", example: "My roommate studies medicine.", exampleHe: "השותף שלי לחדר לומד רפואה.", translation: "שותף לחדר/לדירה" },
     { word: "route", partOfSpeech: "noun", definition: "הדרך שנוסעים בה", example: "We took the shortest route.", exampleHe: "לקחנו את המסלול הקצר ביותר.", translation: "מסלול" },
-    { word: "salon", partOfSpeech: "noun", definition: "מקום להסתפר או לטפל ביופי", example: "She works in a hair salon.", exampleHe: "היא עובדת בסלון שיער.", translation: "מספרה/סלון יופי", contextNote: "לא סלון של בית: זה living room." },
+    { word: "salon", partOfSpeech: "noun", definition: "מקום להסתפר או לטפל ביופי", example: "She works in a hair salon.", exampleHe: "היא עובדת במספרה.", translation: "מספרה/סלון יופי", contextNote: "לא סלון של בית: זה living room." },
     { word: "scar", partOfSpeech: "noun", definition: "סימן שנשאר אחרי פצע", example: "He has a scar on his arm.", exampleHe: "יש לו צלקת על הזרוע.", translation: "צלקת" },
     { word: "scent", partOfSpeech: "noun", definition: "ריח נעים", example: "I love the scent of flowers.", exampleHe: "אני אוהב את הניחוח של פרחים.", translation: "ניחוח" },
     { word: "scheme", partOfSpeech: "noun", definition: "תוכנית מסודרת", example: "The city has a new recycling scheme.", exampleHe: "לעיר יש תוכנית מיחזור חדשה.", translation: "תוכנית/מזימה", contextNote: "באנגלית אמריקאית scheme הוא לרוב תוכנית לא הוגנת. לתוכנית רגילה אומרים program." },

@@ -274,6 +274,16 @@ export function capitalizationIssues(text) {
   return PROPER_TERMS.filter((term) => tokens.some((t) => t.toLowerCase() === term.toLowerCase() && t !== term));
 }
 
+const startsWithCapital = (text) => /^[A-Z]/.test(text);
+
+/** Questions whose answer is the only option with a capital letter, which gives it away. */
+export function capitalGiveaways(questions) {
+  return questions
+    .filter((q) => q.question.includes("___") && startsWithCapital(q.options[q.correctIndex]))
+    .filter((q) => q.options.filter(startsWithCapital).length === 1)
+    .map((q) => `${q.question} → ${q.options[q.correctIndex]}`);
+}
+
 const normalizeEntryText = (t) => String(t).trim().toLowerCase().replace(/[.!?]+$/, "");
 
 /** Words whose example is not a sentence: under three words, or without a capital and end punctuation. */
@@ -330,6 +340,7 @@ function qualityViolations(level, q) {
     ...q.fragments.map((m) => `${level} ${m}`),
     ...q.clozeMisfits.map((m) => `${level} cloze answer does not fit the blank: ${m}`),
     ...q.overlappingDistractors.map((m) => `${level} distractor shares a meaning with the answer: ${m}`),
+    ...q.capitalGiveaways.map((m) => `${level} only the answer is capitalized: ${m}`),
     ...q.capitalization.map((m) => `${level} wrong capitalization: ${m}`),
   ];
 }

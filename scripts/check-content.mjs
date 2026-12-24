@@ -17,6 +17,7 @@ import {
   aboveLevelWords,
   britishEverydayWords,
   britishSpellings,
+  capitalGiveaways,
   capitalizationIssues,
   clozeMisfits,
   buildIrregulars,
@@ -93,6 +94,7 @@ function qualityChecks(level, irregulars) {
   return {
     clozeMisfits: unique(clozeMisfits(questions, irregulars)),
     overlappingDistractors: unique(overlappingDistractors(questions)),
+    capitalGiveaways: unique(capitalGiveaways(questions)),
     britishSpelling: unique(learnerTexts(level).flatMap(({ items }) => items.flatMap(({ text }) => britishSpellings(text)))),
     britishWords: unique(learnerTexts(level).flatMap(({ items }) => items.flatMap(({ text }) => britishEverydayWords(text)))),
     capitalization: unique([

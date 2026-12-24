@@ -126,6 +126,6 @@ export const MORE_WORDS20 = {
     { word: "encounter", partOfSpeech: "noun", definition: "פגישה, בדרך כלל מקרית", example: "It was a strange encounter in the dark.", exampleHe: "זה היה מפגש מוזר בחושך.", translation: "מפגש" },
     { word: "enjoyment", partOfSpeech: "noun", definition: "תחושה של שמחה", example: "He reads for enjoyment.", exampleHe: "הוא קורא להנאה.", translation: "הנאה" },
     { word: "entertainer", partOfSpeech: "noun", definition: "אדם שמשעשע קהל", example: "The entertainer sang and told jokes.", exampleHe: "הבדרן שר וסיפר בדיחות.", translation: "בדרן" },
-    { word: "era", partOfSpeech: "noun", definition: "פרק זמן ארוך בהיסטוריה", example: "We are in an era of fast technology.", exampleHe: "אנחנו בעידן של טכנולוגיה מהירה.", translation: "תקופה, עידן" },
+    { word: "era", partOfSpeech: "noun", definition: "פרק זמן ארוך בהיסטוריה", example: "We live in an era of fast change.", exampleHe: "אנחנו חיים בעידן של שינוי מהיר.", translation: "תקופה, עידן" },
   ],
 };

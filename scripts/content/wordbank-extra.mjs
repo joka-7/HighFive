@@ -193,7 +193,7 @@ export const MORE_WORDS = {
     { word: "exemplify", partOfSpeech: "verb", definition: "לשמש דוגמה טיפוסית למשהו", example: "This case exemplifies the trend.", translation: "לשמש דוגמה ל-" },
     { word: "nonetheless", partOfSpeech: "adverb", definition: "ובכל זאת — מילת ניגוד פורמלית", example: "It's risky; nonetheless, we'll try.", translation: "ובכל זאת" },
     { word: "prerequisite", partOfSpeech: "noun", definition: "תנאי מוקדם — דרישה הכרחית", example: "Math is a prerequisite for the course.", translation: "תנאי מוקדם" },
-    { word: "nuanced", partOfSpeech: "adjective", definition: "מעודן — מבחין בהבדלים דקים", example: "The essay presents a nuanced argument.", translation: "רב-גוני/מעודן" },
+    { word: "nuanced", partOfSpeech: "adjective", definition: "מבחין בהבדלים דקים", example: "The essay presents a nuanced argument.", translation: "מורכב/דק הבחנה" },
     { word: "scrupulous", partOfSpeech: "adjective", definition: "קפדן וישר עד הפרט הקטן", example: "She works with scrupulous attention to detail.", translation: "קפדן/ישר" },
   ],
   C2: [
