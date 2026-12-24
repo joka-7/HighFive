@@ -834,7 +834,7 @@ export const C1_GRAMMAR = [
     [
       gap("I remember ___ the door, so it is safe.", ["locking", "to lock", "lock", "locked to"], 0, "זוכר שעשה: ing."),
       gap("Remember ___ the door when you leave.", ["to lock", "locking", "lock", "locked"], 0, "זוכר לעשות: to."),
-      gap("I regret ___ you that the flight is cancelled.", ["to tell", "telling", "tell", "told"], 0, "מצטער לבשר: to."),
+      gap("I regret ___ you that the flight is canceled.", ["to tell", "telling", "tell", "told"], 0, "מצטער לבשר: to."),
     ],
   ),
   lesson(
@@ -1374,9 +1374,9 @@ export const C1_GRAMMAR = [
   ),
   lesson(
     "Sentence adverbs (תארי פועל למשפט)",
-    "unfortunately, fortunately, obviously, apparently, surprisingly, clearly מתייחסים לכל המשפט ובאים בתחילתו, עם פסיק: Unfortunately, the flight was cancelled. Apparently, he left early.",
+    "unfortunately, fortunately, obviously, apparently, surprisingly, clearly מתייחסים לכל המשפט ובאים בתחילתו, עם פסיק: Unfortunately, the flight was canceled. Apparently, he left early.",
     [
-      gap("___, the flight was cancelled.", ["Unfortunately", "Unfortunate", "Unhappy", "Unfairly"], 0, "תואר פועל למשפט."),
+      gap("___, the flight was canceled.", ["Unfortunately", "Unfortunate", "Unhappy", "Unfairly"], 0, "תואר פועל למשפט."),
       gap("___, he left early; nobody saw him go.", ["Apparently", "Apparent", "Appears", "Appearing"], 0, "apparently = כנראה."),
       gap("___, nobody was hurt in the accident.", ["Fortunately", "Fortunate", "Fortune", "Fortunes"], 0, "fortunately."),
     ],
@@ -1444,7 +1444,7 @@ export const C1_GRAMMAR = [
     "because הכי נפוץ, since / as כשהסיבה ידועה: Since it was late, we left. for רשמי וספרותי: He was tired, for he had worked all day. because of / due to / + שם.",
     [
       gap("___ it was late, we left.", ["Since", "Despite", "Although", "While"], 0, "since = מכיוון ש."),
-      gap("The match was cancelled ___ of the weather.", ["because", "due", "since", "as"], 0, "because of."),
+      gap("The match was canceled ___ of the weather.", ["because", "due", "since", "as"], 0, "because of."),
       gap("He was tired, ___ he had worked all day.", ["for", "of", "so", "about"], 0, "for = כי (רשמי)."),
     ],
   ),
@@ -1479,7 +1479,7 @@ export const C1_GRAMMAR = [
     "Review: cause, result and purpose (חזרה)",
     "סיכום: because / since / as לסיבה; therefore / as a result לתוצאה; so … that / such … that לדרגה; to / so that למטרה. התאימו את הרישום לסגנון.",
     [
-      gap("___ the heavy rain, the match was cancelled.", ["Because of", "Because", "Although", "As"], 0, "because of + שם."),
+      gap("___ the heavy rain, the match was canceled.", ["Because of", "Because", "Although", "As"], 0, "because of + שם."),
       gap("It was ___ a hot day that we stayed inside.", ["such", "so", "too", "very"], 0, "such a hot day."),
       gap("We saved money so ___ we could travel.", ["that", "to", "for", "in"], 0, "so that we could."),
     ],

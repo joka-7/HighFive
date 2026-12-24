@@ -31,7 +31,7 @@ export const MORE_READINGS19 = {
     ),
     R(
       "Eating Less Sugar (לאכול פחות סוכר)",
-      "I used to put three spoons of sugar in my coffee and eat something sweet after every meal. When the doctor said my blood sugar was too high, I decided to try a month without sweets. The first week was terrible. By the third week, an apple tasted incredibly sweet to me. My taste had changed, and so had my energy.",
+      "I used to put three spoons of sugar in my coffee and eat something sweet after every meal. When the doctor said my blood sugar was too high, I decided to try a month without candy. The first week was terrible. By the third week, an apple tasted incredibly sweet to me. My taste had changed, and so had my energy.",
       "נהגתי לשים שלוש כפות סוכר בקפה ולאכול משהו מתוק אחרי כל ארוחה. כשהרופא אמר שרמת הסוכר בדם שלי גבוהה מדי, החלטתי לנסות חודש בלי מתוקים. השבוע הראשון היה נורא. עד השבוע השלישי תפוח טעם לי מתוק להפליא. הטעם שלי השתנה, וכך גם האנרגיה שלי.",
       [["sweet", "adjective", "בטעם סוכר", "This cake is very sweet.", "מתוק"], ["energy", "noun", "כוח לעשות דברים", "I have a lot of energy.", "אנרגיה"]],
       [["How much sugar did he put in coffee?", "כמה סוכר הוא שם בקפה?", ["Three spoons", "One spoon", "None", "Ten spoons"], ["שלוש כפות", "כף אחת", "בכלל לא", "עשר כפות"], "כתוב 'three spoons of sugar'."], ["What happened by the third week?", "מה קרה עד השבוע השלישי?", ["An apple tasted very sweet", "He stopped his diet", "He lost his job", "He felt sick"], ["תפוח טעם מתוק מאוד", "הוא הפסיק את התזונה", "הוא איבד את העבודה", "הוא הרגיש חולה"], "כתוב 'an apple tasted incredibly sweet'."]],
@@ -132,7 +132,7 @@ export const MORE_READINGS19 = {
       "Since I started growing my own vegetables, I eat differently. A tomato from the garden tastes like a different fruit from the one in the store. I also eat more of them, because I do not want any to go bad. My daughter, who never touched vegetables, now asks to pick the beans with me.",
       "מאז שהתחלתי לגדל ירקות בעצמי, אני אוכל אחרת. עגבנייה מהגינה טעמה כמו פרי אחר מזו שבחנות. אני גם אוכל יותר מהם, כי אני לא רוצה שיתקלקלו. הבת שלי, שמעולם לא נגעה בירקות, מבקשת עכשיו לקטוף איתי את השעועית.",
       [["grow", "verb", "לגרום לצמח לגדול", "We grow vegetables.", "לגדל"], ["bean", "noun", "זרע ירוק או חום לאכילה", "She likes green beans.", "שעועית"]],
-      [["How does the garden tomato taste?", "איך טעם העגבנייה מהגינה?", ["Like a different fruit", "Bad", "The same as the store", "Sour"], ["כמו פרי אחר", "רע", "כמו בחנות", "חמוץ"], "כתוב 'tastes like a different fruit'."], ["What does the daughter ask for now?", "מה הבת מבקשת עכשיו?", ["To pick beans", "To eat sweets", "To cook", "To go to the store"], ["לקטוף שעועית", "לאכול מתוקים", "לבשל", "ללכת לחנות"], "כתוב 'asks to pick the beans with me'."]],
+      [["How does the garden tomato taste?", "איך טעם העגבנייה מהגינה?", ["Like a different fruit", "Bad", "The same as the store", "Sour"], ["כמו פרי אחר", "רע", "כמו בחנות", "חמוץ"], "כתוב 'tastes like a different fruit'."], ["What does the daughter ask for now?", "מה הבת מבקשת עכשיו?", ["To pick beans", "To eat candy", "To cook", "To go to the store"], ["לקטוף שעועית", "לאכול מתוקים", "לבשל", "ללכת לחנות"], "כתוב 'asks to pick the beans with me'."]],
     ),
     R(
       "Quitting Coffee (מפסיקים קפה)",
@@ -153,7 +153,7 @@ export const MORE_READINGS19 = {
       "We have a family rule: fast food only on Fridays. During the week, we eat at home. This way the children do not think of burgers as a forbidden treat, but as something that has its place. Funnily enough, they sometimes ask for soup on Fridays. They know that on this day, they can choose, and choosing makes them think.",
       "יש לנו כלל משפחתי: אוכל מהיר רק בימי שישי. במהלך השבוע אנחנו אוכלים בבית. כך הילדים לא חושבים על המבורגר כפינוק אסור, אלא כעל משהו שיש לו מקום. באופן מצחיק, לפעמים הם מבקשים מרק בימי שישי. הם יודעים שביום הזה הם יכולים לבחור, והבחירה גורמת להם לחשוב.",
       [["forbidden", "adjective", "אסור", "Smoking is forbidden here.", "אסור"], ["treat", "noun", "משהו מיוחד ונעים", "Ice cream is a treat.", "פינוק"]],
-      [["What is the family rule?", "מהו הכלל המשפחתי?", ["Fast food only on Fridays", "No sweets", "Eat out daily", "No meat"], ["אוכל מהיר רק בימי שישי", "בלי מתוקים", "לאכול בחוץ כל יום", "בלי בשר"], "כתוב 'fast food only on Fridays'."], ["What do the children sometimes ask for?", "מה הילדים מבקשים לפעמים?", ["Soup", "Cake", "Pizza", "Nothing"], ["מרק", "עוגה", "פיצה", "כלום"], "כתוב 'they sometimes ask for soup'."]],
+      [["What is the family rule?", "מהו הכלל המשפחתי?", ["Fast food only on Fridays", "No candy", "Eat out daily", "No meat"], ["אוכל מהיר רק בימי שישי", "בלי מתוקים", "לאכול בחוץ כל יום", "בלי בשר"], "כתוב 'fast food only on Fridays'."], ["What do the children sometimes ask for?", "מה הילדים מבקשים לפעמים?", ["Soup", "Cake", "Pizza", "Nothing"], ["מרק", "עוגה", "פיצה", "כלום"], "כתוב 'they sometimes ask for soup'."]],
     ),
     R(
       "Learning First Aid (לומדים עזרה ראשונה)",
@@ -208,7 +208,7 @@ export const MORE_READINGS19 = {
       "The Football Fan (אוהד הכדורגל)",
       "My uncle goes to every home game of his local team, even when they lose. He sits in the same seat, wears the same scarf and sings the same songs. He once told me that he does not go for the football but for the people around him. After thirty years, they are like a second family, and they bring soup when he is sick.",
       "הדוד שלי הולך לכל משחק בית של הקבוצה המקומית שלו, גם כשהיא מפסידה. הוא יושב באותו מושב, עונד אותו צעיף ושר אותם שירים. פעם הוא אמר לי שהוא לא הולך בשביל הכדורגל אלא בשביל האנשים שסביבו. אחרי שלושים שנה הם כמו משפחה שנייה, והם מביאים מרק כשהוא חולה.",
-      [["scarf", "noun", "בד ארוך סביב הצוואר", "She wears a warm scarf.", "צעיף"], ["fan", "noun", "מי שאוהב קבוצה או אמן", "He is a football fan.", "אוהד"]],
+      [["scarf", "noun", "בד ארוך סביב הצוואר", "She wears a warm scarf.", "צעיף"], ["seat", "noun", "מקום לשבת בו", "Please take a seat.", "מושב"]],
       [["Why does the uncle go to the games?", "למה הדוד הולך למשחקים?", ["For the people around him", "For the football only", "For the food", "For the prize"], ["בשביל האנשים סביבו", "רק בשביל הכדורגל", "בשביל האוכל", "בשביל הפרס"], "כתוב 'for the people around him'."], ["What do the fans bring when he is sick?", "מה האוהדים מביאים כשהוא חולה?", ["Soup", "Flowers", "A scarf", "A ticket"], ["מרק", "פרחים", "צעיף", "כרטיס"], "כתוב 'they bring soup when he is sick'."]],
     ),
     R(

@@ -98,7 +98,7 @@ export const MORE_READINGS = {
     R("Manufactured Scarcity (מחסור מלאכותי)",
       "Much of what feels rare is rare by design. Limited editions, countdown timers and 'only three left' notices exploit a deep instinct: we want most what we might not be able to have. Understanding the trick does not fully disarm it, but it does buy us a moment's pause — and that pause is often where wiser decisions live.",
       "הרבה ממה שנראה לנו נדיר הוא נדיר בכוונה. מהדורות מוגבלות, שעוני ספירה לאחור והודעות כמו 'נשארו רק שלושה' מנצלים אינסטינקט עמוק: אנחנו רוצים יותר מכול את מה שאולי לא נוכל להשיג. ההבנה של התרגיל לא מנטרלת אותו לגמרי, אבל היא כן קונה לנו רגע של עצירה — ובעצירה הזאת נולדות לעיתים קרובות החלטות נבונות יותר.",
-      [g("scarcity", "noun", "מחסור, נדירות", "Artificial scarcity.", "מחסור/נדירות"), g("exploit", "verb", "לנצל לטובת מטרה", "Exploit a weakness.", "לנצל"), g("disarm", "verb", "לנטרל, להחליש כוח", "Disarm the trick.", "לנטרל")],
+      [g("rare", "adjective", "שקשה למצוא", "Gold is rare.", "נדיר"), g("exploit", "verb", "לנצל לטובת מטרה", "Exploit a weakness.", "לנצל"), g("disarm", "verb", "לנטרל, להחליש כוח", "Disarm the trick.", "לנטרל")],
       [q("According to the text, much scarcity is…", "לפי הטקסט, הרבה מהמחסור הוא…", ["Natural", "Rare by design", "Random", "Illegal"], ["טבעי", "נדיר בכוונה", "אקראי", "לא חוקי"], 1, "'rare by design'."),
        q("What does understanding the trick give us?", "מה נותנת לנו ההבנה של התרגיל?", ["Full immunity", "A moment's pause", "More money", "Nothing"], ["חסינות מלאה", "רגע של עצירה", "יותר כסף", "שום דבר"], 1, "'it does buy us a moment's pause'.")]),
     R("The Tyranny of the Urgent (עריצות הדחוף)",
