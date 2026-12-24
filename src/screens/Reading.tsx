@@ -6,6 +6,7 @@ import QuizRunner from "../components/QuizRunner";
 import Spinner from "../components/Spinner";
 import { speak } from "../services/tts";
 import { loadDailyCache, saveDailyCache } from "../utils/dailyCache";
+import { addedDefinition } from "../utils/vocabulary";
 
 const CACHE_KEY = "high5.reading_today.v5";
 
@@ -163,7 +164,7 @@ export default function Reading() {
                   </button>
                 </div>
                 <p className="my-sm">
-                  <strong>תרגום:</strong> {w.translation} — {w.definition}
+                  <strong>תרגום:</strong> {[w.translation, addedDefinition(w)].filter(Boolean).join(" — ")}
                 </p>
                 <button
                   className="btn small accent"

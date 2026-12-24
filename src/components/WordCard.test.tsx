@@ -33,6 +33,18 @@ describe("WordCard", () => {
       shown: [],
       hidden: ["Band", "משפחת מילים:", "💡"],
     },
+    {
+      name: "shows a definition that adds to the translation",
+      word: { ...base, definition: "להתפרק ברעש גדול" },
+      shown: ["להתפרק ברעש גדול"],
+      hidden: [],
+    },
+    {
+      name: "shows the meaning once when the definition only repeats the translation",
+      word: base,
+      shown: ["תרגום: להתפוצץ"],
+      hidden: ["להתפוצץלהתפוצץ"],
+    },
   ] satisfies { name: string; word: GemWord; shown: string[]; hidden: string[] }[])("$name", ({ word, shown, hidden }) => {
     const { container } = render(<WordCard word={word} saved={false} onToggleSave={() => {}} />);
 
