@@ -1639,7 +1639,7 @@ export const A1_GRAMMAR = [
     [
       gap("___, where is the shop?", ["Excuse me", "Thank you", "You're welcome", "Good night"], 0, "קוראים למישהו: Excuse me."),
       gap("___, I am late.", ["Sorry", "Thank you", "You're welcome", "Good night"], 0, "מתנצלים: Sorry."),
-      gap("Sorry! — That's ___.", ["OK", "please", "thank you", "welcome"], 0, "עונים: That's OK."),
+      gap("Sorry! — ___.", ["That's OK", "Yes, please", "You're welcome", "Good night"], 0, "עונים: That's OK."),
     ],
   ),
   lesson(

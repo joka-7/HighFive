@@ -167,7 +167,7 @@ export const MORE_READINGS28 = {
       "Fast Fashion and Its Cost (אופנה מהירה ומחירה)",
       "Cheap clothes are easy to buy and easy to throw away, and that is exactly the problem. Producing one shirt can need thousands of liters of water, and millions of tons of clothing end up in landfills each year. More and more shoppers now buy fewer items, choose better quality and repair what they own.",
       "בגדים זולים קל לקנות וקל לזרוק, וזו בדיוק הבעיה. ייצור חולצה אחת יכול לדרוש אלפי ליטרים של מים, ומיליוני טונות של בגדים מגיעים להטמנה בכל שנה. יותר ויותר קונים רוכשים פחות פריטים, בוחרים איכות טובה יותר ומתקנים את מה שיש להם.",
-      [["landfill", "noun", "מקום שבו קוברים זבל", "Rubbish goes to a landfill.", "אתר הטמנה"], ["repair", "verb", "לתקן", "He repaired the shirt.", "לתקן"]],
+      [["landfill", "noun", "מקום שבו קוברים זבל", "Garbage goes to a landfill.", "אתר הטמנה"], ["repair", "verb", "לתקן", "He repaired the shirt.", "לתקן"]],
       [["What is the problem?", "מהי הבעיה?", ["Cheap clothes are thrown away", "Clothes are expensive", "No clothes", "Too few shops"], ["בגדים זולים נזרקים", "בגדים יקרים", "אין בגדים", "מעט חנויות"], "כתוב 'easy to throw away'."], ["What do shoppers now do?", "מה קונים עושים עכשיו?", ["Buy fewer, better items", "Buy more", "Stop wearing", "Sell"], ["קונים פחות פריטים טובים יותר", "קונים יותר", "מפסיקים ללבוש", "מוכרים"], "כתוב 'buy fewer items, choose better quality'."]],
     ),
     R(

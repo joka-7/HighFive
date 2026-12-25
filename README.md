@@ -166,14 +166,10 @@ carry `band`, `skillType` (receptive / productive), `wordFamily` and a Hebrew
   one per band, whose AI partner encourages and highlights the level's target
   phrases.
 
-**Checking the content.** `npm run content:audit` writes
-[`docs/CONTENT-AUDIT.md`](./docs/CONTENT-AUDIT.md): per level, how often words
-and quiz questions repeat over the year, how the taught words compare with the
-open CEFR-J and Octanove word lists (`scripts/content/cefr/`), passage
-difficulty, words taught at two levels, and hand-written passages that never
-ship for lack of Hebrew. CI fails if the report is out of date or a word entry
-is incomplete. After changing content, run `npm run content`, then
-`npm run content:audit`, and commit all three together.
+**Checking the content.** `npm run content:check` prints every broken content rule
+(CI runs it too). After changing content, run `npm run content`, then
+`npm run content:check`, and commit the source with the regenerated files. See
+[`docs/CONTENT.md`](./docs/CONTENT.md).
 
 ## Getting started
 
@@ -404,7 +400,7 @@ Full annotated tree: [`docs/STRUCTURE.md`](./docs/STRUCTURE.md).
 
 - [`docs/HLD.md`](./docs/HLD.md) — architecture and data flow.
 - [`docs/LLD.md`](./docs/LLD.md) — module-level design detail.
-- [`docs/CONTENT-AUDIT.md`](./docs/CONTENT-AUDIT.md) — generated report on the learning content per level.
+- [`docs/CONTENT.md`](./docs/CONTENT.md) — how the learning content is built, ordered and checked.
 
 ## License
 

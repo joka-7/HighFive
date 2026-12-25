@@ -95,7 +95,7 @@ export const B1_ORDER = [
   {
     theme: "Food and drink",
     themeHe: "אוכל ושתייה",
-    words: ["alcohol","bacon","broccoli","cabbage","cucumber","lettuce","mustard","peanut","pineapple","pork","salmon","shrimp","spice","spinach","strawberry","tuna","popcorn","takeaway","loaf","bakery","baker","jam","steam","straw"],
+    words: ["alcohol","bacon","broccoli","cabbage","cucumber","lettuce","mustard","peanut","pineapple","pork","salmon","shrimp","spice","spinach","strawberry","tuna","popcorn","takeout","loaf","bakery","baker","jam","steam","straw"],
   },
   {
     theme: "The body and health",

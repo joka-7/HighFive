@@ -226,7 +226,7 @@ export const MORE_SPEAKING = {
     { text: "I'd be wary of overstating the significance here.", translation: "הייתי נזהר מלהפריז במשמעות כאן." },
     { text: "That framing, while neat, rather begs the question.", translation: "המסגור הזה, אף שהוא מסודר, די מניח את המבוקש." },
     { text: "We're conflating two quite separate issues.", translation: "אנחנו מערבבים שתי סוגיות נפרדות לגמרי." },
-    { text: "I'd sooner reserve judgement than commit prematurely.", translation: "אעדיף להשהות שיפוט מאשר להתחייב בטרם עת." },
+    { text: "I'd sooner reserve judgment than commit prematurely.", translation: "אעדיף להשהות שיפוט מאשר להתחייב בטרם עת." },
     { text: "The exception, far from disproving the rule, refines it.", translation: "החריג, רחוק מלהפריך את הכלל, מחדד אותו." },
     { text: "Let's resist the temptation of a tidy narrative.", translation: "בוא נעמוד בפני הפיתוי של נרטיב מסודר מדי." },
   ],

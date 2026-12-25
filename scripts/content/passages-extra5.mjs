@@ -44,15 +44,15 @@ export const MORE_READINGS5 = {
   ],
   B2: [
     R("The Illusion of Busyness (אשליית העומס)",
-      "Being busy has become a badge of honor, a way of signalling importance. Yet busyness and productivity are not the same; one can be frantically occupied and achieve very little. The harder, less glamorous skill is to protect unhurried time for the few things that genuinely move the needle.",
+      "Being busy has become a badge of honor, a way of signaling importance. Yet busyness and productivity are not the same; one can be frantically occupied and achieve very little. The harder, less glamorous skill is to protect unhurried time for the few things that genuinely move the needle.",
       "להיות עסוק הפך לאות כבוד, לדרך לאותת על חשיבות. אבל עומס ופרודוקטיביות אינם אותו דבר; אפשר להיות עסוק בקדחתנות ולהשיג מעט מאוד. המיומנות הקשה יותר, והפחות זוהרת, היא לשמור על זמן נינוח עבור הדברים המעטים שבאמת עושים את ההבדל.",
       [g("badge", "noun", "תג, סמל", "A badge of honor.", "תג/סמל"), g("frantically", "adverb", "בטירוף, בקדחתנות", "Frantically busy.", "בקדחתנות"), g("unhurried", "adjective", "ללא חיפזון, נינוח", "Unhurried time.", "ללא חיפזון")],
       [q("What has being busy become?", "״להיות עסוק״ הפך ל…?", ["A problem", "A badge of honor", "Rare", "Illegal"], ["לבעיה", "לאות כבוד", "לדבר נדיר", "לדבר לא חוקי"], 1, "'a badge of honor'."), q("What is the 'harder skill'?", "מהי \"המיומנות הקשה יותר\"?", ["Doing more", "Protecting unhurried time for what matters", "Looking busy", "Working faster"], ["לעשות יותר", "לשמור על זמן נינוח למה שחשוב", "להיראות עסוק", "לעבוד מהר יותר"], 1, "'protect unhurried time for the few things'.")]),
     R("Strong Opinions, Loosely Held (דעות נחרצות, אחיזה רופפת)",
-      "A useful principle for thinking is to hold strong opinions but loosely. Commit firmly enough to act and to test your ideas, yet stay willing to drop them the moment better evidence appears. The trap at both extremes is real: endless doubt paralyses, while rigid certainty blinds.",
+      "A useful principle for thinking is to hold strong opinions but loosely. Commit firmly enough to act and to test your ideas, yet stay willing to drop them the moment better evidence appears. The trap at both extremes is real: endless doubt paralyzes, while rigid certainty blinds.",
       "עיקרון שימושי לחשיבה הוא להחזיק בדעות נחרצות, אבל באחיזה רופפת. התחייבו מספיק כדי לפעול ולבחון את הרעיונות שלכם, אבל היו מוכנים לוותר עליהם ברגע שמופיעות ראיות טובות יותר. המלכודת בשני הקצוות אמיתית: ספק אינסופי משתק, ואילו ודאות נוקשה מעוורת.",
       [g("principle", "noun", "עיקרון", "A guiding principle.", "עיקרון"), g("commit", "verb", "להתחייב", "Commit to it.", "להתחייב"), g("rigid", "adjective", "נוקשה", "Rigid rules.", "נוקשה")],
-      [q("What does the principle recommend?", "מה ממליץ העיקרון?", ["No opinions", "Strong opinions, loosely held", "Permanent doubt", "Fixed beliefs"], ["לא להחזיק בדעות", "דעות נחרצות באחיזה רופפת", "ספק תמידי", "אמונות קבועות"], 1, "'hold strong opinions but loosely'."), q("What does rigid certainty do?", "מה עושה ודאות נוקשה?", ["Helps act", "Blinds", "Paralyses", "Nothing"], ["עוזרת לפעול", "מעוורת", "משתקת", "כלום"], 1, "'rigid certainty blinds'.")]),
+      [q("What does the principle recommend?", "מה ממליץ העיקרון?", ["No opinions", "Strong opinions, loosely held", "Permanent doubt", "Fixed beliefs"], ["לא להחזיק בדעות", "דעות נחרצות באחיזה רופפת", "ספק תמידי", "אמונות קבועות"], 1, "'hold strong opinions but loosely'."), q("What does rigid certainty do?", "מה עושה ודאות נוקשה?", ["Helps act", "Blinds", "Paralyzes", "Nothing"], ["עוזרת לפעול", "מעוורת", "משתקת", "כלום"], 1, "'rigid certainty blinds'.")]),
   ],
   C1: [
     R("The Paradox of Documentation (פרדוקס התיעוד)",
@@ -153,7 +153,7 @@ export const MORE_SPEAKING5 = {
     { text: "That's a valid concern; let's factor it in.", translation: "זו נקודה מוצדקת; בוא ניקח אותה בחשבון." },
   ],
   C1: [
-    { text: "I'd be cautious about generalising from one example.", translation: "הייתי נזהרת מהכללה על סמך דוגמה אחת." },
+    { text: "I'd be cautious about generalizing from one example.", translation: "הייתי נזהרת מהכללה על סמך דוגמה אחת." },
     { text: "On reflection, I think we moved too quickly.", translation: "במחשבה שנייה, אני חושב שמיהרנו מדי." },
     { text: "Let's keep our options open for now.", translation: "בוא נשאיר את האפשרויות פתוחות לעת עתה." },
   ],

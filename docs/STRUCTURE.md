@@ -131,8 +131,8 @@ HighFive/
 │   │   ├── settings.png
 │   │   └── vocabulary.png
 │   ├── .structure-notes.toml
-│   ├── CONTENT-AUDIT.md                          # Content audit
 │   ├── CONTENT-TOPICS.md                         # Hand-written passage topics
+│   ├── CONTENT.md                                # Learning content
 │   ├── HLD.md                                    # High-Level Design
 │   ├── LLD.md                                    # Low-Level Design
 │   └── STRUCTURE.md                              # Repository structure
@@ -273,17 +273,17 @@ HighFive/
 │   │   ├── wordbank-extra8.mjs
 │   │   ├── wordbank-extra9.mjs
 │   │   └── wordbank-level-moves.mjs
-│   ├── audit-content.mjs                         # `npm run content:audit`: loads the shipped content and writes…
+│   ├── check-content.mjs                         # `npm run content:check`: checks the shipped content against the content rules…
 │   ├── check-curated.mjs
 │   ├── check-curated.test.mjs
 │   ├── content-align.mjs
 │   ├── content-align.test.mjs
-│   ├── content-audit.mjs                         # The audit's pure rules: CEFR list parsing, level fit, inflection-aware…
-│   ├── content-audit.test.mjs
 │   ├── content-order.mjs
 │   ├── content-order.test.mjs
 │   ├── content-questions.mjs                     # Seeded reordering of hand-written quiz options, so the right answer isn't…
 │   ├── content-questions.test.mjs
+│   ├── content-rules.mjs                         # The pure content rules: CEFR list parsing, inflection-aware word levels,…
+│   ├── content-rules.test.mjs
 │   ├── content-schedule.mjs                      # Which bank words each day teaches (wordIndicesForDay), so day sets don't…
 │   ├── content-schedule.test.mjs
 │   ├── content-text.mjs                          # Finds a taught word or phrase inside its example sentence, for quiz blanks

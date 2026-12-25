@@ -1,4 +1,5 @@
 import type { GemQuestion, GemWord } from "../types";
+import { addedDefinition } from "./vocabulary";
 
 // A review day (Friday/Saturday) turns the 25 words met on Sunday–Thursday
 // into a mixed recall quiz: half English→Hebrew, half Hebrew→English, so the
@@ -81,7 +82,7 @@ export function buildMemorizationQuiz(words: GemWord[], seed: number): GemQuesti
         : `איזו מילה באנגלית פירושה "${w.translation}"?`,
       options,
       correctIndex: options.indexOf(correct),
-      explanation: `"${w.word}" = ${w.translation}. ${w.definition}`,
+      explanation: `"${w.word}" = ${[w.translation, addedDefinition(w)].filter(Boolean).join(". ")}`,
     };
   });
 }

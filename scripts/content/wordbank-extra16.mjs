@@ -47,7 +47,7 @@ export const MORE_WORDS16 = {
     { word: "OK", partOfSpeech: "exclamation", definition: "בסדר, מסכים", example: "OK, let's go to the park.", exampleHe: "בסדר, בואו נלך לפארק.", translation: "בסדר" },
     { word: "Mr", partOfSpeech: "noun", definition: "תואר לפני שם של גבר", example: "Mr. Cohen is my teacher.", exampleHe: "מר כהן הוא המורה שלי.", translation: "מר" },
     { word: "Mrs", partOfSpeech: "noun", definition: "תואר לפני שם של אישה נשואה", example: "Mrs. Cohen is a nurse.", exampleHe: "גברת כהן היא אחות.", translation: "גברת" },
-    { word: "Miss", partOfSpeech: "noun", definition: "תואר לפני שם של בחורה או של מורה", example: "Miss Dana is my English teacher.", exampleHe: "העלמה דנה היא המורה שלי לאנגלית.", translation: "העלמה" },
+    { word: "Miss", partOfSpeech: "noun", definition: "תואר לפני שם של אישה לא נשואה או של מורה", example: "Miss Dana is my English teacher.", exampleHe: "העלמה דנה היא המורה שלי לאנגלית.", translation: "העלמה" },
     { word: "Dr", partOfSpeech: "noun", definition: "תואר לפני שם של רופא", example: "Dr. Levi is a good doctor.", exampleHe: "ד\"ר לוי הוא רופא טוב.", translation: "ד\"ר" },
     // time and technology
     { word: "o'clock", partOfSpeech: "adverb", definition: "מילה שאומרים אחרי מספר כדי לומר מה השעה", example: "It is seven o'clock.", exampleHe: "השעה שבע בדיוק.", translation: "בדיוק (שעה עגולה)" },
@@ -57,7 +57,7 @@ export const MORE_WORDS16 = {
     { word: "DVD", partOfSpeech: "noun", definition: "דיסק עם סרט", example: "We watch a DVD on Friday night.", exampleHe: "אנחנו רואים דיסק עם סרט בליל שישי.", translation: "די.וי.די" },
     { word: "CD player", partOfSpeech: "noun", definition: "מכשיר שמנגן דיסקים", example: "The CD player is on the shelf.", exampleHe: "נגן הדיסקים על המדף.", translation: "נגן דיסקים" },
     { word: "card", partOfSpeech: "noun", definition: "נייר קשה עם ברכה או שם", example: "I give my mother a birthday card.", exampleHe: "אני נותן לאמא כרטיס ברכה ליום הולדת.", translation: "כרטיס" },
-    { word: "post", partOfSpeech: "noun", definition: "דואר, מכתבים שנשלחים", example: "I get a letter in the post.", exampleHe: "אני מקבל מכתב בדואר.", translation: "דואר" },
+    { word: "post", partOfSpeech: "noun", definition: "מה שמישהו כותב ומפרסם באינטרנט", example: "I read her post on the internet.", exampleHe: "קראתי את הפוסט שלה באינטרנט.", translation: "פוסט, הודעה ברשת" },
     { word: "news", partOfSpeech: "noun", definition: "מידע על דברים שקרו", example: "I read the news every morning.", exampleHe: "אני קורא את החדשות כל בוקר.", translation: "חדשות" },
     // clothes, food and places
     { word: "glasses", partOfSpeech: "noun", definition: "משקפיים, עוזרים לראות טוב", example: "My grandfather wears glasses.", exampleHe: "סבא שלי מרכיב משקפיים.", translation: "משקפיים" },
@@ -65,7 +65,7 @@ export const MORE_WORDS16 = {
     { word: "burger", partOfSpeech: "noun", definition: "קציצה בלחמנייה", example: "I eat a burger for lunch.", exampleHe: "אני אוכל המבורגר בארוחת צהריים.", translation: "המבורגר" },
     { word: "turkey", partOfSpeech: "noun", definition: "עוף גדול שאוכלים", example: "We eat turkey for dinner.", exampleHe: "אנחנו אוכלים הודו לארוחת ערב.", translation: "הודו" },
     { word: "coke", partOfSpeech: "noun", definition: "משקה מוגז חום", example: "I drink a coke with my pizza.", exampleHe: "אני שותה קולה עם הפיצה.", translation: "קולה" },
-    { word: "café", partOfSpeech: "noun", definition: "מקום קטן לשתות ולאכול בו", example: "We have tea at the café.", exampleHe: "אנחנו שותים תה בבית הקפה.", translation: "בית קפה" },
+    { word: "next to", partOfSpeech: "preposition", definition: "ממש בצד של משהו או מישהו", example: "I sit next to my friend.", exampleHe: "אני יושב ליד החבר שלי.", translation: "ליד, בצמוד ל-" },
     { word: "bar", partOfSpeech: "noun", definition: "חפיסה, חתיכה ארוכה", example: "She buys a bar of chocolate.", exampleHe: "היא קונה חפיסת שוקולד.", translation: "חפיסה" },
     { word: "site", partOfSpeech: "noun", definition: "מקום באינטרנט, או מקום שבו בונים", example: "I play games on this site.", exampleHe: "אני משחק משחקים באתר הזה.", translation: "אתר" },
     // activities and verbs
@@ -107,8 +107,8 @@ export const MORE_WORDS16 = {
     { word: "interviewer", partOfSpeech: "noun", definition: "אדם ששואל שאלות בראיון", example: "The interviewer asks me many questions.", exampleHe: "המראיין שואל אותי הרבה שאלות.", translation: "מראיין" },
     { word: "judge", partOfSpeech: "noun", definition: "אדם שמחליט מי ניצח בתחרות", example: "The judge picks the best singer.", exampleHe: "השופט בוחר את הזמר הכי טוב.", translation: "שופט" },
     // other
-    { word: "jet", partOfSpeech: "noun", definition: "מטוס מהיר מאוד", example: "A jet is a fast airplane.", exampleHe: "סילון הוא מטוס מהיר.", translation: "מטוס סילון" },
-    { word: "sight", partOfSpeech: "noun", definition: "משהו יפה לראות", example: "The sea is a beautiful sight.", exampleHe: "הים הוא מראה יפה.", translation: "מראה" },
+    { word: "jet", partOfSpeech: "noun", definition: "מטוס מהיר מאוד", example: "A jet is a fast airplane.", exampleHe: "מטוס סילון הוא מטוס מהיר.", translation: "מטוס סילון" },
+    { word: "sight", partOfSpeech: "noun", definition: "משהו יפה לראות", example: "The sea is a beautiful sight.", exampleHe: "הים הוא מראה יפה.", translation: "מראה, מחזה" },
     { word: "spot", partOfSpeech: "noun", definition: "נקודה קטנה", example: "I see a black spot on the ball.", exampleHe: "אני רואה נקודה שחורה על הכדור.", translation: "נקודה" },
   ],
 };

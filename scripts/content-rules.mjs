@@ -1,8 +1,8 @@
-// Pure checks behind `npm run content:audit` (scripts/audit-content.mjs).
+// Pure checks behind `npm run content:check` (scripts/check-content.mjs).
 //
 // Nothing here reads files: the CLI loads the generated content, the source
 // passages and the CEFR reference lists, and hands them in. That keeps every
-// rule testable with small fixtures (content-audit.test.mjs).
+// rule testable with small fixtures (content-rules.test.mjs).
 
 export const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
@@ -155,58 +155,6 @@ export function cefrLevelOf(token, cefr, irregulars) {
 }
 
 /**
- * Compare a level's taught words with the reference lists. "Near" means one
- * level away, which is within the lists' own uncertainty; two or more levels
- * either way is reported word by word.
- * @param {string[]} words
- * @param {string} level
- */
-export function levelFit(words, level, cefr, irregulars) {
-  const fit = { same: 0, near: 0, harder: [], easier: [], unlisted: [] };
-  for (const word of words) {
-    const ref = cefrLevelOf(word, cefr, irregulars);
-    if (!ref) {
-      fit.unlisted.push(word);
-      continue;
-    }
-    const gap = levelIndex(ref) - levelIndex(level);
-    if (gap === 0) fit.same += 1;
-    else if (Math.abs(gap) === 1) fit.near += 1;
-    else (gap > 0 ? fit.harder : fit.easier).push({ word, ref });
-  }
-  return fit;
-}
-
-/**
- * Difficulty signals for a set of passages at one level: average sentence
- * length, and the share of word tokens whose reference level is above it or
- * that no list has (names, rare words, forms the lemmatiser misses).
- * @param {string[]} texts
- */
-export function passageStats(texts, level, cefr, irregulars) {
-  let tokens = 0;
-  let sentences = 0;
-  let above = 0;
-  let unlisted = 0;
-  for (const text of texts) {
-    sentences += text.split(/[.!?]+/).filter((s) => tokenize(s).length > 0).length;
-    for (const token of tokenize(text)) {
-      tokens += 1;
-      const ref = cefrLevelOf(token, cefr, irregulars);
-      if (!ref) unlisted += 1;
-      else if (levelIndex(ref) > levelIndex(level)) above += 1;
-    }
-  }
-  const pct = (n) => (tokens ? Math.round((1000 * n) / tokens) / 10 : 0);
-  return {
-    passages: texts.length,
-    avgSentenceWords: sentences ? Math.round((10 * tokens) / sentences) / 10 : 0,
-    abovePct: pct(above),
-    unlistedPct: pct(unlisted),
-  };
-}
-
-/**
  * Words the app's questions use to talk about the language and the task
  * ("What is the plural of…", "What does the speaker want?"). The lessons
  * explain them in Hebrew, so they never count as above level.
@@ -247,20 +195,6 @@ export function aboveLevelWords(text, level, cefr, irregulars, known) {
   return [...found];
 }
 
-/** Words taught at more than one level. @param {Record<string, string[]>} wordsByLevel */
-export function crossLevelDuplicates(wordsByLevel) {
-  const levelsOf = new Map();
-  for (const level of LEVELS) {
-    for (const word of new Set((wordsByLevel[level] ?? []).map((w) => w.toLowerCase()))) {
-      levelsOf.set(word, [...(levelsOf.get(word) ?? []), level]);
-    }
-  }
-  return [...levelsOf]
-    .filter(([, levels]) => levels.length > 1)
-    .map(([word, levels]) => ({ word, levels }))
-    .sort((a, b) => a.word.localeCompare(b.word));
-}
-
 const WORD_FIELDS = ["word", "partOfSpeech", "definition", "example", "translation"];
 
 /** Word entries with an empty required field. */
@@ -268,12 +202,6 @@ export function incompleteWords(entries) {
   return entries
     .map((entry) => ({ word: String(entry.word ?? ""), missing: WORD_FIELDS.filter((f) => !String(entry[f] ?? "").trim()) }))
     .filter((e) => e.missing.length > 0);
-}
-
-/** How often a list's items repeat: total slots, unique items, slots per item. */
-export function repetition(items) {
-  const unique = new Set(items).size;
-  return { total: items.length, unique, perItem: unique ? Math.round((10 * items.length) / unique) / 10 : 0 };
 }
 
 
@@ -309,9 +237,19 @@ export function clozeMisfits(questions, irregulars) {
 
 /** Whether two Hebrew translations share a meaning; a note in brackets doesn't make it a different one. */
 export function translationsShareMeaning(a, b) {
-  const parts = (t) => new Set(String(t).replace(/\(.*?\)/g, "").split(/[,;/]/).map((x) => x.trim()).filter(Boolean));
-  const other = parts(b);
-  return [...parts(a)].some((p) => other.has(p));
+  const other = meaningsOf(b);
+  return meaningsOf(a).some((m) => other.includes(m));
+}
+
+const meaningsCache = new Map();
+
+/** The separate meanings in a translation, cached because quiz building compares every pair of words. */
+function meaningsOf(translation) {
+  const text = String(translation);
+  if (!meaningsCache.has(text)) {
+    meaningsCache.set(text, text.replace(/\(.*?\)/g, "").split(/[,;/]/).map((x) => x.trim()).filter(Boolean));
+  }
+  return meaningsCache.get(text);
 }
 
 /** Questions where two Hebrew-labelled options share a meaning, so the answer isn't the only fit. */
@@ -336,26 +274,44 @@ export function capitalizationIssues(text) {
   return PROPER_TERMS.filter((term) => tokens.some((t) => t.toLowerCase() === term.toLowerCase() && t !== term));
 }
 
+const startsWithCapital = (text) => /^[A-Z]/.test(text);
+
+/** Questions whose answer is the only option with a capital letter, which gives it away. */
+export function capitalGiveaways(questions) {
+  return questions
+    .filter((q) => q.question.includes("___") && startsWithCapital(q.options[q.correctIndex]))
+    .filter((q) => q.options.filter(startsWithCapital).length === 1)
+    .map((q) => `${q.question} → ${q.options[q.correctIndex]}`);
+}
+
 const normalizeEntryText = (t) => String(t).trim().toLowerCase().replace(/[.!?]+$/, "");
 
-/** Words whose example is too short to be a sentence (they are blanked in cloze questions). */
+/** Words whose example is not a sentence: under three words, or without a capital and end punctuation. */
 export function fragmentExamples(entries) {
   return entries
-    .filter((e) => tokenize(String(e.example ?? "")).length < 3)
+    .filter((e) => {
+      const example = String(e.example ?? "").trim();
+      return tokenize(example).length < 3 || !/^["'“]?[A-Z0-9].*[.!?]["'”]?$/s.test(example);
+    })
     .map((e) => `"${e.word}": example is a fragment: ${e.example}`);
 }
 
-/** Words whose definition only repeats the translation, so the explanation has nothing to add. */
-export function tautologicalWords(entries) {
-  return entries.filter((e) => normalizeEntryText(e.definition ?? "") === normalizeEntryText(e.translation ?? "")).map((e) => e.word);
+// British spellings and words the app doesn't use; every text is American English.
+const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|flavours?|harbours?|honours?|rumours?|tumours?|endeavours?|candour|fervour|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|judgements?|(?:practis|realis|apologis|recognis|organis|emphasis|analys|characteris|optimis|memoris|summaris|generalis|rationalis|anonymis)(?:e|ed|es|ing|ation|ations)|paralys(?:e|ed|es|ing)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|signall(?:ed|ing)|skilful(?:ly)?|biscuits?|trousers|lorr(?:y|ies)|rubbish|mobile phones?|petrol|sweets|chemists?|by tube)\b/gi;
+
+// Words Americans do use, but not the everyday one a beginner should meet first (movie, line, apartment).
+const BRITISH_EVERYDAY_WORDS = /\b(films?|cinemas?|queues?|flats?(?! tires?\b))\b/gi;
+
+const matches = (text, pattern) => [...new Set((String(text).match(pattern) ?? []).map((w) => w.toLowerCase()))];
+
+/** British spellings and words in a text, lowercased and without repeats. */
+export function britishSpellings(text) {
+  return matches(text, BRITISH_SPELLINGS);
 }
 
-// British spellings and vocabulary the app doesn't use; every text is American English.
-const BRITISH_SPELLINGS = /\b(favourites?|neighbours?|neighbourhoods?|behaviours?|colours?|honours?|humour|labour|centres?|grey|tyres?|mums?|programmes?|defence|(?:practis|realis|apologis|recognis|organis|emphasis|analys)(?:e|ed|es|ing|ation|ations)|travell(?:ed|er|ers|ing)|cancell(?:ed|ing)|skilful(?:ly)?|films?|cinemas?|biscuits?|trousers|lorr(?:y|ies)|queues?|rubbish|mobile phones?|petrol|sweets|chemists?|by tube|flats?(?! tires?\b))\b/gi;
-
-/** British spellings in a text, lowercased and without repeats. */
-export function britishSpellings(text) {
-  return [...new Set((String(text).match(BRITISH_SPELLINGS) ?? []).map((w) => w.toLowerCase()))];
+/** Everyday words that are mostly British in the sense a beginner would meet, lowercased and without repeats. */
+export function britishEverydayWords(text) {
+  return matches(text, BRITISH_EVERYDAY_WORDS);
 }
 
 const STOP_WORDS = new Set(["the", "and", "that", "this", "with", "have", "from", "they", "there", "their", "what", "were", "when", "will", "your", "about", "would", "could"]);
@@ -377,167 +333,38 @@ export function overlappingDays(readings, listenings, threshold = 0.6) {
   });
 }
 
-/** The rules for A1 and A2 questions, words and passages (see the checks above). */
+/** The rules for the questions and word examples of every level. */
 function qualityViolations(level, q) {
   return [
+    ...q.britishSpelling.map((m) => `${level} British spelling: ${m}`),
+    ...q.fragments.map((m) => `${level} ${m}`),
     ...q.clozeMisfits.map((m) => `${level} cloze answer does not fit the blank: ${m}`),
     ...q.overlappingDistractors.map((m) => `${level} distractor shares a meaning with the answer: ${m}`),
-    ...q.britishSpelling.map((m) => `${level} British spelling: ${m}`),
+    ...q.capitalGiveaways.map((m) => `${level} only the answer is capitalized: ${m}`),
     ...q.capitalization.map((m) => `${level} wrong capitalization: ${m}`),
-    ...q.fragments.map((m) => `${level} ${m}`),
+  ];
+}
+
+/** The further rules for A1 and A2 words and passages (see the checks above). */
+function strictViolations(level, q) {
+  return [
+    ...q.britishWords.map((m) => `${level} British word: ${m}`),
     ...q.overlappingDays.map((d) => `${level} day ${d}: reading and listening are nearly the same text`),
   ];
 }
 
-/** The rules CI enforces. Anything else in the report is information, not a gate. */
-export function violations(audit) {
-  return audit.levels.flatMap(({ level, incomplete, examplesMissingWord, aboveLevel, quality }) => [
+/** Every rule the shipped content breaks; CI fails on any. */
+export function violations(levels) {
+  return levels.flatMap(({ level, incomplete, examplesMissingWord, aboveLevel, quality }) => [
     ...incomplete.map((e) => `${level} "${e.word}": missing ${e.missing.join(", ")}`),
     ...examplesMissingWord.map((e) => `${level} "${e.word}": example does not use the word: ${e.example}`),
-    ...(STRICT_LEVELS.includes(level) ? aboveLevel.items : []).map(
+    ...qualityViolations(level, quality),
+    ...(STRICT_LEVELS.includes(level) ? aboveLevel : []).map(
       (i) => `${level} ${i.kind}: "${i.text}" uses words above ${level}: ${i.words.join(", ")}`,
     ),
-    ...(STRICT_LEVELS.includes(level) && quality ? qualityViolations(level, quality) : []),
+    ...(STRICT_LEVELS.includes(level) ? strictViolations(level, quality) : []),
   ]);
 }
 
 /** Levels where every sentence must use only words at or below the level, or already taught. */
 export const STRICT_LEVELS = ["A1", "A2"];
-
-const table = (header, rows) =>
-  [`| ${header.join(" | ")} |`, `|${header.map(() => "---").join("|")}|`, ...rows.map((r) => `| ${r.join(" | ")} |`)].join("\n");
-
-const wordList = (items) => (items.length ? items.join(", ") : "none");
-
-function summarySection(levels) {
-  const rows = levels.map((l) => [
-    l.level,
-    l.words.unique,
-    `${l.words.perItem}×`,
-    l.grammarTopics,
-    l.quizQuestions.unique,
-    `${l.dailyReadings.unique} / ${l.dailyReadings.total}`,
-    `${l.handWritten.readings.shown} / ${l.handWritten.readings.written}`,
-    `${l.handWritten.listenings.shown} / ${l.handWritten.listenings.written}`,
-    `${l.handWritten.speaking.shown} / ${l.handWritten.speaking.written}`,
-  ]);
-  return [
-    "## Summary",
-    "",
-    "A year is 365 days: 1,825 word slots (five a day) and 1,825 quiz questions per level.",
-    "",
-    table(
-      ["Level", "Unique words", "Each word shown", "Grammar topics", "Unique quiz questions", "Unique daily readings", "Readings shown / written", "Listenings shown / written", "Speaking sentences shown / written"],
-      rows,
-    ),
-    "",
-    "Hand-written items are only shown once they have a Hebrew translation (`textHe` / `transcriptHe`, `questionHe` on every question; speaking sentences in full rounds of four).",
-  ].join("\n");
-}
-
-function fitSection(levels) {
-  const rows = levels.map((l) => [l.level, l.fit.same, l.fit.near, l.fit.harder.length, l.fit.easier.length, l.fit.unlisted.length]);
-  const details = levels.flatMap((l) => [
-    `### ${l.level}`,
-    "",
-    `- **Two or more levels harder:** ${wordList(l.fit.harder.map((w) => `${w.word} (${w.ref})`))}`,
-    `- **Two or more levels easier:** ${wordList(l.fit.easier.map((w) => `${w.word} (${w.ref})`))}`,
-    `- **In neither list:** ${wordList(l.fit.unlisted)}`,
-    "",
-  ]);
-  return [
-    "## Words against the CEFR lists",
-    "",
-    "Reference: CEFR-J 1.5 (A1–B2) and Octanove C1/C2 1.0 (`scripts/content/cefr/`), with the app's reviewed exceptions in `scripts/content/level-overrides.mjs`. One level off is within the lists' own uncertainty.",
-    "",
-    table(["Level", "Same level", "One level off", "2+ harder", "2+ easier", "In neither list"], rows),
-    "",
-    ...details,
-  ].join("\n");
-}
-
-function passageSection(levels) {
-  const rows = levels.map((l) => [l.level, l.passages.passages, l.passages.avgSentenceWords, `${l.passages.abovePct}%`, `${l.passages.unlistedPct}%`]);
-  return [
-    "## Hand-written passages",
-    "",
-    "All hand-written readings and listening transcripts, shown or not. \"Above level\" counts word tokens the lists put above the passage's level; \"in neither list\" is mostly names and forms the checker can't trace to a dictionary word.",
-    "",
-    table(["Level", "Passages", "Words per sentence", "Above level", "In neither list"], rows),
-  ].join("\n");
-}
-
-function aboveLevelSection(levels) {
-  const rows = levels.flatMap((l) =>
-    l.aboveLevel.byKind.map((k) => [l.level, k.kind, k.items, k.flagged, wordList(k.top)]),
-  );
-  return [
-    "## Words above the learner's level",
-    "",
-    "Every sentence a learner sees, checked word by word: a word counts when the lists put it above the level and it is not taught at or below the level (question terms such as \"plural\", names, and reading glossaries pass). Word levels follow the lists, with the app's own decisions in `scripts/content/level-overrides.mjs`. A1 and A2 must be clean (see the rules below); higher levels are information.",
-    "",
-    table(["Level", "Part of the app", "Items", "Items with a word above level", "Most common such words"], rows),
-  ].join("\n");
-}
-
-function duplicateSection(duplicates) {
-  return [
-    "## Words taught at more than one level",
-    "",
-    duplicates.length ? duplicates.map((d) => `- ${d.word}: ${d.levels.join(", ")}`).join("\n") : "None.",
-  ].join("\n");
-}
-
-function hiddenSection(levels) {
-  const blocks = levels.flatMap((l) => {
-    const items = [...l.handWritten.readings.hidden, ...l.handWritten.listenings.hidden];
-    return items.length ? [`<details><summary>${l.level}: ${items.length}</summary>`, "", ...items.map((t) => `- ${t}`), "", "</details>", ""] : [];
-  });
-  return ["## Hand-written passages not shown (missing Hebrew)", "", ...(blocks.length ? blocks : ["None."])].join("\n");
-}
-
-function reviewSection(levels) {
-  const rows = levels.filter((l) => l.quality).map((l) => [l.level, l.quality.tautologies.length]);
-  return [
-    "## For review",
-    "",
-    "Words whose definition only repeats the translation. Quiz explanations leave the definition out for these, so they are information, not a gate.",
-    "",
-    table(["Level", "Definition repeats translation"], rows),
-  ].join("\n");
-}
-
-function rulesSection(found) {
-  return [
-    "## Rules CI enforces",
-    "",
-    "Every word entry has a word, part of speech, definition, example and translation, and its example uses the word. At A1 and A2, every word card example, quiz, grammar question, reading, listening and speaking sentence uses only words at or below the level, words already taught at or below it, or (in a reading) words in its glossary.",
-    "",
-    found.length ? found.map((v) => `- ${v}`).join("\n") : "All pass.",
-  ].join("\n");
-}
-
-/** The generated part of docs/CONTENT-AUDIT.md. */
-export function renderReport(audit) {
-  return [
-    summarySection(audit.levels),
-    fitSection(audit.levels),
-    passageSection(audit.levels),
-    aboveLevelSection(audit.levels),
-    duplicateSection(audit.duplicates),
-    hiddenSection(audit.levels),
-    reviewSection(audit.levels),
-    rulesSection(violations(audit)),
-  ].join("\n\n");
-}
-
-export const BEGIN_MARKER = "<!-- BEGIN GENERATED: npm run content:audit -->";
-export const END_MARKER = "<!-- END GENERATED -->";
-
-/** Replace the generated region of a document, keeping the prose around it. */
-export function replaceGenerated(document, generated) {
-  const start = document.indexOf(BEGIN_MARKER);
-  const end = document.indexOf(END_MARKER);
-  if (start === -1 || end === -1 || end < start) throw new Error("docs/CONTENT-AUDIT.md has no generated region markers");
-  return `${document.slice(0, start + BEGIN_MARKER.length)}\n${generated}\n${document.slice(end)}`;
-}

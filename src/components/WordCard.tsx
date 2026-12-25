@@ -1,5 +1,6 @@
 import type { GemWord, SkillType } from "../types";
 import { speak } from "../services/tts";
+import { addedDefinition } from "../utils/vocabulary";
 
 const SKILL_LABEL: Record<SkillType, string> = {
   receptive: "להבנה (קריאה ושמיעה)",
@@ -18,6 +19,7 @@ interface Props {
 }
 
 export default function WordCard({ word, saved, onToggleSave }: Props) {
+  const definition = addedDefinition(word);
   return (
     <div className="card">
       <div className="word-head">
@@ -50,9 +52,7 @@ export default function WordCard({ word, saved, onToggleSave }: Props) {
       <p className="mt-word">
         <strong>תרגום:</strong> {word.translation}
       </p>
-      <p className="muted my-tight">
-        {word.definition}
-      </p>
+      {definition && <p className="muted my-tight">{definition}</p>}
       {word.wordFamily && (
         <p className="muted fs-13 my-tight">
           <strong>משפחת מילים:</strong> <span lang="en">{word.wordFamily}</span>

@@ -43,7 +43,7 @@ export const C2_ORDER = [
   {
     theme: "Nouns 1",
     themeHe: "שמות עצם 1",
-    words: ["paradigm", "nuance", "anomaly", "dichotomy", "acumen", "antipathy", "cacophony", "camaraderie", "connoisseur", "enigma", "hegemony", "iconoclast", "nadir", "panacea", "sycophant", "ennui", "aplomb", "effrontery", "proclivity", "quagmire", "iniquity", "candour", "dearth", "debacle", "decorum", "deference", "diatribe", "disdain", "enmity", "epitome", "equanimity", "acrimony", "alacrity", "anathema", "antithesis", "conflagration", "consternation", "denouement", "dilettante", "idiosyncrasy", "acclaim", "aspersion", "avarice", "bane", "cessation", "cynicism", "demise", "dogma", "duplicity", "eloquence", "epiphany", "euphemism", "approbation", "asperity", "calumny", "chicanery", "obloquy", "opprobrium", "pariah", "penchant"],
+    words: ["paradigm", "nuance", "anomaly", "dichotomy", "acumen", "antipathy", "cacophony", "camaraderie", "connoisseur", "enigma", "hegemony", "iconoclast", "nadir", "panacea", "sycophant", "ennui", "aplomb", "effrontery", "proclivity", "quagmire", "iniquity", "forbearance", "dearth", "debacle", "decorum", "deference", "diatribe", "disdain", "enmity", "epitome", "equanimity", "acrimony", "alacrity", "anathema", "antithesis", "conflagration", "consternation", "denouement", "dilettante", "idiosyncrasy", "acclaim", "aspersion", "avarice", "bane", "cessation", "cynicism", "demise", "dogma", "duplicity", "eloquence", "epiphany", "euphemism", "approbation", "asperity", "calumny", "chicanery", "obloquy", "opprobrium", "pariah", "penchant"],
   },
   {
     theme: "Nouns 2",

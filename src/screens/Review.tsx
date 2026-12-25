@@ -1,6 +1,7 @@
 import { useMemo, useState, useEffect, useRef } from "react";
 import { useLingo } from "../store/useLingo";
 import { speak } from "../services/tts";
+import { addedDefinition } from "../utils/vocabulary";
 
 // Spaced-repetition review: walk the words that are due today, reveal the
 // Hebrew side, and self-grade "knew it / didn't". Grading reschedules the word
@@ -87,9 +88,7 @@ export default function Review() {
             <p className="mt-word">
               <strong>תרגום:</strong> {word.translation}
             </p>
-            <p className="muted my-tight">
-              {word.definition}
-            </p>
+            {addedDefinition(word) && <p className="muted my-tight">{addedDefinition(word)}</p>}
             <div className="word-example" onClick={() => speak(word.example)}>
               💬 {word.example}
             </div>

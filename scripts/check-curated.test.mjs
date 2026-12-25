@@ -1,12 +1,18 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { buildAllowedVocabulary, listeningTexts, readingTexts, speakingTexts, unknownWordsIn } from "../src/utils/vocabulary";
+import { buildAllowedVocabulary, lessonTexts, listeningTexts, readingTexts, speakingTexts, unknownWordsIn } from "../src/utils/vocabulary";
 import { CURATED_TOLERANCE } from "../src/services/content";
 import { overTolerance } from "./check-curated.mjs";
 import { themeScore } from "./content-align.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
 import { A2_ORDER } from "./content/a2-order.mjs";
+import { A1_GRAMMAR } from "./content/a1-grammar.mjs";
+import { A2_GRAMMAR } from "./content/a2-grammar.mjs";
+import { B1_GRAMMAR } from "./content/b1-grammar.mjs";
+import { B2_GRAMMAR } from "./content/b2-grammar.mjs";
+import { C1_GRAMMAR } from "./content/c1-grammar.mjs";
+import { C2_GRAMMAR } from "./content/c2-grammar.mjs";
 
 const textsOf = (item) => [item.text];
 const allowed = new Set(["i", "see", "a", "and", "cat", "dog"]);
@@ -88,6 +94,29 @@ describe("check-curated", () => {
       const listenings = total(read("a2.listening.curated.json"), (l) => l.transcript);
       // Written order scored 15 and 22; aligned order scores about 195.
       expect([readings >= 150, listenings >= 150]).toEqual([true, true]);
+    });
+  });
+
+  describe("the written grammar lessons", () => {
+    const read = (file) => JSON.parse(readFileSync(resolve("src/data/offline", file), "utf8"));
+    const index = read("vocab-index.json");
+    const levels = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
+    it.each([
+      { level: "A1", syllabus: A1_GRAMMAR },
+      { level: "A2", syllabus: A2_GRAMMAR },
+      { level: "B1", syllabus: B1_GRAMMAR },
+      { level: "B2", syllabus: B2_GRAMMAR },
+      { level: "C1", syllabus: C1_GRAMMAR },
+      { level: "C2", syllabus: C2_GRAMMAR },
+    ])("shows every $level lesson to a learner who knows the cards up to $level", ({ level, syllabus }) => {
+      const taught = levels.slice(0, levels.indexOf(level) + 1).flatMap((l) => index[l]);
+      const allowed = buildAllowedVocabulary(level, [], [], taught);
+      const lessons = [1, 2, 3, 4].flatMap((q) => read(`${level.toLowerCase()}.q${q}.json`).lessons).slice(0, syllabus.length);
+
+      const over = overTolerance(lessons, lessonTexts, allowed, 0, unknownWordsIn);
+
+      expect(over.map((r) => `${lessons[r.index].title}: ${r.unknown.join(", ")}`)).toEqual([]);
     });
   });
 });

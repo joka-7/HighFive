@@ -1,6 +1,6 @@
 # CEFR reference word lists
 
-Used by `scripts/audit-content.mjs` to check that each word is taught at a
+Used by `scripts/check-content.mjs` to check that each word is taught at a
 sensible level, and as the word source for new rounds: rounds 11–14
 (`../wordbank-extra11.mjs` to `../wordbank-extra14.mjs`) teach the CEFR-J A1 and
 A2 nouns, verbs, adjectives and adverbs that no earlier round taught. Where the

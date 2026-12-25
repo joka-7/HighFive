@@ -2,6 +2,13 @@ import type { GemQuestion, GemWord, Level } from "../types";
 import { expandWordTokens, starterWords } from "../data/starter-words";
 import { dayIndex } from "./daily";
 
+const normalizeMeaning = (text: string) => text.trim().toLowerCase().replace(/[.!?]+$/, "");
+
+/** The word's definition, or null when it only repeats the translation shown next to it. */
+export function addedDefinition(word: Pick<GemWord, "definition" | "translation">): string | null {
+  return normalizeMeaning(word.definition) === normalizeMeaning(word.translation) ? null : word.definition;
+}
+
 /** Split English text into lowercase word tokens. */
 export function tokenizeEnglish(text: string): string[] {
   return (text.match(/[a-z']+/gi) ?? []).map((w) => w.toLowerCase().replace(/^'|'$/g, ""));

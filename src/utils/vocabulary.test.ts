@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { starterWords } from "../data/starter-words";
 import {
+  addedDefinition,
   buildAllowedVocabulary,
   contentUsesOnlyAllowedVocab,
   findUnknownWords,
@@ -57,5 +58,15 @@ describe("vocabulary utils", () => {
     ];
     const picked = pickVocabSafeItem(items, allowed, 0);
     expect(picked.id).toBe(1);
+  });
+});
+
+describe("addedDefinition", () => {
+  it.each([
+    ["repeats the translation", "להתפוצץ", "להתפוצץ", null],
+    ["repeats it with a full stop", "להתפוצץ.", "להתפוצץ", null],
+    ["adds something", "להתפרק ברעש גדול", "להתפוצץ", "להתפרק ברעש גדול"],
+  ])("when the definition %s", (_name, definition, translation, expected) => {
+    expect(addedDefinition({ definition, translation })).toBe(expected);
   });
 });

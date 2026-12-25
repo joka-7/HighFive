@@ -73,14 +73,14 @@ export const C2_GRAMMAR = [
     [
       gap("When I arrived, the meeting ___ already begun.", ["had", "has", "was", "did"], 0, "פעולה שקדמה לעבר: had begun."),
       gap("She ___ for hours when the doctor finally called her.", ["had been waiting", "waited", "has waited", "was wait"], 0, "משך לפני אירוע בעבר: עבר מושלם ממושך."),
-      gap("It ___ hard, so we stayed inside.", ["was raining", "rained", "has rained", "rains"], 0, "רקע: עבר ממושך."),
+      gap("It ___ hard, so we stayed inside.", ["was raining", "rain", "has rained", "rains"], 0, "רקע: עבר ממושך."),
     ],
   ),
   lesson(
     "Future forms and the future in the past (עתיד ועתיד בעבר)",
     "will מבטא החלטה או חיזוי, going to מבטא כוונה או סימן, והווה ממושך מבטא תוכנית: We are meeting at six. will have + הצורה השלישית מבטא עתיד מושלם: By June, I will have finished. עתיד בעבר: He said he would help.",
     [
-      gap("By June, I ___ the whole course.", ["will have finished", "will finish", "finish", "am finishing"], 0, "עד זמן בעתיד: עתיד מושלם."),
+      gap("By June, I ___ the whole course.", ["will have finished", "have finished", "finish", "am finishing"], 0, "עד זמן בעתיד: עתיד מושלם."),
       gap("He said he ___ help us the next day.", ["would", "will", "has", "can"], 0, "עתיד בעבר: would."),
       gap("Look at those clouds! It ___ rain.", ["is going to", "will to", "going to", "shall to"], 0, "סימן ברור עכשיו: going to."),
     ],
@@ -96,11 +96,11 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: aspect in context (חזרה: היבטים)",
-    "מחזור: הבחירה בין פשוט, ממושך ומושלם תלויה במה שרוצים להדגיש: אירוע, תהליך או תוצאה. I have been reading the book (תהליך) לעומת I have read the book (תוצאה).",
+    "חזרה: הבחירה בין פשוט, ממושך ומושלם תלויה במה שרוצים להדגיש: אירוע, תהליך או תוצאה. I have been reading the book (תהליך) לעומת I have read the book (תוצאה).",
     [
       gap("I ___ the book, so I can tell you the ending.", ["have read", "have been reading", "am reading", "had read"], 0, "תוצאה: הווה מושלם."),
       gap("My eyes hurt because I ___ at the screen all day.", ["have been looking", "was look", "look", "had look"], 0, "הסבר למצב עכשווי: מושלם ממושך."),
-      gap("This time next week, we ___ on the beach.", ["will be relaxing", "will relax", "relax", "have relaxed"], 0, "פעולה שתתרחש בזמן מסוים: עתיד ממושך."),
+      gap("This time next week, we ___ on the beach.", ["will be relaxing", "will relaxing", "relax", "have relaxed"], 0, "פעולה שתתרחש בזמן מסוים: עתיד ממושך."),
     ],
   ),
   // --- Week 2: review of conditionals and inversion ---------------------------
@@ -137,7 +137,7 @@ export const C2_GRAMMAR = [
     [
       gap("___ I known, I would have called.", ["Had", "If had", "Have", "Would"], 0, "Had I known = If I had known."),
       gap("___ you need any help, please ask me.", ["Should", "Would", "Do", "Might"], 0, "Should you need = If you need."),
-      gap("___ she here, she would agree.", ["Were", "Was", "Had", "Be"], 0, "Were she here = If she were here."),
+      gap("___ she here, she would agree.", ["Were", "Is", "Had", "Be"], 0, "Were she here = If she were here."),
     ],
   ),
   lesson(
@@ -165,15 +165,15 @@ export const C2_GRAMMAR = [
     [
       gap("I wish I ___ the answer now.", ["knew", "know", "had known", "would know"], 0, "משאלה על הווה: עבר."),
       gap("I wish I ___ to my teacher then.", ["had listened", "listened", "would listen", "listen"], 0, "חרטה על העבר: עבר מושלם."),
-      gap("I wish he ___ making that noise.", ["would stop", "stopped", "had stopped", "stops"], 0, "תסכול: wish + would."),
+      gap("I wish he ___ making that noise.", ["would stop", "stopping", "will stop", "stops"], 0, "תסכול: wish + would."),
     ],
   ),
   lesson(
     "As if, as though and it's time (כאילו ו-it's time)",
     "as if / as though + עבר מבטא דמיון לא אמיתי: He talks as if he owned the place. It's time + עבר: It's time we left. would rather + עבר: I would rather you stayed.",
     [
-      gap("He talks as if he ___ the place.", ["owned", "owns", "has owned", "will own"], 0, "דמיון לא אמיתי: עבר."),
-      gap("It's time we ___.", ["left", "leave", "will leave", "have left"], 0, "It's time + עבר."),
+      gap("He talks as if he ___ the place.", ["owned", "owning", "has owned", "will own"], 0, "דמיון לא אמיתי: עבר."),
+      gap("It's time we ___.", ["left", "leaving", "will leave", "have left"], 0, "It's time + עבר."),
       gap("I would rather you ___ here.", ["stayed", "stay to", "will stay", "staying"], 0, "would rather + עבר."),
     ],
   ),
@@ -188,7 +188,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: hypothetical meaning (חזרה: משמעות היפותטית)",
-    "מחזור: תנאי, wish, as if והיפוך. כל המבנים מזיזים את הזמן צעד אחורה כדי לבטא משהו לא אמיתי או לא קרה.",
+    "חזרה: תנאי, wish, as if והיפוך. כל המבנים מזיזים את הזמן צעד אחורה כדי לבטא משהו לא אמיתי או לא קרה.",
     [
       gap("If only I ___ more time yesterday.", ["had had", "have", "would have", "had"], 0, "חרטה: עבר מושלם."),
       gap("___ it not for the rain, we would have gone.", ["Were", "Was", "Had", "Should"], 0, "Were it not for = אילולא."),
@@ -201,7 +201,7 @@ export const C2_GRAMMAR = [
     "אחרי פעלים כמו insist, demand, recommend, suggest משתמשים בצורת הבסיס: He insisted that she attend. It is essential that every student be present. אין s בגוף שלישי.",
     [
       gap("He insisted that she ___ the meeting.", ["attend", "attends", "attended", "will attends"], 0, "subjunctive: צורת הבסיס."),
-      gap("It is essential that every student ___ present.", ["be", "is", "are", "was"], 0, "be אחרי essential that."),
+      gap("It is essential that every student ___ present.", ["be", "being", "are", "was"], 0, "be אחרי essential that."),
       gap("They demanded that the minister ___.", ["resign", "resigns", "resigned", "to resign"], 0, "demand that + צורת בסיס."),
     ],
   ),
@@ -219,7 +219,7 @@ export const C2_GRAMMAR = [
     "must have + הצורה השלישית = בטוח שקרה: He must have forgotten. can't have + הצורה השלישית = בטוח שלא קרה: She can't have left. might have + הצורה השלישית = אולי קרה: They might have missed the bus.",
     [
       gap("He is not here; he ___ forgotten.", ["must have", "must", "should", "can"], 0, "הסקה בטוחה על העבר: must have."),
-      gap("She ___ have left; her coat is still here.", ["can't", "mustn't", "needn't", "shouldn't"], 0, "בטוח שלא: can't have."),
+      gap("She ___ have left; her coat is still here.", ["can't", "doesn't", "hasn't", "isn't"], 0, "בטוח שלא: can't have."),
       gap("They ___ have missed the bus; I am not sure.", ["might", "must", "will", "shall"], 0, "ספק: might have."),
     ],
   ),
@@ -227,14 +227,14 @@ export const C2_GRAMMAR = [
     "Modals of criticism and regret (מודלים של ביקורת וחרטה)",
     "should have + הצורה השלישית = היה צריך אבל לא: You should have called. needn't have + הצורה השלישית = עשית בלי צורך: You needn't have waited. ought to have = should have. could have = הייתה אפשרות.",
     [
-      gap("You ___ have called me earlier.", ["should", "needn't", "might to", "can"], 0, "ביקורת: should have."),
-      gap("You ___ have waited; the shop was open.", ["needn't", "mustn't", "wouldn't", "can't"], 0, "בלי צורך: needn't have."),
+      gap("I was so worried! You ___ have called me earlier.", ["should", "needn't", "might to", "can"], 0, "ביקורת: should have."),
+      gap("You ___ have waited; the shop was open.", ["needn't", "mustn't", "wouldn't", "haven't"], 0, "בלי צורך: needn't have."),
       gap("We ___ have won, but we made a mistake.", ["could", "must", "need", "ought"], 0, "הייתה אפשרות: could have."),
     ],
   ),
   lesson(
     "Review: modals and formal structures (חזרה: מודלים)",
-    "מחזור: מודלים של הסקה, ביקורת, צורת הבסיס הרשמית ו-should. בחרו מודל לפי מידת הוודאות ולפי היחס שלכם למעשה.",
+    "חזרה: מודלים של הסקה, ביקורת, צורת הבסיס הרשמית ו-should. בחרו מודל לפי מידת הוודאות ולפי היחס שלכם למעשה.",
     [
       gap("It ___ be true; nobody could do that.", ["can't", "must", "should", "may to"], 0, "בטוח שלא נכון: can't."),
       gap("The board recommended that he ___ his post.", ["leave", "leaves", "left", "leaving"], 0, "צורת בסיס אחרי recommend."),
@@ -262,7 +262,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Reversed emphasis and there (הדגשה הפוכה ו-there)",
-    "אפשר להפוך: A rest is what I need. אפשר גם עם there: There is a man who wants to see you. Another form: The reason I left is that I was tired.",
+    "אפשר להפוך: A rest is what I need. אפשר גם עם there: There is a man who wants to see you. מבנה נוסף: The reason I left is that I was tired.",
     [
       gap("A rest is ___ I need.", ["what", "that", "who", "which"], 0, "הפוך: X is what ..."),
       gap("The reason I left ___ that I was tired.", ["is", "has", "does", "can"], 0, "The reason ... is that ..."),
@@ -280,7 +280,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: cleft sentences (חזרה: משפטי הדגשה)",
-    "מחזור: it, what, reversed ו-do. כל אחד מדגיש חלק אחר: אדם, תוצאה, סיבה או פועל. בחרו לפי מה שחשוב.",
+    "חזרה: it, what, הדגשה הפוכה ו-do. כל אחד מדגיש חלק אחר: אדם, תוצאה, סיבה או פועל. בחרו לפי מה שחשוב.",
     [
       gap("It was in March ___ we met.", ["that", "who", "what", "then"], 0, "it-cleft על זמן."),
       gap("What we need ___ more time.", ["is", "are", "has", "do"], 0, "What we need is ..."),
@@ -326,7 +326,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: fronting and focus (חזרה: הקדמה)",
-    "מחזור: הקדמה, היפוך מקום, נושא ידוע וחדש. המטרה: שהמידע החשוב יופיע במקום שבו הקורא ישים לב.",
+    "חזרה: הקדמה, היפוך מקום, נושא ידוע וחדש. המטרה: שהמידע החשוב יופיע במקום שבו הקורא ישים לב.",
     [
       gap("Never before ___ so much snow.", ["had we seen", "we had seen", "we seen", "did we saw"], 0, "הקדמה עם היפוך."),
       gap("Under the bridge ___ an old man.", ["sat", "he sat", "did sat", "sitting"], 0, "היפוך מקום."),
@@ -372,7 +372,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: passives and causatives (חזרה: סביל וגרימה)",
-    "מחזור: סביל עם מודלים, get, have something done וגרימה. סביל מדגיש את הפעולה ולא את מי שעשה אותה.",
+    "חזרה: סביל עם מודלים, get, have something done וגרימה. סביל מדגיש את הפעולה ולא את מי שעשה אותה.",
     [
       gap("The report ___ by next week.", ["will have been finished", "will finish", "finishes", "is finish"], 0, "עתיד מושלם סביל."),
       gap("I need to ___ my eyes tested.", ["have", "make", "let", "do"], 0, "have my eyes tested."),
@@ -418,7 +418,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: short clauses (חזרה: פסוקיות מקוצרות)",
-    "מחזור: ing, מושלם, סביל ומשפט מוחלט. בדקו תמיד שהנושא ברור וזהה.",
+    "חזרה: ing, מושלם, סביל ומשפט מוחלט. בדקו תמיד שהנושא ברור וזהה.",
     [
       gap("___ her keys, she called a friend.", ["Having lost", "Having lose", "Lost to", "Lose"], 0, "פעולה שקדמה: having lost."),
       gap("The meeting ___ over, everyone left.", ["being", "was", "has", "is"], 0, "משפט מוחלט."),
@@ -428,7 +428,7 @@ export const C2_GRAMMAR = [
   // --- Week 9: nominalization and abstract nouns -------------------------------
   lesson(
     "From verbs to nouns (מפועל לשם עצם)",
-    "בכתיבה רשמית הופכים פעולה לשם עצם: They decided quickly becomes Their quick decision. לדוגמה decide הופך ל-decision ו-arrive הופך ל-arrival. The government banned smoking, and the ban caused anger.",
+    "בכתיבה רשמית הופכים פעולה לשם עצם: They decided quickly → Their quick decision. לדוגמה decide הופך ל-decision ו-arrive הופך ל-arrival. The government banned smoking, and the ban caused anger.",
     [
       gap("The ___ of the new rule caused anger.", ["announcement", "announce", "announced", "announcing to"], 0, "שם עצם אחרי the."),
       gap("Her quick ___ surprised everyone.", ["decision", "decide", "decided", "deciding"], 0, "תואר + שם עצם."),
@@ -464,7 +464,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: nominalization (חזרה: שם עצם במקום פועל)",
-    "מחזור: פועל לשם עצם, תואר לשם עצם, ושם עצם מסכם. כתיבה ברמה גבוהה משתמשת בשמות עצם כדי להפוך משפטים לקצרים וצפופים.",
+    "חזרה: פועל לשם עצם, תואר לשם עצם, ושם עצם מסכם. כתיבה ברמה גבוהה משתמשת בשמות עצם כדי להפוך משפטים לקצרים וצפופים.",
     [
       gap("The ___ of the road was delayed.", ["opening", "open", "openly", "opens"], 0, "שם עצם."),
       gap("Her ___ to help was clear.", ["ability", "able", "able to", "enable"], 0, "able → ability."),
@@ -492,10 +492,10 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Compound nouns (שמות עצם מורכבים)",
-    "שם עצם עוזר לשם עצם אחר: a bus stop, a language school. משנים בלי s: a five-year plan, a ten-minute walk. אבל: The plan is for five years.",
+    "שם עצם עוזר לשם עצם אחר: a bus stop, a language school. אחרי מספר שם העצם הראשון בא בלי s: a five-year plan, a ten-minute walk. אבל: The plan is for five years.",
     [
       gap("We took a ten-___ walk.", ["minute", "minutes", "of minute", "minuting"], 0, "ללא s עם מקף."),
-      gap("It is a five-___ plan.", ["year", "years", "yearly", "of year"], 0, "five-year plan."),
+      gap("It is a five-___ plan.", ["year", "years", "year's", "of year"], 0, "five-year plan."),
       gap("She works at a language ___.", ["school", "schools", "schooling", "of school"], 0, "שם עצם מורכב."),
     ],
   ),
@@ -510,7 +510,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: noun phrases (חזרה: צירופי שם)",
-    "מחזור: תארים לפני, תוספות אחריו, שמות מורכבים וצירופים ארוכים. שאלו תמיד: מהו הראש של הצירוף?",
+    "חזרה: תארים לפני, תוספות אחריו, שמות מורכבים וצירופים ארוכים. שאלו תמיד: מהו הראש של הצירוף?",
     [
       gap("A ___ boy sat near the window.", ["tall, quiet", "tall quiet and", "quietly tall", "talls quiet"], 0, "תארים לפני שם."),
       gap("The woman ___ next to me is a doctor.", ["sitting", "sits", "sat to", "to sit"], 0, "צורת ing."),
@@ -522,7 +522,7 @@ export const C2_GRAMMAR = [
     "Hedging verbs and adverbs (ריכוך)",
     "מרככים טענות כדי לא להיראות בטוחים מדי: The results suggest that ... It seems that ... This may indicate ... Perhaps, probably, arguably. במקום This proves אומרים This suggests.",
     [
-      gap("The results ___ that the method works.", ["suggest", "prove", "demand", "insist"], 0, "ריכוך."),
+      gap("We can't be sure yet, but the results ___ that the method works.", ["suggest", "prove", "demand", "insist"], 0, "ריכוך."),
       gap("This ___ be a sign of change.", ["may", "must", "will to", "shall"], 0, "may = אולי."),
       gap("She is ___ the best writer of her time.", ["arguably", "arguing", "argued", "argue"], 0, "arguably = אפשר לטעון."),
     ],
@@ -556,9 +556,9 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: stance (חזרה: עמדה)",
-    "מחזור: ריכוך, חיזוק, עמדה ומבנים לא אישיים. בחרו את הדרגה הנכונה של ודאות: suggest, indicate, show, prove.",
+    "חזרה: ריכוך, חיזוק, עמדה ומבנים לא אישיים. בחרו את הדרגה הנכונה של ודאות: suggest, indicate, show, prove.",
     [
-      gap("The numbers ___ that prices may fall.", ["indicate", "prove", "demand", "order"], 0, "ריכוך מתון."),
+      gap("The numbers ___ that prices may fall.", ["indicate", "offer", "demand", "order"], 0, "ריכוך מתון."),
       gap("It ___ that nobody noticed the error.", ["appears", "appear", "appeared to", "appearing"], 0, "It appears that."),
       gap("___, he declined the offer.", ["Sadly", "Sad", "Sadder", "Sadly of"], 0, "attitude marker."),
     ],
@@ -602,7 +602,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: discourse markers (חזרה: מילות קישור)",
-    "מחזור: הוספה, ניגוד, סיבה, תוצאה וסיכום. בחרו את מילת הקישור לפי הקשר בין שני הרעיונות.",
+    "חזרה: הוספה, ניגוד, סיבה, תוצאה וסיכום. בחרו את מילת הקישור לפי הקשר בין שני הרעיונות.",
     [
       gap("The task was hard; ___, we finished it.", ["nevertheless", "moreover", "for example", "consequently"], 0, "ניגוד."),
       gap("It rained all day; ___, we stayed in.", ["therefore", "however", "although", "while"], 0, "תוצאה."),
@@ -648,11 +648,11 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: concession and contrast (חזרה: ויתור וניגוד)",
-    "מחזור: although, despite, however ו-whatever. הקפידו על המבנה: אחרי despite בא שם עצם או ing, ואחרי although בא משפט.",
+    "חזרה: although, despite, however ו-whatever. הקפידו על המבנה: אחרי despite בא שם עצם או ing, ואחרי although בא משפט.",
     [
       gap("___ the delay, we arrived on time.", ["Despite", "Although", "Even though", "Whereas"], 0, "despite + שם עצם."),
       gap("___ he is rich, he lives simply.", ["Although", "Despite", "In spite", "Because of"], 0, "although + משפט."),
-      gap("___ you go, take care.", ["Wherever", "However", "Whenever of", "Whatever of"], 0, "Wherever."),
+      gap("___ you go, take care.", ["Wherever", "Whoever", "Whenever of", "Whatever of"], 0, "Wherever."),
     ],
   ),
   // --- Week 14: cause, consequence and proviso --------------------------------
@@ -662,7 +662,7 @@ export const C2_GRAMMAR = [
     [
       gap("___ you are here, we can start.", ["Since", "Despite", "Unless", "Whereas"], 0, "since = מאחר ש."),
       gap("We left early ___ the weather.", ["because of", "because", "since of", "as of"], 0, "because of + שם."),
-      gap("___ it was late, we took a taxi.", ["As", "Despite", "Whether", "Though"], 0, "as = מאחר ש."),
+      gap("___ it was late, we took a taxi.", ["As", "Despite", "Whether", "Because of"], 0, "as = מאחר ש."),
     ],
   ),
   lesson(
@@ -687,18 +687,18 @@ export const C2_GRAMMAR = [
     "Provided, on condition that, as long as (תנאי)",
     "מחזקים תנאי: provided that, providing, on condition that, as long as. You can borrow it as long as you return it. On condition that you keep it secret, I will tell you.",
     [
-      gap("You can borrow it ___ you return it.", ["as long as", "even if", "so far", "in case of"], 0, "as long as = בתנאי ש."),
+      gap("You can borrow it ___ you return it.", ["as long as", "as far", "so far", "in case of"], 0, "as long as = בתנאי ש."),
       gap("I will tell you on ___ that you keep it secret.", ["condition", "term", "case", "order"], 0, "on condition that."),
       gap("___ that you pay, you may stay.", ["Provided", "Despite", "Whereas", "Unless"], 0, "provided that."),
     ],
   ),
   lesson(
     "Review: cause, result and condition (חזרה: סיבה ותוצאה)",
-    "מחזור: because, so that, in order to ו-provided. הבחינו בין סיבה (because), תוצאה (so ... that) ומטרה (in order to).",
+    "חזרה: because, so that, in order to ו-provided. הבחינו בין סיבה (because), תוצאה (so ... that) ומטרה (in order to).",
     [
       gap("She was ___ tired that she fell asleep.", ["so", "such", "too", "very of"], 0, "so + תואר ... that."),
       gap("He saved money ___ to buy a car.", ["in order", "for order", "so that", "order"], 0, "in order to."),
-      gap("___ the road was closed, we took another one.", ["Since", "Unless", "Whether", "Though"], 0, "since = מאחר ש."),
+      gap("___ the road was closed, we took another one.", ["Since", "Unless", "Whether", "Despite"], 0, "since = מאחר ש."),
     ],
   ),
   // --- Week 15: ellipsis and substitution -------------------------------------
@@ -740,7 +740,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: leaving words out and substitution (חזרה: השמטה)",
-    "מחזור: השמטה, so ו-do so, תשובות קצרות ותגיות. המטרה: לדבר בקצרה בלי לאבד הבנה.",
+    "חזרה: השמטה, so ו-do so, תשובות קצרות ותגיות. המטרה: לדבר בקצרה בלי לאבד הבנה.",
     [
       gap("Is he coming? I ___ not.", ["hope", "am", "have", "will"], 0, "I hope not."),
       gap("She likes tea; I prefer ___.", ["coffee", "that of", "to", "one of"], 0, "השמטת הפועל."),
@@ -786,7 +786,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: reporting (חזרה: דיווח)",
-    "מחזור: פעלי דיווח, ing ו-to, סביל וציטוט מקורות. כל פועל דיווח מצמיד דקדוק משלו, ולכן לומדים אותו בצירוף.",
+    "חזרה: פעלי דיווח, ing ו-to, סביל וציטוט מקורות. כל פועל דיווח מצמיד דקדוק משלו, ולכן לומדים אותו בצירוף.",
     [
       gap("He ___ taking the money.", ["admitted", "promised", "refused", "offered"], 0, "admit + ing."),
       gap("She is thought ___ the best writer.", ["to be", "being", "be", "to being"], 0, "thought to be."),
@@ -832,11 +832,11 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: idioms and proverbs (חזרה: ניבים ופתגמים)",
-    "מחזור: ניבים והפתגמים. אל תתרגמו מילה במילה: הביטוי נלמד כיחידה אחת. השתמשו בו בכתיבה לא רשמית ובשיחה.",
+    "חזרה: ניבים ופתגמים. אל תתרגמו מילה במילה: הביטוי נלמד כיחידה אחת. השתמשו בו בכתיבה לא רשמית ובשיחה.",
     [
       gap("Don't put all your eggs in one ___.", ["basket", "box", "room", "hand"], 0, "Don't put all your eggs in one basket."),
       gap("It was easy, a real piece of ___.", ["cake", "meat", "milk", "fruit"], 0, "a piece of cake."),
-      gap("He finished the work at the last ___.", ["minute", "hour", "day", "night"], 0, "at the last minute."),
+      gap("He finished the work at the last ___.", ["minute", "week", "day", "night"], 0, "at the last minute."),
     ],
   ),
   // --- Week 18: collocations and fixed phrases --------------------------------
@@ -878,7 +878,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: collocations (חזרה: צירופים)",
-    "מחזור: צירופי פועל, תואר ותואר פועל. כשלומדים מילה חדשה, ללמוד אותה עם חברותיה.",
+    "חזרה: צירופי פועל, תואר ותואר פועל. כשלומדים מילה חדשה, ללמוד אותה עם חברותיה.",
     [
       gap("They ___ a risk and it worked.", ["took", "made", "did", "put"], 0, "take a risk."),
       gap("I have ___ hopes for the new year.", ["high", "tall", "big", "long"], 0, "high hopes."),
@@ -924,7 +924,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: phrasal verbs (חזרה: פעלים עם מילית)",
-    "מחזור: up, down, out, off, on, in. כשלא ברור, נסו לנחש את המשמעות מההקשר, ואז בדקו במילון.",
+    "חזרה: up, down, out, off, on, in. כשלא ברור, נסו לנחש את המשמעות מההקשר, ואז בדקו במילון.",
     [
       gap("We ran ___ of milk this morning.", ["out", "off", "up", "over"], 0, "run out of."),
       gap("She takes ___ her mother.", ["after", "up", "off", "over to"], 0, "take after = דומה."),
@@ -960,8 +960,8 @@ export const C2_GRAMMAR = [
     ],
   ),
   lesson(
-    "Germanic and Latinate pairs (זוגות גרמניים ולטיניים)",
-    "מילים קצרות ויומיומיות באות מגרמנית, ומילים ארוכות ורשמיות מלטינית: ask – question, buy – purchase, start – commence, help – assist, end – terminate. בכתיבה רשמית מעדיפים את השנייה.",
+    "Germanic and Latinate pairs (זוגות גרמאניים ולטיניים)",
+    "מילים קצרות ויומיומיות באות לרוב מאנגלית עתיקה (שפה גרמאנית), ומילים ארוכות ורשמיות מצרפתית ומלטינית: ask – question, buy – purchase, start – commence, help – assist, end – terminate. בכתיבה רשמית מעדיפים את השנייה.",
     [
       pick("Which word is more formal?", "איזו מילה רשמית יותר?", ["purchase", "buy", "get", "pick up"], 0, "purchase הוא רשמי."),
       pick("Which word is the formal word for help?", "איזו מילה רשמית במקום help?", ["assist", "back up", "give hand", "put up"], 0, "assist."),
@@ -970,7 +970,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: word formation (חזרה: בניית מילים)",
-    "מחזור: תחיליות, סופיות, שורשים וזוגות. כשפוגשים מילה חדשה, פצלו אותה לחלקים וחפשו משמעות.",
+    "חזרה: תחיליות, סופיות, שורשים וזוגות. כשפוגשים מילה חדשה, פצלו אותה לחלקים וחפשו משמעות.",
     [
       gap("He ___ the size of the task.", ["underestimated", "respected", "described", "disagreed"], 0, "underestimate."),
       gap("She is a ___ worker.", ["careful", "care", "carefully", "carelessly"], 0, "תואר."),
@@ -1016,7 +1016,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: register (חזרה: משלב)",
-    "מחזור: מילים רשמיות, קיצורים, נימוס וטון. לפני שכותבים שאלו: מי הקורא ומה המטרה?",
+    "חזרה: מילים רשמיות, קיצורים, נימוס וטון. לפני שכותבים שאלו: מי הקורא ומה המטרה?",
     [
       pick("Which word is more formal than 'buy'?", "איזו מילה רשמית מ-buy?", ["purchase", "get", "pick up", "grab"], 0, "purchase."),
       gap("___ you mind closing the door?", ["Would", "Can", "Are", "Will to"], 0, "Would you mind."),
@@ -1062,7 +1062,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: rhetoric (חזרה: רטוריקה)",
-    "מחזור: שאלות רטוריות, חזרה, המעטה, אירוניה ודימוי. אלה כלים שנותנים לדיבור ולכתיבה כוח.",
+    "חזרה: שאלות רטוריות, חזרה, המעטה, אירוניה ודימוי. אלה כלים שנותנים לדיבור ולכתיבה כוח.",
     [
       pick("Which sentence is a question that needs no answer?", "איזה משפט הוא שאלה רטורית?", ["Who doesn't want to be happy?", "What time is it?", "Where is the bank?", "Can you spell it?"], 0, "שאלה רטורית."),
       gap("He is as ___ as a mouse.", ["quiet", "quietly", "quieter", "more quiet"], 0, "as ... as."),
@@ -1080,8 +1080,8 @@ export const C2_GRAMMAR = [
     ],
   ),
   lesson(
-    "Joining and explaining (נקודה-פסיק, נקודותיים ומקף)",
-    "נקודה-פסיק מחברת שני משפטים קרובים: It was late; we went home. נקודותיים מציגות הסבר או רשימה: He had one wish: peace. מקף מדגיש: She won, at last, after ten years.",
+    "Joining and explaining (נקודה-פסיק, נקודותיים וקו מפריד)",
+    "נקודה-פסיק מחברת שני משפטים קרובים: It was late; we went home. נקודותיים מציגות הסבר או רשימה: He had one wish: peace. קו מפריד מדגיש: She won — at last — after ten years.",
     [
       pick("Which sentence joins two close sentences correctly?", "איזה משפט משתמש נכון בנקודה-פסיק?", ["It was late; we went home.", "It was; late we went home.", "It was late we; went home.", "It; was late we went home."], 0, "בין שני משפטים."),
       pick("Which sentence introduces an explanation correctly?", "איזה משפט משתמש נכון בנקודותיים?", ["He had one wish: peace.", "He had: one wish peace.", "He: had one wish peace.", "He had one: wish peace."], 0, "הסבר."),
@@ -1108,7 +1108,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: style and punctuation (חזרה: סגנון ופיסוק)",
-    "מחזור: פסיק, נקודה-פסיק, נקודותיים, גרש ופסקאות. פיסוק טוב הוא הקול של הכותב.",
+    "חזרה: פסיק, נקודה-פסיק, נקודותיים, גרש ופסקאות. פיסוק טוב הוא הקול של הכותב.",
     [
       pick("Which sentence is correct?", "איזה משפט נכון?", ["The teacher's desk was empty.", "The teachers desk's was empty.", "The teacher desk's was empty.", "The teachers' desks' empty."], 0, "גרש."),
       gap("It was cold, ___ we stayed in.", ["so", "but", "or if", "although"], 0, "תוצאה."),
@@ -1139,7 +1139,7 @@ export const C2_GRAMMAR = [
     "חזרה: מילות קישור, ריכוך ועמדה. מילות הקישור בונות את הטיעון, והריכוך מראה זהירות.",
     [
       gap("Prices rose; ___, demand fell.", ["consequently", "although", "despite", "whereas"], 0, "תוצאה."),
-      gap("The results ___ that the method works.", ["suggest", "prove", "order", "insist"], 0, "ריכוך."),
+      gap("We can't be sure yet, but the results ___ that the method works.", ["suggest", "prove", "order", "insist"], 0, "ריכוך."),
       gap("___ the delay, we arrived on time.", ["Despite", "Although", "Because", "Unless"], 0, "ויתור."),
     ],
   ),
