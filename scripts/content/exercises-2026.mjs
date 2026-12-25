@@ -125,7 +125,7 @@ export const SKILL_QUIZ_2026 = {
     q('In which sentence does "change" mean "עודף"?', 'באיזה משפט "change" פירושו "עודף"?', ["Here is your change.", "I need to change my shirt.", "The weather may change.", "We made one small change."], 0, "your change = העודף שלכם. בשאר change = להחליף, להשתנות או שינוי."),
     q('Choose the right word: "She is a great ___ and sings every day."', 'איזו מילה משלימה את המשפט: "She is a great ___ and sings every day."?', ["sing", "song", "singer", "sang"], 2, "singer = זמר (אדם). sing (v) → singer (n); song = שיר."),
     q('Which sentence means "זה לא משנה"?', 'איזה משפט פירושו "זה לא משנה"?', ["It doesn't mind.", "It doesn't matter.", "It isn't matter.", "It doesn't care."], 1, "It doesn't matter = זה לא משנה."),
-    q("Which word is spelled correctly?", "איזו מילה כתובה נכון?", ["pronounciation", "pronuncation", "pronunciation", "prononciation"], 2, "pronounce נכתב עם ou (pro-NOUNCE), אבל pronunciation בלי o (pro-NUN-ciation)."),
+    q("Which word is spelled correctly?", "איזו מילה כתובה נכון?", ["pronounciation", "pronuncation", "pronunciation", "prononciation"], 2, "pronounce נכתב עם ou (pro-NOUNCE), אבל ב-pronunciation יש שם רק u (pro-NUN-ciation)."),
   ],
   B1: [
     q('Which words complete the sentence: "Noise can seriously ___ your studies, and the negative ___ is felt immediately."', 'אילו מילים משלימות את המשפט: "Noise can seriously ___ your studies, and the negative ___ is felt immediately."?', ["affect / effect", "effect / affect", "affect / affect", "effect / effect"], 0, "affect הוא הפועל (להשפיע על); effect הוא שם העצם (השפעה)."),

@@ -167,7 +167,9 @@ carry `band`, `skillType` (receptive / productive), `wordFamily` and a Hebrew
   phrases.
 
 **Checking the content.** `npm run content:check` prints every broken content rule
-(CI runs it too). After changing content, run `npm run content`, then
+and every word, lesson or question nobody read in its current wording (CI runs it
+too). After changing content, run `npm run content:draft`, have the items that
+`npm run content:unread -- <level>` lists read and approved, then run
 `npm run content:check`, and commit the source with the regenerated files. See
 [`docs/CONTENT.md`](./docs/CONTENT.md).
 

@@ -54,7 +54,7 @@ export const MORE_WORDS16 = {
     { word: "a.m.", partOfSpeech: "adverb", definition: "לפני הצהריים", example: "School starts at eight a.m.", exampleHe: "בית הספר מתחיל בשמונה בבוקר.", translation: "לפני הצהריים" },
     { word: "p.m.", partOfSpeech: "adverb", definition: "אחרי הצהריים או בערב", example: "The shop closes at six p.m.", exampleHe: "החנות נסגרת בשש אחר הצהריים.", translation: "אחר הצהריים, בערב" },
     { word: "CD", partOfSpeech: "noun", definition: "דיסק עם מוזיקה", example: "I have a CD of my favorite songs.", exampleHe: "יש לי דיסק עם השירים האהובים עליי.", translation: "דיסק" },
-    { word: "DVD", partOfSpeech: "noun", definition: "דיסק עם סרט", example: "We watch a DVD on Friday night.", exampleHe: "אנחנו רואים דיסק עם סרט בליל שישי.", translation: "די.וי.די" },
+    { word: "DVD", partOfSpeech: "noun", definition: "דיסק עם סרט", example: "We watch a DVD on Friday night.", exampleHe: "אנחנו רואים סרט בדי.וי.די בליל שישי.", translation: "די.וי.די" },
     { word: "CD player", partOfSpeech: "noun", definition: "מכשיר שמנגן דיסקים", example: "The CD player is on the shelf.", exampleHe: "נגן הדיסקים על המדף.", translation: "נגן דיסקים" },
     { word: "card", partOfSpeech: "noun", definition: "נייר קשה עם ברכה או שם", example: "I give my mother a birthday card.", exampleHe: "אני נותן לאמא כרטיס ברכה ליום הולדת.", translation: "כרטיס" },
     { word: "post", partOfSpeech: "noun", definition: "מה שמישהו כותב ומפרסם באינטרנט", example: "I read her post on the internet.", exampleHe: "קראתי את הפוסט שלה באינטרנט.", translation: "פוסט, הודעה ברשת" },
@@ -86,7 +86,7 @@ export const MORE_WORDS16 = {
     { word: "opera", partOfSpeech: "noun", definition: "הצגה שכולה שירה", example: "My grandmother likes opera.", exampleHe: "סבתא שלי אוהבת אופרה.", translation: "אופרה" },
     { word: "Olympics", partOfSpeech: "noun", definition: "תחרות ספורט גדולה שמתקיימת כל ארבע שנים", example: "The Olympics come every four years.", exampleHe: "האולימפיאדה מתקיימת כל ארבע שנים.", translation: "אולימפיאדה" },
     // small words and phrases
-    { word: "else", partOfSpeech: "adverb", definition: "עוד, נוסף", example: "What else do you want?", exampleHe: "מה עוד אתה רוצה?", translation: "עוד" },
+    { word: "else", partOfSpeech: "adverb", definition: "עוד, נוסף", example: "What else do you want?", exampleHe: "מה עוד אתה רוצה?", translation: "עוד (מה עוד, מי עוד)" },
     { word: "each other", partOfSpeech: "phrase", definition: "אחד את השני", example: "The two friends help each other.", exampleHe: "שני החברים עוזרים זה לזה.", translation: "זה את זה" },
     { word: "have to", partOfSpeech: "phrase", definition: "חייב", example: "I have to go to school.", exampleHe: "אני חייב ללכת לבית הספר.", translation: "חייב" },
     { word: "ours", partOfSpeech: "pronoun", definition: "שייך לנו", example: "This house is ours.", exampleHe: "הבית הזה שלנו.", translation: "שלנו" },

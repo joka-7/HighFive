@@ -76,7 +76,7 @@ export const MORE_WORDS2 = {
     { word: "continue", partOfSpeech: "verb", definition: "להמשיך", example: "Please continue reading.", translation: "להמשיך" },
     { word: "convince", partOfSpeech: "verb", definition: "לשכנע מישהו", example: "He convinced me to stay.", translation: "לשכנע" },
     { word: "create", partOfSpeech: "verb", definition: "ליצור משהו חדש", example: "She created a website.", translation: "ליצור" },
-    { word: "deliver", partOfSpeech: "verb", definition: "למסור או לספק", example: "They deliver pizza fast.", translation: "לספק/למסור" },
+    { word: "deliver", partOfSpeech: "verb", definition: "למסור או לספק", example: "They deliver pizza to your door.", translation: "לספק/למסור" },
     { word: "deny", partOfSpeech: "verb", definition: "להכחיש משהו", example: "He denied that he broke the window.", translation: "להכחיש" },
     { word: "discuss", partOfSpeech: "verb", definition: "לדון בנושא", example: "Let's discuss the plan.", translation: "לדון" },
     { word: "doubt", partOfSpeech: "noun", definition: "ספק, חוסר ודאות", example: "I have no doubt.", translation: "ספק" },

@@ -4,6 +4,8 @@
 // passages and the CEFR reference lists, and hands them in. That keeps every
 // rule testable with small fixtures (content-rules.test.mjs).
 
+import { applyInflection, fitsArticle } from "./content-text.mjs";
+
 export const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 const levelIndex = (level) => LEVELS.indexOf(level);
@@ -284,6 +286,63 @@ export function capitalGiveaways(questions) {
     .map((q) => `${q.question} → ${q.options[q.correctIndex]}`);
 }
 
+/** Questions where only the answer fits the "a" or "an" before the blank, which gives it away. */
+export function articleGiveaways(questions) {
+  return questions
+    .filter((q) => q.question.includes("___") && q.options.filter((option) => fitsArticle(q.question, option)).length === 1)
+    .map((q) => `${q.question} → ${q.options[q.correctIndex]}`);
+}
+
+/**
+ * Questions where a wrong option is a synonym of the answer. `synonyms` lists
+ * groups of words; the options' words are read off whichever side is English.
+ */
+export function synonymDistractors(questions, synonyms) {
+  return questions.flatMap((q) => {
+    const words = (/[\u0590-\u05FF]/.test(q.options.join("")) ? (q.optionsHe ?? []) : q.options).map((word) => word.toLowerCase());
+    const answer = words[q.correctIndex];
+    const clash = words.find((word, i) => i !== q.correctIndex && areSynonyms(answer, word, synonyms));
+    return clash === undefined ? [] : [`${q.question} → ${answer} / ${clash}`];
+  });
+}
+
+/** Whether `a` and `b` (in any regular form) are in one group of `synonyms`. */
+export function areSynonyms(a, b, synonyms) {
+  const groups = synonymGroups(synonyms);
+  const ofB = groups.get(b.toLowerCase()) ?? [];
+  // "press" and "pressed" are one word, not two that mean the same.
+  return (groups.get(a.toLowerCase()) ?? []).some((x) => ofB.some((y) => x.group === y.group && x.word !== y.word));
+}
+
+const synonymGroupsCache = new WeakMap();
+
+/** Every form of every listed word → the word and the groups it is in, built once because quiz building compares every pair of words. */
+function synonymGroups(synonyms) {
+  if (!synonymGroupsCache.has(synonyms)) {
+    const groups = new Map();
+    for (const group of synonyms) {
+      for (const word of group) {
+        const forms = new Set(["", "s", "ed", "ing"].map((kind) => applyInflection(kind, word)));
+        for (const form of forms) groups.set(form, [...(groups.get(form) ?? []), { group, word }]);
+      }
+    }
+    synonymGroupsCache.set(synonyms, groups);
+  }
+  return synonymGroupsCache.get(synonyms);
+}
+
+/** Fill-in questions about a word (they quote its sentence) with no blank, or with the answer printed in the sentence. */
+export function shownAnswers(questions) {
+  return questions
+    .filter((q) => q.question.startsWith("Choose the right word: "))
+    .filter((q) => {
+      const sentence = q.question.slice("Choose the right word: ".length);
+      const words = (text) => ` ${tokenize(text).join(" ")} `;
+      return !sentence.includes("___") || words(sentence).includes(words(q.options[q.correctIndex]));
+    })
+    .map((q) => `${q.question} → ${q.options[q.correctIndex]}`);
+}
+
 const normalizeEntryText = (t) => String(t).trim().toLowerCase().replace(/[.!?]+$/, "");
 
 /** Words whose example is not a sentence: under three words, or without a capital and end punctuation. */
@@ -341,6 +400,9 @@ function qualityViolations(level, q) {
     ...q.clozeMisfits.map((m) => `${level} cloze answer does not fit the blank: ${m}`),
     ...q.overlappingDistractors.map((m) => `${level} distractor shares a meaning with the answer: ${m}`),
     ...q.capitalGiveaways.map((m) => `${level} only the answer is capitalized: ${m}`),
+    ...q.articleGiveaways.map((m) => `${level} only the answer fits the article: ${m}`),
+    ...q.shownAnswers.map((m) => `${level} the sentence shows the answer: ${m}`),
+    ...q.synonymDistractors.map((m) => `${level} a wrong option means the same as the answer: ${m}`),
     ...q.capitalization.map((m) => `${level} wrong capitalization: ${m}`),
   ];
 }

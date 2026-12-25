@@ -41,7 +41,7 @@ export const MORE_WORDS7 = {
   ],
   A2: [
     { word: "add", partOfSpeech: "verb", definition: "להוסיף", example: "Add some salt.", translation: "להוסיף" },
-    { word: "attack", partOfSpeech: "verb", definition: "לתקוף", example: "The dog attacked the gate.", translation: "לתקוף" },
+    { word: "attack", partOfSpeech: "verb", definition: "לתקוף", example: "The dog attacked the cat.", translation: "לתקוף" },
     { word: "bake", partOfSpeech: "verb", definition: "לאפות", example: "Bake a cake.", translation: "לאפות" },
     { word: "bend", partOfSpeech: "verb", definition: "לכופף או להתכופף", example: "Bend your knees.", translation: "לכופף/להתכופף" },
     { word: "bite", partOfSpeech: "verb", definition: "לנשוך", example: "The dog might bite.", translation: "לנשוך" },
@@ -89,7 +89,7 @@ export const MORE_WORDS7 = {
     { word: "classify", partOfSpeech: "verb", definition: "לסווג", example: "Classify the books.", translation: "לסווג" },
     { word: "compose", partOfSpeech: "verb", definition: "לחבר, להלחין", example: "She composed a song.", translation: "לחבר/להלחין" },
     { word: "conclude", partOfSpeech: "verb", definition: "להסיק, לסכם", example: "We concluded the meeting.", translation: "להסיק/לסכם" },
-    { word: "confess", partOfSpeech: "verb", definition: "להתוודות", example: "He confessed the truth.", translation: "להתוודות" },
+    { word: "confess", partOfSpeech: "verb", definition: "להתוודות", example: "He confessed to the crime.", translation: "להתוודות" },
     { word: "consult", partOfSpeech: "verb", definition: "להתייעץ", example: "Consult a doctor.", translation: "להתייעץ" },
     { word: "convert", partOfSpeech: "verb", definition: "להמיר, להפוך", example: "Convert dollars to euros.", translation: "להמיר" },
     { word: "declare", partOfSpeech: "verb", definition: "להכריז", example: "They declared independence.", translation: "להכריז" },

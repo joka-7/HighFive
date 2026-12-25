@@ -64,7 +64,7 @@ export const MORE_WORDS = {
     { word: "hobby", partOfSpeech: "noun", definition: "פעילות שעושים להנאה", example: "My hobby is painting.", translation: "תחביב" },
     { word: "healthy", partOfSpeech: "adjective", definition: "בריא; טוב לבריאות", example: "Eat healthy food.", translation: "בריא" },
     { word: "dangerous", partOfSpeech: "adjective", definition: "מסוכן; עלול לגרום נזק", example: "Fast driving is dangerous.", translation: "מסוכן" },
-    { word: "safe", partOfSpeech: "adjective", definition: "בטוח; ללא סכנה", example: "The children are safe.", translation: "בטוח" },
+    { word: "safe", partOfSpeech: "adjective", definition: "בטוח; ללא סכנה", example: "Keep your money in a safe place.", translation: "בטוח" },
     { word: "careful", partOfSpeech: "adjective", definition: "זהיר; שם לב לסכנות", example: "Be careful on the stairs.", translation: "זהיר" },
     { word: "polite", partOfSpeech: "adjective", definition: "מנומס; מתנהג יפה", example: "She is always polite.", translation: "מנומס" },
     { word: "friendly", partOfSpeech: "adjective", definition: "ידידותי; נחמד לאחרים", example: "The staff is very friendly.", translation: "ידידותי" },

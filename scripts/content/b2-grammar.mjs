@@ -1856,7 +1856,7 @@ export const B2_GRAMMAR = [
     "חזרה: תחיליות הופכות משמעות (unhappy, disagree, impossible), וסיומות משנות סוג מילה (agreement, careful, widen). שאלו איזה סוג מילה חסר במשפט: שם עצם, תואר, פועל או תואר פועל.",
     [
       gap("She is a ___ person. She always helps. (help)", ["helpful", "help", "helping", "helpfully"], 0, "helpful."),
-      gap("It was a ___ . I thought she was angry, but she was not.", ["misunderstanding", "understanding", "understand", "understood"], 0, "mis + understand."),
+      gap("That ___ was my fault. I thought she was angry, but she was not.", ["misunderstanding", "understanding", "understand", "understood"], 0, "mis + understand."),
       gap("The room was ___ and nobody could sleep. (noise)", ["noisy", "noise", "noises", "the noise"], 0, "noisy."),
     ],
   ),

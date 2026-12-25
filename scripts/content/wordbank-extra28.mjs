@@ -21,7 +21,7 @@ export const MORE_WORDS28 = {
     { word: "humor", partOfSpeech: "noun", definition: "הדבר שגורם לנו לצחוק", example: "She has a great sense of humor.", exampleHe: "יש לה חוש הומור נהדר.", translation: "הומור" },
     { word: "instance", partOfSpeech: "noun", definition: "מקרה אחד שמראה משהו; for instance = לדוגמה", example: "For instance, you can use a map.", exampleHe: "לדוגמה, אפשר להשתמש במפה.", translation: "מקרה, דוגמה" },
     { word: "certainty", partOfSpeech: "noun", definition: "ידיעה מלאה", example: "I say it with certainty.", exampleHe: "אני אומר את זה בוודאות.", translation: "ודאות" },
-    { word: "spite", partOfSpeech: "noun", definition: "מילה בביטוי in spite of", example: "In spite of the rain, we played.", exampleHe: "למרות הגשם שיחקנו.", translation: "אף, למרות (in spite of)" },
+    { word: "spite", partOfSpeech: "noun", definition: "רצון להרגיז או לפגוע", example: "He broke my pen out of spite.", exampleHe: "הוא שבר לי את העט מתוך רוע.", translation: "רוע, זדון" },
     { word: "infinitive", partOfSpeech: "noun", definition: "צורת הפועל עם to", example: "In “to eat”, the infinitive is “eat”.", exampleHe: "ב-to eat, צורת המקור היא eat.", translation: "צורת המקור" },
     { word: "adverb", partOfSpeech: "noun", definition: "מילה שמתארת פועל", example: "\"Quickly\" is an adverb.", exampleHe: "quickly היא תואר פועל.", translation: "תואר פועל" },
   ],

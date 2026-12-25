@@ -256,7 +256,9 @@ build → bundle gate, then Playwright E2E on Chromium (desktop + Pixel 5).
 vocabulary / lessons / quizzes plus Reading / Listening / Speaking pools per
 CEFR level. Grammar questions are built correct-by-construction from verified
 conjugation/article/comparative tables, so every `correctIndex` is correct by
-construction. These files must exist for the build and `offline.test.ts` to
+construction. Generated questions are drafted once into `scripts/content/questions/`
+and then stay fixed; `content:check` fails on any wording that is not in
+`scripts/content/approved/` (see `docs/CONTENT.md`). These files must exist for the build and `offline.test.ts` to
 pass.
 
 ### The A1 course

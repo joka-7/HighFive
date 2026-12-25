@@ -93,7 +93,7 @@ export const MORE_WORDS20 = {
     { word: "cotton", partOfSpeech: "noun", definition: "בד רך מצמח", example: "I like to wear cotton shirts in summer.", exampleHe: "אני אוהב ללבוש חולצות כותנה בקיץ.", translation: "כותנה" },
     { word: "crisis", partOfSpeech: "noun", definition: "מצב קשה מאוד", example: "The country is in a big crisis.", exampleHe: "המדינה במשבר גדול.", translation: "משבר" },
     { word: "crop", partOfSpeech: "noun", definition: "צמחים שמגדלים בשדה", example: "Farmers hope for a good crop this year.", exampleHe: "חקלאים מקווים ליבול טוב השנה.", translation: "יבול" },
-    { word: "crossing", partOfSpeech: "noun", definition: "מקום שעוברים בו כביש או גבול", example: "Please use the crossing to go over the road.", exampleHe: "בבקשה השתמש במעבר כדי לחצות את הכביש.", translation: "מעבר" },
+    { word: "crossing", partOfSpeech: "noun", definition: "מקום שעוברים בו כביש או גבול", example: "Please use the crossing to get across the street.", exampleHe: "בבקשה השתמש במעבר כדי לחצות את הכביש.", translation: "מעבר" },
     { word: "cucumber", partOfSpeech: "noun", definition: "ירק ירוק וארוך", example: "I put some cucumber in the salad.", exampleHe: "שמתי קצת מלפפון בסלט.", translation: "מלפפון" },
     { word: "currency", partOfSpeech: "noun", definition: "הכסף של מדינה", example: "The euro is the currency of many countries.", exampleHe: "היורו הוא המטבע של מדינות רבות.", translation: "מטבע" },
     { word: "cushion", partOfSpeech: "noun", definition: "כרית רכה לישיבה", example: "She put a cushion on the chair.", exampleHe: "היא שמה כרית על הכיסא.", translation: "כרית" },

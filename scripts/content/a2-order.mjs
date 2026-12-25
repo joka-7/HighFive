@@ -140,7 +140,7 @@ export const A2_ORDER = [
   {
     theme: "Technology",
     themeHe: "טכנולוגיה",
-    words: ["battery","click","download","upload","online","website","web page","software","screen","control","charge","headphone","system","invent","invention","search","post office","envelope","stamp","web"],
+    words: ["battery","click","download","upload","online","website","web page","software","screen","control","charge","headphones","system","invent","invention","search","post office","envelope","stamp","web"],
   },
   {
     theme: "Money, work & business",

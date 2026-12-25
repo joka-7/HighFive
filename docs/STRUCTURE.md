@@ -154,10 +154,24 @@ HighFive/
 │   └── privacy.html
 ├── scripts/                                      # Content generation (`npm run content` rebuilds src/data/offline/*.json), the…
 │   ├── content/                                  # Source word banks/passages the content generator reads
+│   │   ├── approved/                             # Per level: the fingerprints of the wordings that were read
+│   │   │   ├── a1.txt
+│   │   │   ├── a2.txt
+│   │   │   ├── b1.txt
+│   │   │   ├── b2.txt
+│   │   │   ├── c1.txt
+│   │   │   └── c2.txt
 │   │   ├── cefr/                                 # Open CEFR reference word lists (CEFR-J A1–B2, Octanove C1/C2) used only by…
 │   │   │   ├── README.md                         # CEFR reference word lists
 │   │   │   ├── cefrj-vocabulary-profile-1.5.csv
 │   │   │   └── octanove-vocabulary-profile-c1c2-1.0.csv
+│   │   ├── questions/                            # Per level: the fixed list of generated quiz questions and practice lessons
+│   │   │   ├── a1.json
+│   │   │   ├── a2.json
+│   │   │   ├── b1.json
+│   │   │   ├── b2.json
+│   │   │   ├── c1.json
+│   │   │   └── c2.json
 │   │   ├── a1-grammar.mjs
 │   │   ├── a1-grammar.test.mjs
 │   │   ├── a1-order.mjs
@@ -238,6 +252,7 @@ HighFive/
 │   │   ├── passages-extra9.mjs
 │   │   ├── passages.mjs
 │   │   ├── speaking-gender.test.mjs
+│   │   ├── synonyms.mjs                          # Groups of words too close in meaning to be options of one question
 │   │   ├── wordbank-2026.mjs                     # Ministry of Education 2026 bagrut lists: Band I/II/III words and curriculum…
 │   │   ├── wordbank-extra.mjs
 │   │   ├── wordbank-extra10.mjs
@@ -273,11 +288,14 @@ HighFive/
 │   │   ├── wordbank-extra8.mjs
 │   │   ├── wordbank-extra9.mjs
 │   │   └── wordbank-level-moves.mjs
-│   ├── check-content.mjs                         # `npm run content:check`: checks the shipped content against the content rules…
+│   ├── approve-content.mjs                       # `npm run content:unread` / `content:approve`: lists the unread items of a…
+│   ├── check-content.mjs                         # `npm run content:check`: checks the shipped content against the content…
 │   ├── check-curated.mjs
 │   ├── check-curated.test.mjs
 │   ├── content-align.mjs
 │   ├── content-align.test.mjs
+│   ├── content-approval.mjs                      # Fingerprints of the shipped words, lessons and questions, and which of them…
+│   ├── content-approval.test.mjs
 │   ├── content-order.mjs
 │   ├── content-order.test.mjs
 │   ├── content-questions.mjs                     # Seeded reordering of hand-written quiz options, so the right answer isn't…
@@ -289,7 +307,10 @@ HighFive/
 │   ├── content-text.mjs                          # Finds a taught word or phrase inside its example sentence, for quiz blanks
 │   ├── content-text.test.mjs
 │   ├── gen-android-icons.mjs                     # Renders the Android launcher icons and splash screens from public/icon-512.png
-│   └── generate-content.mjs
+│   ├── generate-content.mjs
+│   ├── question-bank.mjs                         # Looks questions up in the fixed list; writes missing ones only when drafting
+│   ├── question-bank.test.mjs
+│   └── shipped-content.mjs                       # Reads the shipped content and the approved lists for the content checks
 ├── src/                                          # The Vite app: screens, components, state (useLingo), and content/offline…
 │   ├── components/                               # Shared UI: cards, quiz runner, error boundary
 │   │   ├── AppUpdateCard.test.tsx

@@ -4,6 +4,8 @@ import {
   buildIrregulars,
   britishEverydayWords,
   britishSpellings,
+  areSynonyms,
+  articleGiveaways,
   capitalGiveaways,
   capitalizationIssues,
   cefrLevelOf,
@@ -18,6 +20,8 @@ import {
   overlappingDistractors,
   mergeCefrIndexes,
   parseCefrCsv,
+  shownAnswers,
+  synonymDistractors,
   tokenize,
   translationsShareMeaning,
   violations,
@@ -231,6 +235,47 @@ describe("capitalGiveaways", () => {
   });
 });
 
+describe("articleGiveaways", () => {
+  it.each([
+    { name: "flags an answer that is the only one to fit the article", options: ["egg", "sandwich"], expected: ["I eat an ___. → egg"] },
+    { name: "passes when another option fits too", options: ["egg", "apple"], expected: [] },
+  ])("$name", ({ options, expected }) => {
+    expect(articleGiveaways([{ question: "I eat an ___.", options, correctIndex: 0 }])).toEqual(expected);
+  });
+});
+
+describe("areSynonyms", () => {
+  it.each([
+    ["under", "below", true],
+    ["Determined", "established", true],
+    ["under", "near", false],
+    ["determine", "determined", false],
+  ])("%s / %s: %s", (a, b, expected) => {
+    expect(areSynonyms(a, b, [["under", "below"], ["determine", "establish"]])).toBe(expected);
+  });
+});
+
+describe("synonymDistractors", () => {
+  it.each([
+    { name: "flags a synonym among English options", q: { options: ["below", "under"] }, flagged: true },
+    { name: "flags a synonym behind Hebrew options", q: { options: ["מתחת", "מתחת ל-"], optionsHe: ["below", "under"] }, flagged: true },
+    { name: "passes unrelated options", q: { options: ["below", "near"] }, flagged: false },
+  ])("$name", ({ q, flagged }) => {
+    expect(synonymDistractors([{ question: "q", correctIndex: 0, ...q }], [["under", "below"]])).toHaveLength(flagged ? 1 : 0);
+  });
+});
+
+describe("shownAnswers", () => {
+  it.each([
+    { name: "flags an answer printed in the sentence", question: 'Choose the right word: "Never ___ him, I don\'t mind."', flagged: true },
+    { name: "flags a sentence without a blank", question: 'Choose the right word: "I like it."', flagged: true },
+    { name: "passes a sentence without the answer", question: 'Choose the right word: "I don\'t ___."', flagged: false },
+    { name: "ignores other questions", question: "Which word means mind?", flagged: false },
+  ])("$name", ({ question, flagged }) => {
+    expect(shownAnswers([{ question, options: ["mind", "eat"], correctIndex: 0 }])).toHaveLength(flagged ? 1 : 0);
+  });
+});
+
 describe("capitalizationIssues", () => {
   it.each([
     ["friday", ["Friday"]],
@@ -309,7 +354,7 @@ describe("exampleHasWord and lemmaCandidates spelling rules", () => {
 });
 
 describe("violations", () => {
-  const cleanQuality = { britishSpelling: [], britishWords: [], clozeMisfits: [], overlappingDistractors: [], capitalGiveaways: [], capitalization: [], fragments: [], overlappingDays: [] };
+  const cleanQuality = { britishSpelling: [], britishWords: [], clozeMisfits: [], overlappingDistractors: [], capitalGiveaways: [], articleGiveaways: [], shownAnswers: [], synonymDistractors: [], capitalization: [], fragments: [], overlappingDays: [] };
   const level = (name, { quality = {}, ...problems } = {}) => ({
     level: name,
     incomplete: [],

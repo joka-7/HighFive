@@ -6,7 +6,7 @@
 export const MORE_WORDS19 = {
   B1: [
     { word: "academic", partOfSpeech: "adjective", definition: "קשור לבית ספר, לאוניברסיטה או ללימודים", example: "She is doing well in her academic work.", exampleHe: "היא מצליחה בעבודה הלימודית שלה.", translation: "אקדמי, לימודי" },
-    { word: "accidental", partOfSpeech: "adjective", definition: "שקרה בלי כוונה", example: "The fire was accidental.", exampleHe: "השריפה הייתה מקרית.", translation: "מקרי" },
+    { word: "accidental", partOfSpeech: "adjective", definition: "שקרה בלי כוונה", example: "The fire was accidental.", exampleHe: "השריפה לא הייתה מכוונת.", translation: "מקרי, לא מכוון" },
     { word: "active", partOfSpeech: "adjective", definition: "שאוהב לעשות דברים ולהיות בתנועה", example: "My grandfather is still very active.", exampleHe: "סבא שלי עדיין מאוד פעיל.", translation: "פעיל" },
     { word: "amazed", partOfSpeech: "adjective", definition: "מופתע מאוד", example: "I was amazed by how fast she ran.", exampleHe: "נדהמתי מכמה שהיא רצה מהר.", translation: "נדהם" },
     { word: "amazing", partOfSpeech: "adjective", definition: "נפלא ומפתיע", example: "The view from the top was amazing.", exampleHe: "הנוף מלמעלה היה מדהים.", translation: "מדהים" },
@@ -26,7 +26,7 @@ export const MORE_WORDS19 = {
     { word: "confusing", partOfSpeech: "adjective", definition: "קשה להבין", example: "The instructions were very confusing.", exampleHe: "ההוראות היו מבלבלות מאוד.", translation: "מבלבל" },
     { word: "continuous", partOfSpeech: "adjective", definition: "בלי הפסקה", example: "We heard continuous rain all night.", exampleHe: "שמענו גשם רצוף כל הלילה.", translation: "רציף, מתמשך" },
     { word: "countless", partOfSpeech: "adjective", definition: "כל כך הרבה שאי אפשר לספור", example: "I have told him countless times to be quiet.", exampleHe: "אמרתי לו אינספור פעמים לשתוק.", translation: "אינספור" },
-    { word: "critical", partOfSpeech: "adjective", definition: "חשוב מאוד או מראה מה לא טוב", example: "The doctor said he was in a critical condition.", exampleHe: "הרופא אמר שהוא במצב קריטי.", translation: "ביקורתי, קריטי" },
+    { word: "critical", partOfSpeech: "adjective", definition: "חשוב מאוד או מראה מה לא טוב", example: "The doctor said he was in critical condition.", exampleHe: "הרופא אמר שהוא במצב קריטי.", translation: "ביקורתי, קריטי" },
     { word: "cultural", partOfSpeech: "adjective", definition: "קשור לאומנות, למסורות ולחיים של עם", example: "The city has many cultural events.", exampleHe: "בעיר יש הרבה אירועי תרבות.", translation: "תרבותי" },
     { word: "curly", partOfSpeech: "adjective", definition: "בצורה של לולאות, כמו שיער", example: "My daughter has long, curly hair.", exampleHe: "לבת שלי יש שיער ארוך ומתולתל.", translation: "מתולתל" },
     { word: "current", partOfSpeech: "adjective", definition: "של הזמן הזה", example: "What is your current address?", exampleHe: "מהי הכתובת הנוכחית שלך?", translation: "נוכחי, עכשווי" },
@@ -71,7 +71,7 @@ export const MORE_WORDS19 = {
     { word: "huge", partOfSpeech: "adjective", definition: "גדול מאוד", example: "They live in a huge house near the sea.", exampleHe: "הם גרים בבית ענק ליד הים.", translation: "ענק" },
     { word: "humid", partOfSpeech: "adjective", definition: "עם הרבה מים באוויר", example: "It is hot and humid in the summer.", exampleHe: "חם ולח בקיץ.", translation: "לח, ספוג לחות" },
     { word: "immediate", partOfSpeech: "adjective", definition: "שקורה עכשיו, בלי המתנה", example: "We need an immediate answer.", exampleHe: "אנחנו צריכים תשובה מיידית.", translation: "מיידי" },
-    { word: "improper", partOfSpeech: "adjective", definition: "לא מתאים או לא נכון", example: "It is improper to talk loudly in a library.", exampleHe: "לא נהוג לדבר בקול רם בספרייה.", translation: "לא הולם, לא נכון" },
+    { word: "improper", partOfSpeech: "adjective", definition: "לא מתאים או לא נכון", example: "It is improper to talk loudly in a library.", exampleHe: "לא הולם לדבר בקול רם בספרייה.", translation: "לא הולם, לא נכון" },
     { word: "incorrect", partOfSpeech: "adjective", definition: "עם טעות", example: "Your answer is incorrect.", exampleHe: "התשובה שלך שגויה.", translation: "שגוי, לא נכון" },
     { word: "industrial", partOfSpeech: "adjective", definition: "קשור למפעלים", example: "The city has a large industrial area.", exampleHe: "בעיר יש אזור תעשייה גדול.", translation: "תעשייתי" },
     { word: "insane", partOfSpeech: "adjective", definition: "לא הגיוני", example: "That is an insane idea!", exampleHe: "זה רעיון מטורף!", translation: "מטורף" },

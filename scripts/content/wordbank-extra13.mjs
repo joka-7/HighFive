@@ -66,7 +66,7 @@ export const MORE_WORDS13 = {
     { word: "hardly", partOfSpeech: "adverb", definition: "בקושי", example: "I can hardly hear you.", exampleHe: "אני בקושי שומע אותך.", translation: "בקושי" },
     { word: "harmful", partOfSpeech: "adjective", definition: "מזיק", example: "Too much sugar is harmful to your teeth.", exampleHe: "יותר מדי סוכר מזיק לשיניים.", translation: "מזיק" },
     { word: "harvest", partOfSpeech: "noun", definition: "קציר, איסוף היבול מהשדה", example: "The apple harvest is in autumn.", exampleHe: "קטיף התפוחים הוא בסתיו.", translation: "קציר, יבול" },
-    { word: "headphone", partOfSpeech: "noun", definition: "אוזניות", example: "I listen to music with headphones.", exampleHe: "אני מקשיב למוזיקה עם אוזניות.", translation: "אוזניות" },
+    { word: "headphones", partOfSpeech: "noun", definition: "אוזניות", example: "I listen to music with headphones.", exampleHe: "אני מקשיב למוזיקה עם אוזניות.", translation: "אוזניות" },
     { word: "heat", partOfSpeech: "noun", definition: "חום", example: "I can't sleep in this heat.", exampleHe: "אני לא מצליח לישון בחום הזה.", translation: "חום" },
     { word: "heating", partOfSpeech: "noun", definition: "חימום", example: "Turn on the heating, it's cold.", exampleHe: "הדלק את החימום, קר.", translation: "חימום" },
     { word: "helpful", partOfSpeech: "adjective", definition: "עוזר, מועיל", example: "The guide was very helpful.", exampleHe: "המדריך עזר מאוד.", translation: "מועיל, עוזר" },

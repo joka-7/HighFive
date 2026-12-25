@@ -47,6 +47,18 @@ export function opensSentence(sentence) {
   return /(?:^|[.!?]\s+)["'“]?___/.test(sentence);
 }
 
+/** Whether "an" goes before `word`, not "a": by its sound, so "an hour" but "a uniform". */
+export function takesAn(word) {
+  if (/^(hour|honest|honor|heir)/i.test(word)) return true;
+  return /^[aeiou]/i.test(word) && !/^(uni[^mn]|us[aeu]|ut[ei]|eu|one\b|once\b)/i.test(word);
+}
+
+/** Whether `option` can follow the article right before the "___" in `sentence`; true when there is none. */
+export function fitsArticle(sentence, option) {
+  const article = /\b(an?) ["'“]?___/i.exec(sentence)?.[1].toLowerCase();
+  return !article || takesAn(option) === (article === "an");
+}
+
 export const IRREGULAR_PAST = {
   go: "went", do: "did", eat: "ate", drink: "drank", see: "saw", make: "made", take: "took", come: "came",
   give: "gave", run: "ran", sleep: "slept", write: "wrote", read: "read", buy: "bought", bring: "brought",
@@ -70,11 +82,11 @@ export const IRREGULAR_PAST = {
 
 const UNUSUAL_PLURALS = {
   phenomenon: "phenomena", criterion: "criteria", crisis: "crises", hypothesis: "hypotheses", thesis: "theses",
-  antithesis: "antitheses", shelf: "shelves", bookshelf: "bookshelves", half: "halves", life: "lives",
+  antithesis: "antitheses", nemesis: "nemeses", oasis: "oases", shelf: "shelves", bookshelf: "bookshelves", half: "halves", life: "lives",
   loaf: "loaves", thief: "thieves", wife: "wives", person: "people",
 };
 
-const PLURAL_ONLY = new Set(["clothes", "glasses", "goods", "headphones", "jeans", "news", "pants", "scissors", "shorts", "stairs", "sunglasses"]);
+const PLURAL_ONLY = new Set(["clothes", "glasses", "goods", "headphones", "headquarters", "jeans", "news", "pants", "scissors", "shorts", "stairs", "sunglasses"]);
 
 // Taught nouns that have no natural plural, so "advices" must never be offered as an option.
 const UNCOUNTABLE = new Set(

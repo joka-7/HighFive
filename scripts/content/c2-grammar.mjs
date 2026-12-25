@@ -418,7 +418,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: short clauses (חזרה: פסוקיות מקוצרות)",
-    "חזרה: ing, מושלם, סביל ומשפט מוחלט. בדקו תמיד שהנושא ברור וזהה.",
+    "חזרה: ing, מושלם, סביל ומשפט מוחלט. בדקו שהנושא זהה בשני חלקי המשפט. במשפט מוחלט יש לפסוקית נושא משלה.",
     [
       gap("___ her keys, she called a friend.", ["Having lost", "Having lose", "Lost to", "Lose"], 0, "פעולה שקדמה: having lost."),
       gap("The meeting ___ over, everyone left.", ["being", "was", "has", "is"], 0, "משפט מוחלט."),
@@ -878,7 +878,7 @@ export const C2_GRAMMAR = [
   ),
   lesson(
     "Review: collocations (חזרה: צירופים)",
-    "חזרה: צירופי פועל, תואר ותואר פועל. כשלומדים מילה חדשה, ללמוד אותה עם חברותיה.",
+    "חזרה: צירופי פועל, תואר ותואר פועל. כשלומדים מילה חדשה, כדאי ללמוד גם את המילים שבאות איתה.",
     [
       gap("They ___ a risk and it worked.", ["took", "made", "did", "put"], 0, "take a risk."),
       gap("I have ___ hopes for the new year.", ["high", "tall", "big", "long"], 0, "high hopes."),

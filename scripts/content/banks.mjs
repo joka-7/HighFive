@@ -415,7 +415,7 @@ export const WORD_BANKS = {
     { word: "deteriorate", partOfSpeech: "verb", definition: "להתדרדר — להיהפך לגרוע יותר", example: "Her health deteriorated.", translation: "להתדרדר" },
     { word: "vague", partOfSpeech: "adjective", definition: "מעורפל — לא ברור או לא מדויק", example: "He gave a vague answer.", translation: "מעורפל" },
     { word: "endeavor", partOfSpeech: "noun", definition: "מאמץ או מיזם שאפתני", example: "The space station is a great scientific endeavor.", translation: "מאמץ/מיזם" },
-    { word: "discern", partOfSpeech: "verb", definition: "להבחין — לזהות בקושי או בדיוק", example: "It was hard to discern the truth.", translation: "להבחין/להבדיל" },
+    { word: "discern", partOfSpeech: "verb", definition: "לזהות או להבין דבר שלא קל לראות", example: "It was hard to discern the truth.", translation: "להבחין/להבדיל" },
     { word: "prominent", partOfSpeech: "adjective", definition: "בולט — חשוב ומוכר", example: "She is a prominent scientist.", translation: "בולט/נודע" },
   ],
   C2: [

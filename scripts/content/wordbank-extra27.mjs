@@ -104,7 +104,7 @@ export const MORE_WORDS27 = {
     { word: "salon", partOfSpeech: "noun", definition: "מקום להסתפר או לטפל ביופי", example: "She works in a hair salon.", exampleHe: "היא עובדת במספרה.", translation: "מספרה/סלון יופי", contextNote: "לא סלון של בית: זה living room." },
     { word: "scar", partOfSpeech: "noun", definition: "סימן שנשאר אחרי פצע", example: "He has a scar on his arm.", exampleHe: "יש לו צלקת על הזרוע.", translation: "צלקת" },
     { word: "scent", partOfSpeech: "noun", definition: "ריח נעים", example: "I love the scent of flowers.", exampleHe: "אני אוהב את הניחוח של פרחים.", translation: "ניחוח" },
-    { word: "scheme", partOfSpeech: "noun", definition: "תוכנית מסודרת", example: "The city has a new recycling scheme.", exampleHe: "לעיר יש תוכנית מיחזור חדשה.", translation: "תוכנית/מזימה", contextNote: "באנגלית אמריקאית scheme הוא לרוב תוכנית לא הוגנת. לתוכנית רגילה אומרים program." },
+    { word: "scheme", partOfSpeech: "noun", definition: "תוכנית, לרוב לא הוגנת", example: "He had a scheme to get rich quickly.", exampleHe: "הייתה לו תוכנית להתעשר מהר.", translation: "תוכנית/מזימה", contextNote: "באנגלית אמריקאית scheme הוא לרוב תוכנית לא הוגנת. לתוכנית רגילה אומרים program." },
     { word: "sector", partOfSpeech: "noun", definition: "חלק מהכלכלה או מהעיר", example: "He works in the public sector.", exampleHe: "הוא עובד במגזר הציבורי.", translation: "מגזר" },
     { word: "segment", partOfSpeech: "noun", definition: "חלק קטן מהשלם", example: "Cut the orange into segments.", exampleHe: "חתוך את התפוז לפלחים.", translation: "פלח" },
     { word: "seminar", partOfSpeech: "noun", definition: "שיעור קטן שבו מדברים", example: "She gave a seminar on health.", exampleHe: "היא העבירה סמינר על בריאות.", translation: "סמינר" },
