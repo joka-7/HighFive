@@ -162,7 +162,7 @@ export const A1_GRAMMAR = [
     "What, where, who (מילות שאלה עם to be)",
     "מתחילים שאלה במילת שאלה ואחריה is או are: What is your name? Where is the teacher? Who is that boy? What לדבר, where למקום, who לאדם.",
     [
-      gap("___ is your name?", ["Where", "Who", "What", "Are"], 2, "שואלים על דבר עם what: What is your name?"),
+      gap("___ is your name?", ["Do", "Who", "What", "Are"], 2, "שואלים על דבר עם what: What is your name?"),
       gap("___ is the teacher? She is in the room.", ["Where", "What", "Who", "Is"], 0, "התשובה היא מקום, לכן where."),
       gap("___ is that boy? He is my brother.", ["What", "Where", "Is", "Who"], 3, "התשובה היא אדם, לכן who."),
     ],
@@ -395,7 +395,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Watches, goes (סיומות מיוחדות)",
-    "בפעלים שנגמרים ב-ch, sh, s, x או o (כמו watch ו-go) מוסיפים es ולא רק s: He watches TV. She goes to school. בשאר הפעלים מוסיפים רק s.",
+    "בפעלים שנגמרים ב-ch, sh, s, x או o (כמו watch ו-go) מוסיפים es ולא רק s: He watches TV. She goes to school. ברוב הפעלים האחרים מוסיפים רק s.",
     [
       gap("He ___ TV at night.", ["watch", "watchs", "watches", "watching"], 2, "אחרי watch מוסיפים עוד הברה: watches."),
       gap("She ___ to school.", ["go", "gos", "goes", "going"], 2, "go הופך ל-goes."),
@@ -502,7 +502,7 @@ export const A1_GRAMMAR = [
     [
       gap("Do you like tea? Yes, I ___.", ["do", "does", "like", "am"], 0, "עונים: Yes, I do."),
       gap("Does she live here? No, she ___.", ["don't", "doesn't", "isn't", "not"], 1, "עונים: No, she doesn't."),
-      gap("Do they play? Yes, they ___.", ["do", "does", "play", "are"], 0, "עונים: Yes, they do."),
+      gap("Do they play? Yes, they ___.", ["do", "does", "is", "are"], 0, "עונים: Yes, they do."),
     ],
   ),
   lesson(
@@ -594,17 +594,17 @@ export const A1_GRAMMAR = [
     "After am, is, are (עם to be)",
     "עם to be המילה באה אחרי הפועל: She is always happy. We are often at school. I am never late.",
     [
-      pick("Which sentence is right? (always happy)", "איזה משפט נכון? (always happy)", ["She is always happy.", "She always is happy.", "She always happy.", "She is happy always is."], 0, "אחרי is: She is always happy."),
-      pick("Which sentence is right? (often at school)", "איזה משפט נכון? (often at school)", ["We are often at school.", "We often are at school.", "We often at school.", "We are at school often is."], 0, "אחרי are: We are often at school."),
+      pick("Which sentence is right? (always happy)", "איזה משפט נכון? (always happy)", ["She is always happy.", "She is happy is always.", "She always happy.", "She is happy always is."], 0, "אחרי is: She is always happy."),
+      pick("Which sentence is right? (often at school)", "איזה משפט נכון? (often at school)", ["We are often at school.", "We are at often school.", "We often at school.", "We are at school often is."], 0, "אחרי are: We are often at school."),
       gap("I am ___ happy at school. (every day)", ["always", "never", "sometimes", "often"], 0, "אחרי am: I am always happy."),
     ],
   ),
   lesson(
     "How often? (כל כמה זמן)",
-    "How often...? שואל על תדירות: How often do you play soccer? Sometimes. How often does she go to school? Always. עונים עם מילת תדירות.",
+    "How often...? שואל על תדירות: How often do you play soccer? Sometimes. How often does she eat fish? Never. עונים עם מילת תדירות.",
     [
       gap("___ do you play soccer? Sometimes.", ["How often", "How old", "What time", "Where"], 0, "התשובה היא תדירות: How often."),
-      gap("How often ___ she go to school? Always.", ["do", "does", "is", "are"], 1, "עם she: does."),
+      gap("How often ___ she go to school? Every day.", ["do", "does", "is", "are"], 1, "עם she: does."),
       gap("How often do you eat fish? ___.", ["Never", "Yes, I do", "At home", "By bus"], 0, "תשובה על תדירות: Never."),
     ],
   ),
@@ -613,7 +613,7 @@ export const A1_GRAMMAR = [
     "חזרה: מילת תדירות לפני פועל רגיל ואחרי to be. אם אפשר, הוסיפו גם מתי: I usually wake up at seven.",
     [
       pick("Which sentence is right? (usually)", "איזה משפט נכון? (usually)", ["I usually wake up at seven.", "I wake usually up at seven.", "Usually wake I up at seven.", "I am usually wake up at seven."], 0, "מילת התדירות לפני הפועל."),
-      pick("Which sentence is right? (often)", "איזה משפט נכון? (often)", ["My father is often at home.", "My father often is at home.", "My father often at home.", "My father is at home often is."], 0, "אחרי is: is often."),
+      pick("Which sentence is right? (often)", "איזה משפט נכון? (often)", ["My father is often at home.", "My father is at often home.", "My father often at home.", "My father is at home often is."], 0, "אחרי is: is often."),
       gap("She ___ drinks milk in the morning. (every day)", ["always", "never", "sometimes", "often"], 0, "כל יום הוא always."),
     ],
   ),
@@ -667,7 +667,7 @@ export const A1_GRAMMAR = [
 
   // --- Week 13: prepositions of time --------------------------------------------
   lesson(
-    "At seven (על שעה)",
+    "At seven (עם שעה)",
     "עם שעה משתמשים ב-at: I wake up at seven. The lesson is at ten. We eat lunch at twelve.",
     [
       gap("I eat breakfast ___ seven.", ["at", "on", "in", "to"], 0, "עם שעה: at."),
@@ -676,7 +676,7 @@ export const A1_GRAMMAR = [
     ],
   ),
   lesson(
-    "On Monday (על יום)",
+    "On Monday (עם ימי השבוע)",
     "עם ימי השבוע משתמשים ב-on: I read a book on Sunday. She works on Monday. The shop is open on Friday.",
     [
       gap("I read a book ___ Sunday.", ["on", "at", "in", "to"], 0, "עם יום: on."),
@@ -753,7 +753,7 @@ export const A1_GRAMMAR = [
     "Can, can't, do, don't (שילוב)",
     "חזרה: can לא משתנה ואחריו פועל בצורה הבסיסית. בשאלה ובשלילה עם פועל רגיל משתמשים ב-do או does.",
     [
-      gap("My brother ___ swim, but he can't sing.", ["can", "cans", "does", "is"], 0, "can בלי s."),
+      gap("My brother ___ swim, but he can't sing.", ["can", "cans", "do", "is"], 0, "can בלי s."),
       gap("___ your sister sing?", ["Can", "Are", "Is", "Am"], 0, "שאלה על יכולת: Can."),
       gap("I ___ like milk, but I can drink water.", ["don't", "can", "am", "isn't"], 0, "אומרים don't like."),
     ],
@@ -849,7 +849,7 @@ export const A1_GRAMMAR = [
     [
       gap("We have ___ rice.", ["some", "any", "an", "a"], 0, "חיובי ולא נספר: some."),
       gap("They don't have ___ bread.", ["some", "any", "an", "a"], 1, "בשלילה: any."),
-      gap("Is there ___ milk in the cup?", ["any", "some", "an", "many"], 0, "בשאלה: any."),
+      gap("Is there ___ milk in the cup?", ["any", "a", "an", "many"], 0, "בשאלה: any."),
     ],
   ),
 
@@ -934,7 +934,7 @@ export const A1_GRAMMAR = [
     [
       gap("___ you like rice?", ["Do", "Does", "Are", "Is"], 0, "שאלה עם you: Do."),
       gap("She ___ like fish.", ["doesn't", "don't", "isn't", "aren't"], 0, "עם she: doesn't."),
-      gap("Does he like soccer? Yes, he ___.", ["does", "do", "likes", "is"], 0, "עונים: Yes, he does."),
+      gap("Does he like soccer? Yes, he ___.", ["does", "do", "like", "is"], 0, "עונים: Yes, he does."),
     ],
   ),
   lesson(
@@ -968,7 +968,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Spelling: run → running (כתיב)",
-    "בדרך כלל מוסיפים את הסיומת ישר: play → playing. אם הפועל נגמר בעיצור אחרי תנועה קצרה, כופלים את העיצור: run → running, swim → swimming. אם הוא נגמר בתנועה שקטה, היא נעלמת: make → making.",
+    "בדרך כלל מוסיפים את הסיומת ישר: play → playing. בפועל קצר, בן הברה אחת, שנגמר בעיצור אחרי תנועה קצרה, כופלים את העיצור: run → running, swim → swimming. אם הוא נגמר בתנועה שקטה, היא נעלמת: make → making.",
     [
       gap("run → ___", ["running", "run", "runs", "walking"], 0, "כופלים את העיצור: running."),
       gap("make → ___", ["making", "make", "makes", "walking"], 0, "התנועה השקטה נעלמת: making."),
@@ -1033,7 +1033,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Simple or continuous? (בחירה)",
-    "חזרה: שגרה היא הווה פשוט, עכשיו הוא הווה ממושך. לפעלים כמו like ו-have אין הווה ממושך.",
+    "חזרה: שגרה היא הווה פשוט, עכשיו הוא הווה ממושך. פעלים כמו like ו-have (במובן “יש לי”) בדרך כלל לא באים בהווה ממושך.",
     [
       gap("My father ___ at home every Sunday.", ["works", "is working", "work", "working"], 0, "שגרה עם he: works."),
       gap("Be quiet! The baby ___.", ["is sleeping", "sleeps", "sleep", "sleeping"], 0, "עכשיו: is sleeping."),
@@ -1160,15 +1160,15 @@ export const A1_GRAMMAR = [
     [
       gap("This is the ___ garden of all. (beautiful)", ["most beautiful", "beautifulest", "more beautiful", "beautiful"], 0, "תואר ארוך: the most beautiful."),
       gap("She has the ___ book of all. (difficult)", ["most difficult", "difficultest", "more difficult", "difficult"], 0, "תואר ארוך: the most difficult."),
-      gap("That is the ___ house in the street. (beautiful)", ["most beautiful", "beautifulest", "more beautiful", "beautiful"], 0, "תואר ארוך: the most beautiful."),
+      gap("It is the ___ house in the world. (beautiful)", ["most beautiful", "beautifulest", "more beautiful", "beautiful"], 0, "תואר ארוך: the most beautiful."),
     ],
   ),
   lesson(
     "In the class, in the world (בתוך קבוצה)",
-    "אחרי “הכי” אומרים in כשמדברים על מקום או קבוצה: the tallest girl in the class, the biggest house in the street.",
+    "אחרי “הכי” אומרים in כשמדברים על מקום או קבוצה: the tallest girl in the class, the biggest house in the city.",
     [
       gap("She is the tallest girl ___ the class.", ["in", "with", "to", "from"], 0, "קבוצה: in the class."),
-      gap("This is the biggest house ___ the street.", ["in", "with", "to", "from"], 0, "מקום: in the street."),
+      gap("This is the biggest house ___ the city.", ["in", "with", "to", "from"], 0, "מקום: in the city."),
       gap("He is the oldest boy ___ the school.", ["in", "with", "to", "from"], 0, "מקום: in the school."),
     ],
   ),
@@ -1300,7 +1300,7 @@ export const A1_GRAMMAR = [
     "שוללים עם not אחרי was או were: I was not tired. They were not at home. מקצרים: wasn't, weren't.",
     [
       gap("Yesterday I ___ not tired.", ["was", "were", "am", "is"], 0, "עם I בעבר: was not."),
-      gap("He wasn't at school yesterday. He ___ at home.", ["was", "were", "is", "am"], 0, "עם he בעבר: was."),
+      gap("Yesterday he ___ at home. He wasn't at school.", ["was", "were", "is", "am"], 0, "עם he בעבר: was."),
       gap("Yesterday they ___ not at home.", ["were", "was", "are", "is"], 0, "עם they בעבר: were not."),
     ],
   ),
@@ -1344,7 +1344,7 @@ export const A1_GRAMMAR = [
   ),
   lesson(
     "Live → lived (כתיב)",
-    "אם הפועל נגמר בתנועה שקטה, כמו live, מוסיפים רק d: live → lived, like → liked, love → loved. בשאר הפעלים מוסיפים שתי אותיות: play → played.",
+    "אם הפועל נגמר בתנועה שקטה, כמו live, מוסיפים רק d: live → lived, like → liked, love → loved. ברוב הפעלים הרגילים האחרים מוסיפים ed: play → played.",
     [
       gap("live → ___", ["lived", "live", "lives", "living"], 0, "מוסיפים אות אחת: lived."),
       gap("like → ___", ["liked", "like", "likes", "liking"], 0, "מוסיפים אות אחת: liked."),
@@ -1402,9 +1402,9 @@ export const A1_GRAMMAR = [
     "Yes, I did / No, I didn't (תשובות קצרות)",
     "עונים בקצרה עם did או didn't, בלי לחזור על הפועל: Did you cook? Yes, I did. Did he play? No, he didn't.",
     [
-      gap("Did you cook? Yes, I ___.", ["did", "do", "was", "cooked"], 0, "עונים: Yes, I did."),
+      gap("Did you cook? Yes, I ___.", ["did", "do", "was", "is"], 0, "עונים: Yes, I did."),
       gap("Did he play? No, he ___.", ["didn't", "doesn't", "wasn't", "don't"], 0, "עונים: No, he didn't."),
-      gap("Did they walk? Yes, they ___.", ["did", "do", "were", "walked"], 0, "עונים: Yes, they did."),
+      gap("Did they walk? Yes, they ___.", ["did", "do", "were", "was"], 0, "עונים: Yes, they did."),
     ],
   ),
   lesson(
@@ -1459,7 +1459,7 @@ export const A1_GRAMMAR = [
     "חזרה: yesterday ו-last הם עבר, now ו-every day הם הווה. התאימו את הפועל למילת הזמן.",
     [
       gap("I ___ soccer yesterday.", ["played", "play", "plays", "playing"], 0, "yesterday: עבר."),
-      gap("I ___ soccer every day.", ["play", "played", "playing", "was play"], 0, "every day: הווה פשוט."),
+      gap("I ___ soccer every day.", ["play", "plays", "playing", "was play"], 0, "every day: הווה פשוט."),
       gap("Last week she ___ at home.", ["was", "is", "are", "am"], 0, "last week: עבר."),
     ],
   ),
@@ -1505,7 +1505,7 @@ export const A1_GRAMMAR = [
     "Tomorrow, next week (מילות זמן לעתיד)",
     "מילות זמן לעתיד: tomorrow, next week, next month. I am going to play soccer tomorrow. We are going to walk next week.",
     [
-      gap("I am going to play soccer ___.", ["tomorrow", "yesterday", "last week", "now"], 0, "עתיד: tomorrow."),
+      gap("I am going to play soccer ___.", ["tomorrow", "yesterday", "last week", "last night"], 0, "עתיד: tomorrow."),
       gap("We are going to walk ___ week.", ["next", "last", "yesterday", "now"], 0, "עתיד: next week."),
       gap("She is going to cook ___ night.", ["tomorrow", "last", "yesterday", "now"], 0, "עתיד: tomorrow night."),
     ],
@@ -1666,7 +1666,7 @@ export const A1_GRAMMAR = [
     "Do, does, did (שאלות עם פועל רגיל)",
     "do בהווה עם I, you, we, they. does עם he, she, it. did בעבר, לכל הנושאים.",
     [
-      gap("___ you like milk every day?", ["Do", "Does", "Did", "Are"], 0, "הווה עם you: Do."),
+      gap("___ you drink milk every day?", ["Do", "Does", "Is", "Are"], 0, "הווה עם you: Do."),
       gap("___ she play soccer yesterday?", ["Did", "Does", "Do", "Was"], 0, "yesterday: Did."),
       gap("___ he live here now?", ["Does", "Did", "Do", "Is"], 0, "now עם he: Does."),
     ],
@@ -1676,7 +1676,7 @@ export const A1_GRAMMAR = [
     "מילת שאלה באה לפני הפועל העזר: Where were you yesterday? What does she eat every day? Who is your teacher?",
     [
       gap("Where ___ you yesterday?", ["were", "did", "do", "are"], 0, "to be בעבר: were."),
-      gap("What ___ she eat every day?", ["does", "did", "is", "are"], 0, "הווה עם she: does."),
+      gap("What ___ she eat every day?", ["does", "do", "is", "are"], 0, "הווה עם she: does."),
       gap("Who ___ your teacher?", ["is", "does", "do", "did"], 0, "to be: is."),
     ],
   ),

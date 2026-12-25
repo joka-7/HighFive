@@ -29,7 +29,7 @@ export const MORE_WORDS16 = {
     { word: "eighteen", partOfSpeech: "number", definition: "המספר 18", example: "She is eighteen and she is a student.", exampleHe: "היא בת שמונה עשרה והיא סטודנטית.", translation: "שמונה עשר" },
     { word: "nineteen", partOfSpeech: "number", definition: "המספר 19", example: "The room has nineteen chairs.", exampleHe: "בחדר יש תשעה עשר כיסאות.", translation: "תשעה עשר" },
     { word: "twenty", partOfSpeech: "number", definition: "המספר 20", example: "There are twenty children in my class.", exampleHe: "יש עשרים ילדים בכיתה שלי.", translation: "עשרים" },
-    { word: "thirty", partOfSpeech: "number", definition: "המספר 30", example: "A month has thirty days.", exampleHe: "בחודש יש שלושים ימים.", translation: "שלושים" },
+    { word: "thirty", partOfSpeech: "number", definition: "המספר 30", example: "April has thirty days.", exampleHe: "באפריל יש שלושים יום.", translation: "שלושים" },
     { word: "forty", partOfSpeech: "number", definition: "המספר 40", example: "My father is forty years old.", exampleHe: "אבא שלי בן ארבעים.", translation: "ארבעים" },
     { word: "fifty", partOfSpeech: "number", definition: "המספר 50", example: "The bag is fifty dollars.", exampleHe: "התיק עולה חמישים דולר.", translation: "חמישים" },
     { word: "sixty", partOfSpeech: "number", definition: "המספר 60", example: "An hour has sixty minutes.", exampleHe: "בשעה יש שישים דקות.", translation: "שישים" },

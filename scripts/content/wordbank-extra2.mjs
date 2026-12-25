@@ -74,7 +74,7 @@ export const MORE_WORDS2 = {
     { word: "connect", partOfSpeech: "verb", definition: "לחבר בין דברים", example: "Connect your phone to the computer.", translation: "לחבר" },
     { word: "contain", partOfSpeech: "verb", definition: "להכיל בתוכו", example: "The box contains books.", translation: "להכיל" },
     { word: "continue", partOfSpeech: "verb", definition: "להמשיך", example: "Please continue reading.", translation: "להמשיך" },
-    { word: "convince", partOfSpeech: "verb", definition: "לשכנע מישהו", example: "He convinced me to stay.", translation: "לשכנע" },
+    { word: "convince", partOfSpeech: "verb", definition: "לשכנע מישהו", example: "He convinced me that he was right.", translation: "לשכנע" },
     { word: "create", partOfSpeech: "verb", definition: "ליצור משהו חדש", example: "She created a website.", translation: "ליצור" },
     { word: "deliver", partOfSpeech: "verb", definition: "למסור או לספק", example: "They deliver pizza to your door.", translation: "לספק/למסור" },
     { word: "deny", partOfSpeech: "verb", definition: "להכחיש משהו", example: "He denied that he broke the window.", translation: "להכחיש" },

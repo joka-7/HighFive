@@ -165,7 +165,7 @@ export const A2_GRAMMAR = [
     "Yes, I did / No, I didn't (תשובות קצרות)",
     "על שאלה עם Did עונים בקצרה עם did או didn't, בלי לחזור על הפועל: Did you see the movie? Yes, I did. Did they feel sick? No, they didn't. גם מילת שאלה באה לפני did: What did he tell you?",
     [
-      gap("Did you see the movie? Yes, I ___.", ["saw", "did", "was", "do"], 1, "עונים עם did: Yes, I did."),
+      gap("Did you see the movie? Yes, I ___.", ["seen", "did", "was", "do"], 1, "עונים עם did: Yes, I did."),
       gap("Did they feel sick? No, they ___.", ["didn't", "weren't", "don't", "not"], 0, "עונים עם didn't: No, they didn't."),
       gap("What ___ he tell you? He told me a secret.", ["does", "was", "did", "told"], 2, "שאלה בעבר: What did he tell you?"),
     ],
@@ -201,7 +201,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Writing, swimming (כתיב)",
-    "כללי כתיב לצורה של playing: אם הפועל נגמר באות שקטה, שלא שומעים אותה (כמו בסוף write), מורידים אותה: write → writing, make → making. אם המילה קצרה ונגמרת בתנועה ועיצור, מכפילים את האות האחרונה: swim → swimming, run → running. ברוב הפעלים פשוט מוסיפים: study → studying.",
+    "כללי כתיב לצורה של playing: אם הפועל נגמר באות שקטה, שלא שומעים אותה (כמו בסוף write), מורידים אותה: write → writing, make → making. אם המילה קצרה ונגמרת באות תנועה אחת ואחריה עיצור אחד, מכפילים את האות האחרונה: swim → swimming, run → running (אבל read → reading). ברוב הפעלים פשוט מוסיפים: study → studying.",
     [
       gap("Look! She is ___ a letter. (write)", ["writeing", "writes", "writing", "wrote"], 2, "מורידים את האות השקטה בסוף: She is writing a letter."),
       gap("The kids are ___ in the sea. (swim)", ["swiming", "swimming", "swims", "swam"], 1, "מכפילים את האות האחרונה: The kids are swimming in the sea."),
@@ -260,7 +260,7 @@ export const A2_GRAMMAR = [
     "בסיפור טוב יש רקע ויש אירועים. הרקע בעבר ממושך: The kids were playing in the park. האירועים בעבר פשוט: Suddenly a big dog ran out of the trees.",
     [
       gap("It was a beautiful day and the kids ___ in the park.", ["was playing", "were playing", "are playing", "playing"], 1, "רקע בעבר ממושך: The kids were playing in the park."),
-      gap("Suddenly a big dog ___ out of the trees.", ["runned", "runs", "ran", "were running"], 2, "אירוע פתאומי בעבר פשוט: Suddenly a big dog ran out of the trees."),
+      gap("We were in the park. Suddenly a big dog ___ out of the trees.", ["runned", "runs", "ran", "were running"], 2, "אירוע פתאומי בעבר פשוט: Suddenly a big dog ran out of the trees."),
       gap("The kids were afraid, but the dog just ___ to play.", ["wanted", "want", "wants", "were wanting"], 0, "אירוע בעבר פשוט: The dog just wanted to play."),
     ],
   ),
@@ -408,10 +408,10 @@ export const A2_GRAMMAR = [
 
   // --- Week 8: Present continuous for the future -----------------------------
   lesson(
-    "I'm meeting my friend on Friday (סידור קבוע)",
-    "הווה ממושך יכול לדבר גם על העתיד, כשיש סידור קבוע עם זמן, ולפעמים עם אנשים אחרים: I'm meeting my friend at the movies on Friday. גם בעברית אומרים “אני נפגש איתו מחר”. מילת הזמן מראה שזה עתיד.",
+    "I'm meeting my friend on Friday (סידור שכבר נקבע)",
+    "הווה ממושך יכול לדבר גם על העתיד, כשיש סידור שכבר נקבע עם זמן, ולפעמים עם אנשים אחרים: I'm meeting my friend at the movies on Friday. גם בעברית אומרים “אני נפגש איתו מחר”. מילת הזמן מראה שזה עתיד.",
     [
-      gap("I ___ my friend at the movies on Friday.", ["meeting", "am meeting", "meet am", "am meet"], 1, "סידור קבוע, am ופועל בצורה של meeting: I am meeting my friend at the movies on Friday."),
+      gap("I ___ my friend at the movies on Friday.", ["meeting", "am meeting", "meet am", "am meet"], 1, "סידור שכבר נקבע, am ופועל בצורה של meeting: I am meeting my friend at the movies on Friday."),
       gap("We are ___ to the beach tomorrow morning.", ["go", "goes", "going", "went"], 2, "אחרי are בא going: We are going to the beach tomorrow morning."),
       gap("My parents ___ dinner with us on Sunday.", ["is having", "having", "has having", "are having"], 3, "my parents זה רבים: My parents are having dinner with us on Sunday."),
     ],
@@ -440,7 +440,7 @@ export const A2_GRAMMAR = [
     [
       gap("When I grow up, I'm going ___ be a doctor.", ["for", "to", "at", "on"], 1, "כוונה לעתיד: I'm going to be a doctor."),
       pick("Which sentence is right?", "איזה משפט נכון?", ["One day I'm live by the sea.", "One day I going to live by the sea.", "One day I'm go to live by the sea.", "One day I'm going to live by the sea."], 3, "כוונה בלי זמן קבוע: One day I'm going to live by the sea."),
-      gap("We ___ meeting at the movies at seven tonight.", ["is", "am", "are", "be"], 2, "סידור קבוע עם we: We are meeting at the movies at seven tonight."),
+      gap("We ___ meeting at the movies at seven tonight.", ["is", "am", "are", "be"], 2, "סידור שכבר נקבע עם we: We are meeting at the movies at seven tonight."),
     ],
   ),
   lesson(
@@ -449,7 +449,7 @@ export const A2_GRAMMAR = [
     [
       gap("I'm sure you ___ love this book.", ["are", "will", "do", "going to"], 1, "תחזית: I'm sure you will love this book."),
       gap("Look! The bus is leaving. We ___ going to catch it.", ["don't", "won't", "aren't", "didn't"], 2, "סימן שרואים עכשיו, בשלילה: We aren't going to catch it."),
-      gap("I ___ seeing the doctor at four o'clock tomorrow.", ["will", "do", "have", "am"], 3, "סידור קבוע: I am seeing the doctor at four o'clock tomorrow."),
+      gap("I ___ seeing the doctor at four o'clock tomorrow.", ["will", "do", "have", "am"], 3, "סידור שכבר נקבע: I am seeing the doctor at four o'clock tomorrow."),
     ],
   ),
 
@@ -823,7 +823,7 @@ export const A2_GRAMMAR = [
     "Some-, any-, no- (תרגול מעורב)",
     "שאלו שתי שאלות: אדם, דבר או מקום? (one/body, thing, where). חיובי, שלילה עם not, או שלילה בלי not? חיובי: something. עם not: anything. בלי not: nothing. בשאלה משתמשים בדרך כלל ב-any: Is there anything to eat?",
     [
-      gap("I'm hungry. Is there ___ to eat?", ["nothing", "anything", "anyone", "nobody"], 1, "שאלה על דבר: Is there anything to eat?"),
+      gap("I'm hungry. Is there ___ to eat?", ["everyone", "anything", "anyone", "nobody"], 1, "שאלה על דבר: Is there anything to eat?"),
       gap("I called many times, but ___ answered the phone.", ["anybody", "everybody", "somebody", "nobody"], 3, "אף אחד לא ענה: Nobody answered the phone."),
       gap("Let's go ___ quiet. It's too noisy here.", ["somewhere", "anything", "anyone", "something"], 0, "משפט חיובי על מקום: Let's go somewhere quiet."),
     ],
@@ -895,7 +895,7 @@ export const A2_GRAMMAR = [
       pick(
         "Which sentence is right?",
         "איזה משפט נכון?",
-        ["I like the red shirt, but I don't like the green one.", "I like the red shirt, but I don't like the green ones.", "I like the red shirt, but I don't like the green it.", "I like the red shirt, but I don't like the one green."],
+        ["I like the red shirt, but I don't like the green one.", "I like the red shirt, but I don't like the greens one.", "I like the red shirt, but I don't like the green it.", "I like the red shirt, but I don't like the one green."],
         0,
         "חולצה אחת, ביחיד: I don't like the green one.",
       ),
@@ -1772,7 +1772,7 @@ export const A2_GRAMMAR = [
       pick(
         "Which sentence is correct?",
         "איזה משפט נכון?",
-        ["She got out the car.", "She got out of the car.", "She got of the car.", "She got off of the car."],
+        ["She got out the car.", "She got out of the car.", "She got of the car.", "She got out from of the car."],
         1,
         "צריך גם out וגם of: She got out of the car.",
       ),
@@ -1827,7 +1827,7 @@ export const A2_GRAMMAR = [
   ),
   lesson(
     "Put on / take off (ללבוש, להוריד)",
-    "put on היא ללבוש או לשים על הגוף: Put on your coat. take off היא להוריד: Take off your shoes. אפשר גם Put your coat on. עם it או them המילה on או off חייבת לבוא באמצע: Take it off, ולא Take off it.",
+    "put on היא ללבוש או לשים על הגוף: Put on your coat. take off היא להוריד: Take off your shoes. אפשר גם Put your coat on. המילים it ו-them חייבות לבוא באמצע, לפני on או off: Take it off, ולא Take off it.",
     [
       gap("It's cold outside. ___ on your coat.", ["Put", "Take", "Turn", "Get"], 0, "לובשים מעיל: Put on your coat."),
       gap("Please take ___ your shoes before you come in.", ["on", "up", "off", "out"], 2, "מורידים נעליים: take off your shoes."),
@@ -1944,7 +1944,7 @@ export const A2_GRAMMAR = [
     "Was made by (על ידי בעבר)",
     "גם בעבר אומרים מי עשה עם by: This picture was painted by my grandfather. שימו לב שהפועל was או were הולך לפי הנושא של המשפט, ולא לפי מה שבא אחרי by: The cake was made by my sister and me.",
     [
-      gap("This song was written ___ my uncle.", ["by", "from", "of", "with"], 0, "מי שכתב בא אחרי by: written by my uncle."),
+      gap("This song was written ___ my uncle.", ["by", "from", "of", "at"], 0, "מי שכתב בא אחרי by: written by my uncle."),
       gap("Yesterday the cake ___ made by my sister and me.", ["were", "is", "was", "are"], 2, "הנושא הוא the cake ביחיד: The cake was made by my sister and me."),
       pick(
         "Which sentence is correct?",
@@ -2328,7 +2328,7 @@ export const A2_GRAMMAR = [
       pick(
         "You're sure it's hot, and you want your friend to agree. What do you say?",
         "אתם בטוחים שחם ורוצים שהחבר יסכים. מה אומרים?",
-        ["Is it hot today?", "It's hot today, isn't it?", "It's hot today, doesn't it?", "Hot today, is it not?"],
+        ["Is it hot today?", "It's hot today, isn't it?", "It's hot today, doesn't it?", "It's hot today, is he?"],
         1,
         "כדי לבקש הסכמה: It's hot today, isn't it?",
       ),

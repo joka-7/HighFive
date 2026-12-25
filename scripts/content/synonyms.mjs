@@ -42,4 +42,5 @@ export const SYNONYMS = [
   ["antipathy", "animosity"],
   ["lassitude", "torpor"],
   ["naivete", "credulity"],
+  ["avenue", "recourse"],
 ];

@@ -26,7 +26,7 @@ export const MORE_WORDS10 = {
     { word: "world", partOfSpeech: "noun", definition: "כל כדור הארץ", example: "The world is big.", exampleHe: "העולם גדול.", translation: "עולם" },
     { word: "wood", partOfSpeech: "noun", definition: "החומר שמגיע מעצים", example: "The table is made of wood.", exampleHe: "השולחן עשוי מעץ.", translation: "עץ (חומר)" },
     { word: "storm", partOfSpeech: "noun", definition: "מזג אוויר עם רוח וגשם חזקים", example: "A storm is coming.", exampleHe: "סערה מגיעה.", translation: "סערה" },
-    { word: "wheel", partOfSpeech: "noun", definition: "החלק העגול שמסובב מכונית", example: "The car has four wheels.", exampleHe: "למכונית יש ארבעה גלגלים.", translation: "גלגל" },
+    { word: "wheel", partOfSpeech: "noun", definition: "חלק עגול שמסתובב ועוזר למכונית לנסוע", example: "The car has four wheels.", exampleHe: "למכונית יש ארבעה גלגלים.", translation: "גלגל" },
     { word: "clothes", partOfSpeech: "noun", definition: "מה שלובשים על הגוף", example: "I wash my clothes.", exampleHe: "אני מכבס את הבגדים שלי.", translation: "בגדים" },
     { word: "coffee", partOfSpeech: "noun", definition: "משקה חם שחור", example: "She drinks coffee in the morning.", exampleHe: "היא שותה קפה בבוקר.", translation: "קפה" },
   ],

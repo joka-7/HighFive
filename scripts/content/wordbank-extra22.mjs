@@ -26,7 +26,7 @@ export const MORE_WORDS22 = {
     { word: "professor", partOfSpeech: "noun", definition: "מרצה וחוקר בדרגה הגבוהה ביותר באוניברסיטה", example: "The professor gave a lecture about the stars.", exampleHe: "הפרופסור נתן הרצאה על הכוכבים.", translation: "פרופסור" },
     { word: "property", partOfSpeech: "noun", definition: "מה שאדם מחזיק", example: "This house is private property.", exampleHe: "הבית הזה הוא רכוש פרטי.", translation: "רכוש" },
     { word: "protection", partOfSpeech: "noun", definition: "שמירה מפני סכנה", example: "Wear a hat for protection from the sun.", exampleHe: "חבוש כובע להגנה מהשמש.", translation: "הגנה" },
-    { word: "proverb", partOfSpeech: "noun", definition: "משפט קצר וחכם שאנשים אומרים", example: "\"Practice makes perfect\" is a famous proverb.", exampleHe: "\"תרגול עושה מושלם\" הוא פתגם מפורסם.", translation: "פתגם" },
+    { word: "proverb", partOfSpeech: "noun", definition: "משפט קצר וחכם שאנשים אומרים", example: "\"Practice makes perfect\" is a famous proverb.", exampleHe: "\"התרגול מביא לשלמות\" הוא פתגם מפורסם.", translation: "פתגם" },
     { word: "pub", partOfSpeech: "noun", definition: "מקום שבו שותים ומבלים אחרי העבודה", example: "They met at the pub after work.", exampleHe: "הם נפגשו בפאב אחרי העבודה.", translation: "פאב" },
     { word: "pullover", partOfSpeech: "noun", definition: "בגד חם עם שרוולים", example: "I wore a warm pullover.", exampleHe: "לבשתי סוודר חם.", translation: "סוודר" },
     { word: "pupil", partOfSpeech: "noun", definition: "ילד שלומד בבית ספר", example: "There are thirty pupils in our class.", exampleHe: "יש שלושים תלמידים בכיתה שלנו.", translation: "תלמיד" },

@@ -47,7 +47,7 @@ export const MORE_WORDS21 = {
     { word: "helmet", partOfSpeech: "noun", definition: "כובע קשה להגנה על הראש", example: "Always wear a helmet when you ride a bike.", exampleHe: "תמיד חבשי קסדה כשאת רוכבת על אופניים.", translation: "קסדה" },
     { word: "herd", partOfSpeech: "noun", definition: "קבוצה גדולה של חיות", example: "A herd of cows crossed the road.", exampleHe: "עדר פרות חצה את הכביש.", translation: "עדר" },
     { word: "honesty", partOfSpeech: "noun", definition: "להגיד תמיד את האמת", example: "Honesty is very important to me.", exampleHe: "יושר חשוב לי מאוד.", translation: "יושר" },
-    { word: "horizon", partOfSpeech: "noun", definition: "הקו שבו השמיים נפגשים עם הים", example: "The sun disappeared over the horizon.", exampleHe: "השמש נעלמה מעל האופק.", translation: "אופק" },
+    { word: "horizon", partOfSpeech: "noun", definition: "הקו שבו השמיים נפגשים עם הים", example: "The sun disappeared over the horizon.", exampleHe: "השמש נעלמה מעבר לאופק.", translation: "אופק" },
     { word: "household", partOfSpeech: "noun", definition: "כל האנשים שגרים בבית אחד", example: "There are five people in our household.", exampleHe: "יש חמישה אנשים במשק הבית שלנו.", translation: "משק בית" },
     { word: "hunger", partOfSpeech: "noun", definition: "הרגשה שרוצים לאכול", example: "Hunger is a big problem in some countries.", exampleHe: "רעב הוא בעיה גדולה בחלק מהמדינות.", translation: "רעב" },
     { word: "hut", partOfSpeech: "noun", definition: "בית קטן ופשוט", example: "They live in a small wooden hut.", exampleHe: "הם גרים בצריף עץ קטן.", translation: "צריף, בקתה" },

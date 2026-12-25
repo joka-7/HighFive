@@ -184,7 +184,7 @@ export const MORE_WORDS24 = {
     { word: "timeless", partOfSpeech: "adjective", definition: "לא יוצא מהאופנה", example: "It is a timeless story.", exampleHe: "זה סיפור על-זמני.", translation: "על-זמני" },
     { word: "tolerant", partOfSpeech: "adjective", definition: "מקבל אנשים שונים", example: "We should be tolerant of other opinions.", exampleHe: "צריך להיות סובלני כלפי דעות אחרות.", translation: "סובלני" },
     { word: "tough", partOfSpeech: "adjective", definition: "קשה וחזק", example: "It was a tough decision.", exampleHe: "זו הייתה החלטה קשה.", translation: "קשה" },
-    { word: "toxic", partOfSpeech: "adjective", definition: "מרעיל", example: "Some chemicals are toxic.", exampleHe: "כמה חומרים כימיים רעילים.", translation: "רעיל" },
+    { word: "toxic", partOfSpeech: "adjective", definition: "מרעיל", example: "Some chemicals are toxic.", exampleHe: "יש חומרים כימיים רעילים.", translation: "רעיל" },
     { word: "transparent", partOfSpeech: "adjective", definition: "אפשר לראות דרכו", example: "The bottle is made of transparent plastic.", exampleHe: "הבקבוק עשוי פלסטיק שקוף.", translation: "שקוף" },
     { word: "tricky", partOfSpeech: "adjective", definition: "קשה ומסובך", example: "The last question was tricky.", exampleHe: "השאלה האחרונה הייתה מסובכת.", translation: "מסובך" },
     { word: "troublesome", partOfSpeech: "adjective", definition: "גורם לבעיות", example: "He has a troublesome knee.", exampleHe: "יש לו ברך בעייתית.", translation: "בעייתי" },

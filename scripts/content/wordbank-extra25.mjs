@@ -69,7 +69,7 @@ export const MORE_WORDS25 = {
     { word: "badge", partOfSpeech: "noun", definition: "סמל קטן שתולים על הבגד", example: "He wore a police badge.", exampleHe: "הוא ענד תג של המשטרה.", translation: "תג" },
     { word: "ballot", partOfSpeech: "noun", definition: "דף שמצביעים עליו", example: "Each citizen put a ballot in the box.", exampleHe: "כל אזרח הכניס פתק הצבעה לקלפי.", translation: "פתק הצבעה" },
     { word: "banker", partOfSpeech: "noun", definition: "אדם שעובד בבנק", example: "My uncle is a banker.", exampleHe: "הדוד שלי הוא בנקאי.", translation: "בנקאי" },
-    { word: "barn", partOfSpeech: "noun", definition: "מבנה בחווה לחיות ולחציר", example: "The cows sleep in the barn.", exampleHe: "הפרות ישנות באסם.", translation: "אסם" },
+    { word: "barn", partOfSpeech: "noun", definition: "מבנה בחווה לחיות ולחציר", example: "The farmer keeps his tools in the barn.", exampleHe: "החקלאי שומר את הכלים שלו באסם.", translation: "אסם" },
     { word: "beam", partOfSpeech: "noun", definition: "קו של אור, או קורה ארוכה בבניין", example: "A beam of light came through the window.", exampleHe: "קרן אור נכנסה מהחלון.", translation: "קרן/קורה" },
     { word: "bestseller", partOfSpeech: "noun", definition: "ספר שהרבה אנשים קונים", example: "Her novel became a bestseller.", exampleHe: "הרומן שלה הפך לרב מכר.", translation: "רב מכר" },
     { word: "billion", partOfSpeech: "noun", definition: "אלף מיליון", example: "The world has eight billion people.", exampleHe: "בעולם יש שמונה מיליארד אנשים.", translation: "מיליארד" },

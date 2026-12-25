@@ -3,7 +3,7 @@
 
 export const MORE_WORDS32 = {
   C2: [
-    { word: "altruism", partOfSpeech: "noun", definition: "דאגה לאחרים בלי אינטרס", example: "Her altruism inspired many.", exampleHe: "האלטרואיזם שלה עורר השראה.", translation: "אלטרואיזם" },
+    { word: "altruism", partOfSpeech: "noun", definition: "דאגה לאחרים בלי אינטרס", example: "Her altruism inspired many.", exampleHe: "האלטרואיזם שלה עורר השראה ברבים.", translation: "אלטרואיזם" },
     { word: "animosity", partOfSpeech: "noun", definition: "עוינות חזקה", example: "There was animosity between the families.", exampleHe: "הייתה עוינות בין המשפחות.", translation: "עוינות" },
     { word: "ardor", partOfSpeech: "noun", definition: "להט ורגש עז", example: "She worked with great ardor.", exampleHe: "היא עבדה בלהט רב.", translation: "להיטות" },
     { word: "artifice", partOfSpeech: "noun", definition: "תחבולה ועורמה", example: "The plan relied on artifice.", exampleHe: "התוכנית נשענה על תחבולה.", translation: "תחבולה" },
