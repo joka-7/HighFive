@@ -386,7 +386,7 @@ export const MORE_READINGS12 = {
         g("youngest", "adjective", "הכי צעיר", "I am the youngest.", "הצעיר ביותר"),
       ],
       [
-        q("What is the table like?", "איך השולחן?", ["Long with white plates", "Small and brown", "Small and red", "Not there"], ["ארוך עם צלחות לבנות", "קטן וחום", "קטן ואדום", "אין שולחן"], 0, "כתוב 'a long table with white plates'."),
+        q("What is the table like?", "איך נראה השולחן?", ["Long with white plates", "Small and brown", "Small and red", "Not there"], ["ארוך עם צלחות לבנות", "קטן וחום", "קטן ואדום", "אין שולחן"], 0, "כתוב 'a long table with white plates'."),
         q("Who asks the questions?", "מי שואל את השאלות?", ["The youngest child", "The grandfather", "The mother", "The teacher"], ["הילד הצעיר ביותר", "הסבא", "האמא", "המורה"], 0, "כתוב 'I am the youngest, so I ask the questions'."),
       ],
     ),
@@ -611,7 +611,7 @@ export const MORE_READINGS12 = {
       ],
       [
         q("What is the snake like?", "איך הנחש?", ["Big and green", "Small and red", "Big and black", "Small and brown"], ["גדול וירוק", "קטן ואדום", "גדול ושחור", "קטן וחום"], 0, "כתוב 'a big green snake'."),
-        q("Why does the man say, \"Do not be afraid\"?", "למה האיש אומר אל תפחדו?", ["The snake is sleeping", "The snake is old", "The snake is small", "The snake is a toy"], ["הנחש ישן", "הנחש זקן", "הנחש קטן", "הנחש הוא צעצוע"], 0, "כתוב 'it is sleeping'."),
+        q("Why does the man say, \"Do not be afraid\"?", "למה האיש אומר: \"אל תפחדו\"?", ["The snake is sleeping", "The snake is old", "The snake is small", "The snake is a toy"], ["הנחש ישן", "הנחש זקן", "הנחש קטן", "הנחש הוא צעצוע"], 0, "כתוב 'it is sleeping'."),
       ],
     ),
     R(
@@ -795,7 +795,7 @@ export const MORE_LISTENINGS12 = {
       "אני מצטער מאוד שאני מאחר. האוטובוס לא הגיע. חיכיתי בתחנה חצי שעה. עכשיו אני רץ אליכם הביתה. בבקשה חכו לי. אני מגיע בעוד חמש דקות. סליחה שוב!",
       [
         q("Why is the speaker late?", "למה הדובר מאחר?", ["The bus did not come", "He is sick", "He forgot his key", "He is tired"], ["האוטובוס לא הגיע", "הוא חולה", "הוא שכח מפתח", "הוא עייף"], 0, "נאמר 'The bus did not come'."),
-        q("When does he come?", "מתי הוא מגיע?", ["In five minutes", "In one hour", "Tomorrow", "In half an hour"], ["בעוד חמש דקות", "בעוד שעה", "מחר", "בעוד חצי שעה"], 0, "נאמר 'I will be there in five minutes'."),
+        q("When will he be there?", "מתי הוא מגיע?", ["In five minutes", "In one hour", "Tomorrow", "In half an hour"], ["בעוד חמש דקות", "בעוד שעה", "מחר", "בעוד חצי שעה"], 0, "נאמר 'I will be there in five minutes'."),
       ],
     ),
     L(
@@ -891,7 +891,7 @@ export const MORE_LISTENINGS12 = {
       "הקשיבו, ילדים. צחצחו שיניים פעמיים ביום. צחצחו שתי דקות בבוקר ושתי דקות בלילה. אל תאכלו יותר מדי סוכר. אז השיניים נשארות חזקות ולבנות.",
       [
         q("How many times a day must you brush?", "כמה פעמים ביום צריך לצחצח?", ["Two times", "One time", "Five times", "Ten times"], ["פעמיים", "פעם אחת", "חמש פעמים", "עשר פעמים"], 0, "נאמר 'two times a day'."),
-        q("What must you not eat too much?", "מה אסור לאכול יותר מדי?", ["Sugar", "Bread", "Fruit", "Rice"], ["סוכר", "לחם", "פירות", "אורז"], 0, "נאמר 'Do not eat too much sugar'."),
+        q("What must you not eat too much of?", "מה אסור לאכול יותר מדי?", ["Sugar", "Bread", "Fruit", "Rice"], ["סוכר", "לחם", "פירות", "אורז"], 0, "נאמר 'Do not eat too much sugar'."),
       ],
     ),
     L(
@@ -904,7 +904,7 @@ export const MORE_LISTENINGS12 = {
     ),
     L(
       "Good morning, welcome to the airport. Please give me your tickets and your bags. Your seat is number ten. The plane leaves at half past eight. Have a good trip.",
-      "בוקר טוב, ברוכים הבאים לשדה התעופה. בבקשה תנו לי את הכרטיסים ואת התיקים. המושב שלכם הוא מספר עשר. המטוס יוצא בשמונה וחצי. נסיעה טובה.",
+      "בוקר טוב, ברוכים הבאים לשדה התעופה. בבקשה תנו לי את הכרטיסים ואת התיקים. המושב שלכם הוא מספר עשר. המטוס יוצא בשמונה וחצי. טיסה נעימה.",
       [
         q("What is the seat number?", "מהו מספר המושב?", ["Ten", "Four", "Eight", "Two"], ["עשר", "ארבע", "שמונה", "שתיים"], 0, "נאמר 'seat is number ten'."),
         q("When does the plane leave?", "מתי המטוס יוצא?", ["At half past eight", "At eight", "At nine", "At ten"], ["בשמונה וחצי", "בשמונה", "בתשע", "בעשר"], 0, "נאמר 'at half past eight'."),
@@ -951,10 +951,10 @@ export const MORE_LISTENINGS12 = {
       ],
     ),
     L(
-      "Hello, can you help me? I go away for two days. Please give my cat some food in the morning and in the evening. The food is in the kitchen. Thank you very much. You are a good friend.",
+      "Hello, can you help me? I am going away for two days. Please give my cat some food in the morning and in the evening. The food is in the kitchen. Thank you very much. You are a good friend.",
       "שלום, אפשר לבקש עזרה? אני נוסע ליומיים. בבקשה תן לחתול שלי קצת אוכל בבוקר ובערב. האוכל במטבח. תודה רבה. אתה חבר טוב.",
       [
-        q("How long does the person go away?", "לכמה זמן האדם נוסע?", ["Two days", "One week", "One day", "A month"], ["יומיים", "שבוע", "יום אחד", "חודש"], 0, "נאמר 'for two days'."),
+        q("How long is the person going away for?", "לכמה זמן האדם נוסע?", ["Two days", "One week", "One day", "A month"], ["יומיים", "שבוע", "יום אחד", "חודש"], 0, "נאמר 'for two days'."),
         q("Where is the cat food?", "איפה האוכל של החתול?", ["In the kitchen", "In the garden", "In the bag", "In the car"], ["במטבח", "בגינה", "בתיק", "במכונית"], 0, "נאמר 'The food is in the kitchen'."),
       ],
     ),

@@ -27,7 +27,7 @@ export const MORE_READINGS33 = {
       "Many people check their phones in bed, and research shows that this habit makes it harder to fall asleep. The bright screen delays the body's natural signal that night has arrived, and exciting messages keep the mind alert. Sleep specialists recommend leaving the phone outside the bedroom and using an old-fashioned alarm clock instead.",
       "אנשים רבים בודקים את הטלפון במיטה, ומחקרים מראים שהרגל זה מקשה על ההירדמות. המסך הבהיר מעכב את האות הטבעי של הגוף שהלילה הגיע, והודעות מרגשות שומרות על ערנות המוח. מומחי שינה ממליצים להשאיר את הטלפון מחוץ לחדר השינה ולהשתמש במקומו בשעון מעורר של פעם.",
       [["alert", "adjective", "ער ומוכן", "Stay alert.", "ער"], ["specialists", "noun", "מומחים", "Specialists advise rest.", "מומחים"]],
-      [["What makes it harder to fall asleep?", "מה מקשה על הירדמות?", ["Checking the phone in bed", "Reading a book", "A warm drink", "A short walk"], ["לבדוק טלפון במיטה", "לקרוא ספר", "משקה חם", "הליכה קצרה"], "כתוב 'check their phones in bed'."], ["What do specialists recommend?", "מה מומחים ממליצים?", ["Leave the phone outside the bedroom", "Use two phones", "Sleep late", "Drink coffee"], ["להשאיר את הטלפון מחוץ לחדר", "להשתמש בשני טלפונים", "לישון מאוחר", "לשתות קפה"], "כתוב 'outside the bedroom'."]],
+      [["What makes it harder to fall asleep?", "מה מקשה על הירדמות?", ["Checking the phone in bed", "Reading a book", "A warm drink", "A short walk"], ["לבדוק טלפון במיטה", "לקרוא ספר", "משקה חם", "הליכה קצרה"], "כתוב 'check their phones in bed'."], ["What do specialists recommend?", "מה מומחים ממליצים?", ["Leave the phone outside the bedroom", "Use two phones", "Sleep late", "Drink coffee"], ["להשאיר את הטלפון מחוץ לחדר השינה", "להשתמש בשני טלפונים", "לישון מאוחר", "לשתות קפה"], "כתוב 'outside the bedroom'."]],
     ),
     R(
       "Self-Driving Cars (מכוניות אוטונומיות)",
@@ -79,7 +79,7 @@ export const MORE_READINGS33 = {
       [["What do solar and wind depend on?", "במה תלויות אנרגיית השמש והרוח?", ["The weather", "Oil", "Coal", "Water pipes"], ["מזג האוויר", "נפט", "פחם", "צינורות"], "כתוב 'depend on the weather'."], ["What can large batteries do?", "מה סוללות גדולות יכולות לעשות?", ["Store electricity", "Make wind", "Light the sun", "Cool the air"], ["לאגור חשמל", "ליצור רוח", "להאיר שמש", "לקרר אוויר"], "כתוב 'store electricity'."]],
     ),
     R(
-      "Why Spreadsheets Changed Business (איך גיליונות אלקטרוניים שינו עסקים)",
+      "How Spreadsheets Changed Business (איך גיליונות אלקטרוניים שינו עסקים)",
       "Before spreadsheets, a change in one number meant recalculating a whole table by hand, often taking days. Once software could update every figure instantly, managers could test many what-if questions in a few minutes. The tool did not simply save time; it changed the kind of decisions that people felt able to make.",
       "לפני גיליונות אלקטרוניים, שינוי במספר אחד פירושו חישוב מחדש של טבלה שלמה ביד, ולעיתים קרובות זה לקח ימים. ברגע שתוכנה יכלה לעדכן כל נתון מיד, מנהלים יכלו לבדוק שאלות 'מה אם' רבות בכמה דקות. הכלי לא רק חסך זמן; הוא שינה את סוג ההחלטות שאנשים הרגישו מסוגלים לקבל.",
       [["recalculating", "verb", "מחשב שוב", "He is recalculating the cost.", "מחשב מחדש"], ["instantly", "adverb", "ברגע", "It happened instantly.", "מיד"]],
@@ -95,7 +95,7 @@ export const MORE_READINGS33 = {
     R(
       "A New Kind of Library (סוג חדש של ספרייה)",
       "In some cities, libraries now lend tools, seeds and even musical instruments alongside books. The idea is that a community can share rarely used things rather than every household buying its own. Members borrow a drill for an afternoon and return it, saving money, space and the environment all at once.",
-      "בערים מסוימות ספריות משאילות כעת כלים, זרעים ואפילו כלי נגינה לצד ספרים. הרעיון הוא שקהילה יכולה לחלוק דברים שבשימוש נדיר במקום שכל משק בית יקנה משלו. חברים שואלים מקדחה לאחר צהריים אחד ומחזירים אותה, וכך חוסכים כסף ומקום וגם שומרים על הסביבה, הכול בבת אחת.",
+      "בערים מסוימות ספריות משאילות כעת כלים, זרעים ואפילו כלי נגינה לצד ספרים. הרעיון הוא שקהילה יכולה לחלוק דברים שבשימוש נדיר במקום שכל משק בית יקנה משלו. מנויים שואלים מקדחה לאחר צהריים אחד ומחזירים אותה, וכך חוסכים כסף ומקום וגם שומרים על הסביבה, הכול בבת אחת.",
       [["lend", "verb", "לתת לשימוש זמני", "Can you lend me a pen?", "להשאיל"], ["rarely", "adverb", "לעיתים נדירות", "He rarely smiles.", "לעיתים נדירות"]],
       [["What do some libraries lend?", "מה ספריות משאילות?", ["Tools and seeds", "Cars", "Food", "Houses"], ["כלים וזרעים", "מכוניות", "אוכל", "בתים"], "כתוב 'tools, seeds'."], ["What does sharing save?", "מה שיתוף חוסך?", ["Money, space and the environment", "Time only", "Nothing", "Books"], ["כסף, מקום וסביבה", "רק זמן", "כלום", "ספרים"], "כתוב 'money, space and the environment'."]],
     ),
@@ -139,7 +139,7 @@ export const MORE_READINGS33 = {
       "The earliest surviving photograph required an exposure of many hours, and the image shows only the blurred rooftops outside a window. Today, a phone captures a sharp picture in a fraction of a second. The long road between these two moments reminds us that every ordinary technology begins as a clumsy experiment.",
       "התצלום הראשון ששרד דרש חשיפה של שעות רבות, והתמונה מראה רק גגות מטושטשים מחוץ לחלון. כיום טלפון לוכד תמונה חדה בשבריר שנייה. הדרך הארוכה בין שני הרגעים האלה מזכירה לנו שכל טכנולוגיה רגילה מתחילה כניסוי מגושם.",
       [["exposure", "noun", "הזמן שבו הסרט נחשף לאור", "A long exposure.", "חשיפה"], ["clumsy", "adjective", "לא נוח או לא מיומן", "A clumsy attempt.", "מגושם"]],
-      [["How long did early exposure take?", "כמה זמן נמשכה החשיפה המוקדמת?", ["Many hours", "A second", "A minute", "A day exactly"], ["שעות רבות", "שנייה", "דקה", "יום בדיוק"], "כתוב 'many hours'."], ["What does the long road remind us?", "מה הדרך הארוכה מזכירה?", ["Technologies begin as clumsy experiments", "Phones are cheap", "Pictures are old", "Time is money"], ["טכנולוגיות מתחילות כניסויים מגושמים", "טלפונים זולים", "תמונות ישנות", "זמן הוא כסף"], "כתוב 'clumsy experiment'."]],
+      [["How long did early exposure take?", "כמה זמן נמשכה החשיפה המוקדמת?", ["Many hours", "A second", "A minute", "A day exactly"], ["שעות רבות", "שנייה", "דקה", "יום בדיוק"], "כתוב 'many hours'."], ["What does the long road remind us of?", "מה הדרך הארוכה מזכירה?", ["Technologies begin as clumsy experiments", "Phones are cheap", "Pictures are old", "Time is money"], ["טכנולוגיות מתחילות כניסויים מגושמים", "טלפונים זולים", "תמונות ישנות", "זמן הוא כסף"], "כתוב 'clumsy experiment'."]],
     ),
     R(
       "Wearable Health Devices (מכשירי בריאות לבישים)",
@@ -167,7 +167,7 @@ export const MORE_LISTENINGS33 = {
     ),
     L(
       "I remember buying my first computer. It cost a month's salary, it was as heavy as a suitcase, and it took five minutes to start. Yet I loved it. Today my phone is a thousand times more powerful, and I sometimes forget how amazing that is. We adapt so quickly that we rarely stop to notice.",
-      "אני זוכר שקניתי את המחשב הראשון שלי. הוא עלה משכורת חודש, היה כבד כמו מזוודה ולקח חמש דקות להידלק. ובכל זאת אהבתי אותו. כיום הטלפון שלי חזק פי אלף, ולפעמים אני שוכח כמה זה מדהים. אנחנו מסתגלים כל כך מהר שלעיתים רחוקות אנחנו עוצרים לשים לב.",
+      "אני זוכר שקניתי את המחשב הראשון שלי. הוא עלה משכורת חודש, היה כבד כמו מזוודה ולקח לו חמש דקות להידלק. ובכל זאת אהבתי אותו. כיום הטלפון שלי חזק פי אלף, ולפעמים אני שוכח כמה זה מדהים. אנחנו מסתגלים כל כך מהר שלעיתים רחוקות אנחנו עוצרים לשים לב.",
       [["How much did the first computer cost?", "כמה עלה המחשב?", ["A month's salary", "A day's pay", "Nothing", "A year's pay"], ["משכורת חודש", "שכר יום", "כלום", "שכר שנה"], "נאמר 'a month's salary'."], ["What does he say about adapting?", "מה הוא אומר על הסתגלות?", ["We adapt very quickly", "We never adapt", "We adapt slowly", "We hate change"], ["אנחנו מסתגלים מהר", "אנחנו אף פעם לא מסתגלים", "אנחנו מסתגלים לאט", "שונאים שינוי"], "נאמר 'adapt so quickly'."]],
     ),
     L(
@@ -197,8 +197,8 @@ export const MORE_LISTENINGS33 = {
     ),
     L(
       "Attention, please. The library's computers will be updated this afternoon, so they will not be available between two and five o'clock. Visitors who need to print documents may use the machine on the first floor. The wireless network will remain open throughout the day for those who bring their own devices.",
-      "שימו לב, בבקשה. מחשבי הספרייה יעודכנו היום אחר הצהריים, ולכן לא יהיו זמינים בין שתיים לחמש. מבקרים שצריכים להדפיס מסמכים יכולים להשתמש במכונה בקומה הראשונה. הרשת האלחוטית תישאר פתוחה לאורך כל היום למי שמביא מכשירים משלו.",
-      [["When are the computers unavailable?", "מתי המחשבים לא זמינים?", ["Between two and five", "All day", "Tonight", "Tomorrow"], ["בין שתיים לחמש", "כל היום", "הלילה", "מחר"], "נאמר 'between two and five'."], ["Where can people print?", "איפה אפשר להדפיס?", ["On the first floor", "At the door", "In the garden", "Upstairs only"], ["בקומה הראשונה", "בכניסה", "בגינה", "רק למעלה"], "נאמר 'first floor'."]],
+      "שימו לב, בבקשה. מחשבי הספרייה יעודכנו היום אחר הצהריים, ולכן לא יהיו זמינים בין שתיים לחמש. מבקרים שצריכים להדפיס מסמכים יכולים להשתמש במדפסת בקומת הכניסה. הרשת האלחוטית תישאר פתוחה לאורך כל היום למי שמביא מכשירים משלו.",
+      [["When are the computers unavailable?", "מתי המחשבים לא זמינים?", ["Between two and five", "All day", "Tonight", "Tomorrow"], ["בין שתיים לחמש", "כל היום", "הלילה", "מחר"], "נאמר 'between two and five'."], ["Where can people print?", "איפה אפשר להדפיס?", ["On the first floor", "At the door", "In the garden", "Upstairs only"], ["בקומת הכניסה", "בכניסה", "בגינה", "רק למעלה"], "נאמר 'first floor'."]],
     ),
     L(
       "Many of us worry that robots will take our jobs, but I want to offer a different view. In the last fifty years, machines have removed many tedious tasks and created entirely new professions. The key is education: if workers can keep learning, they will move into roles that require creativity and care, which are very difficult to automate.",
@@ -212,7 +212,7 @@ export const MORE_LISTENINGS33 = {
     ),
     L(
       "This week's science report concerns a new kind of battery that can charge in minutes and last for ten years. The researchers say the secret is a thin layer of special material that prevents damage during charging. If the results are confirmed, electric cars and phones could become cheaper and easier to use.",
-      "כתבת המדע השבוע עוסק בסוג חדש של סוללה שיכולה להיטען בדקות ולהחזיק עשר שנים. החוקרים אומרים שהסוד הוא שכבה דקה של חומר מיוחד שמונעת נזק בזמן הטעינה. אם התוצאות יאושרו, מכוניות חשמליות וטלפונים עשויים להיעשות זולים וקלים יותר לשימוש.",
+      "כתבת המדע השבוע עוסקת בסוג חדש של סוללה שיכולה להיטען בדקות ולהחזיק עשר שנים. החוקרים אומרים שהסוד הוא שכבה דקה של חומר מיוחד שמונעת נזק בזמן הטעינה. אם התוצאות יאושרו, מכוניות חשמליות וטלפונים עשויים להיעשות זולים וקלים יותר לשימוש.",
       [["How fast can the battery charge?", "כמה מהר הסוללה נטענת?", ["In minutes", "In days", "In weeks", "In hours only"], ["בדקות", "בימים", "בשבועות", "רק בשעות"], "נאמר 'charge in minutes'."], ["What could become cheaper?", "מה עשוי להיות זול יותר?", ["Electric cars and phones", "Houses", "Food", "Clothes"], ["מכוניות חשמליות וטלפונים", "בתים", "אוכל", "בגדים"], "נאמר 'electric cars and phones'."]],
     ),
     L(
@@ -231,13 +231,13 @@ export const MORE_LISTENINGS33 = {
       [["What did the grandfather refuse?", "ממה סבא סירב?", ["To use a cell phone", "To travel", "To eat", "To work"], ["להשתמש בטלפון נייד", "לנסוע", "לאכול", "לעבוד"], "נאמר 'refused to use a cell phone'."], ["How often does he call?", "באיזו תדירות מתקשר?", ["Every Sunday", "Every day", "Once a year", "Never"], ["כל יום ראשון", "כל יום", "פעם בשנה", "אף פעם"], "נאמר 'every Sunday'."]],
     ),
     L(
-      "In the news today, a company has announced a drone service for delivering medicine to remote villages. A journey that once took a whole day by road will now take twenty minutes by air. Health officials have welcomed the idea, although they warn that drones cannot replace the need for local doctors and clinics.",
-      "בחדשות היום חברה הודיעה על שירות רחפנים להובלת תרופות לכפרים מרוחקים. מסע שפעם לקח יום שלם בכביש ייקח כעת עשרים דקות באוויר. פקידי בריאות בירכו על הרעיון, אף שהם מזהירים שרחפנים אינם יכולים להחליף את הצורך ברופאים ובמרפאות מקומיים.",
+      "In the news today, a company has announced a drone service for delivering medicine to remote villages. A journey that once took a whole day by road will now take twenty minutes by air. Health officials have welcomed the idea, although they warn that drones cannot replace local doctors and clinics.",
+      "בחדשות היום חברה הודיעה על שירות רחפנים להובלת תרופות לכפרים מרוחקים. מסע שפעם לקח יום שלם בכביש ייקח כעת עשרים דקות באוויר. פקידי בריאות בירכו על הרעיון, אף שהם מזהירים שרחפנים אינם יכולים להחליף רופאים ומרפאות מקומיים.",
       [["What will drones deliver?", "מה רחפנים יובילו?", ["Medicine", "Food", "Letters", "Water"], ["תרופות", "אוכל", "מכתבים", "מים"], "נאמר 'delivering medicine'."], ["What do officials warn?", "ממה פקידים מזהירים?", ["Drones cannot replace local doctors", "Drones are loud", "Drones are slow", "Drones are rare"], ["רחפנים לא יכולים להחליף רופאים מקומיים", "הרחפנים רועשים", "הרחפנים איטיים", "הרחפנים נדירים"], "נאמר 'cannot replace... local doctors'."]],
     ),
     L(
       "Our next speaker believes that every child should learn how computers work, just as they learn how plants grow. She argues that those who understand technology are less likely to be fooled by it. Her classes teach children to build simple programs, and the students, she says, often explain their ideas more clearly than adults do.",
-      "הדוברת הבאה שלנו מאמינה שכל ילד צריך ללמוד איך מחשבים עובדים, בדיוק כמו שהם לומדים איך צמחים גדלים. היא טוענת שמי שמבין טכנולוגיה סביר פחות שאפשר יהיה להטעות אותו בעזרתה. השיעורים שלה מלמדים ילדים לבנות תוכנות פשוטות, והתלמידים, היא אומרת, מסבירים לעיתים קרובות את רעיונותיהם בצורה ברורה יותר ממבוגרים.",
+      "הדוברת הבאה שלנו מאמינה שכל ילד צריך ללמוד איך מחשבים עובדים, בדיוק כמו שהוא לומד איך צמחים גדלים. היא טוענת שפחות סביר שטכנולוגיה תטעה את מי שמבין אותה. השיעורים שלה מלמדים ילדים לבנות תוכנות פשוטות, והתלמידים, היא אומרת, מסבירים לעיתים קרובות את רעיונותיהם בצורה ברורה יותר ממבוגרים.",
       [["What does she believe?", "במה היא מאמינה?", ["Every child should learn how computers work", "Computers are bad", "Plants are better", "Children should not study"], ["כל ילד צריך ללמוד איך מחשבים עובדים", "המחשבים הם דבר רע", "הצמחים טובים יותר", "ילדים לא צריכים ללמוד"], "נאמר 'every child should learn'."], ["What do students build?", "מה התלמידים בונים?", ["Simple programs", "Houses", "Cars", "Robots only"], ["תוכנות פשוטות", "בתים", "מכוניות", "רק רובוטים"], "נאמר 'simple programs'."]],
     ),
     L(

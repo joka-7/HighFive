@@ -38,7 +38,7 @@ export const MORE_READINGS26 = {
       [["How were books made before?", "איך ספרים נעשו קודם?", ["Copied by hand", "By machine", "By computer", "By children"], ["הועתקו ביד", "במכונה", "במחשב", "על ידי ילדים"], "כתוב 'copied by hand'."], ["What happened after the press?", "מה קרה אחרי הדפוס?", ["Books became cheaper", "Books disappeared", "Paper ended", "Reading stopped"], ["ספרים הוזלו", "ספרים נעלמו", "הנייר נגמר", "הקריאה הפסיקה"], "כתוב 'books became cheaper'."]],
     ),
     R(
-      "A Painter Who Sold Nothing (צייר שלא מכר דבר)",
+      "A Painter Who Sold Almost Nothing (צייר שלא מכר כמעט דבר)",
       "During his lifetime, the painter sold only a handful of pictures, and he was often poor and lonely. After his death, his work became famous around the world, and today a single canvas can cost millions. His story is often told as a warning: the world does not always recognize talent at the right time.",
       "במהלך חייו הצייר מכר רק קומץ תמונות, והוא היה לעיתים קרובות עני ובודד. אחרי מותו עבודתו התפרסמה ברחבי העולם, והיום ציור אחד יכול לעלות מיליונים. הסיפור שלו מסופר לעיתים קרובות כאזהרה: העולם לא תמיד מזהה כישרון בזמן הנכון.",
       [["handful", "noun", "מספר קטן", "A handful of people came.", "קומץ"], ["canvas", "noun", "בד שעליו מציירים", "The canvas was large.", "בד ציור"]],
@@ -95,7 +95,7 @@ export const MORE_READINGS26 = {
     ),
     R(
       "Dolphins and Language (דולפינים ושפה)",
-      "Dolphins communicate with whistles and clicks, and each dolphin seems to have its own whistle, like a name. Scientists have observed that mothers call their young by this sound. Some researchers believe that dolphins may understand simple groups of sounds in an order, but whether they have a true language is still a question.",
+      "Dolphins communicate with whistles and clicks, and each dolphin seems to have its own whistle, like a name. Scientists have observed that mothers call their young by this sound. Some researchers believe that dolphins may understand simple groups of sounds in a certain order, but whether they have a true language is still a question.",
       "דולפינים מתקשרים בשריקות ובנקישות, ונראה שלכל דולפין יש שריקה משלו, כמו שם. מדענים הבחינו שאמהות קוראות לצאצאיהן בקול הזה. חלק מהחוקרים מאמינים שדולפינים עשויים להבין קבוצות פשוטות של צלילים בסדר מסוים, אבל השאלה אם יש להם שפה אמיתית עדיין פתוחה.",
       [["whistle", "noun", "צליל גבוה וקצר", "He heard a whistle.", "שריקה"], ["observe", "verb", "להסתכל בקפידה ולשים לב", "Scientists observe animals.", "לצפות, להבחין"]],
       [["What does each dolphin have?", "מה יש לכל דולפין?", ["Its own whistle", "A name tag", "A voice box", "A song"], ["שריקה משלו", "תג שם", "תיבת קול", "שיר"], "כתוב 'its own whistle'."], ["What is still a question?", "מה עדיין שאלה?", ["Whether they have a true language", "Whether they swim", "Whether they eat", "Whether they sleep"], ["אם יש להם שפה אמיתית", "אם הם שוחים", "אם הם אוכלים", "אם הם ישנים"], "כתוב 'a true language is still a question'."]],
@@ -126,7 +126,7 @@ export const MORE_READINGS26 = {
       "Violins made three hundred years ago are still considered the best in the world, and a few can cost more than a house. Scientists have tried for decades to explain their beautiful sound. Some think that the secret is the special wood, others the varnish. Musicians simply say that these instruments sing.",
       "כינורות שנעשו לפני שלוש מאות שנה עדיין נחשבים לטובים בעולם, וכמה מהם יכולים לעלות יותר מבית. מדענים מנסים עשרות שנים להסביר את הצליל היפה שלהם. יש הסבורים שהסוד הוא העץ המיוחד, ואחרים סבורים שהסוד הוא שכבת הלכה. נגנים פשוט אומרים שהכלים האלה שרים.",
       [["varnish", "noun", "שכבה שקופה על עץ", "The table has a shiny varnish.", "לכה"], ["consider", "verb", "לחשוב שמישהו או משהו הוא כזה", "We consider it a good plan.", "להחשיב"]],
-      [["How old are the best violins?", "בני כמה הכינורות הטובים ביותר?", ["About three hundred years", "Ten years", "Fifty years", "One year"], ["כשלוש מאות שנים", "עשר שנים", "חמישים שנה", "שנה"], "כתוב 'three hundred years ago'."], ["What do musicians say?", "מה נגנים אומרים?", ["These instruments sing", "They are loud", "They are heavy", "They are cheap"], ["הכלים האלה שרים", "הם חזקים", "הם כבדים", "הם זולים"], "כתוב 'these instruments sing'."]],
+      [["How old are the best violins?", "בני כמה הכינורות הטובים ביותר?", ["About three hundred years", "Ten years", "Fifty years", "One year"], ["כשלוש מאות שנים", "עשר שנים", "חמישים שנה", "שנה"], "כתוב 'three hundred years ago'."], ["What do musicians say?", "מה נגנים אומרים?", ["These instruments sing", "They are loud", "They are heavy", "They are cheap"], ["הכלים האלה שרים", "הם רועשים", "הם כבדים", "הם זולים"], "כתוב 'these instruments sing'."]],
     ),
     R(
       "How Cheese Is Made (איך מכינים גבינה)",
@@ -282,7 +282,7 @@ export const MORE_LISTENINGS26 = {
       [["When was the last wolf seen?", "מתי הזאב האחרון נראה?", ["A hundred years ago", "Last week", "Yesterday", "Never"], ["לפני מאה שנה", "בשבוע שעבר", "אתמול", "אף פעם"], "נאמר 'a hundred years ago'."], ["What is growing again?", "מה גדל שוב?", ["Trees along the river", "Crops", "Flowers", "Mountains"], ["עצים לאורך הנהר", "יבולים", "פרחים", "הרים"], "נאמר 'trees along the river'."]],
     ),
     L(
-      "To grow tomatoes at home, choose a sunny place and a large pot. Water them regularly, but do not let the soil become too wet. When the first flowers appear, gently shake the plant to help the pollen move. In about two months, you will enjoy tomatoes that taste better than any in the shop.",
+      "To grow tomatoes at home, choose a sunny place and a large pot. Water them regularly, but do not let the soil become too wet. When the first flowers appear, gently shake the plant to help the pollen move. In about two months, you will enjoy tomatoes that taste better than any in the store.",
       "כדי לגדל עגבניות בבית, בחרו מקום שמשי ועציץ גדול. השקו אותן באופן קבוע, אבל אל תתנו לאדמה להיות רטובה מדי. כשהפרחים הראשונים מופיעים, נערו בעדינות את הצמח כדי לעזור לאבקה לנוע. בעוד כחודשיים תיהנו מעגבניות שטעמן טוב מכל אלה שבחנות.",
       [["Where should you grow them?", "איפה לגדל אותן?", ["A sunny place", "A dark room", "A cellar", "A shop"], ["מקום שמשי", "חדר חשוך", "מרתף", "חנות"], "נאמר 'a sunny place'."], ["When will you enjoy them?", "מתי תיהנו מהן?", ["In about two months", "In a day", "In a year", "In a week"], ["בעוד כחודשיים", "בעוד יום", "בעוד שנה", "בעוד שבוע"], "נאמר 'about two months'."]],
     ),

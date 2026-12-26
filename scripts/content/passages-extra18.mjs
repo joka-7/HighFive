@@ -90,7 +90,7 @@ export const MORE_READINGS18 = {
     R(
       "Lost in the Old City (אבודים בעיר העתיקה)",
       "The streets of the old city are so narrow and twisting that our map was useless. We turned a corner and found ourselves in a market full of spices. A boy offered to show us the way for a few coins. He walked fast, and we almost had to run to keep up with him. When we reached the square, he disappeared before we could say thank you.",
-      "הרחובות של העיר העתיקה צרים ומתפתלים כל כך שהמפה שלנו הייתה חסרת תועלת. פנינו בפינה ומצאנו את עצמנו בשוק מלא תבלינים. ילד הציע להראות לנו את הדרך תמורת כמה מטבעות. הוא הלך מהר, וכמעט היינו צריכים לרוץ כדי להדביק אותו. כשהגענו לכיכר, הוא נעלם לפני שיכולנו להגיד תודה.",
+      "הרחובות של העיר העתיקה צרים ומתפתלים כל כך שהמפה שלנו הייתה חסרת תועלת. פנינו בפינה ומצאנו את עצמנו בשוק מלא תבלינים. ילד הציע להראות לנו את הדרך תמורת כמה מטבעות. הוא הלך מהר, וכמעט היינו צריכים לרוץ כדי לעמוד בקצב שלו. כשהגענו לכיכר, הוא נעלם לפני שיכולנו להגיד תודה.",
       [["narrow", "adjective", "לא רחב", "The street is narrow.", "צר"], ["spice", "noun", "תבלין לאוכל", "This spice smells strong.", "תבלין"]],
       [["Why was the map useless?", "למה המפה הייתה חסרת תועלת?", ["The streets are narrow and twisting", "It was old", "It was torn", "It was in another language"], ["הרחובות צרים ומתפתלים", "היא הייתה ישנה", "היא הייתה קרועה", "היא הייתה בשפה אחרת"], "כתוב 'so narrow and twisting that our map was useless'."], ["Who showed them the way?", "מי הראה להם את הדרך?", ["A boy", "A policeman", "A taxi driver", "A woman"], ["ילד", "שוטר", "נהג מונית", "אישה"], "כתוב 'A boy offered to show us the way'."]],
     ),
@@ -104,7 +104,7 @@ export const MORE_READINGS18 = {
     R(
       "A Wedding Abroad (חתונה בחו״ל)",
       "My best friend got married in a small village in another country, and I traveled there alone. I did not know the language, the food or anyone except the bride. By the end of the night, I was dancing with her grandmother and learning a song that I could not pronounce. Weddings are the same everywhere: joy that makes strangers into friends.",
-      "החברה הכי טובה שלי התחתנה בכפר קטן במדינה אחרת, ונסעתי לשם לבד. לא הכרתי את השפה, את האוכל או מישהו מלבד הכלה. בסוף הערב כבר רקדתי עם סבתה ולמדתי שיר שלא הצלחתי להגות. חתונות הן אותו דבר בכל מקום: שמחה שהופכת זרים לחברים.",
+      "החברה הכי טובה שלי התחתנה בכפר קטן במדינה אחרת, ונסעתי לשם לבד. לא הכרתי את השפה, לא את האוכל ולא אף אחד מלבד הכלה. בסוף הערב כבר רקדתי עם סבתה ולמדתי שיר שלא הצלחתי להגות. חתונות הן אותו דבר בכל מקום: שמחה שהופכת זרים לחברים.",
       [["bride", "noun", "האישה שמתחתנת", "The bride wore white.", "כלה"], ["pronounce", "verb", "להגיד מילה נכון", "I cannot pronounce this word.", "להגות"]],
       [["Whom did the writer know at the wedding?", "את מי הכותב הכיר בחתונה?", ["Only the bride", "Everyone", "The groom's family", "Nobody"], ["רק את הכלה", "את כולם", "את משפחת החתן", "אף אחד"], "כתוב 'anyone except the bride'."], ["What did he do at the end of the night?", "מה הוא עשה בסוף הערב?", ["Danced with the grandmother", "Slept", "Gave a speech", "Cooked"], ["רקד עם הסבתא", "ישן", "נשא נאום", "בישל"], "כתוב 'dancing with her grandmother'."]],
     ),
@@ -118,8 +118,8 @@ export const MORE_READINGS18 = {
     R(
       "A Day at the Beach (יום בחוף)",
       "We arrived at the beach early, before the crowds, and found a good place near the water. The children built a castle of sand while I read under an umbrella. At noon the beach filled with people, and it became hot and noisy. In the afternoon the tide came in and washed the castle away, and my son laughed instead of crying.",
-      "הגענו לחוף מוקדם, לפני ההמונים, ומצאנו מקום טוב ליד המים. הילדים בנו טירה מחול בזמן שאני קראתי מתחת לשמשייה. בצהריים החוף התמלא באנשים, והפך לחם ורועש. אחר הצהריים הגאות הגיעה ושטפה את הטירה, והבן שלי צחק במקום לבכות.",
-      [["castle", "noun", "בניין גדול של מלכים", "They built a sand castle.", "טירה"], ["tide", "noun", "עלייה וירידה של מי הים", "The tide came in.", "גאות"]],
+      "הגענו לחוף מוקדם, לפני ההמונים, ומצאנו מקום טוב ליד המים. הילדים בנו טירה מחול בזמן שאני קראתי מתחת לשמשייה. בצהריים החוף התמלא באנשים, ונעשה חם ורועש. אחר הצהריים הגאות הגיעה ושטפה את הטירה, והבן שלי צחק במקום לבכות.",
+      [["castle", "noun", "בניין גדול של מלכים", "They built a sand castle.", "טירה"], ["tide", "noun", "עלייה וירידה של מי הים", "The tide came in.", "גאות ושפל"]],
       [["Why did they come early?", "למה הם באו מוקדם?", ["To avoid the crowds", "To swim alone", "To see the sunrise", "To fish"], ["כדי להימנע מההמונים", "כדי לשחות לבד", "כדי לראות זריחה", "כדי לדוג"], "כתוב 'before the crowds'."], ["What did the sea do to the castle?", "מה הים עשה לטירה?", ["Washed it away", "Made it bigger", "Painted it", "Nothing"], ["שטף אותה", "הגדיל אותה", "צבע אותה", "כלום"], "כתוב 'washed the castle away'."]],
     ),
     R(
@@ -190,7 +190,7 @@ export const MORE_READINGS18 = {
       "For years I took a huge suitcase on every trip. I carried clothes I never wore and shoes I did not need. Last year a friend challenged me to travel with only one small bag. It was hard, but it worked. I washed my clothes in the sink, moved faster through airports and never waited at the luggage belt. Now I cannot imagine traveling in any other way.",
       "במשך שנים לקחתי מזוודה ענקית בכל נסיעה. נשאתי בגדים שלא לבשתי ונעליים שלא הייתי צריך. בשנה שעברה חבר אתגר אותי לנסוע עם תיק קטן אחד בלבד. זה היה קשה, אבל זה עבד. כיבסתי בגדים בכיור, התקדמתי מהר יותר בשדות תעופה ואף פעם לא חיכיתי ליד המסוע. עכשיו אני לא יכול לדמיין לנסוע בדרך אחרת.",
       [["suitcase", "noun", "תיק גדול לנסיעות", "My suitcase is heavy.", "מזוודה"], ["challenge", "verb", "להציע למישהו משימה קשה", "He challenged me to run.", "לאתגר"]],
-      [["What was the friend's challenge?", "מהו האתגר של החבר?", ["Travel with one small bag", "Travel alone", "Travel for a month", "Travel on foot"], ["לנסוע עם תיק קטן אחד", "לנסוע לבד", "לנסוע חודש", "ללכת ברגל"], "כתוב 'only one small bag'."], ["How did the writer wash his clothes?", "איך הכותב כיבס את הבגדים?", ["In the sink", "In a machine", "At a shop", "In the sea"], ["בכיור", "במכונה", "בחנות", "בים"], "כתוב 'washed my clothes in the sink'."]],
+      [["What was the friend's challenge?", "מהו האתגר של החבר?", ["Travel with one small bag", "Travel alone", "Travel for a month", "Travel on foot"], ["לנסוע עם תיק קטן אחד", "לנסוע לבד", "לנסוע חודש", "ללכת ברגל"], "כתוב 'only one small bag'."], ["How did the writer wash his clothes?", "איך הכותב כיבס את הבגדים?", ["In the sink", "In a machine", "At a store", "In the sea"], ["בכיור", "במכונה", "בחנות", "בים"], "כתוב 'washed my clothes in the sink'."]],
     ),
     R(
       "The Sunrise Hike (טיול זריחה)",
@@ -216,7 +216,7 @@ export const MORE_READINGS18 = {
     R(
       "The Road Trip Playlist (רשימת השירים לדרך)",
       "Before every long drive, my sister and I make a playlist of songs we both love. We argue about each one: she wants slow songs, I want fast ones. In the end the list has a little of everything. On the road, we sing so loudly that the other drivers look at us. The trip is never about the place we are going to, only about the songs.",
-      "לפני כל נסיעה ארוכה, אחותי ואני מכינות רשימת שירים שאנחנו שתינו אוהבות. אנחנו מתווכחות על כל אחד: היא רוצה שירים איטיים, אני רוצה מהירים. בסוף ברשימה יש קצת מהכול. בכביש אנחנו שרות כל כך חזק שנהגים אחרים מסתכלים עלינו. הנסיעה אף פעם לא קשורה למקום שאנחנו נוסעות אליו, רק לשירים.",
+      "לפני כל נסיעה ארוכה, אחותי ואני מכינות רשימת שירים ששתינו אוהבות. אנחנו מתווכחות על כל אחד: היא רוצה שירים איטיים, אני רוצה מהירים. בסוף ברשימה יש קצת מהכול. בכביש אנחנו שרות כל כך חזק שנהגים אחרים מסתכלים עלינו. הנסיעה אף פעם לא קשורה למקום שאנחנו נוסעות אליו, רק לשירים.",
       [["playlist", "noun", "רשימה של שירים", "Make a playlist for the trip.", "רשימת שירים"], ["argue", "verb", "לדבר עם מישהו שלא מסכים איתך", "They argue about everything.", "להתווכח"]],
       [["What do the sisters argue about?", "על מה האחיות מתווכחות?", ["Which songs to choose", "Where to go", "Who drives", "What to eat"], ["אילו שירים לבחור", "לאן לנסוע", "מי נוהג", "מה לאכול"], "כתוב 'We argue about each one'."], ["Why do other drivers look at them?", "למה נהגים אחרים מסתכלים עליהן?", ["They sing loudly", "Their car is old", "They drive slowly", "They wave"], ["הן שרות חזק", "המכונית שלהן ישנה", "הן נוסעות לאט", "הן מנופפות"], "כתוב 'we sing so loudly'."]],
     ),

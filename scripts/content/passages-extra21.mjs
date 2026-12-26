@@ -24,10 +24,10 @@ export const MORE_READINGS21 = {
     ),
     R(
       "Feeding the Birds (מאכילים ציפורים)",
-      "Every winter, my mother puts seeds on the window and watches the birds. She knows each of them by its color and gives them names. A small gray one comes first, and the large brown ones come later, after the small one has left. She says that birds teach you patience. I think she has learned more from them than they from her.",
-      "בכל חורף אמא שלי שמה גרעינים על החלון וצופה בציפורים. היא מכירה כל אחת לפי הצבע ונותנת להן שמות. אחת קטנה ואפורה באה ראשונה, והחומות הגדולות באות אחר כך, אחרי שהקטנה עזבה. היא אומרת שציפורים מלמדות סבלנות. אני חושב שהיא למדה מהן יותר משהן ממנה.",
+      "Every winter, my mother puts seeds on the windowsill and watches the birds. She knows each of them by its color and gives them names. A small gray one comes first, and the large brown ones come later, after the small one has left. She says that birds teach you patience. I think she has learned more from them than they from her.",
+      "בכל חורף אמא שלי שמה גרעינים על אדן החלון וצופה בציפורים. היא מכירה כל אחת לפי הצבע ונותנת להן שמות. אחת קטנה ואפורה באה ראשונה, והחומות הגדולות באות אחר כך, אחרי שהקטנה עזבה. היא אומרת שציפורים מלמדות סבלנות. אני חושב שהיא למדה מהן יותר משהן ממנה.",
       [["seed", "noun", "החלק של הצמח שממנו גדל צמח חדש", "Birds eat seeds.", "גרעין"], ["teach", "verb", "לעזור למישהו לדעת משהו חדש", "She teaches me patience.", "ללמד"]],
-      [["What does the mother put on the window?", "מה אמא שמה על החלון?", ["Seeds", "Bread", "Water", "Flowers"], ["גרעינים", "לחם", "מים", "פרחים"], "כתוב 'puts seeds on the window'."], ["Which bird comes first?", "איזו ציפור באה ראשונה?", ["A small gray one", "A large brown one", "A white one", "A red one"], ["אחת קטנה ואפורה", "חומה גדולה", "לבנה", "אדומה"], "כתוב 'A small gray one comes first'."]],
+      [["What does the mother put on the windowsill?", "מה אמא שמה על אדן החלון?", ["Seeds", "Bread", "Water", "Flowers"], ["גרעינים", "לחם", "מים", "פרחים"], "כתוב 'puts seeds on the windowsill'."], ["Which bird comes first?", "איזו ציפור באה ראשונה?", ["A small gray one", "A large brown one", "A white one", "A red one"], ["אחת קטנה ואפורה", "חומה גדולה", "לבנה", "אדומה"], "כתוב 'A small gray one comes first'."]],
     ),
     R(
       "Why the Sea Is Salty (למה הים מלוח)",
@@ -240,7 +240,7 @@ export const MORE_LISTENINGS21 = {
     ),
     L(
       "The winter has been very cold this year, and the lake near our town is frozen. People walk on the ice, and children play hockey. But the city council has asked everyone to be careful, because the ice is not thick enough in the middle. A sign says that it is safe only near the shore.",
-      "החורף היה קר מאוד השנה, והאגם ליד העיר שלנו קפוא. אנשים הולכים על הקרח, וילדים משחקים הוקי. אבל המועצה ביקשה מכולם להיזהר, כי הקרח לא עבה מספיק באמצע. שלט אומר שזה בטוח רק ליד החוף.",
+      "החורף היה קר מאוד השנה, והאגם ליד העיר שלנו קפוא. אנשים הולכים על הקרח, וילדים משחקים הוקי. אבל מועצת העיר ביקשה מכולם להיזהר, כי הקרח לא עבה מספיק באמצע. שלט אומר שזה בטוח רק ליד החוף.",
       [["Where is the ice safe?", "איפה הקרח בטוח?", ["Near the shore", "In the middle", "Everywhere", "Nowhere"], ["ליד החוף", "באמצע", "בכל מקום", "בשום מקום"], "נאמר 'safe only near the shore'."], ["What do the children play?", "מה הילדים משחקים?", ["Hockey", "Soccer", "Tennis", "Cards"], ["הוקי", "כדורגל", "טניס", "קלפים"], "נאמר 'children play hockey'."]],
     ),
     L(
@@ -250,8 +250,8 @@ export const MORE_LISTENINGS21 = {
     ),
     L(
       "Today in history class we learned about the first people who traveled across the ocean. They used small boats and had no maps, only the stars to guide them. Many of them never came back. The teacher asked us what we would take with us if we left everything behind. I said that I would bring a book.",
-      "היום בשיעור היסטוריה למדנו על האנשים הראשונים שנסעו מעבר לאוקיינוס. הם השתמשו בסירות קטנות ולא היו להם מפות, רק הכוכבים שינחו אותם. הרבה מהם לא חזרו. המורה שאל אותנו מה היינו לוקחים איתנו אם היינו עוזבים הכול מאחור. אמרתי שהייתי מביא ספר.",
-      [["What did the early travelers use to guide them?", "במה המטיילים הראשונים השתמשו כדי להנחות אותם?", ["The stars", "Maps", "Compasses", "Radios"], ["הכוכבים", "מפות", "מצפנים", "רדיו"], "נאמר 'only the stars to guide them'."], ["What would the speaker bring?", "מה הדובר היה מביא?", ["A book", "Food", "A map", "A friend"], ["ספר", "אוכל", "מפה", "חבר"], "נאמר 'I would bring a book'."]],
+      "היום בשיעור היסטוריה למדנו על האנשים הראשונים שחצו את האוקיינוס. הם השתמשו בסירות קטנות ולא היו להם מפות, רק הכוכבים שינחו אותם. הרבה מהם לא חזרו. המורה שאל אותנו מה היינו לוקחים איתנו אם היינו עוזבים הכול מאחור. אמרתי שהייתי מביא ספר.",
+      [["What did the early travelers use to guide them?", "במה הנוסעים הראשונים השתמשו כדי להנחות אותם?", ["The stars", "Maps", "Compasses", "Radios"], ["הכוכבים", "מפות", "מצפנים", "רדיו"], "נאמר 'only the stars to guide them'."], ["What would the speaker bring?", "מה הדובר היה מביא?", ["A book", "Food", "A map", "A friend"], ["ספר", "אוכל", "מפה", "חבר"], "נאמר 'I would bring a book'."]],
     ),
     L(
       "In the forest near my house, there is a small stream. In summer, children play in the water, and in autumn, it fills with red leaves. I walk there every Sunday, and I always bring a bag to collect garbage that other people left behind. It takes only ten minutes, and the stream looks happier.",
@@ -276,7 +276,7 @@ export const MORE_LISTENINGS21 = {
     L(
       "Honeybees can do something amazing: they tell each other where the flowers are by dancing. The direction of the dance shows where to fly, and the speed shows how far. Scientists studied this for decades before they understood it, and now they use it to learn how other animals communicate.",
       "דבורי דבש יכולות לעשות משהו מדהים: הן מספרות זו לזו איפה הפרחים בריקוד. כיוון הריקוד מראה לאן לעוף, והמהירות מראה כמה רחוק. מדענים חקרו את זה עשרות שנים לפני שהבינו, ועכשיו הם משתמשים בזה כדי ללמוד איך חיות אחרות מתקשרות.",
-      [["How do bees tell where flowers are?", "איך דבורים מספרות איפה הפרחים?", ["By dancing", "By singing", "By flying away", "By touching"], ["בריקוד", "בשירה", "בעופף משם", "בנגיעה"], "נאמר 'by dancing'."], ["What does the speed show?", "מה המהירות מראה?", ["How far the flowers are", "How many flowers", "What color", "What time"], ["כמה רחוקים הפרחים", "כמה פרחים", "איזה צבע", "מה השעה"], "נאמר 'the speed shows how far'."]],
+      [["How do bees tell where flowers are?", "איך דבורים מספרות איפה הפרחים?", ["By dancing", "By singing", "By flying away", "By touching"], ["בריקוד", "בשירה", "בכך שהן עפות משם", "בנגיעה"], "נאמר 'by dancing'."], ["What does the speed show?", "מה המהירות מראה?", ["How far the flowers are", "How many flowers", "What color", "What time"], ["כמה רחוקים הפרחים", "כמה פרחים", "איזה צבע", "מה השעה"], "נאמר 'the speed shows how far'."]],
     ),
     L(
       "We went to a farm last weekend where children could milk a cow. My daughter was nervous at first, but the farmer showed her how, and she laughed when the milk came out. Then she drank a glass of it, still warm. She said that she would never again complain about milk.",
@@ -300,7 +300,7 @@ export const MORE_LISTENINGS21 = {
     ),
     L(
       "The Great Wall of China is more than two thousand years old. It was built to protect the country from enemies, and huge numbers of workers spent centuries building it. Today, millions of tourists walk on it, and from a plane, you can see how it follows the hills like a long, quiet snake.",
-      "החומה הגדולה של סין בת יותר מאלפיים שנה. היא נבנתה כדי להגן על המדינה מאויבים, והמוני פועלים עבדו על בנייתה במשך מאות שנים. היום מיליוני תיירים הולכים עליה, ומהמטוס אפשר לראות איך היא עוקבת אחרי הגבעות כמו נחש ארוך ושקט.",
+      "החומה הגדולה של סין בת יותר מאלפיים שנה. היא נבנתה כדי להגן על המדינה מאויבים, והמוני פועלים עבדו על בנייתה במשך מאות שנים. היום מיליוני תיירים הולכים עליה, ומהמטוס אפשר לראות איך היא מתפתלת לאורך הגבעות כמו נחש ארוך ושקט.",
       [["Why was the wall built?", "למה החומה נבנתה?", ["To protect from enemies", "For tourists", "For trade", "For water"], ["כדי להגן מפני אויבים", "לתיירים", "למסחר", "למים"], "נאמר 'to protect the country from enemies'."], ["What does the wall look like from a plane?", "איך החומה נראית מהמטוס?", ["Like a long snake", "Like a river", "Like a road", "Like a line"], ["כמו נחש ארוך", "כמו נהר", "כמו כביש", "כמו קו"], "נאמר 'like a long, quiet snake'."]],
     ),
     L(
@@ -341,7 +341,7 @@ export const MORE_LISTENINGS21 = {
     L(
       "Long ago, many people believed that the Earth was flat. Then thinkers in ancient Greece found signs that it is round. Many years later, a few brave explorers proved it by sailing all the way around it. It is a good reminder that old ideas are sometimes wrong.",
       "לפני שנים רבות אנשים רבים האמינו שכדור הארץ שטוח. אחר כך הוגים ביוון העתיקה מצאו סימנים לכך שהוא עגול. שנים רבות לאחר מכן כמה חוקרים אמיצים הוכיחו זאת בכך שהפליגו מסביב לו. זו תזכורת טובה שרעיונות ישנים לפעמים שגויים.",
-      [["What did people believe in the past?", "מה אנשים האמינו בעבר?", ["That the Earth was flat", "That the Earth was round", "That the sun was cold", "That the sea was small"], ["שכדור הארץ שטוח", "שכדור הארץ עגול", "שהשמש קרה", "שהים קטן"], "נאמר 'the Earth was flat'."], ["How did explorers prove it was round?", "איך חוקרים הוכיחו שהוא עגול?", ["By sailing around it", "By flying", "By drawing", "By talking"], ["בהפלגה סביבו", "בטיסה", "בציור", "בדיבור"], "נאמר 'by sailing all the way around it'."]],
+      [["What did many people believe long ago, before the Greek thinkers?", "במה האמינו אנשים רבים לפני שנים רבות, לפני ההוגים היוונים?", ["That the Earth was flat", "That the Earth was round", "That the sun was cold", "That the sea was small"], ["שכדור הארץ שטוח", "שכדור הארץ עגול", "שהשמש קרה", "שהים קטן"], "נאמר 'the Earth was flat'."], ["How did explorers prove it was round?", "איך חוקרים הוכיחו שהוא עגול?", ["By sailing around it", "By flying", "By drawing", "By talking"], ["בהפלגה סביבו", "בטיסה", "בציור", "בדיבור"], "נאמר 'by sailing all the way around it'."]],
     ),
     L(
       "A new park opened in our city, and it has a garden only for butterflies. The plants were chosen to attract them, and a small sign gives the name of each kind. On a sunny afternoon, hundreds of colorful butterflies fill the air. Children walk quietly, because they do not want to scare them.",

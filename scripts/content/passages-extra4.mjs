@@ -28,7 +28,7 @@ export const MORE_READINGS4 = {
       "Every evening my neighbor's cat visits our garden. At first my mother was not happy, but now she leaves out a little food. The cat is not ours, yet it feels like part of the family.",
       "כל ערב החתול של השכן מבקר בגינה שלנו. בהתחלה אמא שלי לא הייתה מרוצה, אבל עכשיו היא משאירה לו בחוץ קצת אוכל. החתול לא שלנו, ובכל זאת הוא כבר כמו חלק מהמשפחה.",
       [g("visits", "verb", "מבקר", "The cat visits us.", "מבקר"), g("leaves out", "phrase", "משאיר בחוץ", "She leaves out food.", "משאירה בחוץ"), g("part", "noun", "חלק", "Part of the team.", "חלק")],
-      [q("Where does the cat visit?", "איפה החתול מבקר?", ["The kitchen", "Our garden", "The street", "The roof"], ["במטבח", "בגינה שלנו", "ברחוב", "על הגג"], 1, "'visits our garden'."), q("How does the mother feel now?", "איך האמא מרגישה עכשיו?", ["Angry", "Happier about the cat", "Afraid", "Sad"], ["כועסת", "מרוצה יותר מהחתול", "מפחדת", "עצובה"], 1, "'now she leaves out a little food'.")]),
+      [q("Where does the cat visit?", "איפה החתול מבקר?", ["The kitchen", "Our garden", "The street", "The roof"], ["במטבח", "בגינה שלנו", "ברחוב", "על הגג"], 1, "'visits our garden'."), q("How does the mother feel now?", "איך האמא מרגישה עכשיו?", ["Angry", "Happier about the cat", "Afraid", "Sad"], ["כועסת", "כבר מרוצה מהחתול", "מפחדת", "עצובה"], 1, "'now she leaves out a little food'.")]),
   ],
   B1: [
     R("The Library Card (כרטיס הספרייה)",

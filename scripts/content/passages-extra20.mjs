@@ -39,7 +39,7 @@ export const MORE_READINGS20 = {
     R(
       "My Grandfather's Radio (הרדיו של סבא)",
       "My grandfather had an old radio on the kitchen shelf, and every evening he listened to the news. When he died, I took it home. The radio did not work, so I took it to a repair shop. The old man in the shop fixed it in an afternoon. Now the news fills my kitchen again, and for a moment, I feel that he is sitting beside me.",
-      "לסבא שלי היה רדיו ישן על מדף המטבח, ובכל ערב הוא הקשיב לחדשות. כשהוא מת, לקחתי אותו הביתה. הרדיו לא עבד, אז לקחתי אותו לחנות תיקונים. הזקן בחנות תיקן אותו באחר צהריים אחד. עכשיו החדשות ממלאות את המטבח שלי שוב, ולרגע אני מרגיש שהוא יושב לידי.",
+      "לסבא שלי היה רדיו ישן על מדף המטבח, ובכל ערב הוא הקשיב לחדשות. כשהוא מת, לקחתי את הרדיו הביתה. הרדיו לא עבד, אז לקחתי אותו לחנות תיקונים. הזקן בחנות תיקן אותו באחר צהריים אחד. עכשיו החדשות ממלאות את המטבח שלי שוב, ולרגע אני מרגיש שהוא יושב לידי.",
       [["shelf", "noun", "לוח על הקיר לדברים", "The radio is on the shelf.", "מדף"], ["repair", "verb", "לגרום למשהו שבור לעבוד שוב", "I repair old radios.", "לתקן"]],
       [["What did the grandfather do every evening?", "מה סבא עשה בכל ערב?", ["Listened to the news", "Cooked", "Read a book", "Walked"], ["הקשיב לחדשות", "בישל", "קרא ספר", "הלך"], "כתוב 'every evening he listened to the news'."], ["Who fixed the radio?", "מי תיקן את הרדיו?", ["An old man in a shop", "The writer", "A friend", "His father"], ["זקן בחנות", "הכותב", "חבר", "אביו"], "כתוב 'The old man in the shop fixed it'."]],
     ),
@@ -69,7 +69,7 @@ export const MORE_READINGS20 = {
       "Three years ago a colleague gave me a small plant for my desk. I almost forgot about it, but I watered it every Friday. Today it is as tall as I am and covers the whole window. Visitors always ask me what my secret is, and I tell them that I have none. A little attention, given regularly, is more powerful than a lot of attention given rarely.",
       "לפני שלוש שנים עמית נתן לי צמח קטן לשולחן. כמעט שכחתי ממנו, אבל השקיתי אותו בכל יום שישי. היום הוא גבוה כמוני ומכסה את כל החלון. מבקרים תמיד שואלים אותי מה הסוד שלי, ואני אומר להם שאין לי. מעט תשומת לב, שניתנת בקביעות, חזקה יותר מהרבה תשומת לב שניתנת לעיתים רחוקות.",
       [["water", "verb", "לתת מים לצמח", "Water the flowers.", "להשקות"], ["regularly", "adverb", "באותו זמן שוב ושוב", "Exercise regularly.", "בקביעות"]],
-      [["How often did he water the plant?", "באיזו תדירות הוא השקה את הצמח?", ["Every Friday", "Every day", "Once a month", "Never"], ["בכל יום שישי", "כל יום", "פעם בחודש", "אף פעם"], "כתוב 'watered it every Friday'."], ["What is the lesson of the story?", "מהו הלקח של הסיפור?", ["Regular small attention is powerful", "Plants need sun", "Gifts are bad", "Work is hard"], ["לתשומת לב קטנה וקבועה יש כוח רב", "צמחים צריכים שמש", "מתנות הן דבר רע", "עבודה קשה"], "כתוב 'A little attention, given regularly'."]],
+      [["How often did he water the plant?", "באיזו תדירות הוא השקה את הצמח?", ["Every Friday", "Every day", "Once a month", "Never"], ["בכל יום שישי", "כל יום", "פעם בחודש", "אף פעם"], "כתוב 'watered it every Friday'."], ["What is the lesson of the story?", "מהו הלקח של הסיפור?", ["Regular small attention is powerful", "Plants need sun", "Gifts are bad", "Work is hard"], ["לתשומת לב קטנה וקבועה יש כוח רב", "צמחים צריכים שמש", "מתנות הן דבר רע", "העבודה קשה"], "כתוב 'A little attention, given regularly'."]],
     ),
     R(
       "The Last Day at School (היום האחרון בבית הספר)",
@@ -83,7 +83,7 @@ export const MORE_READINGS20 = {
       "I left social media a year ago and never went back. I used to spend two hours a day looking at the lives of people I hardly knew, and I always ended up feeling worse. Now I call my friends or meet them. It is more work, and I miss some news. But I have more time, and my head is quieter than it has been for a long time.",
       "עזבתי את הרשתות החברתיות לפני שנה ולא חזרתי. נהגתי לבלות שעתיים ביום בהסתכלות על חייהם של אנשים שבקושי הכרתי, ותמיד הרגשתי גרוע יותר. עכשיו אני מתקשר לחברים או פוגש אותם. זו יותר עבודה, ואני מפספס כמה חדשות. אבל יש לי יותר זמן והראש שלי שקט יותר משהיה זה זמן רב.",
       [["hardly", "adverb", "כמעט לא", "I hardly know him.", "בקושי"], ["media", "noun", "אמצעים לשידור חדשות", "Social media is popular.", "מדיה"]],
-      [["How much time did he spend on social media?", "כמה זמן הוא בילה ברשתות?", ["Two hours a day", "Ten minutes", "All day", "Never"], ["שעתיים ביום", "עשר דקות", "כל היום", "אף פעם"], "כתוב 'two hours a day'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Calls or meets friends", "Reads the news", "Writes blogs", "Sleeps more"], ["מתקשר או פוגש חברים", "קורא חדשות", "כותב בלוגים", "ישן יותר"], "כתוב 'I call my friends or meet them'."]],
+      [["How much time did he spend on social media?", "כמה זמן הוא בילה ברשתות?", ["Two hours a day", "Ten minutes", "All day", "Never"], ["שעתיים ביום", "עשר דקות", "כל היום", "אף פעם"], "כתוב 'two hours a day'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Calls or meets friends", "Reads the news", "Writes blogs", "Sleeps more"], ["מתקשר לחברים או פוגש אותם", "קורא חדשות", "כותב בלוגים", "ישן יותר"], "כתוב 'I call my friends or meet them'."]],
     ),
     R(
       "A New Machine at Work (מכונה חדשה בעבודה)",
@@ -254,8 +254,8 @@ export const MORE_LISTENINGS20 = {
     ),
     L(
       "When you ask for a loan, the bank checks how much you earn and how much you already owe. If the amount is too high, they may refuse. Before you sign, check the interest rate carefully. A small difference in the interest can mean thousands of dollars after a few years.",
-      "כשמבקשים הלוואה, הבנק בודק כמה אתם מרוויחים וכמה אתם כבר חייבים. אם הסכום גבוה מדי, הם עשויים לסרב. לפני שחותמים, קראו בקפידה את הריבית. הבדל קטן בריבית יכול להסתכם באלפי דולרים אחרי כמה שנים.",
-      [["What does the bank check?", "מה הבנק בודק?", ["How much you earn and owe", "Your age", "Your address", "Your job title"], ["כמה אתה מרוויח וחייב", "את גילך", "את כתובתך", "את תפקידך"], "נאמר 'how much you earn and how much you already owe'."], ["What should you check carefully?", "מה צריך לקרוא בקפידה?", ["The interest rate", "The date", "The color", "The name"], ["את הריבית", "את התאריך", "את הצבע", "את השם"], "נאמר 'check the interest rate carefully'."]],
+      "כשמבקשים הלוואה, הבנק בודק כמה אתם מרוויחים וכמה אתם כבר חייבים. אם הסכום גבוה מדי, הוא עשוי לסרב. לפני שחותמים, בדקו בקפידה את שיעור הריבית. הבדל קטן בריבית יכול להסתכם באלפי דולרים אחרי כמה שנים.",
+      [["What does the bank check?", "מה הבנק בודק?", ["How much you earn and owe", "Your age", "Your address", "Your job title"], ["כמה אתה מרוויח וחייב", "את גילך", "את כתובתך", "את תפקידך"], "נאמר 'how much you earn and how much you already owe'."], ["What should you check carefully?", "מה צריך לבדוק בקפידה?", ["The interest rate", "The date", "The color", "The name"], ["את הריבית", "את התאריך", "את הצבע", "את השם"], "נאמר 'check the interest rate carefully'."]],
     ),
     L(
       "Welcome to the first day of the course. My name is Miriam, and I will be your teacher for the next three months. We will meet twice a week, on Tuesday and Thursday evenings. Please bring a notebook and a pen, and do not be afraid to ask questions.",
@@ -349,7 +349,7 @@ export const MORE_LISTENINGS20 = {
     ),
     L(
       "When I got my first job, I was so nervous that I arrived an hour early and waited outside. The security guard saw me and invited me in for a cup of tea. He told me that he had worked in the same place for thirty years, and that the secret is to be kind. I have never forgotten it.",
-      "כשקיבלתי את העבודה הראשונה שלי, הייתי כל כך לחוץ שהגעתי שעה מוקדם וחיכיתי בחוץ. מאבטח ראה אותי והזמין אותי להיכנס לכוס תה. הוא סיפר לי שהוא עבד באותו מקום שלושים שנה, ושהסוד הוא להיות אדיב. מעולם לא שכחתי.",
+      "כשקיבלתי את העבודה הראשונה שלי, הייתי כל כך לחוץ שהגעתי שעה מוקדם וחיכיתי בחוץ. המאבטח ראה אותי והזמין אותי להיכנס לכוס תה. הוא סיפר לי שהוא עבד באותו מקום שלושים שנה, ושהסוד הוא להיות אדיב. מעולם לא שכחתי.",
       [["How early did he arrive?", "כמה מוקדם הוא הגיע?", ["An hour early", "Ten minutes", "Late", "On time"], ["שעה מוקדם", "עשר דקות", "באיחור", "בזמן"], "נאמר 'an hour early'."], ["What was the guard's secret?", "מהו הסוד של המאבטח?", ["Be kind", "Work hard", "Be rich", "Be early"], ["להיות אדיב", "לעבוד קשה", "להיות עשיר", "להקדים"], "נאמר 'the secret is to be kind'."]],
     ),
     L(

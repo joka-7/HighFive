@@ -47,9 +47,9 @@ export const MORE_READINGS28 = {
     R(
       "The Value of a Good Night's Sleep (ערכה של שנת לילה טובה)",
       "Sleep is not a luxury. During the night, the brain cleans itself and stores the memories of the day. People who sleep less than six hours regularly are more likely to become ill and to make mistakes at work. A dark, quiet and cool bedroom, and a fixed bedtime, are among the simplest ways to improve sleep.",
-      "שינה אינה מותרות. במהלך הלילה המוח מנקה את עצמו ומאחסן את זכרונות היום. אנשים שישנים פחות משש שעות באופן קבוע נוטים יותר לחלות ולעשות טעויות בעבודה. חדר שינה חשוך, שקט וקריר, ושעת שינה קבועה, הם מהדרכים הפשוטות ביותר לשפר שינה.",
+      "שינה אינה מותרות. במהלך הלילה המוח מנקה את עצמו ומאחסן את זיכרונות היום. אנשים שישנים פחות משש שעות באופן קבוע נוטים יותר לחלות ולעשות טעויות בעבודה. חדר שינה חשוך, שקט וקריר, ושעת שינה קבועה, הם מהדרכים הפשוטות ביותר לשפר שינה.",
       [["luxury", "noun", "דבר יקר שלא חייבים", "A big car is a luxury.", "מותרות"], ["fixed", "adjective", "לא משתנה", "We have a fixed time.", "קבוע"]],
-      [["What does the brain do at night?", "מה המוח עושה בלילה?", ["Cleans itself and stores memories", "Stops", "Grows", "Dreams only"], ["מנקה את עצמו ומאחסן זכרונות", "עוצר", "גדל", "חולם בלבד"], "כתוב 'cleans itself and stores'."], ["What helps sleep?", "מה עוזר לשינה?", ["A dark, cool room", "Coffee", "Bright light", "Loud music"], ["חדר חשוך וקריר", "קפה", "אור בהיר", "מוזיקה חזקה"], "כתוב 'dark, quiet and cool'."]],
+      [["What does the brain do at night?", "מה המוח עושה בלילה?", ["Cleans itself and stores memories", "Stops", "Grows", "Dreams only"], ["מנקה את עצמו ומאחסן זיכרונות", "עוצר", "גדל", "חולם בלבד"], "כתוב 'cleans itself and stores'."], ["What helps sleep?", "מה עוזר לשינה?", ["A dark, cool room", "Coffee", "Bright light", "Loud music"], ["חדר חשוך וקריר", "קפה", "אור בהיר", "מוזיקה חזקה"], "כתוב 'dark, quiet and cool'."]],
     ),
     R(
       "A Job Interview Gone Wrong (ראיון עבודה שהשתבש)",
@@ -77,7 +77,7 @@ export const MORE_READINGS28 = {
       "Walking costs nothing and needs no equipment, yet it is one of the best forms of exercise. Thirty minutes a day can lower blood pressure, strengthen the heart and improve mood. Many writers and thinkers also claim that their best ideas come while walking, when the mind is free to wander.",
       "הליכה לא עולה כלום ולא דורשת ציוד, ובכל זאת היא מהצורות הטובות ביותר של פעילות גופנית. שלושים דקות ביום יכולות להוריד לחץ דם, לחזק את הלב ולשפר מצב רוח. סופרים והוגים רבים גם טוענים שהרעיונות הטובים ביותר שלהם באים בזמן הליכה, כשהמוח חופשי לשוטט.",
       [["exercise", "noun", "תנועה שעושים כדי לשמור על הבריאות", "Exercise is good for you.", "פעילות גופנית"], ["mood", "noun", "הרגשה כללית", "He is in a good mood.", "מצב רוח"]],
-      [["How long a walk is good?", "כמה זמן כדאי ללכת?", ["Thirty minutes a day", "Five minutes", "Five hours", "A week"], ["שלושים דקות ביום", "חמש דקות", "חמש שעות", "שבוע"], "כתוב 'thirty minutes a day'."], ["What do thinkers say?", "מה הוגים אומרים?", ["Best ideas come while walking", "They hate walking", "They walk fast", "They run"], ["הרעיונות הטובים ביותר באים בהליכה", "הם שונאים הליכה", "הם הולכים מהר", "הם רצים"], "כתוב 'best ideas come while walking'."]],
+      [["How long should you walk?", "כמה זמן כדאי ללכת?", ["Thirty minutes a day", "Five minutes", "Five hours", "A week"], ["שלושים דקות ביום", "חמש דקות", "חמש שעות", "שבוע"], "כתוב 'thirty minutes a day'."], ["What do thinkers say?", "מה הוגים אומרים?", ["Best ideas come while walking", "They hate walking", "They walk fast", "They run"], ["הרעיונות הטובים ביותר באים בהליכה", "הם שונאים הליכה", "הם הולכים מהר", "הם רצים"], "כתוב 'best ideas come while walking'."]],
     ),
     R(
       "The Inventor's Ten Thousand Ways (עשרת אלפי הדרכים של הממציא)",
@@ -152,7 +152,7 @@ export const MORE_READINGS28 = {
     R(
       "The Mirror Experiment (ניסוי המראה)",
       "In a famous experiment, scientists placed a small mark on the forehead of young animals and showed them a mirror. Only a few species touched the mark on their own bodies, which suggests that they recognized themselves. Human children usually pass this test around the age of two, which marks the beginning of self-awareness.",
-      "בניסוי מפורסם מדענים הניחו סימן קטן על מצחם של בעלי חיים צעירים והראו להם מראה. רק מינים מעטים נגעו בסימן על גופם, מה שמרמז שהם זיהו את עצמם. ילדים אנושיים בדרך כלל עוברים את המבחן הזה סביב גיל שנתיים, מה שמסמן את תחילת המודעות העצמית.",
+      "בניסוי מפורסם מדענים הניחו סימן קטן על מצחם של בעלי חיים צעירים והראו להם מראה. רק מינים מעטים נגעו בסימן על גופם, מה שמרמז שהם זיהו את עצמם. ילדים של בני אדם בדרך כלל עוברים את המבחן הזה סביב גיל שנתיים, מה שמסמן את תחילת המודעות העצמית.",
       [["forehead", "noun", "החלק העליון של הפנים", "He touched his forehead.", "מצח"], ["awareness", "noun", "ידיעה על משהו", "She has an awareness of danger.", "מודעות"]],
       [["What did scientists place?", "מה מדענים הניחו?", ["A mark on the forehead", "A hat", "Food", "A toy"], ["סימן על המצח", "כובע", "אוכל", "צעצוע"], "כתוב 'a small mark on the forehead'."], ["When do children pass the test?", "מתי ילדים עוברים את המבחן?", ["Around age two", "At birth", "At ten", "At twenty"], ["סביב גיל שנתיים", "בלידה", "בגיל עשר", "בגיל עשרים"], "כתוב 'around the age of two'."]],
     ),
@@ -168,7 +168,7 @@ export const MORE_READINGS28 = {
       "Cheap clothes are easy to buy and easy to throw away, and that is exactly the problem. Producing one shirt can need thousands of liters of water, and millions of tons of clothing end up in landfills each year. More and more shoppers now buy fewer items, choose better quality and repair what they own.",
       "בגדים זולים קל לקנות וקל לזרוק, וזו בדיוק הבעיה. ייצור חולצה אחת יכול לדרוש אלפי ליטרים של מים, ומיליוני טונות של בגדים מגיעים להטמנה בכל שנה. יותר ויותר קונים רוכשים פחות פריטים, בוחרים איכות טובה יותר ומתקנים את מה שיש להם.",
       [["landfill", "noun", "מקום שבו קוברים זבל", "Garbage goes to a landfill.", "אתר הטמנה"], ["repair", "verb", "להחזיר דבר שבור למצב טוב", "He repaired the shirt.", "לתקן"]],
-      [["What is the problem?", "מהי הבעיה?", ["Cheap clothes are thrown away", "Clothes are expensive", "No clothes", "Too few shops"], ["בגדים זולים נזרקים", "בגדים יקרים", "אין בגדים", "מעט חנויות"], "כתוב 'easy to throw away'."], ["What do shoppers now do?", "מה קונים עושים עכשיו?", ["Buy fewer, better items", "Buy more", "Stop wearing", "Sell"], ["קונים פחות פריטים טובים יותר", "קונים יותר", "מפסיקים ללבוש", "מוכרים"], "כתוב 'buy fewer items, choose better quality'."]],
+      [["What is the problem?", "מהי הבעיה?", ["Cheap clothes are thrown away", "Clothes are expensive", "No clothes", "Too few shops"], ["בגדים זולים נזרקים", "בגדים יקרים", "אין בגדים", "מעט מדי חנויות"], "כתוב 'easy to throw away'."], ["What do shoppers now do?", "מה קונים עושים עכשיו?", ["Buy fewer, better items", "Buy more", "Stop wearing", "Sell"], ["קונים פחות פריטים טובים יותר", "קונים יותר", "מפסיקים ללבוש", "מוכרים"], "כתוב 'buy fewer items, choose better quality'."]],
     ),
     R(
       "While the City Sleeps (בזמן שהעיר ישנה)",
@@ -187,9 +187,9 @@ export const MORE_READINGS28 = {
     R(
       "A Quiet Morning at the Market (בוקר שקט בשוק)",
       "Before the crowds arrive, the market belongs to the sellers. They arrange tomatoes in careful pyramids, wash the floor and share the first coffee of the day. One old seller says that this hour is his favorite, because he can hear the city waking up. By nine, the noise begins, and the quiet is forgotten.",
-      "לפני שההמונים מגיעים השוק שייך למוכרים. הם מסדרים עגבניות בפירמידות מסודרות בקפידה, שוטפים את הרצפה וחולקים את הקפה הראשון של היום. מוכר זקן אחד אומר שהשעה הזאת האהובה עליו, כי הוא יכול לשמוע את העיר מתעוררת. עד תשע מתחיל הרעש, והשקט נשכח.",
+      "לפני שההמונים מגיעים השוק שייך למוכרים. הם מסדרים עגבניות בפירמידות מסודרות בקפידה, שוטפים את הרצפה וחולקים את הקפה הראשון של היום. מוכר זקן אחד אומר שהשעה הזאת האהובה עליו, כי הוא יכול לשמוע את העיר מתעוררת. בתשע כבר מתחיל הרעש, והשקט נשכח.",
       [["seller", "noun", "מי שמוכר", "The seller shouted prices.", "מוכר"], ["pyramid", "noun", "צורה עם בסיס רחב וקצה צר", "He built a pyramid of boxes.", "פירמידה"]],
-      [["How do they arrange tomatoes?", "איך הם מסדרים עגבניות?", ["In pyramids", "In bags", "In rows only", "In boxes"], ["בפירמידות", "בשקיות", "בשורות בלבד", "בקופסאות"], "כתוב 'careful pyramids'."], ["Why does the old seller like this hour?", "למה המוכר אוהב את השעה?", ["He hears the city wake up", "It is cheap", "It is warm", "It is busy"], ["הוא שומע את העיר מתעוררת", "זה זול", "חם", "עמוס"], "כתוב 'hear the city waking up'."]],
+      [["How do they arrange tomatoes?", "איך הם מסדרים עגבניות?", ["In pyramids", "In bags", "In rows only", "In boxes"], ["בפירמידות", "בשקיות", "בשורות בלבד", "בקופסאות"], "כתוב 'careful pyramids'."], ["Why does the old seller like this hour?", "למה המוכר הזקן אוהב את השעה הזאת?", ["He hears the city wake up", "It is cheap", "It is warm", "It is busy"], ["הוא שומע את העיר מתעוררת", "זה זול", "חם", "עמוס"], "כתוב 'hear the city waking up'."]],
     ),
     R(
       "A Different Kind of Wealth (סוג אחר של עושר)",
@@ -306,7 +306,7 @@ export const MORE_LISTENINGS28 = {
     L(
       "Many people think that old buildings are only a burden. Yet a number of cities have found that restoring them brings new life to the neighborhood. An old factory becomes a market, a station becomes a museum, and a warehouse becomes homes. The walls carry history, and people feel it when they walk inside.",
       "אנשים רבים חושבים שבניינים ישנים הם רק נטל. ובכל זאת כמה ערים מצאו ששיקומם מביא חיים חדשים לשכונה. מפעל ישן הופך לשוק, תחנה הופכת למוזיאון ומחסן הופך לבתים. הקירות נושאים היסטוריה, ואנשים מרגישים זאת כשהם נכנסים.",
-      [["What can an old factory become?", "למה מפעל ישן יכול להפוך?", ["A market", "A park", "A farm", "A road"], ["שוק", "פארק", "חווה", "כביש"], "נאמר 'an old factory becomes a market'."], ["What do the walls carry?", "מה הקירות נושאים?", ["History", "Water", "Light", "Noise"], ["היסטוריה", "מים", "אור", "רעש"], "נאמר 'walls carry history'."]],
+      [["What can an old factory become?", "למה מפעל ישן יכול להפוך?", ["A market", "A park", "A farm", "A road"], ["לשוק", "לפארק", "לחווה", "לכביש"], "נאמר 'an old factory becomes a market'."], ["What do the walls carry?", "מה הקירות נושאים?", ["History", "Water", "Light", "Noise"], ["היסטוריה", "מים", "אור", "רעש"], "נאמר 'walls carry history'."]],
     ),
     L(
       "When my daughter was born, I did not know how to hold her. I was afraid that I would break something. A nurse smiled, put her in my arms and said that babies are tougher than they look. I held her for an hour, and it was then that my life changed forever.",
@@ -314,8 +314,8 @@ export const MORE_LISTENINGS28 = {
       [["Why was he afraid?", "למה הוא פחד?", ["He might break something", "He was tired", "He was poor", "He was late"], ["הוא עלול לשבור משהו", "הוא עייף", "הוא עני", "הוא מאחר"], "נאמר 'afraid that I would break something'."], ["What did the nurse say?", "מה האחות אמרה?", ["Babies are tougher than they look", "Be careful", "Leave", "Wait"], ["תינוקות חזקים ממה שנראה", "היזהר", "לך", "חכה"], "נאמר 'tougher than they look'."]],
     ),
     L(
-      "Every spring, thousands of birds stop in our valley on their way north. They rest for a few days, eat and then continue their journey of many thousand kilometers. Volunteers count them each morning and record the numbers. It is a small contribution to understanding where the birds go, and why fewer return each year.",
-      "בכל אביב אלפי ציפורים עוצרות בעמק שלנו בדרכן צפונה. הן נחות כמה ימים, אוכלות ואז ממשיכות במסען של אלפי קילומטרים. מתנדבים סופרים אותן בכל בוקר ורושמים את המספרים. זו תרומה קטנה להבנה לאן הציפורים הולכות ולמה פחות חוזרות בכל שנה.",
+      "Every spring, thousands of birds stop in our valley on their way north. They rest for a few days, eat and then continue their journey of thousands of kilometers. Volunteers count them each morning and record the numbers. It is a small contribution to understanding where the birds go, and why fewer return each year.",
+      "בכל אביב אלפי ציפורים עוצרות בעמק שלנו בדרכן צפונה. הן נחות כמה ימים, אוכלות ואז ממשיכות במסען של אלפי קילומטרים. מתנדבים סופרים אותן בכל בוקר ורושמים את המספרים. זו תרומה קטנה להבנה לאן הציפורים עפות ולמה פחות חוזרות בכל שנה.",
       [["When do birds stop in the valley?", "מתי ציפורים עוצרות בעמק?", ["Every spring", "Every winter", "Never", "At night only"], ["בכל אביב", "בכל חורף", "אף פעם", "בלילה בלבד"], "נאמר 'every spring'."], ["What do volunteers do?", "מה מתנדבים עושים?", ["Count the birds", "Feed them", "Catch them", "Paint them"], ["סופרים את הציפורים", "מאכילים אותן", "תופסים אותן", "צובעים אותן"], "נאמר 'count them each morning'."]],
     ),
     L(

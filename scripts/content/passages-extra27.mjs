@@ -35,7 +35,7 @@ export const MORE_READINGS27 = {
       "At sixty, Alon ran his first marathon. He had never been an athlete, but after a heart problem, his doctor told him to walk daily. Walking became jogging, and jogging became a goal. The race took him almost six hours, but when he crossed the finish line, his children were waiting with a banner that said, Dad, we are proud.",
       "בגיל שישים אלון רץ את המרתון הראשון שלו. הוא מעולם לא היה ספורטאי, אבל אחרי בעיית לב הרופא אמר לו ללכת כל יום. ההליכה הפכה לריצה קלה, והריצה הפכה למטרה. המרוץ לקח לו כמעט שש שעות, אבל כשחצה את קו הסיום ילדיו חיכו עם שלט שכתוב עליו: אבא, אנחנו גאים.",
       [["goal", "noun", "מה שרוצים להשיג", "My goal is to win.", "מטרה"], ["banner", "noun", "שלט גדול מבד", "They held a banner.", "שלט"]],
-      [["How old was Alon?", "בן כמה היה אלון?", ["Sixty", "Twenty", "Forty", "Ten"], ["שישים", "עשרים", "ארבעים", "עשר"], "כתוב 'At sixty'."], ["Why did he start walking?", "למה הוא התחיל ללכת?", ["After a heart problem", "To lose a job", "For a bet", "For fun"], ["אחרי בעיית לב", "כדי לאבד עבודה", "בהימור", "בשביל הכיף"], "כתוב 'after a heart problem'."]],
+      [["How old was Alon?", "בן כמה היה אלון?", ["Sixty", "Twenty", "Forty", "Ten"], ["שישים", "עשרים", "ארבעים", "עשר"], "כתוב 'At sixty'."], ["Why did he start walking?", "למה הוא התחיל ללכת?", ["After a heart problem", "To lose a job", "For a bet", "For fun"], ["אחרי בעיית לב", "כדי לאבד עבודה", "בגלל התערבות", "בשביל הכיף"], "כתוב 'after a heart problem'."]],
     ),
     R(
       "A Coffee with a Stranger (קפה עם זר)",
@@ -56,7 +56,7 @@ export const MORE_READINGS27 = {
       "On my birthday, my aunt gave me a very ugly sweater. I smiled, said thank you and put it at the bottom of the closet. Ten years later, she passed away, and I found it again. I wore it that evening and realized that she had knitted every stitch by hand. It is now my favorite piece of clothing.",
       "ביום ההולדת שלי דודתי נתנה לי סוודר מכוער מאוד. חייכתי, אמרתי תודה והנחתי אותו בתחתית הארון. עשר שנים אחר כך היא הלכה לעולמה, ומצאתי אותו שוב. לבשתי אותו באותו ערב והבנתי שהיא סרגה כל עין ביד. הוא כעת פריט הלבוש האהוב עליי.",
       [["knit", "verb", "לעשות בגד בחוטים", "Grandma knits socks.", "לסרוג"], ["realize", "verb", "להבין פתאום", "I realized my mistake.", "להבין"]],
-      [["What was the gift?", "מהי המתנה?", ["An ugly sweater", "A book", "A watch", "A ring"], ["סוודר מכוער", "ספר", "שעון", "טבעת"], "כתוב 'ugly sweater'."], ["What did he realize?", "מה הוא הבין?", ["She had knitted it by hand", "It was expensive", "It was too small", "It was old"], ["היא סרגה אותו ביד", "הוא יקר", "הוא קטן מדי", "הוא ישן"], "כתוב 'knitted every stitch by hand'."]],
+      [["What was the gift?", "מה הייתה המתנה?", ["An ugly sweater", "A book", "A watch", "A ring"], ["סוודר מכוער", "ספר", "שעון", "טבעת"], "כתוב 'ugly sweater'."], ["What did he realize?", "מה הוא הבין?", ["She had knitted it by hand", "It was expensive", "It was too small", "It was old"], ["היא סרגה אותו ביד", "הוא יקר", "הוא קטן מדי", "הוא ישן"], "כתוב 'knitted every stitch by hand'."]],
     ),
     R(
       "The Joy of Cooking Together (שמחת הבישול המשותף)",
@@ -82,8 +82,8 @@ export const MORE_READINGS27 = {
     R(
       "A Chess Game in the Park (משחק שח בפארק)",
       "Every afternoon, two old friends meet at the same bench in the park to play chess. They have been playing for thirty years, and each knows the other's tricks. They rarely speak, but they say everything with the moves. When one of them was ill last winter, the other sat at the empty bench and waited until he returned.",
-      "בכל אחר צהריים שני חברים ותיקים נפגשים באותו ספסל בפארק לשחק שח. הם משחקים שלושים שנה, וכל אחד מכיר את התעלולים של השני. הם מדברים לעיתים רחוקות, אבל אומרים הכול דרך המהלכים. כשאחד מהם חלה בחורף האחרון, השני ישב ליד הספסל הריק וחיכה עד שחזר.",
-      [["bench", "noun", "מושב ארוך בחוץ", "We sat on a bench.", "ספסל"], ["trick", "noun", "דרך חכמה להצליח", "He knows a clever trick.", "תעלול"]],
+      "בכל אחר צהריים שני חברים ותיקים נפגשים באותו ספסל בפארק לשחק שח. הם משחקים שלושים שנה, וכל אחד מכיר את הטריקים של השני. הם מדברים לעיתים רחוקות, אבל אומרים הכול דרך המהלכים. כשאחד מהם חלה בחורף האחרון, השני ישב ליד הספסל הריק וחיכה עד שחזר.",
+      [["bench", "noun", "מושב ארוך בחוץ", "We sat on a bench.", "ספסל"], ["trick", "noun", "דרך חכמה להצליח", "He knows a clever trick.", "טריק"]],
       [["How long have they played?", "כמה זמן הם משחקים?", ["Thirty years", "Three days", "One year", "Ten minutes"], ["שלושים שנה", "שלושה ימים", "שנה", "עשר דקות"], "כתוב 'thirty years'."], ["What did one do when the other was ill?", "מה אחד עשה כשהשני חלה?", ["Waited at the bench", "Went home", "Played alone", "Called"], ["חיכה ליד הספסל", "הלך הביתה", "שיחק לבד", "התקשר"], "כתוב 'sat at the empty bench and waited'."]],
     ),
     R(
@@ -294,7 +294,7 @@ export const MORE_LISTENINGS27 = {
     ),
     L(
       "When you are learning to play an instrument, practice a little every day rather than a lot once a week. The brain learns by repetition, and short daily sessions are far more effective. Even ten minutes help. After a month, you will be surprised at how your fingers know where to go.",
-      "כשלומדים לנגן בכלי, התאמנו קצת כל יום ולא הרבה פעם בשבוע. המוח לומד בחזרה, ואימונים יומיים קצרים יעילים הרבה יותר. אפילו עשר דקות עוזרות. אחרי חודש תופתעו איך האצבעות שלכם יודעות לאן ללכת.",
+      "כשלומדים לנגן בכלי, התאמנו קצת כל יום ולא הרבה פעם בשבוע. המוח לומד באמצעות חזרה, ואימונים יומיים קצרים יעילים הרבה יותר. אפילו עשר דקות עוזרות. אחרי חודש תופתעו איך האצבעות שלכם יודעות לאן ללכת.",
       [["How should you practice?", "איך כדאי להתאמן?", ["A little every day", "A lot once a week", "Only on weekends", "Never"], ["קצת כל יום", "הרבה פעם בשבוע", "רק בסופי שבוע", "אף פעם"], "נאמר 'a little every day'."], ["How much time already helps?", "כמה זמן כבר עוזר?", ["Ten minutes", "Ten hours", "One second", "One day"], ["עשר דקות", "עשר שעות", "שנייה", "יום"], "נאמר 'Even ten minutes help'."]],
     ),
     L(

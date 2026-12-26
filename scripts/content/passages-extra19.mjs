@@ -34,7 +34,7 @@ export const MORE_READINGS19 = {
       "I used to put three spoons of sugar in my coffee and eat something sweet after every meal. When the doctor said my blood sugar was too high, I decided to try a month without candy. The first week was terrible. By the third week, an apple tasted incredibly sweet to me. My taste had changed, and so had my energy.",
       "נהגתי לשים שלוש כפיות סוכר בקפה ולאכול משהו מתוק אחרי כל ארוחה. כשהרופא אמר שרמת הסוכר בדם שלי גבוהה מדי, החלטתי לנסות חודש בלי מתוקים. השבוע הראשון היה נורא. בשבוע השלישי תפוח כבר היה מתוק להפליא בעיניי. הטעם שלי השתנה, וכך גם האנרגיה שלי.",
       [["sweet", "adjective", "בטעם סוכר", "This cake is very sweet.", "מתוק"], ["energy", "noun", "כוח לעשות דברים", "I have a lot of energy.", "אנרגיה"]],
-      [["How much sugar did he put in coffee?", "כמה סוכר הוא שם בקפה?", ["Three spoons", "One spoon", "None", "Ten spoons"], ["שלוש כפות", "כף אחת", "בכלל לא", "עשר כפות"], "כתוב 'three spoons of sugar'."], ["What happened by the third week?", "מה קרה עד השבוע השלישי?", ["An apple tasted very sweet", "He stopped his diet", "He lost his job", "He felt sick"], ["תפוח היה מתוק מאוד", "הוא הפסיק את הדיאטה", "הוא איבד את העבודה", "הוא הרגיש חולה"], "כתוב 'an apple tasted incredibly sweet'."]],
+      [["How much sugar did he put in coffee?", "כמה סוכר הוא שם בקפה?", ["Three spoons", "One spoon", "None", "Ten spoons"], ["שלוש כפיות", "כפית אחת", "בכלל לא", "עשר כפיות"], "כתוב 'three spoons of sugar'."], ["What happened by the third week?", "מה קרה עד השבוע השלישי?", ["An apple tasted very sweet", "He stopped his diet", "He lost his job", "He felt sick"], ["תפוח היה מתוק מאוד", "הוא הפסיק את הדיאטה", "הוא איבד את העבודה", "הוא הרגיש חולה"], "כתוב 'an apple tasted incredibly sweet'."]],
     ),
     R(
       "My Grandmother's Walk (ההליכה של סבתא)",
@@ -61,7 +61,7 @@ export const MORE_READINGS19 = {
       "Learning to Cook for One (ללמוד לבשל לאדם אחד)",
       "When my children left home, I did not know how to cook for just one person. My first attempts gave me enough food for a week. Slowly, I learned to make smaller portions and to freeze the rest. Now I enjoy cooking for myself, and I light a candle on the table, because I deserve a nice dinner as much as any guest.",
       "כשהילדים שלי עזבו את הבית, לא ידעתי איך לבשל לאדם אחד בלבד. הניסיונות הראשונים שלי נתנו לי אוכל לשבוע. לאט לאט למדתי להכין מנות קטנות יותר ולהקפיא את השאר. עכשיו אני נהנה לבשל לעצמי, ואני מדליק נר על השולחן, כי מגיעה לי ארוחה נעימה כמו לכל אורח.",
-      [["portion", "noun", "כמות אוכל לאדם אחד", "A small portion of rice.", "מנה"], ["deserve", "verb", "להיות ראוי", "You deserve a rest.", "להגיע ל-"]],
+      [["portion", "noun", "כמות אוכל לאדם אחד", "A small portion of rice.", "מנה"], ["deserve", "verb", "כשמגיע לך משהו", "You deserve a rest.", "להיות ראוי ל-"]],
       [["What was the problem at first?", "מה הייתה הבעיה בהתחלה?", ["Too much food", "Too little food", "No kitchen", "No time"], ["יותר מדי אוכל", "מעט מדי אוכל", "אין מטבח", "אין זמן"], "כתוב 'enough food for a week'."], ["What does the writer put on the table?", "מה הכותב שם על השולחן?", ["A candle", "Flowers", "A book", "A phone"], ["נר", "פרחים", "ספר", "טלפון"], "כתוב 'I light a candle on the table'."]],
     ),
     R(
@@ -135,7 +135,7 @@ export const MORE_READINGS19 = {
       [["How does the garden tomato taste?", "איך טעם העגבנייה מהגינה?", ["Like a different fruit", "Bad", "The same as the store", "Sour"], ["כמו פרי אחר", "רע", "כמו בחנות", "חמוץ"], "כתוב 'tastes like a different fruit'."], ["What does the daughter ask for now?", "מה הבת מבקשת עכשיו?", ["To pick beans", "To eat candy", "To cook", "To go to the store"], ["לקטוף שעועית", "לאכול מתוקים", "לבשל", "ללכת לחנות"], "כתוב 'asks to pick the beans with me'."]],
     ),
     R(
-      "Quitting Coffee (מפסיקים קפה)",
+      "Quitting Coffee (מפסיקים לשתות קפה)",
       "I decided to stop drinking coffee for a month, mainly to see if I could. The first three days gave me a terrible headache. Then I slowly felt calmer, and I slept deeper. I missed the smell and the warm cup, so I switched to herbal tea. After the month, I returned to coffee, but only one cup a day, and I enjoy it much more.",
       "החלטתי להפסיק לשתות קפה חודש, בעיקר כדי לראות אם אני יכול. שלושת הימים הראשונים נתנו לי כאב ראש נורא. אחר כך, לאט לאט, הרגשתי רגוע יותר והשינה שלי הייתה עמוקה יותר. התגעגעתי לריח ולכוס החמה, אז עברתי לתה צמחים. אחרי החודש חזרתי לקפה, אבל רק כוס אחת ביום, ואני נהנה ממנו הרבה יותר.",
       [["herbal", "adjective", "עשוי מצמחים", "I drink herbal tea.", "של צמחים"], ["switch", "verb", "לעבור לדבר אחר", "She switched to tea.", "לעבור"]],
@@ -174,7 +174,7 @@ export const MORE_READINGS19 = {
       "In January I bought a gym membership, and I went four times. Then my enthusiasm disappeared, and the money kept leaving my account every month. After a year I canceled and joined a local soccer club that plays outside on Saturdays. I now exercise more than ever, because it is a game, and I do not want to disappoint the team.",
       "בינואר קניתי מנוי לחדר כושר, והלכתי ארבע פעמים. אחר כך ההתלהבות נעלמה, והכסף המשיך לצאת מהחשבון כל חודש. אחרי שנה ביטלתי והצטרפתי למועדון כדורגל מקומי שמשחק בחוץ בשבתות. עכשיו אני מתאמן יותר מאי פעם, כי זה משחק ואני לא רוצה לאכזב את הקבוצה.",
       [["enthusiasm", "noun", "התלהבות חזקה", "She works with enthusiasm.", "התלהבות"], ["disappoint", "verb", "לאכזב", "Do not disappoint me.", "לאכזב"]],
-      [["How many times did he go to the gym?", "כמה פעמים הוא הלך לחדר הכושר?", ["Four", "Forty", "Once", "Every day"], ["ארבע", "ארבעים", "פעם", "כל יום"], "כתוב 'I went four times'."], ["Why does he exercise more now?", "למה הוא מתאמן יותר עכשיו?", ["He does not want to disappoint the team", "It is cheaper", "It is closer", "He has more time"], ["הוא לא רוצה לאכזב את הקבוצה", "זה זול יותר", "זה קרוב יותר", "יש לו יותר זמן"], "כתוב 'I do not want to disappoint the team'."]],
+      [["How many times did he go to the gym?", "כמה פעמים הוא הלך לחדר הכושר?", ["Four", "Forty", "Once", "Every day"], ["ארבע", "ארבעים", "פעם אחת", "כל יום"], "כתוב 'I went four times'."], ["Why does he exercise more now?", "למה הוא מתאמן יותר עכשיו?", ["He does not want to disappoint the team", "It is cheaper", "It is closer", "He has more time"], ["הוא לא רוצה לאכזב את הקבוצה", "זה זול יותר", "זה קרוב יותר", "יש לו יותר זמן"], "כתוב 'I do not want to disappoint the team'."]],
     ),
     R(
       "Learning to Sleep Without a Phone (לישון בלי טלפון)",
@@ -243,7 +243,7 @@ export const MORE_LISTENINGS19 = {
       [["What is the problem?", "מהי הבעיה?", ["He feels dizzy", "He has a cough", "He broke his leg", "He cannot sleep"], ["הוא מרגיש סחרחורת", "יש לו שיעול", "הוא שבר רגל", "הוא לא יכול לישון"], "נאמר 'I have been feeling dizzy'."], ["What did the doctor say about his blood pressure?", "מה הרופאה אמרה על לחץ הדם שלו?", ["It was a little low", "It was very high", "It was normal", "She did not check it"], ["הוא קצת נמוך", "הוא גבוה מאוד", "הוא תקין", "היא לא בדקה"], "נאמר 'it was a little low'."]],
     ),
     L(
-      "Our team plays on Saturday mornings at the park near the river. Practice is on Wednesday evenings, and everybody is welcome, even beginners. You only need comfortable shoes and a bottle of water. We usually go for a pizza after the game.",
+      "Our team plays on Saturday mornings at the park near the river. Practice is on Wednesday evenings, and everybody is welcome, even beginners. You only need comfortable shoes and a bottle of water. We usually go out for pizza after the game.",
       "הקבוצה שלנו משחקת בשבת בבוקר בפארק ליד הנהר. האימון בערבי רביעי, וכולם מוזמנים, אפילו מתחילים. אתם צריכים רק נעליים נוחות ובקבוק מים. בדרך כלל אנחנו הולכים לפיצה אחרי המשחק.",
       [["When is practice?", "מתי האימון?", ["On Wednesday evenings", "On Saturday mornings", "On Sundays", "Every day"], ["בערבי רביעי", "בשבת בבוקר", "בימי ראשון", "כל יום"], "נאמר 'Practice is on Wednesday evenings'."], ["What do you need?", "מה צריך?", ["Comfortable shoes and water", "A uniform", "A ball only", "Money"], ["נעליים נוחות ומים", "מדים", "רק כדור", "כסף"], "נאמר 'comfortable shoes and a bottle of water'."]],
     ),
@@ -380,7 +380,7 @@ export const MORE_LISTENINGS19 = {
     L(
       "My neighbor is a nurse who works nights. When I return from work, she is just leaving for the hospital, and when she comes home, I am already on my way to work. We leave notes on the door, and sometimes a cake. It is a strange friendship, but a very warm one.",
       "השכנה שלי היא אחות שעובדת בלילות. כשאני חוזר מהעבודה, היא בדיוק יוצאת לבית החולים, וכשהיא חוזרת הביתה, אני כבר בדרך לעבודה. אנחנו משאירים פתקים על הדלת, ולפעמים עוגה. זו ידידות מוזרה, אבל חמה מאוד.",
-      [["What does the neighbor do?", "מה השכנה עושה?", ["She is a night nurse", "She is a cook", "She is a teacher", "She is a driver"], ["אחות לילה", "טבחית", "מורה", "נהגת"], "נאמר 'a nurse who works nights'."], ["How do they communicate?", "איך הם מתקשרים?", ["With notes on the door", "By phone", "By email", "They do not"], ["בפתקים על הדלת", "בטלפון", "במייל", "הם לא"], "נאמר 'leave notes on the door'."]],
+      [["What does the neighbor do?", "מה השכנה עושה?", ["She is a night nurse", "She is a cook", "She is a teacher", "She is a driver"], ["אחות לילה", "טבחית", "מורה", "נהגת"], "נאמר 'a nurse who works nights'."], ["How do they communicate?", "איך הם מתקשרים?", ["With notes on the door", "By phone", "By email", "They do not"], ["בפתקים על הדלת", "בטלפון", "במייל", "הם לא מתקשרים"], "נאמר 'leave notes on the door'."]],
     ),
   ],
 };

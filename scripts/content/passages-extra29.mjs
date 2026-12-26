@@ -18,8 +18,8 @@ export const MORE_READINGS29 = {
   B2: [
     R(
       "The Clock Maker (השען)",
-      "In a small shop, an old man repairs watches that other people have thrown away. He says that every watch has a character, and that he can tell its age by the sound of its tick. Customers often bring him a broken watch that belonged to a parent, not to fix the time, but to hear it tick again.",
-      "בחנות קטנה איש זקן מתקן שעונים שאחרים זרקו. הוא אומר שלכל שעון יש אופי, ושהוא יכול לדעת את גילו לפי צליל הטיק שלו. לקוחות מביאים לו לעיתים קרובות שעון שבור שהיה שייך להורה, לא כדי לתקן את הזמן אלא כדי לשמוע אותו מתקתק שוב.",
+      "In a small shop, an old man repairs watches that other people have thrown away. He says that every watch has a character, and that he can tell its age by the sound of its tick. Customers often bring him a broken watch that belonged to a parent, not to tell the time, but to hear it tick again.",
+      "בחנות קטנה איש זקן מתקן שעונים שאחרים זרקו. הוא אומר שלכל שעון יש אופי, ושהוא יכול לדעת את גילו לפי צליל הטיק שלו. לקוחות מביאים לו לעיתים קרובות שעון שבור שהיה שייך להורה, לא כדי לדעת מה השעה אלא כדי לשמוע אותו מתקתק שוב.",
       [["tick", "noun", "הצליל של שעון", "I heard the tick of the clock.", "תקתוק"], ["character", "noun", "האישיות של דבר או אדם", "The house has character.", "אופי"]],
       [["What does the old man repair?", "מה האיש הזקן מתקן?", ["Watches", "Shoes", "Cars", "Radios"], ["שעונים", "נעליים", "מכוניות", "רדיו"], "כתוב 'repairs watches'."], ["Why do customers come?", "למה לקוחות באים?", ["To hear the watch tick again", "To buy", "To sell", "To learn"], ["לשמוע את השעון מתקתק שוב", "לקנות", "למכור", "ללמוד"], "כתוב 'to hear it tick again'."]],
     ),
@@ -47,16 +47,16 @@ export const MORE_READINGS29 = {
     R(
       "The Story of Salt (סיפורו של המלח)",
       "Today, salt is cheap and found in every kitchen, but in ancient times it was so valuable that, according to a popular story, soldiers were paid with it. Roads were built to carry it, and wars were fought to control its sources. People needed salt to preserve food through the winter, long before refrigerators existed.",
-      "היום מלח זול ונמצא בכל מטבח, אבל בימי קדם הוא היה כל כך יקר שלפי סיפור נפוץ חיילים קיבלו אותו כשכר. כבישים נבנו כדי להעביר אותו, ומלחמות נערכו כדי לשלוט במקורותיו. אנשים הזדקקו למלח כדי לשמר אוכל לאורך החורף, הרבה לפני שהיו מקררים.",
+      "היום מלח זול ונמצא בכל מטבח, אבל בימי קדם הוא היה כל כך יקר שלפי סיפור נפוץ חיילים קיבלו אותו כשכר. דרכים נבנו כדי להעביר אותו, ומלחמות נערכו כדי לשלוט במקורותיו. אנשים הזדקקו למלח כדי לשמר אוכל לאורך החורף, הרבה לפני שהיו מקררים.",
       [["preserve", "verb", "לשמור שלא יתקלקל", "Salt preserves fish.", "לשמר"], ["source", "noun", "המקום שממנו משהו מגיע", "A river has a source.", "מקור"]],
       [["How were soldiers paid?", "איך חיילים קיבלו שכר?", ["With salt", "With gold", "With bread", "With land"], ["במלח", "בזהב", "בלחם", "באדמה"], "כתוב 'paid with it'."], ["What was salt used for?", "למה שימש מלח?", ["Preserving food", "Building", "Writing", "Painting"], ["שימור אוכל", "בנייה", "כתיבה", "צביעה"], "כתוב 'preserve food'."]],
     ),
     R(
       "Why We Put Things Off (למה אנחנו דוחים לאחר כך)",
       "Everyone has felt the urge to procrastinate, leaving an important task until the last moment. Psychologists explain that we do not avoid work because we are lazy, but because we want to avoid unpleasant feelings, such as fear of failure. Breaking a big task into very small steps makes it feel less frightening and helps us begin.",
-      "כולם הרגישו פעם דחף לדחות דברים ולהשאיר משימה חשובה לרגע האחרון. פסיכולוגים מסבירים שאנחנו לא נמנעים מעבודה כי אנחנו עצלנים אלא כי אנחנו רוצים להימנע מרגשות לא נעימים, כמו פחד מכישלון. פירוק משימה גדולה לצעדים קטנים מאוד גורם לה להרגיש פחות מפחידה ועוזר לנו להתחיל.",
+      "כולם הרגישו פעם דחף לדחות דברים ולהשאיר משימה חשובה לרגע האחרון. פסיכולוגים מסבירים שאנחנו לא נמנעים מעבודה כי אנחנו עצלנים אלא כי אנחנו רוצים להימנע מרגשות לא נעימים, כמו פחד מכישלון. פירוק משימה גדולה לצעדים קטנים מאוד גורם לה להיראות פחות מפחידה ועוזר לנו להתחיל.",
       [["procrastinate", "verb", "לדחות משימה", "Do not procrastinate.", "לדחות"], ["task", "noun", "עבודה שיש לעשות", "The task is difficult.", "משימה"]],
-      [["Why do we avoid work?", "למה אנחנו נמנעים מעבודה?", ["To avoid unpleasant feelings", "Because of laziness", "Because of noise", "Because of money"], ["כדי להימנע מרגשות לא נעימים", "מעצלות", "מרעש", "מכסף"], "כתוב 'avoid unpleasant feelings'."], ["What helps us begin?", "מה עוזר לנו להתחיל?", ["Small steps", "Coffee", "Sleep", "A deadline"], ["צעדים קטנים", "קפה", "שינה", "מועד אחרון"], "כתוב 'very small steps'."]],
+      [["Why do we avoid work?", "למה אנחנו נמנעים מעבודה?", ["To avoid unpleasant feelings", "Because of laziness", "Because of noise", "Because of money"], ["כדי להימנע מרגשות לא נעימים", "מעצלות", "בגלל רעש", "בגלל כסף"], "כתוב 'avoid unpleasant feelings'."], ["What helps us begin?", "מה עוזר לנו להתחיל?", ["Small steps", "Coffee", "Sleep", "A deadline"], ["צעדים קטנים", "קפה", "שינה", "מועד אחרון"], "כתוב 'very small steps'."]],
     ),
     R(
       "The Old Man and the Garden (הזקן והגינה)",
@@ -67,8 +67,8 @@ export const MORE_READINGS29 = {
     ),
     R(
       "Early Computers (המחשבים הראשונים)",
-      "The first computers were so big that they filled entire rooms, and they were slower than a modern calculator. Operators fed them cards with holes, and a simple calculation could take hours. Few people imagined that, within a lifetime, each of us would carry a far more powerful machine in a pocket.",
-      "המחשבים הראשונים היו כל כך גדולים שמילאו חדרים שלמים, והם היו איטיים יותר ממחשבון מודרני. מפעילים הזינו להם כרטיסים עם חורים, וחישוב פשוט יכול היה לקחת שעות. מעטים דמיינו שבמהלך חיי אדם אחד כל אחד מאיתנו יישא מכונה חזקה הרבה יותר בכיס.",
+      "The first computers were so big that they filled entire rooms, and they were slower than a modern calculator. Operators fed them cards with holes, and a long calculation could take hours. Few people imagined that, within a lifetime, each of us would carry a far more powerful machine in a pocket.",
+      "המחשבים הראשונים היו כל כך גדולים שמילאו חדרים שלמים, והם היו איטיים יותר ממחשבון מודרני. מפעילים הזינו להם כרטיסים עם חורים, וחישוב ארוך יכול היה לקחת שעות. מעטים דמיינו שבמהלך חיי אדם אחד כל אחד מאיתנו יישא מכונה חזקה הרבה יותר בכיס.",
       [["calculation", "noun", "פעולה חשבונית", "The calculation was easy.", "חישוב"], ["operator", "noun", "מי שמפעיל מכונה", "The operator pressed a button.", "מפעיל"]],
       [["How big were the first computers?", "כמה גדולים היו המחשבים הראשונים?", ["They filled rooms", "Pocket-sized", "Desk-sized", "Tiny"], ["מילאו חדרים", "בגודל כיס", "בגודל שולחן", "זעירים"], "כתוב 'filled entire rooms'."], ["What do we carry now?", "מה אנחנו נושאים עכשיו?", ["A powerful machine in a pocket", "A big box", "A card", "A radio"], ["מכונה חזקה בכיס", "קופסה גדולה", "כרטיס", "רדיו"], "כתוב 'in a pocket'."]],
     ),
@@ -91,7 +91,7 @@ export const MORE_READINGS29 = {
       "The old railway climbs slowly between snowy peaks, through tunnels and over high bridges. Passengers press their faces to the windows and fall silent. The journey takes much longer than a flight, but travelers say that this is exactly the point: the view is the destination, and the hours pass like minutes.",
       "הרכבת הישנה מטפסת לאט בין פסגות מושלגות, דרך מנהרות ומעל גשרים גבוהים. נוסעים מצמידים את פניהם לחלונות ושותקים. המסע לוקח הרבה יותר מטיסה, אבל נוסעים אומרים שזו בדיוק הנקודה: הנוף הוא היעד, והשעות עוברות כמו דקות.",
       [["peak", "noun", "ראש הר", "The peak was covered in snow.", "פסגה"], ["tunnel", "noun", "מעבר מתחת לאדמה", "The train entered a tunnel.", "מנהרה"]],
-      [["How do passengers react?", "איך הנוסעים מגיבים?", ["They fall silent", "They sleep", "They complain", "They sing"], ["שותקים", "ישנים", "מתלוננים", "שרים"], "כתוב 'fall silent'."], ["What is the destination, travelers say?", "מהו היעד לדברי הנוסעים?", ["The view", "The city", "The hotel", "The food"], ["הנוף", "העיר", "המלון", "האוכל"], "כתוב 'the view is the destination'."]],
+      [["How do passengers react?", "איך הנוסעים מגיבים?", ["They fall silent", "They sleep", "They complain", "They sing"], ["שותקים", "ישנים", "מתלוננים", "שרים"], "כתוב 'fall silent'."], ["According to travelers, what is the destination?", "מהו היעד לדברי הנוסעים?", ["The view", "The city", "The hotel", "The food"], ["הנוף", "העיר", "המלון", "האוכל"], "כתוב 'the view is the destination'."]],
     ),
     R(
       "The Honest Cashier (הקופאית הישרה)",
@@ -110,7 +110,7 @@ export const MORE_READINGS29 = {
     R(
       "The Boy Who Fixed Radios (הילד שתיקן מכשירי רדיו)",
       "In a poor neighborhood, a twelve-year-old boy learned to repair old radios from a book he found in a trash bin. Soon, neighbors brought him broken sets, and he fixed them for a few coins. With the money he saved, he bought tools, and later he paid for his own technical studies.",
-      "בשכונה ענייה ילד בן שתים עשרה למד לתקן מכשירי רדיו ישנים מספר שמצא בפח אשפה. עד מהרה שכנים הביאו לו מכשירים שבורים, והוא תיקן אותם בכמה מטבעות. בכסף שחסך קנה כלים, ומאוחר יותר שילם על לימודיו הטכניים.",
+      "בשכונה ענייה ילד בן שתים עשרה למד לתקן מכשירי רדיו ישנים מספר שמצא בפח אשפה. עד מהרה שכנים הביאו לו מכשירים שבורים, והוא תיקן אותם תמורת כמה מטבעות. בכסף שחסך קנה כלים, ומאוחר יותר שילם על לימודיו הטכניים.",
       [["repair", "verb", "לתקן", "He repaired the radio.", "לתקן"], ["tool", "noun", "כלי לעבודה", "He bought a tool.", "כלי"]],
       [["Where did he find the book?", "איפה הוא מצא את הספר?", ["In a trash bin", "In a library", "In a shop", "At school"], ["בפח אשפה", "בספרייה", "בחנות", "בבית ספר"], "כתוב 'in a trash bin'."], ["What did he pay for later?", "על מה שילם מאוחר יותר?", ["His technical studies", "A house", "A car", "A trip"], ["לימודיו הטכניים", "בית", "מכונית", "טיול"], "כתוב 'his own technical studies'."]],
     ),
@@ -147,14 +147,14 @@ export const MORE_READINGS29 = {
       "Some schools ask students to write a letter to themselves, to be opened in ten years. The letters describe fears, hopes and plans. When the students read them as adults, many laugh at their worries, and some are moved by how much they have changed. The exercise teaches that today's problems often look smaller with time.",
       "חלק מבתי הספר מבקשים מתלמידים לכתוב מכתב לעצמם, שייפתח בעוד עשר שנים. המכתבים מתארים פחדים, תקוות ותוכניות. כשהתלמידים קוראים אותם כמבוגרים, רבים צוחקים מהדאגות שלהם, וחלקם מתרגשים מכמה שהשתנו. התרגיל מלמד שבעיות היום נראות לעיתים קרובות קטנות יותר עם הזמן.",
       [["worry", "noun", "מחשבה מטרידה על משהו רע שעלול לקרות", "Do not let worry stop you.", "דאגה"], ["exercise", "noun", "פעילות ללימוד", "This exercise is difficult.", "תרגיל"]],
-      [["When will the letter be opened?", "מתי המכתב ייפתח?", ["In ten years", "Tomorrow", "In a week", "In a century"], ["בעוד עשר שנים", "מחר", "בעוד שבוע", "בעוד מאה שנה"], "כתוב 'in ten years'."], ["What does the exercise teach?", "מה התרגיל מלמד?", ["Problems look smaller with time", "To write fast", "To save letters", "To read"], ["בעיות נראות קטנות עם הזמן", "לכתוב מהר", "לשמור מכתבים", "לקרוא"], "כתוב 'look smaller with time'."]],
+      [["When will the letter be opened?", "מתי המכתב ייפתח?", ["In ten years", "Tomorrow", "In a week", "In a century"], ["בעוד עשר שנים", "מחר", "בעוד שבוע", "בעוד מאה שנה"], "כתוב 'in ten years'."], ["What does the exercise teach?", "מה התרגיל מלמד?", ["Problems look smaller with time", "To write fast", "To save letters", "To read"], ["בעיות נראות קטנות יותר עם הזמן", "לכתוב מהר", "לשמור מכתבים", "לקרוא"], "כתוב 'look smaller with time'."]],
     ),
     R(
       "The Kitchen Garden (גינת המטבח)",
       "Growing herbs on a windowsill is the easiest way to begin gardening. Basil, mint and parsley need only light and a little water. After a few weeks, you can add fresh leaves to any meal. Many people find that watching something grow, even a small plant, makes them calmer and more patient.",
       "גידול עשבי תיבול על אדן החלון הוא הדרך הקלה ביותר להתחיל בגינון. בזיליקום, נענע ופטרוזיליה צריכים רק אור וקצת מים. אחרי כמה שבועות אפשר להוסיף עלים טריים לכל ארוחה. אנשים רבים מגלים שצפייה במשהו שגדל, אפילו צמח קטן, הופכת אותם לרגועים וסבלניים יותר.",
       [["herb", "noun", "צמח קטן לתיבול", "Add fresh herbs.", "עשב תיבול"], ["windowsill", "noun", "מדף ליד חלון", "The plant is on the windowsill.", "אדן חלון"]],
-      [["What do herbs need?", "מה עשבי תיבול צריכים?", ["Light and a little water", "A lot of water", "Darkness", "Cold"], ["אור וקצת מים", "הרבה מים", "חושך", "קור"], "כתוב 'only light and a little water'."], ["What does growing do for people?", "מה גידול עושה לאנשים?", ["Makes them calmer", "Makes them hungry", "Makes them rich", "Makes them tired"], ["מרגיע אותם", "מרעיב אותם", "מעשיר אותם", "מעייף אותם"], "כתוב 'calmer and more patient'."]],
+      [["What do herbs need?", "מה עשבי תיבול צריכים?", ["Light and a little water", "A lot of water", "Darkness", "Cold"], ["אור וקצת מים", "הרבה מים", "חושך", "קור"], "כתוב 'only light and a little water'."], ["What does growing plants do for people?", "מה גידול צמחים עושה לאנשים?", ["Makes them calmer", "Makes them hungry", "Makes them rich", "Makes them tired"], ["מרגיע אותם", "מרעיב אותם", "מעשיר אותם", "מעייף אותם"], "כתוב 'calmer and more patient'."]],
     ),
     R(
       "The Day the Lights Went Out (היום שבו האורות כבו)",
@@ -166,7 +166,7 @@ export const MORE_READINGS29 = {
     R(
       "A Mountain Climber's Lesson (הלקח של מטפס הרים)",
       "After reaching the summit, a famous climber said that the most important decision of his life was the one he had made near the top a year earlier: to turn back. The weather was worsening, and he was tired. Many of his friends who continued did not return. He says that reaching the top is optional, but coming home is mandatory.",
-      "אחרי שהגיע לפסגה מטפס מפורסם אמר שההחלטה החשובה ביותר בחייו הייתה זו שקיבל ליד הפסגה שנה קודם לכן: לחזור. מזג האוויר הידרדר, והוא היה עייף. רבים מחבריו שהמשיכו לא חזרו. הוא אומר שהגעה לפסגה היא רשות, אבל לחזור הביתה היא חובה.",
+      "אחרי שהגיע לפסגה מטפס מפורסם אמר שההחלטה החשובה ביותר בחייו הייתה זו שקיבל ליד הפסגה שנה קודם לכן: לחזור. מזג האוויר הידרדר, והוא היה עייף. רבים מחבריו שהמשיכו לא חזרו. הוא אומר שהגעה לפסגה היא רשות, אבל החזרה הביתה היא חובה.",
       [["summit", "noun", "הנקודה הגבוהה ביותר", "They reached the summit.", "פסגה"], ["optional", "adjective", "לא חובה", "Dessert is optional.", "רשות"]],
       [["What was his key decision?", "מהי ההחלטה החשובה שלו?", ["To turn back", "To continue", "To sleep", "To call"], ["לחזור", "להמשיך", "לישון", "להתקשר"], "כתוב 'to turn back'."], ["What is mandatory?", "מה חובה?", ["Coming home", "Reaching the top", "Winning", "Climbing fast"], ["לחזור הביתה", "להגיע לפסגה", "לנצח", "לטפס מהר"], "כתוב 'coming home is mandatory'."]],
     ),
@@ -187,14 +187,14 @@ export const MORE_READINGS29 = {
     R(
       "The Gardener of the Square (הגנן של הכיכר)",
       "Every dawn, an old gardener waters the flowers in the main square before the city wakes. Few people know his name, but everybody knows his work. When he fell ill last spring, the flowers began to dry, and neighbors quietly took over, one by one, until he returned.",
-      "בכל יום עם עלות השחר גנן זקן משקה את הפרחים בכיכר הראשית לפני שהעיר מתעוררת. מעטים יודעים את שמו, אבל כולם מכירים את עבודתו. כשחלה באביב האחרון הפרחים התחילו להתייבש, ושכנים לקחו בשקט את התפקיד, אחד אחד, עד שחזר.",
+      "בכל יום עם עלות השחר גנן זקן משקה את הפרחים בכיכר הראשית לפני שהעיר מתעוררת. מעטים יודעים את שמו, אבל כולם מכירים את עבודתו. כשחלה באביב האחרון הפרחים התחילו להתייבש, ושכנים לקחו על עצמם בשקט את העבודה, אחד אחד, עד שחזר.",
       [["dawn", "noun", "תחילת הבוקר", "We woke at dawn.", "עלות השחר"], ["neighbor", "noun", "מי שגר קרוב", "My neighbor is kind.", "שכן"]],
       [["What does the gardener water?", "מה הגנן משקה?", ["The flowers", "The trees", "The grass", "The road"], ["הפרחים", "העצים", "הדשא", "הכביש"], "כתוב 'waters the flowers'."], ["What did neighbors do when he was ill?", "מה השכנים עשו כשחלה?", ["Took over", "Ignored it", "Cut the flowers", "Left"], ["לקחו על עצמם את העבודה", "התעלמו", "קטפו פרחים", "עזבו"], "כתוב 'quietly took over'."]],
     ),
     R(
       "A Teacher's Letter (מכתבה של מורה)",
       "On the last day of school, a teacher wrote a short letter to each student and put it in their bag. She listed one thing that she admired about them. Years later, many former students said that they still keep the letter, and that it helped them on days when they doubted themselves.",
-      "ביום האחרון של הלימודים מורה כתבה מכתב קצר לכל תלמיד והניחה אותו בתיק שלו. היא רשמה דבר אחד שהערצה בהם. שנים אחר כך תלמידים לשעבר רבים אמרו שהם עדיין שומרים את המכתב, ושהוא עזר להם בימים שבהם פקפקו בעצמם.",
+      "ביום האחרון של הלימודים מורה כתבה מכתב קצר לכל תלמיד והניחה אותו בתיק שלו. היא רשמה דבר אחד שהעריצה בו. שנים אחר כך תלמידים לשעבר רבים אמרו שהם עדיין שומרים את המכתב, ושהוא עזר להם בימים שבהם פקפקו בעצמם.",
       [["admire", "verb", "להעריך מאוד", "I admire her courage.", "להעריץ"], ["doubt", "verb", "לא להיות בטוח", "She doubted herself.", "לפקפק"]],
       [["What did the teacher write?", "מה המורה כתבה?", ["A letter to each student", "A test", "A song", "A book"], ["מכתב לכל תלמיד", "מבחן", "שיר", "ספר"], "כתוב 'a short letter to each student'."], ["How did the letter help?", "איך המכתב עזר?", ["On days of self-doubt", "In exams", "In sport", "In cooking"], ["בימי ספק עצמי", "במבחנים", "בספורט", "בבישול"], "כתוב 'doubted themselves'."]],
     ),
@@ -209,7 +209,7 @@ export const MORE_LISTENINGS29 = {
       [["What is the question?", "מהי השאלה?", ["Why some cities survive", "Why cities are big", "Why cities are old", "Why cities are loud"], ["למה ערים מסוימות שורדות", "למה ערים גדולות", "למה ערים עתיקות", "למה ערים רועשות"], "נאמר 'why do some cities survive'."], ["What matters most?", "מה הכי חשוב?", ["People who decide to keep it", "Walls", "Water", "Trade"], ["אנשים שמחליטים לשמר אותה", "חומות", "מים", "מסחר"], "נאמר 'above all... people'."]],
     ),
     L(
-      "I was never good at school, and for years, I believed that I was not clever. Then, a teacher noticed that I could not read the board and sent me to get glasses. The next day, the world was sharp for the first time. My grades improved in a month, and I learned that sometimes the problem is not you, but your tools.",
+      "I was never good at school, and for years, I believed that I was not smart. Then, a teacher noticed that I could not read the board and sent me to get glasses. The next day, the world was sharp for the first time. My grades improved in a month, and I learned that sometimes the problem is not you, but your tools.",
       "אף פעם לא הייתי טוב בבית הספר, ובמשך שנים האמנתי שאני לא חכם. אז מורה שמה לב שאני לא יכול לקרוא את הלוח ושלחה אותי להשיג משקפיים. למחרת העולם היה חד בפעם הראשונה. הציונים שלי השתפרו תוך חודש, ולמדתי שלפעמים הבעיה היא לא אתה אלא הכלים שלך.",
       [["What could he not do?", "מה הוא לא יכול היה לעשות?", ["Read the board", "Write", "Hear", "Speak"], ["לקרוא את הלוח", "לכתוב", "לשמוע", "לדבר"], "נאמר 'could not read the board'."], ["What helped?", "מה עזר?", ["Glasses", "A tutor", "A book", "Medicine"], ["משקפיים", "מורה פרטי", "ספר", "תרופה"], "נאמר 'get glasses'."]],
     ),
@@ -290,7 +290,7 @@ export const MORE_LISTENINGS29 = {
     ),
     L(
       "When I was a child, my father took me fishing every Sunday. We rarely caught anything. He said that the fish were not the point; the point was sitting together in the quiet. At the time, I was bored. Today, I would give almost anything for one more morning on that lake.",
-      "כשהייתי ילד אבא לקח אותי לדוג כל יום ראשון. כמעט אף פעם לא תפסנו דבר. הוא אמר שהדגים אינם העניין; העניין הוא לשבת יחד בשקט. אז השתעממתי. היום הייתי נותן כמעט הכול עבור בוקר אחד נוסף באגם הזה.",
+      "כשהייתי ילד אבא לקח אותי לדוג כל יום ראשון. כמעט אף פעם לא תפסנו דבר. הוא אמר שהדגים אינם העניין; העניין הוא לשבת יחד בשקט. אז השתעממתי. היום הייתי נותן כמעט הכול עבור בוקר אחד נוסף באגם ההוא.",
       [["What did they do on Sundays?", "מה עשו בימי ראשון?", ["Went fishing", "Went shopping", "Played soccer", "Cooked"], ["יצאו לדוג", "יצאו לקניות", "שיחקו כדורגל", "בישלו"], "נאמר 'fishing every Sunday'."], ["What was the point, according to his father?", "מה היה העניין לדברי אביו?", ["Sitting together in the quiet", "Catching fish", "Winning", "Learning"], ["לשבת יחד בשקט", "לתפוס דגים", "לנצח", "ללמוד"], "נאמר 'sitting together in the quiet'."]],
     ),
     L(

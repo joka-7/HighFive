@@ -358,9 +358,9 @@ export const MORE_LISTENINGS14 = {
   A1: [
     L(
       "Hi, it is Dad. I am at the station. My train is late, so I will be home at seven, not six. Please start your homework. Mom is home, so ask her for help. See you soon, my dear!",
-      "היי, זה אבא. אני בתחנה. הרכבת שלי מאחרת, ולכן אני בבית בשבע, לא בשש. בבקשה התחל את שיעורי הבית. אמא בבית, אז תבקש ממנה עזרה. נתראה בקרוב, יקירי!",
+      "היי, זה אבא. אני בתחנה. הרכבת שלי מאחרת, ולכן אהיה בבית בשבע, לא בשש. בבקשה התחל את שיעורי הבית. אמא בבית, אז תבקש ממנה עזרה. נתראה בקרוב, יקירי!",
       [
-        q("When will Dad be home?", "מתי אבא בבית?", ["At seven", "At six", "At eight", "At nine"], ["בשבע", "בשש", "בשמונה", "בתשע"], 0, "נאמר 'home at seven, not six'."),
+        q("When will Dad be home?", "מתי אבא יהיה בבית?", ["At seven", "At six", "At eight", "At nine"], ["בשבע", "בשש", "בשמונה", "בתשע"], 0, "נאמר 'home at seven, not six'."),
         q("What must the child start?", "מה הילד צריך להתחיל?", ["His homework", "His dinner", "A game", "A movie"], ["שיעורי בית", "ארוחת ערב", "משחק", "סרט"], 0, "נאמר 'start your homework'."),
       ],
     ),

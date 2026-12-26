@@ -31,8 +31,8 @@ export const MORE_READINGS35 = {
     ),
     R(
       "A Career Change at Fifty (שינוי קריירה בגיל חמישים)",
-      "At fifty, a banker decided to become a teacher. Friends warned him that he would earn less and start again at the bottom. Yet he felt that his old life had little meaning for him. After two difficult years, he says that he has never been more satisfied, and that the money he lost was worth the peace he gained.",
-      "בגיל חמישים בנקאי החליט להיות מורה. חברים הזהירו אותו שהוא ירוויח פחות ויתחיל מחדש מלמטה. ובכל זאת הוא הרגיש שלחייו הישנים הייתה מעט משמעות עבורו. אחרי שנתיים קשות הוא אומר שמעולם לא היה מרוצה יותר, ושהכסף שאיבד היה שווה את השלווה שהרוויח.",
+      "At fifty, a banker decided to become a teacher. Friends warned him that he would earn less and start again at the bottom. Yet he felt that his old life had little meaning for him. After two difficult years, he says that he has never been more satisfied, and that the peace he gained was worth the money he lost.",
+      "בגיל חמישים בנקאי החליט להיות מורה. חברים הזהירו אותו שהוא ירוויח פחות ויתחיל מחדש מלמטה. ובכל זאת הוא הרגיש שלחייו הישנים הייתה מעט משמעות עבורו. אחרי שנתיים קשות הוא אומר שמעולם לא היה מרוצה יותר, ושהשלווה שהרוויח הייתה שווה את הכסף שאיבד.",
       [["warned", "verb", "הזהיר", "She warned us.", "הזהירו"], ["satisfied", "adjective", "מרוצה", "He is satisfied.", "מרוצה"]],
       [["What did the banker decide?", "מה הבנקאי החליט?", ["To become a teacher", "To retire", "To travel", "To buy a shop"], ["להיות מורה", "לפרוש", "לנסוע", "לקנות חנות"], "כתוב 'become a teacher'."], ["How does he feel now?", "איך הוא מרגיש עכשיו?", ["More satisfied than ever", "Sorry", "Tired", "Poor"], ["מרוצה מתמיד", "מצטער", "עייף", "עני"], "כתוב 'never been more satisfied'."]],
     ),
@@ -53,7 +53,7 @@ export const MORE_READINGS35 = {
     R(
       "Hospitality around the World (הכנסת אורחים בעולם)",
       "In many countries, welcoming a guest is considered a sacred duty. Hosts offer the best food they have, even when it means going without themselves. A visitor who refuses may cause offense, so travelers are often advised to accept at least a small portion and to thank the family warmly.",
-      "במדינות רבות קבלת אורח נחשבת לחובה קדושה. מארחים מציעים את המיטב שיש להם, גם כשזה אומר לוותר בעצמם. מבקר שמסרב עלול לפגוע, ולכן נוסעים מקבלים לעיתים קרובות עצה לקבל לפחות מנה קטנה ולהודות למשפחה בחום.",
+      "במדינות רבות קבלת אורח נחשבת לחובה קדושה. מארחים מציעים את המיטב שיש להם, גם כשזה אומר שהם עצמם יישארו בלי. מבקר שמסרב עלול לפגוע, ולכן נוסעים מקבלים לעיתים קרובות עצה לקבל לפחות מנה קטנה ולהודות למשפחה בחום.",
       [["sacred", "adjective", "קדוש", "A sacred place.", "קדוש"], ["offense", "noun", "פגיעה ברגשות", "He took offense.", "פגיעה"]],
       [["What is welcoming a guest?", "מהי קבלת אורח?", ["A sacred duty", "A job", "A game", "A tax"], ["חובה קדושה", "עבודה", "משחק", "מס"], "כתוב 'a sacred duty'."], ["What should travelers do?", "מה נוסעים צריכים לעשות?", ["Accept a small portion", "Refuse", "Leave early", "Pay"], ["לקבל מנה קטנה", "לסרב", "לעזוב מוקדם", "לשלם"], "כתוב 'accept at least a small portion'."]],
     ),
@@ -62,7 +62,7 @@ export const MORE_READINGS35 = {
       "Freelancers enjoy independence but face a particular challenge: motivation. With no manager and no office, days can lose their shape. Successful freelancers often create their own routines, setting regular hours, a separate workspace and weekly goals. Many also join shared offices, simply to feel the company of others.",
       "עצמאים נהנים מעצמאות אבל מתמודדים עם אתגר מסוים: מוטיבציה. בלי מנהל ובלי משרד, ימים יכולים לאבד את צורתם. עצמאים מצליחים יוצרים לעיתים קרובות שגרות משלהם, קובעים שעות קבועות, מקום עבודה נפרד ומטרות שבועיות. רבים גם מצטרפים למשרדים משותפים, פשוט כדי להרגיש את חברתם של אחרים.",
       [["independence", "noun", "חופש לפעול לבד", "She values independence.", "עצמאות"], ["routines", "noun", "הרגלים קבועים", "Daily routines.", "שגרות"]],
-      [["What challenge do freelancers face?", "עם איזה אתגר מתמודדים עצמאים?", ["Motivation", "Money", "Noise", "Cold"], ["מוטיבציה", "כסף", "רעש", "קור"], "כתוב 'motivation'."], ["Why join shared offices?", "למה להצטרף למשרדים משותפים?", ["To feel the company of others", "To save money", "To sleep", "To cook"], ["להרגיש חברה", "לחסוך", "לישון", "לבשל"], "כתוב 'company of others'."]],
+      [["What challenge do freelancers face?", "עם איזה אתגר מתמודדים עצמאים?", ["Motivation", "Money", "Noise", "Cold"], ["מוטיבציה", "כסף", "רעש", "קור"], "כתוב 'motivation'."], ["Why join shared offices?", "למה להצטרף למשרדים משותפים?", ["To feel the company of others", "To save money", "To sleep", "To cook"], ["להרגיש את חברתם של אחרים", "לחסוך", "לישון", "לבשל"], "כתוב 'company of others'."]],
     ),
     R(
       "The Value of Mentors (ערכם של מנטורים)",
@@ -83,7 +83,7 @@ export const MORE_READINGS35 = {
       "A company's reputation is often built in the smallest moments: a quick reply to a complaint, a friendly voice on the phone, a mistake admitted honestly. Research suggests that customers whose problems are solved well become more loyal than those who never had a problem at all. Good service, in other words, can turn a failure into an advantage.",
       "מוניטין של חברה נבנה לעיתים קרובות ברגעים הקטנים ביותר: תשובה מהירה לתלונה, קול ידידותי בטלפון, טעות שהודו בה בכנות. מחקרים מרמזים שלקוחות שבעיותיהם נפתרו היטב נעשים נאמנים יותר מאלה שלא הייתה להם בעיה בכלל. שירות טוב, במילים אחרות, יכול להפוך כישלון ליתרון.",
       [["complaint", "noun", "ביטוי של אי שביעות רצון", "She made a complaint.", "תלונה"], ["loyal", "adjective", "נאמן", "A loyal friend.", "נאמן"]],
-      [["How is a reputation often built?", "איך מוניטין נבנה?", ["In the smallest moments", "In big ads", "By luck", "By price"], ["ברגעים הקטנים", "בפרסומות גדולות", "במזל", "במחיר"], "כתוב 'smallest moments'."], ["Who becomes more loyal?", "מי נעשה נאמן יותר?", ["Customers whose problems were solved well", "Those with no contact", "New customers", "Angry customers"], ["לקוחות שבעיותיהם נפתרו היטב", "מי שלא פנה", "לקוחות חדשים", "לקוחות כועסים"], "כתוב 'solved well become more loyal'."]],
+      [["How is a reputation often built?", "איך מוניטין נבנה?", ["In the smallest moments", "In big ads", "By luck", "By price"], ["ברגעים הקטנים ביותר", "בפרסומות גדולות", "במזל", "במחיר"], "כתוב 'smallest moments'."], ["Who becomes more loyal?", "מי נעשה נאמן יותר?", ["Customers whose problems were solved well", "Those with no contact", "New customers", "Angry customers"], ["לקוחות שבעיותיהם נפתרו היטב", "מי שלא פנה", "לקוחות חדשים", "לקוחות כועסים"], "כתוב 'solved well become more loyal'."]],
     ),
     R(
       "A Night on the Train (לילה ברכבת)",
@@ -97,14 +97,14 @@ export const MORE_READINGS35 = {
       "When something goes wrong at work, the instinct is often to find someone to blame. Yet teams that openly discuss mistakes tend to improve faster. They treat errors as information about the system rather than evidence of weakness. A manager who says, \"I made this mistake,\" often encourages everyone else to be honest as well.",
       "כשמשהו משתבש בעבודה, האינסטינקט הוא לעיתים קרובות למצוא את מי להאשים. ובכל זאת צוותים שדנים בגלוי בטעויות נוטים להשתפר מהר יותר. הם רואים בטעויות מידע על המערכת ולא ראיה לחולשה. מנהל שאומר \"עשיתי את הטעות הזאת\" מעודד לעיתים קרובות את כולם להיות כנים גם הם.",
       [["blame", "verb", "להאשים", "Do not blame me.", "להאשים"], ["weakness", "noun", "חוסר כוח", "A sign of weakness.", "חולשה"]],
-      [["What is the common instinct?", "מהו האינסטינקט?", ["To find someone to blame", "To laugh", "To sleep", "To run"], ["למצוא את מי להאשים", "לצחוק", "לישון", "לרוץ"], "כתוב 'someone to blame'."], ["What does a manager's honesty encourage?", "מה כנות מנהל מעודדת?", ["Honesty in everyone", "Silence", "Fear", "Anger"], ["כנות אצל כולם", "שתיקה", "פחד", "כעס"], "כתוב 'be honest as well'."]],
+      [["What is the common instinct?", "מהו האינסטינקט הנפוץ?", ["To find someone to blame", "To laugh", "To sleep", "To run"], ["למצוא את מי להאשים", "לצחוק", "לישון", "לרוץ"], "כתוב 'someone to blame'."], ["What does a manager's honesty encourage?", "מה מעודדת הכנות של מנהל?", ["Honesty in everyone", "Silence", "Fear", "Anger"], ["כנות אצל כולם", "שתיקה", "פחד", "כעס"], "כתוב 'be honest as well'."]],
     ),
     R(
       "The Joy of Learning on the Job (שמחת הלמידה בעבודה)",
       "Few workers stay in the same role for forty years anymore. Employers increasingly value people who keep learning, who ask questions and who adapt to change. Many companies now offer training, but individuals can also take the initiative, by reading, attending talks or simply asking colleagues how they do their work.",
       "רק מעט עובדים עדיין נשארים באותו תפקיד ארבעים שנה. מעסיקים מעריכים יותר ויותר אנשים שממשיכים ללמוד, שואלים שאלות ומסתגלים לשינוי. חברות רבות מציעות כעת הכשרה, אבל גם יחידים יכולים ליזום, בקריאה, בהשתתפות בהרצאות או פשוט בשאלת עמיתים איך הם עושים את עבודתם.",
       [["adapt", "verb", "להסתגל", "We adapt to change.", "להסתגל"], ["initiative", "noun", "פעולה ביוזמה עצמית", "She took the initiative.", "יוזמה"]],
-      [["Who do employers value?", "את מי מעסיקים מעריכים?", ["People who keep learning", "Old workers", "Silent workers", "Fast workers"], ["אנשים שממשיכים ללמוד", "עובדים ותיקים", "עובדים שותקים", "עובדים מהירים"], "כתוב 'keep learning'."], ["How can individuals take initiative?", "איך יחידים יוזמים?", ["Reading and asking colleagues", "Waiting", "Changing jobs only", "Complaining"], ["קריאה ושאלת עמיתים", "לחכות", "רק להחליף עבודה", "להתלונן"], "כתוב 'reading... asking colleagues'."]],
+      [["Who do employers value?", "את מי מעסיקים מעריכים?", ["People who keep learning", "Old workers", "Silent workers", "Fast workers"], ["אנשים שממשיכים ללמוד", "עובדים ותיקים", "עובדים שותקים", "עובדים מהירים"], "כתוב 'keep learning'."], ["How can individuals take initiative?", "איך יחידים יכולים ליזום?", ["Reading and asking colleagues", "Waiting", "Changing jobs only", "Complaining"], ["קריאה ושאלת עמיתים", "לחכות", "רק להחליף עבודה", "להתלונן"], "כתוב 'reading... asking colleagues'."]],
     ),
     R(
       "Markets of the World (שווקים בעולם)",
@@ -121,11 +121,11 @@ export const MORE_READINGS35 = {
       [["How do people with burnout feel?", "איך אנשים עם שחיקה מרגישים?", ["Empty", "Excited", "Rich", "Strong"], ["ריקים", "נרגשים", "עשירים", "חזקים"], "כתוב 'feel empty'."], ["What can help?", "מה יכול לעזור?", ["Rest and honest conversation", "More work", "Silence", "Coffee"], ["מנוחה ושיחה כנה", "יותר עבודה", "שתיקה", "קפה"], "כתוב 'rest, honest conversation'."]],
     ),
     R(
-      "The Postcard (גלויה)",
+      "The Postcard (הגלויה)",
       "In an age of instant messages, sending a postcard has become a small act of kindness. It takes time to choose, write and mail, and it arrives days later, carrying a handwritten sign that someone was thinking of you. Many recipients keep their postcards for years, long after most digital messages have been deleted.",
       "בעידן של הודעות מיידיות, שליחת גלויה נעשתה מעשה חסד קטן. לוקח זמן לבחור, לכתוב ולשלוח, והיא מגיעה ימים אחר כך, נושאת סימן בכתב יד שמישהו חשב עליך. נמענים רבים שומרים את הגלויות שנים, הרבה אחרי שרוב ההודעות הדיגיטליות נמחקו.",
       [["recipients", "noun", "אנשים שמקבלים", "The recipients smiled.", "נמענים"], ["handwritten", "adjective", "כתוב ביד", "A handwritten note.", "בכתב יד"]],
-      [["What has a postcard become?", "למה הפכה גלויה?", ["A small act of kindness", "A bill", "A rule", "A gift of money"], ["מעשה חסד קטן", "חשבון", "חוק", "מתנת כסף"], "כתוב 'a small act of kindness'."], ["How long do recipients keep them?", "כמה זמן שומרים?", ["For years", "A day", "An hour", "A week"], ["שנים", "יום", "שעה", "שבוע"], "כתוב 'for years'."]],
+      [["What has a postcard become?", "למה הפכה גלויה?", ["A small act of kindness", "A bill", "A rule", "A gift of money"], ["מעשה חסד קטן", "חשבון", "חוק", "מתנת כסף"], "כתוב 'a small act of kindness'."], ["How long do recipients keep them?", "כמה זמן נמענים שומרים אותן?", ["For years", "A day", "An hour", "A week"], ["שנים", "יום", "שעה", "שבוע"], "כתוב 'for years'."]],
     ),
     R(
       "Cultural Misunderstandings (אי הבנות תרבותיות)",
@@ -244,12 +244,12 @@ export const MORE_LISTENINGS35 = {
       [["What do studies show?", "מה מחקרים מראים?", ["Meaningful work helps health and creativity", "Work is bad", "Money buys joy", "Doctors are happy"], ["עבודה משמעותית עוזרת לבריאות ויצירתיות", "עבודה רעה", "כסף קונה שמחה", "רופאים מאושרים"], "נאמר 'healthier and more creative'."], ["What matters?", "מה חשוב?", ["Seeing the point of our work", "The salary", "The title", "The office"], ["לראות את הטעם בעבודה", "המשכורת", "התואר", "המשרד"], "נאמר 'seeing the point'."]],
     ),
     L(
-      "As we approach the end of our journey, the train will arrive at the central station in twelve minutes. Please check that you have all your belongings. Passengers continuing to the coast should change on platform six. We hope that you enjoyed the trip, and we look forward to welcoming you on board again.",
-      "כשאנחנו מתקרבים לסוף המסע, הרכבת תגיע לתחנה המרכזית בעוד שתים עשרה דקות. אנא בדקו שיש לכם את כל חפציכם. נוסעים שממשיכים לחוף צריכים להחליף ברציף שש. אנו מקווים שנהניתם מהנסיעה, ומצפים לארח אתכם שוב ברכבת.",
+      "As we approach the end of our journey, the train will arrive at the central station in twelve minutes. Please check that you have all your belongings. Passengers continuing to the coast should change trains at platform six. We hope that you enjoyed the trip, and we look forward to welcoming you on board again.",
+      "כשאנחנו מתקרבים לסוף המסע, הרכבת תגיע לתחנה המרכזית בעוד שתים עשרה דקות. אנא בדקו שיש לכם את כל חפציכם. נוסעים שממשיכים לחוף צריכים להחליף רכבת ברציף שש. אנו מקווים שנהניתם מהנסיעה, ומצפים לארח אתכם שוב ברכבת.",
       [["When does the train arrive?", "מתי הרכבת מגיעה?", ["In twelve minutes", "In an hour", "Tomorrow", "In two minutes"], ["בעוד שתים עשרה דקות", "בעוד שעה", "מחר", "בעוד שתי דקות"], "נאמר 'twelve minutes'."], ["Where do coast passengers change?", "איפה מחליפים?", ["Platform six", "Platform two", "The exit", "The bus"], ["רציף שש", "רציף שניים", "היציאה", "האוטובוס"], "נאמר 'platform six'."]],
     ),
     L(
-      "To close this workshop, I would like to offer a thought about careers. We often imagine them as ladders, with one clear direction upwards. But many people find that their path looks more like a winding road, with turns, pauses and surprises. The turns are not failures; they are often where the most interesting learning happens.",
+      "To close this workshop, I would like to offer a thought about careers. We often imagine them as ladders, with one clear direction upward. But many people find that their path looks more like a winding road, with turns, pauses and surprises. The turns are not failures; they are often where the most interesting learning happens.",
       "לסיום הסדנה הזאת, אני רוצה להציע מחשבה על קריירות. אנחנו מדמיינים אותן לעיתים קרובות כסולמות, עם כיוון ברור אחד כלפי מעלה. אבל אנשים רבים מגלים שהדרך שלהם נראית יותר כמו כביש מתפתל, עם פניות, הפסקות והפתעות. הפניות אינן כישלונות; הן לעיתים קרובות המקום שבו הלמידה המעניינת ביותר קורה.",
       [["How do we often imagine careers?", "איך מדמיינים קריירות?", ["As ladders", "As circles", "As bridges", "As lines"], ["כסולמות", "כמעגלים", "כגשרים", "כקווים"], "נאמר 'as ladders'."], ["What are the turns?", "מהן הפניות?", ["Often where learning happens", "Failures", "Mistakes", "Delays"], ["לעיתים קרובות המקום שבו הלמידה קורה", "כישלונות", "טעויות", "עיכובים"], "נאמר 'where the most interesting learning happens'."]],
     ),

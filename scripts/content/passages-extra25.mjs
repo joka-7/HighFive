@@ -49,12 +49,12 @@ export const MORE_READINGS25 = {
       "Our guide told us that the sign on the door meant open, but when we entered, the shop was empty and the lights were off. Later, we learned that the word could also mean free time. Translation is full of such traps. A single word may have five meanings, and only the situation tells you which one is right.",
       "המדריך שלנו אמר שהשלט על הדלת פירושו פתוח, אבל כשנכנסנו החנות הייתה ריקה והאורות כבויים. אחר כך למדנו שהמילה יכולה לציין גם זמן פנוי. בתרגום יש הרבה מלכודות כאלה. למילה אחת יכולות להיות חמש משמעויות, ורק המצב אומר איזו נכונה.",
       [["trap", "noun", "דבר שגורם לטעות", "The question was a trap.", "מלכודת"], ["situation", "noun", "מה שקורה עכשיו", "The situation is difficult.", "מצב"]],
-      [["What did the sign mean?", "מה השלט אמר?", ["Open, but also free time", "Closed", "Danger", "Welcome"], ["פתוח, אבל גם זמן פנוי", "סגור", "סכנה", "ברוכים הבאים"], "כתוב 'open... free time'."], ["What tells you the right meaning?", "מה אומר לך את המשמעות הנכונה?", ["The situation", "The dictionary", "The color", "The guide"], ["המצב", "המילון", "הצבע", "המדריך"], "כתוב 'only the situation'."]],
+      [["What did the sign mean?", "מה השלט אמר?", ["Open, but also free time", "Closed", "Danger", "Welcome"], ["פתוח, אבל גם זמן פנוי", "סגור", "סכנה", "ברוכים הבאים"], "כתוב 'open... free time'."], ["What tells you the right meaning?", "מה מגלה לך מהי המשמעות הנכונה?", ["The situation", "The dictionary", "The color", "The guide"], ["המצב", "המילון", "הצבע", "המדריך"], "כתוב 'only the situation'."]],
     ),
     R(
       "The Student Who Never Gave Up (התלמיד שלא ויתר)",
       "Omri failed his driving test three times. Each time, his friends told him to stop, but he kept practicing on empty roads on Sunday mornings. On the fourth attempt, he stayed calm and passed. Later he said that the test was not about cars; it was about learning to control his fear.",
-      "עומרי נכשל במבחן הנהיגה שלוש פעמים. בכל פעם החברים אמרו לו להפסיק, אבל הוא המשיך להתאמן בכבישים ריקים בימי ראשון בבוקר. בניסיון הרביעי הוא נשאר רגוע ועבר. אחר כך אמר שהמבחן לא עסק במכוניות; הוא עסק בלמידה לשלוט בפחד.",
+      "עומרי נכשל במבחן הנהיגה שלוש פעמים. בכל פעם החברים אמרו לו להפסיק, אבל הוא המשיך להתאמן בכבישים ריקים בימי ראשון בבוקר. בניסיון הרביעי הוא נשאר רגוע ועבר. אחר כך אמר שהמבחן לא עסק במכוניות; הוא עסק בלמידה איך לשלוט בפחד שלו.",
       [["attempt", "noun", "ניסיון לעשות משהו", "It was his first attempt.", "ניסיון"], ["calm", "adjective", "שקט ולא לחוץ", "Stay calm.", "רגוע"]],
       [["How many times did he fail?", "כמה פעמים הוא נכשל?", ["Three", "One", "Ten", "Never"], ["שלוש", "אחת", "עשר", "אף פעם"], "כתוב 'three times'."], ["What was the test really about?", "על מה המבחן באמת היה?", ["Controlling fear", "Cars", "Roads", "Rules"], ["שליטה בפחד", "מכוניות", "כבישים", "חוקים"], "כתוב 'control his fear'."]],
     ),
@@ -139,7 +139,7 @@ export const MORE_READINGS25 = {
       "The Teacher Who Became a Farmer (המורה שהפכה לחקלאית)",
       "After twenty years in a classroom, Nira decided that she wanted to grow food. She bought a small piece of land and learned from books, neighbors and many mistakes. The first harvest was tiny, but the carrots tasted wonderful. She says she misses her students, but that every season teaches her patience, which was also the hardest thing she taught.",
       "אחרי עשרים שנה בכיתה נירה החליטה שהיא רוצה לגדל אוכל. היא קנתה חלקת אדמה קטנה ולמדה מספרים, משכנים ומהרבה טעויות. היבול הראשון היה זעיר, אבל הגזרים היו טעימים להפליא. היא אומרת שהיא מתגעגעת לתלמידים שלה, אבל שכל עונה מלמדת אותה סבלנות, שגם הייתה הדבר הקשה ביותר שלימדה.",
-      [["harvest", "noun", "איסוף יבולים מהשדה", "The harvest was good this year.", "קציר"], ["patience", "noun", "היכולת לחכות בשקט", "Teaching needs patience.", "סבלנות"]],
+      [["harvest", "noun", "מה שאוספים מהשדה", "The harvest was good this year.", "יבול"], ["patience", "noun", "היכולת לחכות בשקט", "Teaching needs patience.", "סבלנות"]],
       [["How long was she a teacher?", "כמה זמן היא הייתה מורה?", ["Twenty years", "Two years", "Five years", "A month"], ["עשרים שנה", "שנתיים", "חמש שנים", "חודש"], "כתוב 'twenty years'."], ["What does each season teach her?", "מה כל עונה מלמדת אותה?", ["Patience", "Math", "Cooking", "Singing"], ["סבלנות", "חשבון", "בישול", "שירה"], "כתוב 'patience'."]],
     ),
     R(
@@ -226,8 +226,8 @@ export const MORE_LISTENINGS25 = {
     ),
     L(
       "Good afternoon, students. This week, the library will be open until midnight to help you prepare for exams. Coffee will be available on the first floor, and a quiet room is reserved for group study on the second. Please remember to clean your table before leaving, and do not forget to turn off your phones.",
-      "צהריים טובים, תלמידים. השבוע הספרייה תהיה פתוחה עד חצות כדי לעזור לכם להתכונן למבחנים. קפה יהיה זמין בקומת הקרקע, וחדר שקט שמור ללימוד קבוצתי בקומה השנייה. אנא זכרו לנקות את השולחן לפני שאתם עוזבים, ואל תשכחו לכבות את הטלפונים.",
-      [["Until when is the library open?", "עד מתי הספרייה פתוחה?", ["Midnight", "Noon", "Nine", "Three"], ["חצות", "צהריים", "תשע", "שלוש"], "נאמר 'until midnight'."], ["Where is coffee available?", "איפה קפה זמין?", ["On the first floor", "Upstairs", "Outside", "In the hall"], ["בקומת הקרקע", "למעלה", "בחוץ", "באולם"], "נאמר 'first floor'."]],
+      "צהריים טובים, תלמידים. השבוע הספרייה תהיה פתוחה עד חצות כדי לעזור לכם להתכונן למבחנים. קפה יהיה זמין בקומה הראשונה, וחדר שקט שמור ללימוד קבוצתי בקומה השנייה. אנא זכרו לנקות את השולחן לפני שאתם עוזבים, ואל תשכחו לכבות את הטלפונים.",
+      [["Until when is the library open?", "עד מתי הספרייה פתוחה?", ["Midnight", "Noon", "Nine", "Three"], ["חצות", "צהריים", "תשע", "שלוש"], "נאמר 'until midnight'."], ["Where is coffee available?", "איפה קפה זמין?", ["On the first floor", "Upstairs", "Outside", "In the hall"], ["בקומה הראשונה", "למעלה", "בחוץ", "באולם"], "נאמר 'first floor'."]],
     ),
     L(
       "When I started my first job in a foreign country, my boss invited me to lunch. I thought it was just a polite gesture, but she wanted to hear about my culture. We talked for two hours, and I realized how much I could share. That lunch turned a stranger into a friend and a place into a home.",

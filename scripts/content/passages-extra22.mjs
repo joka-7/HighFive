@@ -59,7 +59,7 @@ export const MORE_READINGS22 = {
       "I joined a choir because a friend dragged me. I thought I had a terrible voice, and I stood at the back, hardly opening my mouth. After a month, the conductor asked me to sing alone for a few notes. I trembled, but I did it. She smiled and said, \u201cNo voice is terrible when it is honest.\u201d I have not missed a rehearsal since.",
       "הצטרפתי למקהלה כי חבר גרר אותי. חשבתי שהקול שלי נורא, ועמדתי מאחור, בקושי פותח את הפה. אחרי חודש המנצחת ביקשה ממני לשיר לבד כמה צלילים. רעדתי, אבל עשיתי את זה. היא חייכה ואמרה, \u201cשום קול אינו נורא כשהוא כן.\u201d מאז לא החמצתי חזרה.",
       [["choir", "noun", "קבוצה של אנשים ששרים", "She sings in a choir.", "מקהלה"], ["rehearsal", "noun", "תרגול לפני הופעה", "We have a rehearsal tonight.", "חזרה"]],
-      [["Why did he join the choir?", "למה הוא הצטרף למקהלה?", ["A friend dragged him", "He loved singing", "He wanted money", "It was a job"], ["חבר גרר אותו", "הוא אהב לשיר", "הוא רצה כסף", "זו הייתה עבודה"], "כתוב 'because a friend dragged me'."], ["What did the conductor say?", "מה המנצחת אמרה?", ["No voice is terrible when it is honest", "You are the best", "Sing louder", "Leave"], ["אין קול נורא כשהוא כן", "אתה הכי טוב", "שיר חזק יותר", "עזוב"], "כתוב 'No voice is terrible when it is honest'."]],
+      [["Why did he join the choir?", "למה הוא הצטרף למקהלה?", ["A friend dragged him", "He loved singing", "He wanted money", "It was a job"], ["חבר גרר אותו", "הוא אהב לשיר", "הוא רצה כסף", "זו הייתה עבודה"], "כתוב 'because a friend dragged me'."], ["What did the conductor say?", "מה המנצחת אמרה?", ["No voice is terrible when it is honest", "You are the best", "Sing louder", "Leave"], ["שום קול אינו נורא כשהוא כן", "אתה הכי טוב", "שיר חזק יותר", "עזוב"], "כתוב 'No voice is terrible when it is honest'."]],
     ),
     R(
       "The Lunch Box (קופסת האוכל)",
@@ -139,7 +139,7 @@ export const MORE_READINGS22 = {
       [["What did he promise his grandmother?", "מה הוא הבטיח לסבתו?", ["To visit every Sunday", "To call daily", "To write letters", "To bring gifts"], ["לבקר כל יום ראשון", "להתקשר מדי יום", "לכתוב מכתבים", "להביא מתנות"], "כתוב 'visit her every Sunday'."], ["What did the grandmother say?", "מה הסבתא אמרה?", ["Come when you want", "Come every day", "Do not come", "Call me"], ["בוא כשאתה רוצה", "בוא כל יום", "אל תבוא", "התקשר אליי"], "כתוב 'Come when you want'."]],
     ),
     R(
-      "The Painter's Gift (המתנה של הצייר)",
+      "The Painter's Gift (המתנה של הציירת)",
       "A friend of mine paints beautiful pictures, but she never shows them. For my wedding, she gave me a picture of the place where we met. I was speechless. It was not perfect, but it contained something that no photo can: the warmth of an afternoon, seen through the eyes of a person who loves us. It hangs above our bed.",
       "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. היא לא הייתה מושלמת, אבל היה בה משהו שאף צילום לא יכול להכיל: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
       [["speechless", "adjective", "לא יכול להגיד כלום", "I was speechless.", "ללא מילים"], ["warmth", "noun", "תחושה נעימה", "The warmth of the sun.", "חום"]],
@@ -229,7 +229,7 @@ export const MORE_LISTENINGS22 = {
   B1: [
     L(
       "Welcome to the school open house. This morning, the parents can visit the classrooms and meet the teachers. At eleven o'clock, there will be a short concert by the children's choir. After that, tea and cake will be served in the hall, and the principal would like to talk to everyone.",
-      "ברוכים הבאים ליום הפתוח של בית הספר. הבוקר ההורים יכולים לבקר בכיתות ולפגוש את המורים. בשעה אחת עשרה יהיה קונצרט קצר של מקהלת הילדים. אחר כך יוגשו תה ועוגה באולם, והמנהל ירצה לדבר עם כולם.",
+      "ברוכים הבאים ליום הפתוח של בית הספר. הבוקר ההורים יכולים לבקר בכיתות ולפגוש את המורים. בשעה אחת עשרה יהיה קונצרט קצר של מקהלת הילדים. אחר כך יוגשו תה ועוגה באולם, והמנהל מבקש לדבר עם כולם.",
       [["What happens at eleven?", "מה קורה בשעה אחת עשרה?", ["A concert by the choir", "A meeting", "A game", "Lunch"], ["קונצרט של המקהלה", "פגישה", "משחק", "ארוחת צהריים"], "נאמר 'a short concert by the children's choir'."], ["What will be served after that?", "מה יוגש אחר כך?", ["Tea and cake", "Lunch", "Juice", "Fruit"], ["תה ועוגה", "ארוחת צהריים", "מיץ", "פירות"], "נאמר 'tea and cake will be served'."]],
     ),
     L(
@@ -269,7 +269,7 @@ export const MORE_LISTENINGS22 = {
     ),
     L(
       "My neighbor invited us for dinner, and we brought a cake. When we arrived, she told us that she did not eat sugar. We were embarrassed, but her husband took a big piece and said that he would eat for two. We laughed, and the evening became one of the nicest in years.",
-      "השכנה שלי הזמינה אותנו לארוחת ערב, והבאנו עוגה. כשהגענו, היא אמרה לנו שהיא לא אוכלת מתוקים. היינו נבוכים, אבל בעלה לקח חתיכה גדולה ואמר שיאכל בשביל שניים. צחקנו, והערב הפך לאחד הנעימים בשנים.",
+      "השכנה שלי הזמינה אותנו לארוחת ערב, והבאנו עוגה. כשהגענו, היא אמרה לנו שהיא לא אוכלת סוכר. היינו נבוכים, אבל בעלה לקח חתיכה גדולה ואמר שיאכל בשביל שניים. צחקנו, והערב הפך לאחד הנעימים בשנים.",
       [["What did they bring?", "מה הם הביאו?", ["A cake", "Flowers", "Wine", "Bread"], ["עוגה", "פרחים", "יין", "לחם"], "נאמר 'we brought a cake'."], ["What did the husband do?", "מה הבעל עשה?", ["Took a big piece", "Left", "Refused", "Cried"], ["לקח חתיכה גדולה", "עזב", "סירב", "בכה"], "נאמר 'took a big piece'."]],
     ),
     L(
@@ -285,7 +285,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "Every morning, my grandmother calls me at seven just to say good morning. At first, I thought it was funny, because she never has anything to say. But on the day she did not call, I felt that something was missing. Now, on some mornings, I call her at seven, to say good morning too.",
       "בכל בוקר סבתא שלי מתקשרת אליי בשבע רק כדי להגיד בוקר טוב. בהתחלה חשבתי שזה מצחיק, כי אין לה אף פעם מה להגיד. אבל ביום שבו היא לא התקשרה, הרגשתי שמשהו חסר. עכשיו, בחלק מהבקרים, אני מתקשר אליה בשבע, כדי להגיד גם אני בוקר טוב.",
-      [["When does the grandmother call?", "מתי סבתא מתקשרת?", ["At seven every morning", "At night", "On Sundays", "At noon"], ["בשבע כל בוקר", "בלילה", "בימי ראשון", "בצהריים"], "נאמר 'at seven just to say good morning'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Calls her too", "Visits her", "Writes to her", "Ignores her"], ["מתקשר אליה גם", "מבקר אותה", "כותב לה", "מתעלם ממנה"], "נאמר 'I call her at seven'."]],
+      [["When does the grandmother call?", "מתי סבתא מתקשרת?", ["At seven every morning", "At night", "On Sundays", "At noon"], ["בשבע כל בוקר", "בלילה", "בימי ראשון", "בצהריים"], "נאמר 'at seven just to say good morning'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Calls her too", "Visits her", "Writes to her", "Ignores her"], ["גם הוא מתקשר אליה", "מבקר אותה", "כותב לה", "מתעלם ממנה"], "נאמר 'I call her at seven'."]],
     ),
     L(
       "This is a story about a stone. A boy found a smooth stone on the beach and put it in his pocket. For years, whenever he was worried, he held it. When he grew old, he gave it to his grandson and said, \u201cIt does not do anything, but it listens very well.\u201d",
@@ -320,7 +320,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "Our town has an old tradition: on the longest day of the year, everyone gathers on the hill to watch the sunset. There is no program, no speeches and no music. People just sit and watch. When the sun disappears, someone starts to clap, and soon the whole hill applauds the day.",
       "לעיר שלנו יש מסורת ישנה: ביום הארוך ביותר בשנה כולם מתכנסים על הגבעה לצפות בשקיעה. אין תוכנית, אין נאומים ואין מוזיקה. אנשים פשוט יושבים וצופים. כשהשמש נעלמת, מישהו מתחיל למחוא כפיים, ועד מהרה כל הגבעה מוחאת כפיים ליום.",
-      [["When is the tradition?", "מתי המסורת?", ["On the longest day of the year", "On New Year's Day", "On a birthday", "In winter"], ["ביום הארוך ביותר בשנה", "בראש השנה", "ביום הולדת", "בחורף"], "נאמר 'the longest day of the year'."], ["What happens when the sun disappears?", "מה קורה כשהשמש נעלמת?", ["People clap", "People leave", "Music starts", "People sing"], ["אנשים מוחאים כפיים", "אנשים עוזבים", "מוזיקה מתחילה", "אנשים שרים"], "נאמר 'someone starts to clap'."]],
+      [["When is the tradition?", "מתי המסורת?", ["On the longest day of the year", "On New Year's Day", "On a birthday", "In winter"], ["ביום הארוך ביותר בשנה", "ביום הראשון של השנה", "ביום הולדת", "בחורף"], "נאמר 'the longest day of the year'."], ["What happens when the sun disappears?", "מה קורה כשהשמש נעלמת?", ["People clap", "People leave", "Music starts", "People sing"], ["אנשים מוחאים כפיים", "אנשים עוזבים", "מוזיקה מתחילה", "אנשים שרים"], "נאמר 'someone starts to clap'."]],
     ),
     L(
       "In the afternoon, my daughter showed me a drawing of our family. In it, I was very tall and had a huge smile, and I held a balloon. I realized that this is how she sees me: big, happy and holding something light. I put the drawing on the wall of my office.",
@@ -380,7 +380,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "My grandfather had a small blue notebook where he wrote the name of every person who helped him in life. After he died, we found it with more than three hundred names. Among them were the baker, the neighbor and a stranger who once gave him a ride. Now we read it on his birthday.",
       "לסבא שלי הייתה מחברת כחולה קטנה שבה כתב את שמו של כל אדם שעזר לו בחיים. אחרי שמת מצאנו אותה עם יותר משלוש מאות שמות. ביניהם היו האופה, השכן וזר שפעם הסיע אותו. עכשיו אנחנו קוראים אותה ביום ההולדת שלו.",
-      [["What did he write in the notebook?", "מה הוא כתב במחברת?", ["Names of people who helped him", "His plans", "Recipes", "Jokes"], ["שמות של אנשים שעזרו לו", "תוכניות", "מתכונים", "בדיחות"], "נאמר 'the name of every person who helped him'."], ["When do they read it?", "מתי הם קוראים אותה?", ["On his birthday", "Every night", "On New Year's Day", "Never"], ["ביום ההולדת שלו", "כל לילה", "בראש השנה", "אף פעם"], "נאמר 'on his birthday'."]],
+      [["What did he write in the notebook?", "מה הוא כתב במחברת?", ["Names of people who helped him", "His plans", "Recipes", "Jokes"], ["שמות של אנשים שעזרו לו", "תוכניות", "מתכונים", "בדיחות"], "נאמר 'the name of every person who helped him'."], ["When do they read it?", "מתי הם קוראים אותה?", ["On his birthday", "Every night", "On New Year's Day", "Never"], ["ביום ההולדת שלו", "כל לילה", "ביום הראשון של השנה", "אף פעם"], "נאמר 'on his birthday'."]],
     ),
     L(
       "I have started to cook for my neighbor, who is old and lives alone. At first, I brought her soup once a week. Now she waits for me at the door, and we eat together. She tells me about her youth, and I tell her about my work. Both of us, I think, were more alone than we knew.",

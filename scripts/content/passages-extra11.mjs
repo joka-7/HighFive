@@ -271,7 +271,7 @@ export const MORE_READINGS11 = {
       "לדודה שלי יש יום הולדת ביום ראשון. אני קונה כרטיס ברכה בחנות. אני כותב: \"יום הולדת שמח, אני אוהב אותך!\" אחר כך אבא לוקח את הכרטיס לדואר.",
       [
         g("card", "noun", "נייר מקופל עם ברכה", "I buy a card.", "כרטיס ברכה"),
-        g("mail", "noun", "מכתבים ודברים שנשלחים", "The mail comes every day.", "דואר"),
+        g("post office", "noun", "מקום ששולחים ממנו מכתבים", "I go to the post office.", "דואר"),
         g("happy", "adjective", "שמח", "Happy birthday!", "שמח"),
       ],
       [
@@ -425,7 +425,7 @@ export const MORE_READINGS11 = {
       "אבא שלי מלמד אותי לבשל ביצים. קודם אני שם קצת חמאה במחבת. אחר כך אני שובר שתי ביצים ומוסיף מלח. בעוד חמש דקות אנחנו אוכלים אותן עם לחם.",
       [
         g("butter", "noun", "שומן מחלב", "I put butter in the pan.", "חמאה"),
-        g("egg", "noun", "מה שמוציאה תרנגולת", "I break two eggs.", "ביצה"),
+        g("egg", "noun", "מה שתרנגולת מטילה", "I break two eggs.", "ביצה"),
         g("pan", "noun", "כלי בישול עם ידית", "I put butter in the pan.", "מחבת"),
       ],
       [
@@ -915,7 +915,7 @@ export const MORE_LISTENINGS11 = {
       "Hello, do you have these shoes in a bigger size? These are too small for me. Size nine? Yes, please. They are good. I'll take them. How much are they?",
       "שלום, יש לכם את הנעליים האלה במידה גדולה יותר? אלה קטנות מדי בשבילי. מידה תשע? כן, בבקשה. הן טובות. אני לוקח אותן. כמה הן עולות?",
       [
-        q("What is the problem with the shoes?", "מה הבעיה עם הנעליים?", ["They are too small", "They are too big", "They are old", "They are broken"], ["הן קטנות מדי", "הן גדולות מדי", "הן ישנות", "הן שבורות"], 0, "נאמר 'These are too small for me'."),
+        q("What is the problem with the shoes?", "מה הבעיה עם הנעליים?", ["They are too small", "They are too big", "They are old", "They are broken"], ["הן קטנות מדי", "הן גדולות מדי", "הן ישנות", "הן קרועות"], 0, "נאמר 'These are too small for me'."),
         q("What does the person do at the end?", "מה האדם עושה בסוף?", ["He takes the shoes", "He leaves the shop", "He tries on a hat", "He calls his mother"], ["הוא לוקח את הנעליים", "הוא עוזב את החנות", "הוא מודד כובע", "הוא מתקשר לאמא"], 0, "נאמר 'I'll take them'."),
       ],
     ),

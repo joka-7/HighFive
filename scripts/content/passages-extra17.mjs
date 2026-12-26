@@ -79,9 +79,9 @@ export const MORE_READINGS17 = {
     R(
       "Lost Keys (מפתחות שאבדו)",
       "I spent twenty minutes looking for my keys one morning last month. I checked my bag, my coat and every table in the house. In the end I found them in the refrigerator, next to the milk. I must have put them there while I was thinking about something else. Since then I have kept a small bowl near the door, and the keys always go in it.",
-      "ביליתי עשרים דקות בחיפוש אחר המפתחות שלי בוקר אחד בחודש שעבר. בדקתי בתיק, במעיל ועל כל שולחן בבית. בסוף מצאתי אותם במקרר, ליד החלב. כנראה שמתי אותם שם בזמן שחשבתי על משהו אחר. מאז אני שומר קערה קטנה ליד הדלת, ואני תמיד שם בה את המפתחות.",
+      "ביליתי עשרים דקות בחיפוש אחר המפתחות שלי בוקר אחד בחודש שעבר. בדקתי בתיק, במעיל ועל כל שולחן בבית. בסוף מצאתי אותם במקרר, ליד החלב. כנראה שמתי אותם שם בזמן שחשבתי על משהו אחר. מאז אני מחזיק קערה קטנה ליד הדלת, ואני תמיד שם בה את המפתחות.",
       [["refrigerator", "noun", "מכשיר שמחזיק אוכל קר", "The milk is in the refrigerator.", "מקרר"], ["bowl", "noun", "כלי עגול לאוכל", "Put the keys in the bowl.", "קערה"]],
-      [["Where did the writer find the keys?", "איפה הכותב מצא את המפתחות?", ["In the refrigerator", "In his coat", "In his bag", "On a table"], ["במקרר", "במעיל שלו", "בתיק שלו", "על שולחן"], "כתוב 'found them in the refrigerator'."], ["What does the writer do now?", "מה הכותב עושה עכשיו?", ["Keeps a bowl near the door", "Carries two keys", "Leaves the door open", "Buys a new lock"], ["שומר קערה ליד הדלת", "נושא שני מפתחות", "משאיר את הדלת פתוחה", "קונה מנעול חדש"], "כתוב 'I have kept a small bowl near the door'."]],
+      [["Where did the writer find the keys?", "איפה הכותב מצא את המפתחות?", ["In the refrigerator", "In his coat", "In his bag", "On a table"], ["במקרר", "במעיל שלו", "בתיק שלו", "על שולחן"], "כתוב 'found them in the refrigerator'."], ["What does the writer do now?", "מה הכותב עושה עכשיו?", ["Keeps a bowl near the door", "Carries two keys", "Leaves the door open", "Buys a new lock"], ["מחזיק קערה ליד הדלת", "נושא שני מפתחות", "משאיר את הדלת פתוחה", "קונה מנעול חדש"], "כתוב 'I have kept a small bowl near the door'."]],
     ),
     R(
       "Cooking With Grandma (מבשלים עם סבתא)",
@@ -297,7 +297,7 @@ export const MORE_LISTENINGS17 = {
     ),
     L(
       "Attention, students. Tomorrow's school trip has been moved to Thursday because of the weather forecast. Please bring a lunch, a bottle of water and a warm jacket. The bus leaves at eight o'clock, and we will not wait for anyone.",
-      "תשומת לב, תלמידים. הטיול של בית הספר מחר מועבר ליום חמישי בגלל תחזית מזג האוויר. בבקשה הביאו ארוחת צהריים, בקבוק מים וז׳קט חם. האוטובוס יוצא בשמונה, ולא נחכה לאף אחד.",
+      "תשומת לב, תלמידים. הטיול של בית הספר שתוכנן למחר הועבר ליום חמישי בגלל תחזית מזג האוויר. בבקשה הביאו ארוחת צהריים, בקבוק מים וז׳קט חם. האוטובוס יוצא בשמונה, ולא נחכה לאף אחד.",
       [["Why is the trip moved?", "למה הטיול מועבר?", ["The weather forecast", "A strike", "A holiday", "A broken bus"], ["תחזית מזג האוויר", "שביתה", "חג", "אוטובוס שבור"], "נאמר 'because of the weather forecast'."], ["What time does the bus leave?", "באיזו שעה האוטובוס יוצא?", ["At eight o'clock", "At noon", "At nine", "At seven"], ["בשמונה", "בצהריים", "בתשע", "בשבע"], "נאמר 'The bus leaves at eight o'clock'."]],
     ),
     L(
@@ -336,9 +336,9 @@ export const MORE_LISTENINGS17 = {
       [["When does the pool open?", "מתי הבריכה נפתחת?", ["Next Monday", "Tomorrow", "Next year", "Today"], ["ביום שני הבא", "מחר", "בשנה הבאה", "היום"], "נאמר 'opens next Monday'."], ["How much is a monthly ticket?", "כמה עולה כרטיס חודשי?", ["Forty dollars", "Four dollars", "Free", "A hundred dollars"], ["ארבעים דולר", "ארבעה דולר", "חינם", "מאה דולר"], "נאמר 'costs forty dollars'."]],
     ),
     L(
-      "I went to the market to buy fruit, but I forgot my wallet at home. The seller saw my face and said, \u201cTake what you need, and pay me tomorrow.\u201d I could not believe it. The next day I came back with the money and a bag of cookies for him.",
+      "I went to the market to buy fruit, but I left my wallet at home. The seller saw my face and said, \u201cTake what you need, and pay me tomorrow.\u201d I could not believe it. The next day I came back with the money and a bag of cookies for him.",
       "הלכתי לשוק לקנות פירות, אבל שכחתי את הארנק בבית. המוכר ראה את הפנים שלי ואמר, \u201cקח מה שאתה צריך ותשלם לי מחר.\u201d לא האמנתי. למחרת חזרתי עם הכסף ושקית עוגיות בשבילו.",
-      [["What did the speaker forget?", "מה הדובר שכח?", ["His wallet", "His phone", "His keys", "His bag"], ["את הארנק", "את הטלפון", "את המפתחות", "את התיק"], "נאמר 'I forgot my wallet at home'."], ["What did he bring the next day?", "מה הוא הביא למחרת?", ["Money and cookies", "Only money", "Fruit", "A letter"], ["כסף ועוגיות", "רק כסף", "פירות", "מכתב"], "נאמר 'the money and a bag of cookies'."]],
+      [["What did the speaker leave at home?", "מה הדובר השאיר בבית?", ["His wallet", "His phone", "His keys", "His bag"], ["את הארנק", "את הטלפון", "את המפתחות", "את התיק"], "נאמר 'I left my wallet at home'."], ["What did he bring the next day?", "מה הוא הביא למחרת?", ["Money and cookies", "Only money", "Fruit", "A letter"], ["כסף ועוגיות", "רק כסף", "פירות", "מכתב"], "נאמר 'the money and a bag of cookies'."]],
     ),
     L(
       "To get to the post office, go straight until you see a big red building. Turn left after the bank, and walk for about two hundred meters. The post office is next to the pharmacy, across from the small park. You cannot miss it.",

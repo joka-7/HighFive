@@ -335,7 +335,7 @@ export const MORE_READINGS13 = {
       ],
     ),
     R(
-      "Sunday Lunch with the Family (ארוחת צהריים משפחתית)",
+      "Sunday Lunch with the Family (ארוחת צהריים משפחתית ביום ראשון)",
       "On Sunday all my family comes to our house for lunch. My uncles and aunts bring salads and cakes. The kids play in the yard and the mothers and fathers talk at the table. It is a long and happy day.",
       "ביום ראשון כל המשפחה באה אלינו לארוחת צהריים. הדודים והדודות מביאים סלטים ועוגות. הילדים משחקים בחצר והאמהות והאבות מדברים ליד השולחן. זה יום ארוך ושמח.",
       [
@@ -477,7 +477,7 @@ export const MORE_READINGS13 = {
     R(
       "Buying Bread (קונים לחם)",
       "Every Friday morning I buy rolls for the family. I go to the small bread shop near my house. I say, \"Two big rolls, please.\" The woman puts them in a paper bag, and the bag is still warm.",
-      "בכל בוקר יום שישי אני קונה לחמניות בשביל המשפחה. אני הולך לחנות הלחם הקטנה ליד הבית שלי. אני אומר: \"שתי לחמניות גדולות, בבקשה.\" האישה שמה אותם בשקית נייר, והשקית עדיין חמה.",
+      "בכל בוקר יום שישי אני קונה לחמניות בשביל המשפחה. אני הולך לחנות הלחם הקטנה ליד הבית שלי. אני אומר: \"שתי לחמניות גדולות, בבקשה.\" האישה שמה אותן בשקית נייר, והשקית עדיין חמה.",
       [
         g("bread", "noun", "אוכל שאופים מקמח", "I buy bread.", "לחם"),
         g("paper", "noun", "חומר לכתיבה", "She puts it in a paper bag.", "נייר"),
@@ -617,14 +617,14 @@ export const MORE_READINGS13 = {
     R(
       "Fishing at the Lake (דיג באגם)",
       "On Sunday my father takes me fishing at the lake. We sit in a small boat. I catch a little fish and put it back in the water. My father says, \"Good, you are kind to animals.\"",
-      "ביום ראשון אבא שלי לוקח אותי לדוג באגם. אנחנו יושבים על סירה קטנה. אני תופס דג קטן ומחזיר אותו למים. אבא שלי אומר: \"יפה, אתה טוב לחיות.\"",
+      "ביום ראשון אבא שלי לוקח אותי לדוג באגם. אנחנו יושבים בסירה קטנה. אני תופס דג קטן ומחזיר אותו למים. אבא שלי אומר: \"יפה, אתה טוב לחיות.\"",
       [
         g("lake", "noun", "מקום גדול עם מים שיש סביבו אדמה", "We go to the lake.", "אגם"),
         g("catch", "verb", "לתפוס", "I catch a fish.", "לתפוס"),
         g("kind", "adjective", "נחמד", "You are kind to animals.", "טוב לב"),
       ],
       [
-        q("Where do they sit?", "איפה הם יושבים?", ["In a small boat", "On the grass", "On a chair", "In a car"], ["על סירה קטנה", "על הדשא", "על כיסא", "במכונית"], 0, "כתוב 'in a small boat'."),
+        q("Where do they sit?", "איפה הם יושבים?", ["In a small boat", "On the grass", "On a chair", "In a car"], ["בסירה קטנה", "על הדשא", "על כיסא", "במכונית"], 0, "כתוב 'in a small boat'."),
         q("What does the writer do with the fish?", "מה הכותב עושה עם הדג?", ["Puts it back in the water", "Eats it", "Takes it home", "Gives it to a friend"], ["מחזיר אותו למים", "אוכל אותו", "לוקח אותו הביתה", "נותן אותו לחבר"], 0, "כתוב 'put it back in the water'."),
       ],
     ),
@@ -719,8 +719,8 @@ export const MORE_READINGS13 = {
 export const MORE_LISTENINGS13 = {
   A1: [
     L(
-      "Hi, it is me. Do you want to see a movie on Saturday? It starts at five o'clock. I ask my mother to take us in the car. We can eat ice cream after. Call me back, please!",
-      "היי, זאת אני. אתה רוצה לראות סרט ביום שבת? הוא מתחיל בחמש. אני מבקשת מאמא שתיקח אותנו במכונית. אנחנו יכולים לאכול גלידה אחר כך. תתקשר אליי בחזרה, בבקשה!",
+      "Hi, it is me. Do you want to see a movie on Saturday? It starts at five o'clock. I will ask my mother to take us in the car. We can eat ice cream after. Call me back, please!",
+      "היי, זאת אני. אתה רוצה לראות סרט ביום שבת? הוא מתחיל בחמש. אני אבקש מאמא שתיקח אותנו במכונית. אנחנו יכולים לאכול גלידה אחר כך. תתקשר אליי בחזרה, בבקשה!",
       [
         q("When does the movie start?", "מתי הסרט מתחיל?", ["At five o'clock", "At two o'clock", "At nine o'clock", "At eight o'clock"], ["בחמש", "בשתיים", "בתשע", "בשמונה"], 0, "נאמר 'It starts at five o'clock'."),
         q("What can they eat after?", "מה הם יכולים לאכול אחר כך?", ["Ice cream", "Pizza", "Soup", "Cake"], ["גלידה", "פיצה", "מרק", "עוגה"], 0, "נאמר 'eat ice cream after'."),
@@ -815,11 +815,11 @@ export const MORE_LISTENINGS13 = {
       ],
     ),
     L(
-      "Hello, it is me. Can I take your book about animals? I need it for school. I will give it back on Monday. I come to your house at four o'clock. Is that good?",
+      "Hello, it is me. Can I take your book about animals? I need it for school. I will give it back on Monday. I will come to your house at four o'clock. Is that good?",
       "שלום, זה אני. אפשר לקחת את הספר שלך על חיות? אני צריך אותו לבית הספר. אני מחזיר אותו ביום שני. אני בא אליך הביתה בארבע. זה טוב?",
       [
         q("What does the speaker want?", "מה הדובר רוצה?", ["A book about animals", "A pen", "A ball", "A bag"], ["ספר על חיות", "עט", "כדור", "תיק"], 0, "נאמר 'your book about animals'."),
-        q("When does he give it back?", "מתי הוא מחזיר אותו?", ["On Monday", "On Friday", "Tomorrow", "On Sunday"], ["ביום שני", "ביום שישי", "מחר", "ביום ראשון"], 0, "נאמר 'I will give it back on Monday'."),
+        q("When will he give it back?", "מתי הוא מחזיר אותו?", ["On Monday", "On Friday", "Tomorrow", "On Sunday"], ["ביום שני", "ביום שישי", "מחר", "ביום ראשון"], 0, "נאמר 'I will give it back on Monday'."),
       ],
     ),
     L(
@@ -1024,15 +1024,15 @@ export const MORE_LISTENINGS13 = {
     ),
     L(
       "Hello? Oh, I am sorry. Is it too early? It is only six o'clock in the morning. I forgot that you sleep late on Friday. Please go back to sleep. I will call you again at ten. Sleep well!",
-      "הלו? אוי, אני מצטער. זה מוקדם מדי? השעה רק שש בבוקר. שכחתי שאתם ישנים עד מאוחר ביום שישי. בבקשה חזרו לישון. אני מתקשר שוב בעשר. תישנו טוב!",
+      "הלו? אוי, אני מצטער. זה מוקדם מדי? השעה רק שש בבוקר. שכחתי שאתם ישנים עד מאוחר ביום שישי. בבקשה חזרו לישון. אתקשר אליכם שוב בעשר. תישנו טוב!",
       [
         q("What time is it?", "מה השעה?", ["Six o'clock", "Ten o'clock", "Two o'clock", "Nine o'clock"], ["שש", "עשר", "שתיים", "תשע"], 0, "נאמר 'It is only six o'clock'."),
-        q("When will the speaker call again?", "מתי הדובר מתקשר שוב?", ["At ten", "At six", "At eleven", "Tomorrow"], ["בעשר", "בשש", "באחת עשרה", "מחר"], 0, "נאמר 'I will call you again at ten'."),
+        q("When will the speaker call again?", "מתי הדובר יתקשר שוב?", ["At ten", "At six", "At eleven", "Tomorrow"], ["בעשר", "בשש", "באחת עשרה", "מחר"], 0, "נאמר 'I will call you again at ten'."),
       ],
     ),
     L(
       "Good morning. Please put on your seat belts. The trip is short, but we go fast on the big road. Do not open the windows, please. If you feel sick, tell me. We will be there in half an hour.",
-      "בוקר טוב. בבקשה חגרו חגורות בטיחות. הנסיעה קצרה, אבל אנחנו נוסעים מהר בכביש הגדול. בבקשה אל תפתחו חלונות. אם אתם מרגישים לא טוב, תגידו לי. אנחנו שם בעוד חצי שעה.",
+      "בוקר טוב. בבקשה חגרו חגורות בטיחות. הנסיעה קצרה, אבל אנחנו נוסעים מהר בכביש הגדול. בבקשה אל תפתחו חלונות. אם אתם מרגישים לא טוב, תגידו לי. נהיה שם בעוד חצי שעה.",
       [
         q("What must the kids put on?", "מה הילדים צריכים לחגור?", ["Seat belts", "Hats", "Coats", "Shoes"], ["חגורות בטיחות", "כובעים", "מעילים", "נעליים"], 0, "נאמר 'put on your seat belts'."),
         q("How long is the trip?", "כמה זמן הנסיעה?", ["Half an hour", "One hour", "Ten minutes", "Two hours"], ["חצי שעה", "שעה", "עשר דקות", "שעתיים"], 0, "נאמר 'in half an hour'."),
@@ -1079,7 +1079,7 @@ export const MORE_LISTENINGS13 = {
       ],
     ),
     L(
-      "Good news, everyone! On Friday we go to the beach. We leave at nine in the morning. Take your towels and hats. Mom makes sandwiches and Dad brings the ball. It is going to be a great day.",
+      "Good news, everyone! On Friday we are going to the beach. We leave at nine in the morning. Take your towels and hats. Mom makes sandwiches and Dad brings the ball. It is going to be a great day.",
       "חדשות טובות, כולם! ביום שישי אנחנו נוסעים לים. אנחנו יוצאים בתשע בבוקר. קחו מגבות וכובעים. אמא מכינה כריכים ואבא מביא את הכדור. זה הולך להיות יום מצוין.",
       [
         q("When do they leave?", "מתי הם יוצאים?", ["At nine in the morning", "At six in the evening", "At two", "At night"], ["בתשע בבוקר", "בשש בערב", "בשתיים", "בלילה"], 0, "נאמר 'at nine in the morning'."),
@@ -1098,7 +1098,7 @@ export const MORE_LISTENINGS13 = {
       "Have a great vacation, my dear friends! I want you to have a lot of fun with your families. Eat good food, play games and go to the beach. I will see you in September. Love, your teacher.",
       "חופשה נעימה, חברים יקרים שלי! אני רוצה שיהיה לכם הרבה כיף עם המשפחות. אכלו אוכל טוב, שחקו משחקים ולכו לים. נתראה בספטמבר. באהבה, המורה שלכם.",
       [
-        q("When does the teacher see the kids again?", "מתי המורה רואה את הילדים שוב?", ["In September", "Tomorrow", "In June", "Next week"], ["בספטמבר", "מחר", "ביוני", "בשבוע הבא"], 0, "נאמר 'I will see you in September'."),
+        q("When will the teacher see the kids again?", "מתי המורה יראה את הילדים שוב?", ["In September", "Tomorrow", "In June", "Next week"], ["בספטמבר", "מחר", "ביוני", "בשבוע הבא"], 0, "נאמר 'I will see you in September'."),
         q("Who is the message from?", "ממי ההודעה?", ["The teacher", "A friend", "The mother", "The driver"], ["המורה", "חבר", "האמא", "הנהג"], 0, "נאמר 'your teacher'."),
       ],
     ),

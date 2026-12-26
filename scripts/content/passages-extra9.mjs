@@ -143,7 +143,7 @@ export const MORE_READINGS9 = {
         g("waste", "noun", "פסולת, דברים שנזרקים", "It produces less waste.", "פסולת"),
       ],
       [
-        q("Why is a cheap shirt not always cheap?", "למה חולצה זולה לא תמיד זולה?", ["It costs more in the shop", "It has to be replaced often", "It is hard to wash", "It is heavy"], ["היא עולה יותר בחנות", "צריך להחליף אותה לעיתים קרובות", "קשה לכבס אותה", "היא כבדה"], 1, "כתוב 'how often you replace it'."),
+        q("Why is a cheap shirt not always cheap?", "למה חולצה זולה לא תמיד זולה?", ["It costs more in the store", "It has to be replaced often", "It is hard to wash", "It is heavy"], ["היא עולה יותר בחנות", "צריך להחליף אותה לעיתים קרובות", "קשה לכבס אותה", "היא כבדה"], 1, "כתוב 'how often you replace it'."),
         q("What other benefit does buying better have?", "איזו תועלת נוספת יש בקנייה איכותית?", ["More choice", "Less waste", "Faster delivery", "Better colors"], ["יותר בחירה", "פחות פסולת", "משלוח מהיר יותר", "צבעים טובים יותר"], 1, "כתוב 'it also produces far less waste'."),
       ],
     ),
@@ -172,7 +172,7 @@ export const MORE_READINGS9 = {
       ],
       [
         q("What did the writer do differently?", "מה עשה הכותב אחרת?", ["Bought a paper map", "Kept the phone in his pocket", "Joined a tour", "Stayed at the hotel"], ["קנה מפת נייר", "השאיר את הטלפון בכיס", "הצטרף לסיור", "נשאר במלון"], 1, "כתוב 'kept the phone in my pocket'."),
-        q("What does the writer remember best?", "מה הכותב זוכר הכי טוב?", ["The famous buildings", "The food", "The conversations", "The hotel"], ["הבניינים המפורסמים", "האוכל", "את השיחות", "את המלון"], 2, "כתוב 'those conversations'."),
+        q("What does the writer remember best?", "מה הכותב זוכר הכי טוב?", ["The famous buildings", "The food", "The conversations", "The hotel"], ["את הבניינים המפורסמים", "את האוכל", "את השיחות", "את המלון"], 2, "כתוב 'those conversations'."),
       ],
     ),
     R(
@@ -310,7 +310,7 @@ export const MORE_READINGS9 = {
     R(
       "The Archive and the Absence (הארכיון וההיעדר)",
       "Every archive is an argument disguised as a collection, since what was kept was chosen and what was discarded rarely announces itself. Historians working on marginal communities therefore read as much for silences as for statements, treating gaps as evidence in their own right. The danger is symmetrical: absence can be over-read as suppression when it merely reflects indifference. Rigor here consists less in resolving that ambiguity than in refusing to pretend it has been resolved.",
-      "כל ארכיון הוא טיעון שמתחפש לאוסף, שכן מה שנשמר נבחר ומה שהושלך כמעט אף פעם אינו מכריז על עצמו. לכן היסטוריונים שעוסקים בקהילות שוליים קוראים לא פחות את השתיקות מאשר את האמירות, ומתייחסים לפערים כאל עדות בפני עצמה. הסכנה סימטרית: היעדר עלול להיקרא ביתר כדיכוי כשהוא משקף אך ורק אדישות. הקפדנות כאן מתבטאת פחות ביישוב העמימות הזאת ויותר בסירוב להעמיד פנים שהיא יושבה.",
+      "כל ארכיון הוא טיעון שמתחפש לאוסף, שכן מה שנשמר נבחר ומה שהושלך כמעט אף פעם אינו מכריז על עצמו. לכן היסטוריונים שעוסקים בקהילות שוליים קוראים לא פחות את השתיקות מאשר את האמירות, ומתייחסים לפערים כאל עדות בפני עצמה. הסכנה סימטרית: היעדר עלול להתפרש יתר על המידה כדיכוי כשהוא משקף אך ורק אדישות. הקפדנות כאן מתבטאת פחות ביישוב העמימות הזאת ויותר בסירוב להעמיד פנים שהיא יושבה.",
       [
         g("archive", "noun", "אוסף מסמכים היסטורי", "Every archive is an argument.", "ארכיון"),
         g("suppression", "noun", "השתקה או דיכוי", "Absence read as suppression.", "דיכוי"),
@@ -442,12 +442,12 @@ export const MORE_LISTENINGS9 = {
       "ניסינו שבוע עבודה בן ארבעה ימים במשך שישה חודשים. התפוקה נשארה בערך זהה, אבל הפגישות קוצצו בחצי כי לאיש לא היה זמן לבזבז. התלונה העיקרית הייתה שימי שני נעשו עמוסים יותר באופן מורגש.",
       [
         q("What happened to output?", "מה קרה לתפוקה?", ["It fell sharply", "It stayed roughly the same", "It doubled", "It was not measured"], ["היא ירדה בחדות", "היא נשארה בערך זהה", "היא הוכפלה", "היא לא נמדדה"], 1, "נאמר 'Output stayed roughly the same'."),
-        q("What was the main complaint?", "מה הייתה התלונה העיקרית?", ["Lower pay", "Heavier Mondays", "More meetings", "Longer days"], ["שכר נמוך יותר", "ימי שני כבדים יותר", "יותר פגישות", "ימים ארוכים יותר"], 1, "נאמר 'Mondays became noticeably heavier'."),
+        q("What was the main complaint?", "מה הייתה התלונה העיקרית?", ["Lower pay", "Heavier Mondays", "More meetings", "Longer days"], ["שכר נמוך יותר", "ימי שני עמוסים יותר", "יותר פגישות", "ימים ארוכים יותר"], 1, "נאמר 'Mondays became noticeably heavier'."),
       ],
     ),
     L(
       "The library now lends tools as well as books. You can borrow a drill for three days at no cost, which makes sense when you consider how rarely most people use one. Membership numbers have grown ever since.",
-      "הספרייה משאילה עכשיו גם כלי עבודה ולא רק ספרים. אפשר לשאול מקדחה לשלושה ימים בחינם, וזה הגיוני כשחושבים כמה נדיר שרוב האנשים משתמשים בה. מספר המנויים גדל מאז.",
+      "הספרייה משאילה עכשיו גם כלי עבודה ולא רק ספרים. אפשר לשאול מקדחה לשלושה ימים בחינם, וזה הגיוני כשחושבים באיזו תדירות נמוכה רוב האנשים משתמשים בה. מספר המנויים גדל מאז.",
       [
         q("What can you borrow now?", "מה אפשר לשאול עכשיו?", ["Only books", "Tools as well as books", "Furniture", "Cars"], ["רק ספרים", "גם כלי עבודה וגם ספרים", "רהיטים", "מכוניות"], 1, "נאמר 'lends tools as well as books'."),
         q("What happened to membership?", "מה קרה למספר המנויים?", ["It fell", "It has grown", "It stayed flat", "It is unknown"], ["הוא ירד", "הוא גדל", "הוא נשאר יציב", "לא ידוע"], 1, "נאמר 'Membership numbers have grown'."),

@@ -38,10 +38,10 @@ export const MORE_READINGS31 = {
     ),
     R(
       "Cities and Loneliness (ערים ובדידות)",
-      "Cities are crowded, yet many residents feel isolated. People live close together but rarely speak to their neighbors. Urban planners now try to design spaces that encourage chance meetings: wide sidewalks, public gardens and local markets. Small changes, such as a bench in a quiet street, can make a surprising difference.",
+      "Cities are crowded, yet many residents feel isolated. People live close together but rarely speak to their neighbors. Urban planners now try to design spaces that encourage chance meetings: wide sidewalks, public gardens and local markets. Small changes, such as a bench on a quiet street, can make a surprising difference.",
       "ערים צפופות, ובכל זאת תושבים רבים מרגישים מבודדים. אנשים גרים קרוב זה לזה אבל לעיתים נדירות מדברים עם שכניהם. מתכנני ערים מנסים כעת לתכנן מרחבים שמעודדים פגישות מקריות: מדרכות רחבות, גנים ציבוריים ושווקים מקומיים. שינויים קטנים, כמו ספסל ברחוב שקט, יכולים לעשות הבדל מפתיע.",
       [["isolated", "adjective", "לבד, בלי קשר לאחרים", "He felt isolated.", "מבודד"], ["residents", "noun", "אנשים שגרים במקום", "The residents complained.", "תושבים"]],
-      [["How do many city residents feel?", "איך תושבים רבים מרגישים?", ["Isolated", "Rich", "Free", "Proud"], ["מבודדים", "עשירים", "חופשיים", "גאים"], "כתוב 'feel isolated'."], ["What do planners design?", "מה מתכנני הערים מתכננים?", ["Spaces that encourage chance meetings", "Taller buildings", "Faster roads", "Bigger shops"], ["מרחבים שמעודדים פגישות מקריות", "בניינים גבוהים", "כבישים מהירים", "חנויות גדולות"], "כתוב 'encourage chance meetings'."]],
+      [["How do many city residents feel?", "איך תושבים רבים מרגישים?", ["Isolated", "Rich", "Free", "Proud"], ["מבודדים", "עשירים", "חופשיים", "גאים"], "כתוב 'feel isolated'."], ["What do planners design?", "מה מתכנני הערים מתכננים?", ["Spaces that encourage chance meetings", "Taller buildings", "Faster roads", "Bigger shops"], ["מרחבים שמעודדים פגישות מקריות", "בניינים גבוהים יותר", "כבישים מהירים יותר", "חנויות גדולות יותר"], "כתוב 'encourage chance meetings'."]],
     ),
     R(
       "The Hidden Cost of Cheap Clothes (המחיר הנסתר של בגדים זולים)",
@@ -53,7 +53,7 @@ export const MORE_READINGS31 = {
     R(
       "A Fair Tax (מס הוגן)",
       "Few subjects divide opinion as sharply as taxation. Some argue that those who earn more should pay a larger share, because they benefit most from public services. Others say that high rates discourage effort and investment. Most economists agree on one point: a good system must be simple enough for citizens to understand.",
-      "מעט נושאים מחלקים דעות בחדות כמו מיסוי. יש הטוענים שמי שמרוויח יותר צריך לשלם חלק גדול יותר, כי הוא נהנה ביותר משירותים ציבוריים. אחרים אומרים ששיעורים גבוהים מרתיעים מאמץ והשקעה. רוב הכלכלנים מסכימים על נקודה אחת: מערכת טובה חייבת להיות פשוטה מספיק כדי שאזרחים יבינו אותה.",
+      "מעט נושאים מחלקים דעות בחדות כמו מיסוי. יש הטוענים שמי שמרוויח יותר צריך לשלם חלק גדול יותר, כי הוא נהנה ביותר משירותים ציבוריים. אחרים אומרים ששיעורי מס גבוהים מרתיעים אנשים ממאמץ ומהשקעה. רוב הכלכלנים מסכימים על נקודה אחת: מערכת טובה חייבת להיות פשוטה מספיק כדי שאזרחים יבינו אותה.",
       [["taxation", "noun", "מערכת התשלום למדינה", "Taxation affects everyone.", "מיסוי"], ["investment", "noun", "כסף שמשקיעים כדי להרוויח", "Investment grew.", "השקעה"]],
       [["What do some argue?", "מה טוענים אחדים?", ["Higher earners should pay more", "Everyone pays equally", "Nobody should pay", "Only firms pay"], ["מי שמרוויח יותר ישלם יותר", "כולם משלמים שווה", "אף אחד לא ישלם", "רק חברות משלמות"], "כתוב 'earn more should pay a larger share'."], ["What must a good system be?", "מה מערכת טובה חייבת להיות?", ["Simple enough to understand", "Very complex", "Secret", "Short"], ["פשוטה מספיק כדי להבין", "מורכבת מאוד", "סודית", "קצרה"], "כתוב 'simple enough'."]],
     ),
@@ -73,7 +73,7 @@ export const MORE_READINGS31 = {
     ),
     R(
       "Why Public Libraries Matter (למה ספריות ציבוריות חשובות)",
-      "Public libraries offer far more than books. They provide free internet access, quiet places to study and classes for people learning a new skill. For those who cannot afford a computer or a private tutor, a library may be the only doorway to opportunity. When councils cut library budgets, the people hurt most are often those who most need help.",
+      "Public libraries offer far more than books. They provide free internet access, quiet places to study and classes for people learning a new skill. For those who cannot afford a computer or a private tutor, a library may be the only doorway to opportunity. When city councils cut library budgets, the people hurt most are often those who most need help.",
       "ספריות ציבוריות מציעות הרבה יותר מספרים. הן מספקות גישה לאינטרנט בחינם, מקומות שקטים ללימוד וקורסים לאנשים שלומדים מיומנות חדשה. למי שלא יכול להרשות לעצמו מחשב או מורה פרטי, ספרייה עשויה להיות הפתח היחיד להזדמנות. כשמועצות מקצצות בתקציבי ספריות, מי שנפגע יותר מכול הם לעיתים קרובות אלה שזקוקים לעזרה יותר מכול.",
       [["opportunity", "noun", "סיכוי לעשות משהו טוב", "It was a great opportunity.", "הזדמנות"], ["tutor", "noun", "מורה פרטי", "She has a math tutor.", "מורה פרטי"]],
       [["What do libraries provide besides books?", "מה ספריות מספקות מלבד ספרים?", ["Free internet and classes", "Food", "Cars", "Jobs"], ["אינטרנט בחינם וקורסים", "אוכל", "מכוניות", "עבודות"], "כתוב 'free internet access... classes'."], ["Who is hurt most by cuts?", "מי נפגע הכי הרבה מקיצוצים?", ["Those who most need help", "Rich people", "Teachers", "Councils"], ["מי שזקוק יותר לעזרה", "עשירים", "מורים", "מועצות"], "כתוב 'most need help'."]],
@@ -118,7 +118,7 @@ export const MORE_READINGS31 = {
       "Researchers who study communities find that crime falls and health improves in neighborhoods where residents know one another. Simple habits, such as greeting people in the street or lending a tool, build trust over time. When trouble arrives, such as a storm or a power outage, these small connections turn into practical help.",
       "חוקרים שחוקרים קהילות מוצאים שפשיעה יורדת ובריאות משתפרת בשכונות שבהן התושבים מכירים זה את זה. הרגלים פשוטים, כמו לומר שלום לאנשים ברחוב או להשאיל כלי, בונים אמון עם הזמן. כשמגיעה צרה, כמו סערה או הפסקת חשמל, הקשרים הקטנים האלה הופכים לעזרה מעשית.",
       [["crime", "noun", "מעשה אסור על פי החוק", "Crime is falling.", "פשיעה"], ["lending", "verb", "לתת לשימוש זמני", "He is lending me a book.", "משאיל"]],
-      [["What falls where residents know each other?", "מה יורד כשתושבים מכירים זה את זה?", ["Crime", "Rain", "Prices", "Noise"], ["פשיעה", "גשם", "מחירים", "רעש"], "כתוב 'crime falls'."], ["What do small connections become?", "למה הופכים הקשרים הקטנים?", ["Practical help", "Money", "Rules", "Jokes"], ["עזרה מעשית", "כסף", "חוקים", "בדיחות"], "כתוב 'practical help'."]],
+      [["What falls where residents know each other?", "מה יורד כשתושבים מכירים זה את זה?", ["Crime", "Rain", "Prices", "Noise"], ["פשיעה", "גשם", "מחירים", "רעש"], "כתוב 'crime falls'."], ["What do small connections become?", "למה הופכים הקשרים הקטנים?", ["Practical help", "Money", "Rules", "Jokes"], ["לעזרה מעשית", "לכסף", "לחוקים", "לבדיחות"], "כתוב 'practical help'."]],
     ),
     R(
       "The Debate over School Uniforms (הוויכוח על מדי בית ספר)",
@@ -146,7 +146,7 @@ export const MORE_READINGS31 = {
       "In many cultures, a firm handshake is a sign of trust and respect. Before written contracts became common, a handshake sealed an agreement, and breaking it could ruin a reputation. Today the gesture continues in business meetings, though customs differ: in some places people bow, and in others they prefer a gentle touch of the hand.",
       "בתרבויות רבות לחיצת יד איתנה היא סימן לאמון ולכבוד. לפני שחוזים כתובים נעשו נפוצים, לחיצת יד חתמה הסכם, והפרתו יכלה להרוס מוניטין. כיום המחווה נמשכת בפגישות עסקים, אף שמנהגים שונים: במקומות מסוימים מקדים בקידה, ובאחרים מעדיפים מגע עדין של היד.",
       [["sealed", "verb", "סגר סופית", "They sealed the deal.", "חתם"], ["reputation", "noun", "מה שאחרים חושבים עליך", "She has a good reputation.", "מוניטין"]],
-      [["What did a handshake do before contracts?", "מה עשתה לחיצת יד לפני חוזים?", ["Sealed an agreement", "Started a fight", "Showed anger", "Made a gift"], ["חתמה הסכם", "התחילה מריבה", "הראתה כעס", "עשתה מתנה"], "כתוב 'sealed an agreement'."], ["What is true of these customs today?", "מה המנהגים היום?", ["They differ", "They are the same", "They disappeared", "They are secret"], ["שונים", "זהים", "נעלמו", "סודיים"], "כתוב 'customs differ'."]],
+      [["What did a handshake do before contracts?", "מה עשתה לחיצת יד לפני חוזים?", ["Sealed an agreement", "Started a fight", "Showed anger", "Made a gift"], ["חתמה הסכם", "התחילה מריבה", "הראתה כעס", "עשתה מתנה"], "כתוב 'sealed an agreement'."], ["What is true of these customs today?", "מה נכון לגבי המנהגים האלה היום?", ["They differ", "They are the same", "They disappeared", "They are secret"], ["שונים", "זהים", "נעלמו", "סודיים"], "כתוב 'customs differ'."]],
     ),
   ],
 };
@@ -170,12 +170,12 @@ export const MORE_LISTENINGS31 = {
     ),
     L(
       "Our guest today is an economist who studies how cities change. She explains that when a new train line opens, nearby property prices usually rise within months. Shops and cafes follow, attracting even more residents. But there is a hidden cost: long-time inhabitants may no longer afford to live in the neighborhood they helped to build.",
-      "האורחת שלנו היום היא כלכלנית שחוקרת איך ערים משתנות. היא מסבירה שכשקו רכבת חדש נפתח, מחירי הנדל\"ן בסביבה עולים בדרך כלל תוך חודשים. חנויות ובתי קפה מגיעים אחריו, ומושכים עוד יותר תושבים. אבל יש עלות נסתרת: תושבים ותיקים עלולים לא להיות מסוגלים עוד להרשות לעצמם לגור בשכונה שעזרו לבנות.",
+      "האורחת שלנו היום היא כלכלנית שחוקרת איך ערים משתנות. היא מסבירה שכשקו רכבת חדש נפתח, מחירי הנדל\"ן בסביבה עולים בדרך כלל תוך חודשים. חנויות ובתי קפה מגיעים אחריו, ומושכים עוד יותר תושבים. אבל יש עלות נסתרת: ייתכן שתושבים ותיקים כבר לא יוכלו להרשות לעצמם לגור בשכונה שעזרו לבנות.",
       [["What happens when a train line opens?", "מה קורה כשקו רכבת נפתח?", ["Property prices rise", "Prices fall", "Shops close", "Streets empty"], ["מחירי נדל\"ן עולים", "מחירים יורדים", "חנויות נסגרות", "רחובות מתרוקנים"], "נאמר 'property prices usually rise'."], ["What is the hidden cost?", "מהי העלות הנסתרת?", ["Long-time residents may leave", "Trains are late", "Noise", "Pollution"], ["תושבים ותיקים עלולים לעזוב", "רכבות מאחרות", "רעש", "זיהום"], "נאמר 'no longer afford to live'."]],
     ),
     L(
       "Attention, shoppers. Our spring sale begins tomorrow at nine o'clock. Everything in the store will be reduced by at least twenty percent, and selected items by half. Customers who sign up for our card today will receive an extra discount on their first purchase. The store will open one hour early for card holders.",
-      "לתשומת לב הקונים. מבצע האביב שלנו מתחיל מחר בתשע. הכול בחנות יורד לפחות בעשרים אחוז, ופריטים נבחרים בחצי. לקוחות שיירשמו לכרטיס שלנו היום יקבלו הנחה נוספת על הקנייה הראשונה. החנות תיפתח שעה מוקדם יותר לבעלי כרטיס.",
+      "לתשומת לב הקונים. מבצע האביב שלנו מתחיל מחר בתשע. כל המוצרים בחנות יוזלו בעשרים אחוז לפחות, ופריטים נבחרים בחצי. לקוחות שיירשמו לכרטיס שלנו היום יקבלו הנחה נוספת על הקנייה הראשונה. החנות תיפתח שעה מוקדם יותר לבעלי כרטיס.",
       [["When does the sale begin?", "מתי המבצע מתחיל?", ["Tomorrow at nine", "Tonight", "Next week", "At noon"], ["מחר בתשע", "הלילה", "בשבוע הבא", "בצהריים"], "נאמר 'tomorrow at nine'."], ["What do card holders get?", "מה בעלי כרטיס מקבלים?", ["Early opening", "Free food", "A gift", "A car"], ["פתיחה מוקדמת", "אוכל חינם", "מתנה", "מכונית"], "נאמר 'open one hour early'."]],
     ),
     L(
@@ -211,7 +211,7 @@ export const MORE_LISTENINGS31 = {
     L(
       "I volunteer at a food bank every Saturday morning. We sort donated food, pack boxes and deliver them to families who cannot afford enough. What moves me is that many of the people we help once donated themselves. They tell me that one day they hope to give again, and I believe them.",
       "אני מתנדב בבנק מזון בכל שבת בבוקר. אנחנו ממיינים אוכל שנתרם, אורזים ארגזים ומעבירים אותם למשפחות שלא יכולות להרשות לעצמן מספיק. מה שמרגש אותי הוא שרבים מהאנשים שאנחנו עוזרים להם תרמו בעצמם פעם. הם אומרים לי שיום אחד הם מקווים לתת שוב, ואני מאמין להם.",
-      [["When does he volunteer?", "מתי הוא מתנדב?", ["Saturday morning", "Friday night", "Monday", "Sunday evening"], ["שבת בבוקר", "ליל שישי", "יום שני", "יום ראשון בערב"], "נאמר 'every Saturday morning'."], ["What moves him?", "מה מרגש אותו?", ["Some recipients once donated", "The weather", "The pay", "The boxes"], ["חלק מהמקבלים תרמו פעם", "מזג האוויר", "השכר", "הארגזים"], "נאמר 'once donated themselves'."]],
+      [["When does he volunteer?", "מתי הוא מתנדב?", ["Saturday morning", "Friday night", "Monday", "Sunday evening"], ["שבת בבוקר", "יום שישי בערב", "יום שני", "יום ראשון בערב"], "נאמר 'every Saturday morning'."], ["What moves him?", "מה מרגש אותו?", ["Some recipients once donated", "The weather", "The pay", "The boxes"], ["חלק מהמקבלים תרמו פעם", "מזג האוויר", "השכר", "הארגזים"], "נאמר 'once donated themselves'."]],
     ),
     L(
       "Today I want to explain the idea of supply and demand. When many people want something that is scarce, its price goes up. When there is plenty of it and few buyers, the price falls. This simple principle explains why umbrellas cost more in the rain, and why concert tickets can suddenly become so expensive.",

@@ -77,7 +77,7 @@ export const MORE_READINGS16 = {
     R(
       "A Broken Arm (יד שבורה)",
       "Last Tuesday I played soccer with my friends after school. I ran fast to get the ball, but I fell and hurt my arm. It was very painful. My dad took me to the hospital, and the doctor said my arm was broken. Now I have to wear a cast for six weeks. I can't play soccer, but my friends write funny notes on my cast.",
-      "ביום שלישי שעבר שיחקתי כדורגל עם החברים שלי אחרי בית הספר. רצתי מהר כדי להגיע לכדור, אבל נפלתי ונפגעתי ביד. זה כאב מאוד. אבא שלי לקח אותי לבית החולים, והרופא אמר שהיד שלי שבורה. עכשיו אני צריך להיות עם גבס שישה שבועות. אני לא יכול לשחק כדורגל, אבל החברים שלי כותבים פתקים מצחיקים על הגבס שלי.",
+      "ביום שלישי שעבר שיחקתי כדורגל עם החברים שלי אחרי בית הספר. רצתי מהר כדי להגיע לכדור, אבל נפלתי ונפגעתי ביד. זה כאב מאוד. אבא שלי לקח אותי לבית החולים, והרופא אמר שהיד שלי שבורה. עכשיו אני צריך להיות עם גבס שישה שבועות. אני לא יכול לשחק כדורגל, אבל החברים שלי כותבים דברים מצחיקים על הגבס שלי.",
       [
         g("cast", "noun", "כיסוי קשה שמחזיק יד או רגל שבורה", "I have to wear a cast for six weeks.", "גבס"),
         g("painful", "adjective", "שגורם לכאב", "My arm was very painful.", "כואב"),
@@ -845,7 +845,7 @@ export const MORE_READINGS16 = {
     ),
     R(
       "Looking After My Cousin (שומרת על בן הדוד שלי)",
-      "Last night my aunt and uncle went to a wedding, and I looked after my cousin. He is five. First we built a tall tower with blocks, and then I made him pasta for dinner. At eight he had a bath and went to bed. I read him two stories, and he fell asleep before the end of the second one. It was easier than I thought.",
+      "Last night my aunt and uncle went to a wedding, and I looked after my cousin. He is five. First we built a tall tower with blocks, and then I made him pasta for dinner. At eight he took a bath and went to bed. I read him two stories, and he fell asleep before the end of the second one. It was easier than I thought.",
       "אתמול בערב הדודה והדוד שלי הלכו לחתונה, ואני שמרתי על בן הדוד שלי. הוא בן חמש. קודם בנינו מגדל גבוה מקוביות, ואחר כך הכנתי לו פסטה לארוחת ערב. בשמונה הוא התרחץ ונכנס למיטה. קראתי לו שני סיפורים, והוא נרדם לפני הסוף של השני. זה היה יותר קל ממה שחשבתי.",
       [
         g("look after", "verb", "לשמור על מישהו", "I looked after my cousin.", "לשמור על"),
@@ -1506,8 +1506,8 @@ export const MORE_READINGS16 = {
     ),
     R(
       "The Second-Hand Shop (חנות יד שנייה)",
-      "There is a small second-hand shop near the town hall. People give it old clothes, toys and dishes, and the money from the shop helps sick children. Last week I found a wonderful wooden chess set there for only twenty shekels. My uncle and I play with it every Saturday. Next month I am going to give the shop some of my old games.",
-      "יש חנות יד שנייה קטנה ליד העירייה. אנשים נותנים לה בגדים ישנים, צעצועים וכלים, והכסף מהחנות עוזר לילדים חולים. בשבוע שעבר מצאתי שם ערכת שחמט מעץ נהדרת בעשרים שקלים בלבד. הדוד שלי ואני משחקים בה בכל שבת. בחודש הבא אני הולך לתת לחנות כמה מהמשחקים הישנים שלי.",
+      "There is a small second-hand shop near the town hall. People give it old clothes, toys and dishes, and the money from the shop helps sick children. Last year I found a wonderful wooden chess set there for only twenty shekels. My uncle and I play with it every Saturday. Next month I am going to give the shop some of my old games.",
+      "יש חנות יד שנייה קטנה ליד העירייה. אנשים נותנים לה בגדים ישנים, צעצועים וכלים, והכסף מהחנות עוזר לילדים חולים. בשנה שעברה מצאתי שם ערכת שחמט מעץ נהדרת בעשרים שקלים בלבד. הדוד שלי ואני משחקים בה בכל שבת. בחודש הבא אני הולך לתת לחנות כמה מהמשחקים הישנים שלי.",
       [
         g("second-hand", "adjective", "שהיה כבר של מישהו אחר", "I bought a second-hand bike.", "יד שנייה"),
         g("wooden", "adjective", "עשוי מעץ", "It is a wooden chess set.", "מעץ"),
@@ -2064,11 +2064,11 @@ export const MORE_LISTENINGS16 = {
       ],
     ),
     L(
-      "Today we are going to do a science lesson with water and salt. Before we start, put on your glasses and tie back long hair. Do not eat or drink anything in this room, not even water. Work with your partner and write everything you see in your notebook. At the end, please wash your hands and clean your table.",
+      "Today we are going to do a science lesson with water and salt. Before we start, put on your special glasses and tie back long hair. Do not eat or drink anything in this room, not even water. Work with your partner and write everything you see in your notebook. At the end, please wash your hands and clean your table.",
       "היום נעשה שיעור מדעים עם מים ומלח. לפני שמתחילים, הרכיבו את משקפי המגן ואספו שיער ארוך. אל תאכלו ואל תשתו כלום בחדר הזה, אפילו לא מים. עבדו עם השותף שלכם וכתבו במחברת את כל מה שאתם רואים. בסוף, בבקשה שטפו ידיים ונקו את השולחן.",
       [
-        q("What must the students put on?", "מה התלמידים צריכים לשים על עצמם?", ["Glasses","Hats","Coats","Shoes"], ["משקפיים","כובעים","מעילים","נעליים"], 0, "נאמר 'put on your glasses'."),
-        q("What should they do at the end?", "מה הם צריכים לעשות בסוף?", ["Wash their hands and clean the table","Drink some water","Take the salt home","Go to the break"], ["לשטוף ידיים ולנקות את השולחן","לשתות מים","לקחת את המלח הביתה","לצאת להפסקה"], 0, "נאמר 'wash your hands and clean your table'."),
+        q("What must the students put on?", "מה התלמידים צריכים לשים על עצמם?", ["Special glasses","Hats","Coats","Shoes"], ["משקפי מגן","כובעים","מעילים","נעליים"], 0, "נאמר 'put on your special glasses'."),
+        q("What should they do at the end?", "מה הם צריכים לעשות בסוף?", ["Wash their hands and clean the table","Drink some water","Take the salt home","Go outside"], ["לשטוף ידיים ולנקות את השולחן","לשתות מים","לקחת את המלח הביתה","לצאת להפסקה"], 0, "נאמר 'wash your hands and clean your table'."),
       ],
     ),
     L(
@@ -2233,7 +2233,7 @@ export const MORE_LISTENINGS16 = {
     ),
     L(
       "Good morning. One ticket to Haifa, please. — One way or round trip? — Round trip, please. I am coming back this evening. — That is forty shekels. The next train leaves in fifteen minutes from platform one. — Do I need to change trains? — No, it goes straight to Haifa. — Great, thank you.",
-      "בוקר טוב. כרטיס אחד לחיפה, בבקשה. — לכיוון אחד או הלוך ושוב? — הלוך ושוב, בבקשה. אני חוזר הערב. — זה ארבעים שקלים. הרכבת הבאה יוצאת בעוד חמש עשרה דקות מרציף אחד. — אני צריך להחליף רכבת? — לא, היא נוסעת ישר לחיפה. — מצוין, תודה.",
+      "בוקר טוב. כרטיס אחד לחיפה, בבקשה. — לכיוון אחד או הלוך ושוב? — הלוך ושוב, בבקשה. אני חוזר הערב. — זה ארבעים שקלים. הרכבת הבאה יוצאת בעוד חמש עשרה דקות מרציף אחת. — אני צריך להחליף רכבת? — לא, היא נוסעת ישר לחיפה. — מצוין, תודה.",
       [
         q("Why does the man want a round-trip ticket?", "למה האיש רוצה כרטיס הלוך ושוב?", ["He is coming back this evening","It is cheaper","His friend asked him","He is going to the airport"], ["הוא חוזר הערב","זה זול יותר","החבר שלו ביקש","הוא נוסע לשדה התעופה"], 0, "שומעים 'I am coming back this evening'."),
         q("Does he need to change trains?", "האם הוא צריך להחליף רכבת?", ["No, the train goes straight to Haifa","Yes, once","Yes, two times","Only on the way back"], ["לא, הרכבת נוסעת ישר לחיפה","כן, פעם אחת","כן, פעמיים","רק בדרך חזרה"], 0, "שומעים 'No, it goes straight to Haifa'."),
@@ -2448,10 +2448,10 @@ export const MORE_LISTENINGS16 = {
       ],
     ),
     L(
-      "Hello, this is the school nurse. Your daughter hurt her knee in the playground during the break. Don't worry, it isn't serious, and she is fine now. I cleaned it and put a small bandage on it. She wants to stay at school, but please look at her knee this evening. If you have questions, call the school office.",
+      "Hello, this is the school nurse. Your daughter hurt her knee on the playground during the break. Don't worry, it isn't serious, and she is fine now. I cleaned it and put a small bandage on it. She wants to stay at school, but please look at her knee this evening. If you have questions, call the school office.",
       "שלום, כאן האחות של בית הספר. הבת שלכם נפגעה בברך במגרש המשחקים בהפסקה. אל תדאגו, זה לא רציני, והיא בסדר עכשיו. ניקיתי את הפצע ושמתי עליו פלסטר קטן. היא רוצה להישאר בבית הספר, אבל בבקשה תסתכלו על הברך שלה הערב. אם יש לכם שאלות, התקשרו למזכירות.",
       [
-        q("What happened to the girl?", "מה קרה לילדה?", ["She hurt her knee in the playground","She felt sick in class","She lost her bag","She missed the bus"], ["היא נפגעה בברך במגרש המשחקים","היא הרגישה רע בשיעור","היא איבדה את התיק","היא פספסה את האוטובוס"], 0, "נאמר 'Your daughter hurt her knee in the playground'."),
+        q("What happened to the girl?", "מה קרה לילדה?", ["She hurt her knee on the playground","She felt sick in class","She lost her bag","She missed the bus"], ["היא נפגעה בברך במגרש המשחקים","היא הרגישה רע בשיעור","היא איבדה את התיק","היא פספסה את האוטובוס"], 0, "נאמר 'Your daughter hurt her knee on the playground'."),
         q("What should the parent do this evening?", "מה ההורה צריך לעשות הערב?", ["Look at the girl's knee","Come to the school","Buy new shoes","Call the teacher"], ["להסתכל על הברך של הילדה","לבוא לבית הספר","לקנות נעליים חדשות","להתקשר למורה"], 0, "נאמר 'please look at her knee this evening'."),
       ],
     ),
@@ -2595,7 +2595,7 @@ export const MORE_LISTENINGS16 = {
       "Girl: Excuse me, can I give you my work on Monday and not today? Teacher: Why? What happened? Girl: My computer broke yesterday, and I lost half of my work. Teacher: Oh, I'm sorry. Okay, you can bring it on Monday. But next time, please keep your work in two places. Girl: Thank you, I will!",
       "ילדה: סליחה, אפשר לתת לך את העבודה שלי ביום שני ולא היום? מורה: למה? מה קרה? ילדה: המחשב שלי התקלקל אתמול, ואיבדתי חצי מהעבודה. מורה: אוי, אני מצטערת. בסדר, את יכולה להביא אותה ביום שני. אבל בפעם הבאה, בבקשה שמרי את העבודה בשני מקומות. ילדה: תודה, אני אעשה את זה!",
       [
-        q("Why is the girl's work late?", "למה הילדה מגישה את העבודה באיחור?", ["Her computer broke","She was ill","She forgot about it","Her dog ate it"], ["המחשב שלה התקלקל","היא הייתה חולה","היא שכחה ממנה","הכלב שלה אכל אותה"], 0, "נאמר 'My computer broke yesterday'."),
+        q("Why is the girl's work late?", "למה הילדה מגישה את העבודה באיחור?", ["Her computer broke","She was sick","She forgot about it","Her dog ate it"], ["המחשב שלה התקלקל","היא הייתה חולה","היא שכחה ממנה","הכלב שלה אכל אותה"], 0, "נאמר 'My computer broke yesterday'."),
         q("What does the teacher tell her to do next time?", "מה המורה אומרת לה לעשות בפעם הבאה?", ["Keep her work in two places","Start a month earlier","Write by hand","Ask a friend for help"], ["לשמור את העבודה בשני מקומות","להתחיל חודש מוקדם יותר","לכתוב בכתב יד","לבקש עזרה מחבר"], 0, "נאמר 'please keep your work in two places'."),
       ],
     ),
@@ -2785,7 +2785,7 @@ export const MORE_LISTENINGS16 = {
     ),
     L(
       "Okay, class, it's raining hard, so today we are not going outside for the break. You can stay in the classroom and play quiet games, read or draw. Please don't run in the halls, because the floors are wet. The art room is open too, if you want to paint. When the bell rings, please go back to your seats.",
-      "טוב, כיתה, יורד גשם חזק, אז היום אנחנו לא יוצאים החוצה להפסקה. אפשר להישאר בכיתה ולשחק משחקים שקטים, לקרוא או לצייר. בבקשה אל תרוצו במסדרונות, כי הרצפות רטובות. גם חדר האמנות פתוח, אם אתם רוצים לצייר בצבעים. כשהפעמון מצלצל, בבקשה חזרו למקומות שלכם.",
+      "טוב, כיתה, יורד גשם חזק, אז היום אנחנו לא יוצאים החוצה להפסקה. אפשר להישאר בכיתה ולשחק משחקים שקטים, לקרוא או לצייר. בבקשה אל תרוצו במסדרונות, כי הרצפות רטובות. גם חדר האמנות פתוח, אם אתם רוצים לצייר בצבעים. כשהפעמון יצלצל, בבקשה חזרו למקומות שלכם.",
       [
         q("Why are the children not going outside?", "למה הילדים לא יוצאים החוצה?", ["It's raining hard","It's too hot","There is a test","The teacher is sick"], ["יורד גשם חזק","חם מדי","יש מבחן","המורה חולה"], 0, "נאמר 'it's raining hard, so today we are not going outside'."),
         q("Why must they not run in the halls?", "למה אסור לרוץ במסדרונות?", ["The floors are wet","The teachers are working","The art room is closed","It is too dark"], ["הרצפות רטובות","המורים עובדים","חדר האמנות סגור","חשוך מדי"], 0, "נאמר 'don't run in the halls, because the floors are wet'."),

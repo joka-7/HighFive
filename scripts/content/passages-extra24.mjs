@@ -94,8 +94,8 @@ export const MORE_READINGS24 = {
       [["What did the school remove?", "מה בית הספר ביטל?", ["Homework", "Lunch", "Tests", "Teachers"], ["שיעורי בית", "ארוחת צהריים", "מבחנים", "מורים"], "כתוב 'remove homework'."], ["What happened to test results?", "מה קרה לתוצאות המבחנים?", ["They stayed almost the same", "They fell a lot", "They rose a lot", "They disappeared"], ["הן נשארו כמעט זהות", "הן ירדו הרבה", "הן עלו הרבה", "הן נעלמו"], "כתוב 'almost the same'."]],
     ),
     R(
-      "Water Is Not Endless (מים הם לא אינסופיים)",
-      "In many parts of the world, rivers are drying up while cities continue to grow. Farmers need water for crops, factories need it for production and families need it for drinking. Experts say that wasting even a small amount adds up. Fixing a leaky faucet, for example, can save thousands of liters a year.",
+      "Water Is Not Endless (המים אינם אינסופיים)",
+      "In many parts of the world, rivers are drying up while cities continue to grow. Farmers need water for crops, factories need it for production and families need it for drinking. Experts say that wasting even a small amount adds up. Fixing a leaking faucet, for example, can save thousands of liters a year.",
       "בחלקים רבים של העולם נהרות מתייבשים בזמן שערים ממשיכות לגדול. חקלאים צריכים מים ליבולים, מפעלים צריכים אותם לייצור ומשפחות צריכות אותם לשתייה. מומחים אומרים שבזבוז אפילו של כמות קטנה מצטבר. תיקון ברז מטפטף, למשל, יכול לחסוך אלפי ליטרים בשנה.",
       [["crop", "noun", "צמחים שמגדלים בשדה", "The farmer sold his crops.", "יבול"], ["leak", "verb", "לאבד נוזל דרך חור", "The roof leaks when it rains.", "לדלוף"]],
       [["What is happening to rivers?", "מה קורה לנהרות?", ["They are drying up", "They are growing", "They are freezing", "They are moving"], ["הם מתייבשים", "הם גדלים", "הם קופאים", "הם זזים"], "כתוב 'rivers are drying up'."], ["What can fixing a faucet do?", "מה תיקון ברז יכול לעשות?", ["Save thousands of liters", "Make water hot", "Stop rain", "Clean the river"], ["לחסוך אלפי ליטרים", "לחמם מים", "לעצור גשם", "לנקות את הנהר"], "כתוב 'save thousands of liters'."]],
@@ -117,7 +117,7 @@ export const MORE_READINGS24 = {
     R(
       "When the Power Went Out (כשהחשמל נפל)",
       "Last winter, our neighborhood lost power for two days. At first, we were annoyed, but by the evening, neighbors were sitting outside with candles, sharing soup and stories. Children played games that did not need a screen. When the power came back, nobody turned the lights on immediately. We enjoyed another quiet hour together.",
-      "בחורף האחרון השכונה שלנו נשארה בלי חשמל יומיים. בהתחלה היינו מעוצבנים, אבל עד הערב השכנים ישבו בחוץ עם נרות, חלקו מרק וסיפורים. ילדים שיחקו משחקים שלא דרשו מסך. כשהחשמל חזר, אף אחד לא הדליק את האורות מיד. נהנינו משעה שקטה נוספת יחד.",
+      "בחורף האחרון השכונה שלנו נשארה בלי חשמל יומיים. בהתחלה היינו מעוצבנים, אבל כשהגיע הערב השכנים כבר ישבו בחוץ עם נרות, חלקו מרק וסיפורים. ילדים שיחקו משחקים שלא דרשו מסך. כשהחשמל חזר, אף אחד לא הדליק את האורות מיד. נהנינו משעה שקטה נוספת יחד.",
       [["neighborhood", "noun", "האזור שבו גרים", "Our neighborhood is quiet.", "שכונה"], ["annoyed", "adjective", "קצת כועס", "He was annoyed by the noise.", "מעוצבן"]],
       [["How long was there no power?", "כמה זמן לא היה חשמל?", ["Two days", "Two hours", "A week", "Ten minutes"], ["יומיים", "שעתיים", "שבוע", "עשר דקות"], "כתוב 'for two days'."], ["What did neighbors do in the evening?", "מה השכנים עשו בערב?", ["Sat outside and shared soup", "Went to bed", "Watched television", "Complained"], ["ישבו בחוץ וחלקו מרק", "הלכו לישון", "צפו בטלוויזיה", "התלוננו"], "כתוב 'sharing soup and stories'."]],
     ),
@@ -166,7 +166,7 @@ export const MORE_READINGS24 = {
     R(
       "A Village Goes Solar (כפר עובר לאנרגיית שמש)",
       "A small mountain village used to depend on an old generator that was loud, dirty and often broken. Five years ago, the villagers installed solar panels on their roofs. Now they have clean electricity during the day and enough stored power for the evening. The mayor says the system paid for itself in only four years.",
-      "כפר הררי קטן נהג להסתמך על גנרטור ישן שהיה רועש, מלוכלך ולעיתים קרובות מקולקל. לפני חמש שנים תושבי הכפר התקינו פאנלים סולאריים על הגגות. עכשיו יש להם חשמל נקי במהלך היום ומספיק כוח אגור לערב. ראש הכפר אומר שהמערכת החזירה את עצמה תוך ארבע שנים בלבד.",
+      "כפר הררי קטן נהג להסתמך על גנרטור ישן שהיה רועש, מלוכלך ולעיתים קרובות מקולקל. לפני חמש שנים תושבי הכפר התקינו פאנלים סולאריים על הגגות. עכשיו יש להם חשמל נקי במהלך היום ומספיק אנרגיה אגורה לערב. ראש הכפר אומר שהמערכת החזירה את עצמה תוך ארבע שנים בלבד.",
       [["generator", "noun", "מכונה שמייצרת חשמל", "The generator started to work.", "גנרטור"], ["install", "verb", "להרכיב ולחבר", "They installed a new heater.", "להתקין"]],
       [["What did the village use before?", "במה הכפר השתמש קודם?", ["An old generator", "Candles", "Batteries", "Gas lamps"], ["גנרטור ישן", "נרות", "סוללות", "מנורות גז"], "כתוב 'an old generator'."], ["How fast did the system pay for itself?", "תוך כמה זמן המערכת החזירה את עצמה?", ["Four years", "One month", "Forty years", "Never"], ["ארבע שנים", "חודש", "ארבעים שנה", "אף פעם"], "כתוב 'only four years'."]],
     ),
@@ -194,7 +194,7 @@ export const MORE_READINGS24 = {
     R(
       "Learning to Swim as an Adult (לומדים לשחות כמבוגרים)",
       "At forty-five, Ruth decided to face her lifelong fear of water. The first lessons were embarrassing, because she shared a pool with seven-year-old children. But the teacher was kind, and in three months she swam her first full length. She says that the best part was not the swimming but the feeling of proving to herself that fear can be beaten.",
-      "בגיל ארבעים וחמש רות החליטה להתמודד עם הפחד שלה מהמים שליווה אותה כל חייה. השיעורים הראשונים היו מביכים, כי היא חלקה בריכה עם ילדים בני שבע. אבל המורה הייתה אדיבה, ובתוך שלושה חודשים היא שחתה את האורך המלא הראשון שלה. היא אומרת שהחלק הטוב ביותר לא היה השחייה אלא ההרגשה שהיא מוכיחה לעצמה שאפשר לנצח פחד.",
+      "בגיל ארבעים וחמש רות החליטה להתמודד עם הפחד שלה מהמים שליווה אותה כל חייה. השיעורים הראשונים היו מביכים, כי היא חלקה בריכה עם ילדים בני שבע. אבל המורה הייתה אדיבה, ובתוך שלושה חודשים היא שחתה לראשונה בריכה שלמה. היא אומרת שהחלק הטוב ביותר לא היה השחייה אלא ההרגשה שהיא מוכיחה לעצמה שאפשר לנצח פחד.",
       [["prove", "verb", "להראות שמשהו נכון", "He proved he was right.", "להוכיח"], ["beat", "verb", "להתגבר על משהו או על מישהו", "She beat her fear.", "לנצח"]],
       [["How old was Ruth?", "בת כמה הייתה רות?", ["Forty-five", "Seven", "Sixty", "Twenty"], ["ארבעים וחמש", "שבע", "שישים", "עשרים"], "כתוב 'At forty-five'."], ["What was the best part?", "מהו החלק הטוב ביותר?", ["Proving fear can be beaten", "The water", "The teacher", "The pool"], ["להוכיח שאפשר לנצח פחד", "המים", "המורה", "הבריכה"], "כתוב 'fear can be beaten'."]],
     ),
@@ -226,7 +226,7 @@ export const MORE_LISTENINGS24 = {
     L(
       "When I had a fever last week, my grandmother made me a drink with honey, lemon and ginger. I did not believe it would help, but I felt better the next morning. The doctor told me later that rest and water were probably the real medicine. Still, I will always remember the drink.",
       "כשהיה לי חום בשבוע שעבר, סבתא שלי הכינה לי משקה עם דבש, לימון וג׳ינג׳ר. לא האמנתי שזה יעזור, אבל הרגשתי טוב יותר למחרת בבוקר. הרופא אמר לי אחר כך שמנוחה ומים היו כנראה התרופה האמיתית. ובכל זאת, אזכור את המשקה תמיד.",
-      [["What did the grandmother make?", "מה סבתא הכינה?", ["A drink with honey and lemon", "A soup", "A cake", "A salad"], ["משקה עם דבש ולימון", "מרק", "עוגה", "סלט"], "נאמר 'honey, lemon and ginger'."], ["What was the real medicine, probably?", "מהי התרופה האמיתית, כנראה?", ["Rest and water", "The honey", "A pill", "Cold air"], ["מנוחה ומים", "הדבש", "גלולה", "אוויר קר"], "נאמר 'rest and water'."]],
+      [["What did the grandmother make?", "מה סבתא הכינה?", ["A drink with honey and lemon", "A soup", "A cake", "A salad"], ["משקה עם דבש ולימון", "מרק", "עוגה", "סלט"], "נאמר 'honey, lemon and ginger'."], ["What was the real medicine, probably?", "מה הייתה התרופה האמיתית, כנראה?", ["Rest and water", "The honey", "A pill", "Cold air"], ["מנוחה ומים", "הדבש", "גלולה", "אוויר קר"], "נאמר 'rest and water'."]],
     ),
     L(
       "Welcome to the botanical garden. Please stay on the paths and do not pick the flowers. The greenhouse on your left contains plants from the rain forest, so it is warm and wet inside. The cafe near the exit serves hot drinks, and the shop sells seeds that you can plant at home.",
@@ -290,7 +290,7 @@ export const MORE_LISTENINGS24 = {
     ),
     L(
       "To reduce waste, many schools now ask children to bring lunch in reusable boxes instead of plastic bags. At first, the parents complained about the extra washing. But after a few weeks, they noticed that their children were eating more of their food, because the boxes kept it fresh.",
-      "כדי להפחית פסולת, בתי ספר רבים מבקשים עכשיו מילדים להביא ארוחה בקופסאות רב פעמיות במקום שקיות פלסטיק. בהתחלה הורים התלוננו על השטיפה הנוספת. אבל אחרי כמה שבועות הם שמו לב שילדיהם אוכלים יותר מהאוכל, כי הקופסאות שמרו אותו טרי.",
+      "כדי להפחית פסולת, בתי ספר רבים מבקשים עכשיו מילדים להביא ארוחת צהריים בקופסאות רב פעמיות במקום שקיות פלסטיק. בהתחלה הורים התלוננו על השטיפה הנוספת. אבל אחרי כמה שבועות הם שמו לב שילדיהם אוכלים חלק גדול יותר מהאוכל שלהם, כי הקופסאות שמרו אותו טרי.",
       [["What do schools ask children to bring?", "מה בתי הספר מבקשים מהילדים להביא?", ["Reusable lunch boxes", "More money", "Plastic bags", "Hot meals"], ["קופסאות ארוחה רב פעמיות", "יותר כסף", "שקיות פלסטיק", "ארוחות חמות"], "נאמר 'reusable boxes'."], ["What did parents notice later?", "למה שמו ההורים לב אחר כך?", ["Children ate more food", "Children ate less", "The boxes broke", "The lunches cost more"], ["הילדים אכלו יותר", "הילדים אכלו פחות", "הקופסאות נשברו", "הארוחות עלו יותר"], "נאמר 'eating more of their food'."]],
     ),
     L(
@@ -299,9 +299,9 @@ export const MORE_LISTENINGS24 = {
       [["How did farmers predict weather?", "איך חקלאים חזו מזג אוויר?", ["By looking at the sky", "By computers", "By newspapers", "By radio"], ["על ידי התבוננות בשמיים", "בעזרת מחשבים", "בעזרת עיתונים", "בעזרת רדיו"], "נאמר 'looking at the sky'."], ["What does a red evening sky mean?", "מה פירוש שמיים אדומים בערב?", ["Good weather tomorrow", "Rain", "Snow", "Storm"], ["מזג אוויר טוב מחר", "גשם", "שלג", "סערה"], "נאמר 'good weather tomorrow'."]],
     ),
     L(
-      "Doctors recommend that adults have a checkup once a year, even if they feel completely fine. Many serious problems have no symptoms at the beginning, and finding them early makes treatment much easier. The test takes about an hour, and in most cases, it costs nothing.",
+      "Doctors recommend that adults have a checkup once a year, even if they feel completely fine. Many serious problems have no symptoms at the beginning, and finding them early makes treatment much easier. The checkup takes about an hour, and in most cases, it costs nothing.",
       "רופאים ממליצים שמבוגרים יעברו בדיקה רפואית פעם בשנה, גם אם הם מרגישים טוב לגמרי. לבעיות רציניות רבות אין תסמינים בהתחלה, וגילוי מוקדם שלהן מקל מאוד על הטיפול. הבדיקה לוקחת כשעה, ובמרבית המקרים היא לא עולה כלום.",
-      [["How often should adults have a check?", "באיזו תדירות מבוגרים צריכים בדיקה?", ["Once a year", "Every day", "Every ten years", "Never"], ["פעם בשנה", "כל יום", "כל עשר שנים", "אף פעם"], "נאמר 'once a year'."], ["Why is early finding good?", "למה גילוי מוקדם טוב?", ["Treatment is easier", "It is cheaper to travel", "It is faster", "It is free"], ["הטיפול קל יותר", "זול יותר לנסוע", "מהיר יותר", "חינם"], "נאמר 'makes treatment much easier'."]],
+      [["How often should adults have a checkup?", "באיזו תדירות מבוגרים צריכים בדיקה?", ["Once a year", "Every day", "Every ten years", "Never"], ["פעם בשנה", "כל יום", "כל עשר שנים", "אף פעם"], "נאמר 'once a year'."], ["Why is it good to find problems early?", "למה גילוי מוקדם טוב?", ["Treatment is easier", "It is cheaper to travel", "It is faster", "It is free"], ["הטיפול קל יותר", "זול יותר לנסוע", "מהיר יותר", "חינם"], "נאמר 'makes treatment much easier'."]],
     ),
     L(
       "I do not own a car, and I do not miss it. I walk to work, take the train for longer trips and rent a car for vacations. My monthly costs are much lower, and I have lost five kilos without trying. My only complaint is that I cannot carry a large sofa home.",

@@ -187,7 +187,7 @@ export const MORE_READINGS10 = {
     R(
       "Apples and Honey (תפוחים ודבש)",
       "It is the new year. On the table there is a plate with apples and honey. My grandfather says, \"Have a sweet year!\" I take a piece of apple and put it in the honey.",
-      "זה ראש השנה. על השולחן יש צלחת עם תפוחים ודבש. סבא שלי אומר: \"שתהיה שנה מתוקה!\" אני לוקח חתיכת תפוח ושם אותה בדבש.",
+      "היום ראש השנה. על השולחן יש צלחת עם תפוחים ודבש. סבא שלי אומר: \"שתהיה שנה מתוקה!\" אני לוקח חתיכת תפוח ושם אותה בדבש.",
       [
         g("honey", "noun", "נוזל מתוק שדבורים מכינות", "I like honey.", "דבש"),
         g("piece", "noun", "חלק קטן מדבר גדול", "I take a piece of cake.", "חתיכה"),
@@ -233,7 +233,7 @@ export const MORE_READINGS10 = {
       [
         g("bike", "noun", "כלי רכב עם שני גלגלים", "My bike is new.", "אופניים"),
         g("fast", "adjective", "לא איטי", "The bike is fast.", "מהיר"),
-        g("light", "noun", "אור, כמו הרמזור באדום", "Stop at the red light.", "אור"),
+        g("light", "noun", "אור ברחוב שאומר מתי לעצור", "Stop at the red light.", "רמזור"),
       ],
       [
         q("What color is the bike?", "באיזה צבע האופניים?", ["Red", "Green", "Blue", "Black"], ["אדום", "ירוק", "כחול", "שחור"], 1, "כתוב 'It is green'."),
@@ -738,8 +738,8 @@ export const MORE_LISTENINGS10 = {
       ],
     ),
     L(
-      "Hello. Two tickets for the movie at six o'clock, please. Yes, they are ten dollars. The movie starts at six and ends at eight. Here are your tickets. Have fun!",
-      "שלום. שני כרטיסים לסרט בשש, בבקשה. כן, הם עולים עשרה דולרים. הסרט מתחיל בשש ונגמר בשמונה. הנה הכרטיסים שלכם. תיהנו!",
+      "Hello. Two tickets for the movie at six o'clock? Yes, they are ten dollars. The movie starts at six and ends at eight. Here are your tickets. Have fun!",
+      "שלום. שני כרטיסים לסרט בשש? כן, הם עולים עשרה דולרים. הסרט מתחיל בשש ונגמר בשמונה. הנה הכרטיסים שלכם. תיהנו!",
       [
         q("How many tickets does the person buy?", "כמה כרטיסים האדם קונה?", ["One", "Two", "Three", "Four"], ["אחד", "שניים", "שלושה", "ארבעה"], 1, "נאמר 'Two tickets'."),
         q("When does the movie start?", "מתי הסרט מתחיל?", ["At six", "At eight", "At ten", "At four"], ["בשש", "בשמונה", "בעשר", "בארבע"], 0, "נאמר 'starts at six'."),
@@ -773,8 +773,8 @@ export const MORE_LISTENINGS10 = {
       "Hello, everyone. The bus to Paris leaves at half past ten. Please go to door five now. Have your tickets with you. Thank you.",
       "שלום לכולם. האוטובוס לפריז יוצא בעשר וחצי. בבקשה לכו עכשיו אל דלת חמש. החזיקו את הכרטיסים ביד. תודה.",
       [
-        q("Where is the bus going?", "לאן המטוס טס?", ["To London", "To Paris", "To a farm", "To the sea"], ["ללונדון", "לפריז", "לחווה", "לים"], 1, "נאמר 'The bus to Paris'."),
-        q("Which door must people go to?", "לאיזה שער האנשים צריכים ללכת?", ["Door two", "Door five", "Door ten", "Door six"], ["דלת שתיים", "דלת חמש", "דלת עשר", "דלת שש"], 1, "נאמר 'go to door five'."),
+        q("Where is the bus going?", "לאן האוטובוס נוסע?", ["To London", "To Paris", "To a farm", "To the sea"], ["ללונדון", "לפריז", "לחווה", "לים"], 1, "נאמר 'The bus to Paris'."),
+        q("Which door must people go to?", "לאיזו דלת האנשים צריכים ללכת?", ["Door two", "Door five", "Door ten", "Door six"], ["דלת שתיים", "דלת חמש", "דלת עשר", "דלת שש"], 1, "נאמר 'go to door five'."),
       ],
     ),
     L(
@@ -1037,7 +1037,7 @@ export const MORE_LISTENINGS10 = {
       "My favorite subject is science. We learn about the sun and the moon. Our teacher shows us a big picture of the sky. I want to be a scientist.",
       "המקצוע האהוב עליי הוא מדעים. אנחנו לומדים על השמש ועל הירח. המורה שלנו מראה לנו תמונה גדולה של השמיים. אני רוצה להיות מדען.",
       [
-        q("What is the favorite subject?", "מהו המקצוע האהוב?", ["Science", "Math", "Music", "Sports"], ["מדעים", "חשבון", "מוזיקה", "ספורט"], 0, "נאמר 'My favorite subject is science'."),
+        q("What is the speaker's favorite subject?", "מהו המקצוע האהוב על הדובר?", ["Science", "Math", "Music", "Sports"], ["מדעים", "חשבון", "מוזיקה", "ספורט"], 0, "נאמר 'My favorite subject is science'."),
         q("What do they learn about?", "על מה הם לומדים?", ["The sun and the moon", "Animals and trees", "Food and water", "Cars and trains"], ["על השמש והירח", "על חיות ועצים", "על אוכל ומים", "על מכוניות ורכבות"], 0, "נאמר 'about the sun and the moon'."),
       ],
     ),
@@ -1115,7 +1115,7 @@ export const MORE_LISTENINGS10 = {
     ),
     L(
       "Welcome on board. Please sit down and put on your seat belt. The trip is two hours. Drinks are coming soon. Please do not stand up now.",
-      "ברוכים הבאים למטוס. בבקשה שבו וחגרו חגורת בטיחות. הטיסה היא שעתיים. משקאות יגיעו בקרוב. בבקשה אל תעמדו עכשיו.",
+      "ברוכים הבאים למטוס. בבקשה שבו וחגרו חגורת בטיחות. הטיסה נמשכת שעתיים. משקאות יגיעו בקרוב. בבקשה אל תעמדו עכשיו.",
       [
         q("How long is the trip?", "כמה זמן הטיסה?", ["Two hours", "One hour", "Ten hours", "Ten minutes"], ["שעתיים", "שעה", "עשר שעות", "עשר דקות"], 0, "נאמר 'The trip is two hours'."),
         q("What must the people put on?", "מה האנשים צריכים לחגור?", ["Their seat belt", "Their coat", "Their hat", "Their shoes"], ["את חגורת הבטיחות", "את המעיל", "את הכובע", "את הנעליים"], 0, "נאמר 'put on your seat belt'."),

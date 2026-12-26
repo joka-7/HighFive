@@ -218,7 +218,7 @@ export const MORE_LISTENINGS8 = {
     L("Hello! It is time for music. Please take a drum or a bell. We will sing a happy song together. Are you ready?",
       "שלום! הגיע הזמן למוזיקה. בבקשה קחו תוף או פעמון. נשיר יחד שיר שמח. אתם מוכנים?",
       [
-        q("What is it time for?", "מה עושים עכשיו?", ["Lunch time", "Music time", "Bed time", "Story time"], ["זמן ארוחת צהריים", "זמן מוזיקה", "זמן שינה", "זמן סיפור"], 1, "'it is time for music'."),
+        q("What is it time for?", "מה עושים עכשיו?", ["Lunch", "Music", "Bed", "A story"], ["ארוחת צהריים", "מוזיקה", "שינה", "סיפור"], 1, "'it is time for music'."),
         q("What can the children take?", "מה הילדים יכולים לקחת?", ["A book", "A drum or a bell", "A ball", "A pen"], ["ספר", "תוף או פעמון", "כדור", "עט"], 1, "'take a drum or a bell'."),
       ]),
     L("This is the train to the zoo. The doors are closing now. Please keep your ticket. We arrive in ten minutes.",

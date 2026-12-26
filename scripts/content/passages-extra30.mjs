@@ -74,7 +74,7 @@ export const MORE_READINGS30 = {
     R(
       "The Mystery of Left-Handedness (תעלומת השמאליות)",
       "About one person in ten is left-handed, a proportion that has stayed remarkably stable across history. Scientists have found no single cause. Genes appear to play a part, but identical twins sometimes differ in handedness. The puzzle suggests that many small influences, before and after birth, work together.",
-      "בערך אחד מכל עשרה אנשים הוא שמאלי, יחס שנשאר יציב להפליא לאורך ההיסטוריה. מדענים לא מצאו סיבה אחת. נראה שלגנים יש חלק, אבל תאומים זהים לפעמים שונים באיזו יד הם משתמשים. התעלומה מרמזת שהשפעות קטנות רבות, לפני הלידה ואחריה, פועלות יחד.",
+      "בערך אחד מכל עשרה אנשים הוא שמאלי, יחס שנשאר יציב להפליא לאורך ההיסטוריה. מדענים לא מצאו סיבה אחת. נראה שלגנים יש חלק, אבל תאומים זהים נבדלים לפעמים ביד הדומיננטית שלהם. התעלומה מרמזת שהשפעות קטנות רבות, לפני הלידה ואחריה, פועלות יחד.",
       [["proportion", "noun", "החלק מתוך השלם", "A large proportion agreed.", "יחס"], ["remarkably", "adverb", "באופן יוצא דופן", "She was remarkably calm.", "להפליא"]],
       [["How common is left-handedness?", "כמה נפוצה שמאליות?", ["About one in ten", "Half", "Almost none", "Nine in ten"], ["בערך אחד מעשרה", "חצי", "כמעט אין", "תשעה מעשרה"], "כתוב 'one person in ten'."], ["What do scientists suggest?", "מה מדענים משערים?", ["Many small influences work together", "One gene decides", "It is a choice", "It is a disease"], ["השפעות קטנות רבות פועלות יחד", "גן אחד מחליט", "זו בחירה", "זו מחלה"], "כתוב 'many small influences'."]],
     ),
@@ -97,7 +97,7 @@ export const MORE_READINGS30 = {
       "Designers often claim that colors affect how we feel: blue is calming, red is exciting, yellow is cheerful. The evidence is mixed. Laboratory tests show small effects, but they vary between cultures and depend heavily on context. A red dress means something different at a wedding than at a funeral.",
       "מעצבים טוענים לעיתים קרובות שצבעים משפיעים על איך שאנחנו מרגישים: כחול מרגיע, אדום מלהיב, צהוב עליז. הראיות אינן חד-משמעיות. בדיקות מעבדה מראות השפעות קטנות, אבל הן משתנות בין תרבויות ותלויות מאוד בהקשר. שמלה אדומה משמעותה שונה בחתונה מאשר בהלוויה.",
       [["calming", "adjective", "גורם להרגיש רגוע", "The music is calming.", "מרגיע"], ["context", "noun", "הנסיבות סביב דבר", "Look at the context.", "הקשר"]],
-      [["What do designers claim?", "מה מעצבים טוענים?", ["Colors affect feelings", "Colors have no effect", "Only red matters", "Colors are old"], ["צבעים משפיעים על רגשות", "אין לצבעים השפעה", "רק אדום חשוב", "צבעים ישנים"], "כתוב 'colors affect how we feel'."], ["Why is the evidence mixed?", "למה הראיות מעורבות?", ["Effects vary between cultures", "No tests exist", "Colors change", "People are tired"], ["ההשפעות משתנות בין תרבויות", "אין בדיקות", "צבעים משתנים", "אנשים עייפים"], "כתוב 'vary between cultures'."]],
+      [["What do designers claim?", "מה מעצבים טוענים?", ["Colors affect feelings", "Colors have no effect", "Only red matters", "Colors are old"], ["צבעים משפיעים על רגשות", "אין לצבעים השפעה", "רק אדום חשוב", "צבעים ישנים"], "כתוב 'colors affect how we feel'."], ["Why is the evidence mixed?", "למה הראיות אינן חד-משמעיות?", ["Effects vary between cultures", "No tests exist", "Colors change", "People are tired"], ["ההשפעות משתנות בין תרבויות", "אין בדיקות", "צבעים משתנים", "אנשים עייפים"], "כתוב 'vary between cultures'."]],
     ),
     R(
       "The Ice Cores (ליבות הקרח)",
@@ -130,7 +130,7 @@ export const MORE_READINGS30 = {
     R(
       "A Century of Vaccines (מאה שנות חיסונים)",
       "Before vaccines, diseases such as smallpox killed or disabled millions of people each year. A vaccine trains the body to recognize a germ without suffering the illness itself. Thanks to widespread vaccination, smallpox has been eliminated, and other diseases have become rare in countries where most people are protected.",
-      "לפני החיסונים מחלות כמו אבעבועות שחורות הרגו או הנכו מיליוני אנשים בכל שנה. חיסון מאמן את הגוף לזהות מחולל מחלה בלי לסבול מהמחלה עצמה. בזכות חיסון נרחב, האבעבועות השחורות הוכחדו, ומחלות אחרות נעשו נדירות במדינות שבהן רוב האנשים מוגנים.",
+      "לפני החיסונים מחלות כמו אבעבועות שחורות הרגו מיליוני אנשים או גרמו להם נכות בכל שנה. חיסון מאמן את הגוף לזהות מחולל מחלה בלי לסבול מהמחלה עצמה. בזכות חיסון נרחב, האבעבועות השחורות הוכחדו, ומחלות אחרות נעשו נדירות במדינות שבהן רוב האנשים מוגנים.",
       [["eliminated", "verb", "הוסר לחלוטין", "The disease was eliminated.", "חוסל"], ["widespread", "adjective", "נפוץ בהרבה מקומות", "There is widespread support.", "נרחב"]],
       [["What does a vaccine do?", "מה חיסון עושה?", ["Trains the body to recognize a germ", "Cures all", "Stops pain", "Causes sleep"], ["מאמן את הגוף לזהות מחולל מחלה", "מרפא הכול", "עוצר כאב", "גורם לשינה"], "כתוב 'trains the body to recognize'."], ["What happened to smallpox?", "מה קרה לאבעבועות השחורות?", ["It was eliminated", "It grew", "It changed", "It stayed"], ["הוכחדו", "גדלו", "השתנו", "נשארו"], "כתוב 'has been eliminated'."]],
     ),
@@ -143,7 +143,7 @@ export const MORE_READINGS30 = {
     ),
     R(
       "Memory Palaces (ארמונות זיכרון)",
-      "Ancient Greek speakers developed a method for remembering long speeches: they imagined walking through a familiar building and placing each idea in a particular room. To recall the speech, they simply walked through the building again. Modern memory champions still use this technique, which turns abstract material into vivid images.",
+      "Ancient Greek orators developed a method for remembering long speeches: they imagined walking through a familiar building and placing each idea in a particular room. To recall the speech, they simply walked through the building again. Modern memory champions still use this technique, which turns abstract material into vivid images.",
       "נואמים ביוון העתיקה פיתחו שיטה לזכור נאומים ארוכים: הם דמיינו שהם הולכים בבניין מוכר ומניחים כל רעיון בחדר מסוים. כדי להיזכר בנאום הם פשוט עברו שוב בבניין. אלופי זיכרון מודרניים עדיין משתמשים בטכניקה הזאת, שהופכת חומר מופשט לתמונות חיות.",
       [["abstract", "adjective", "קשור לרעיונות ולא לדברים ממשיים", "Love is an abstract idea.", "מופשט"], ["vivid", "adjective", "ברור ומלא חיים", "She has a vivid memory.", "חי"]],
       [["How did the Greeks remember speeches?", "איך היוונים זכרו נאומים?", ["By placing ideas in imagined rooms", "By writing", "By singing", "By drawing"], ["בהנחת רעיונות בחדרים מדומיינים", "בכתיבה", "בשירה", "בציור"], "כתוב 'placing each idea in a particular room'."], ["What does the technique turn abstract material into?", "למה הטכניקה הופכת חומר מופשט?", ["Vivid images", "Sounds", "Numbers", "Smells"], ["לתמונות חיות", "לצלילים", "למספרים", "לריחות"], "כתוב 'vivid images'."]],
@@ -173,14 +173,14 @@ export const MORE_LISTENINGS30 = {
       [["Why do we forget names?", "למה שוכחים שמות?", ["We lack attention", "We are old", "Names are long", "We are tired"], ["חסר לנו קשב", "אנחנו מבוגרים", "השמות ארוכים", "אנחנו עייפים"], "נאמר 'a lack of attention'."], ["What helps us remember?", "מה עוזר לזכור?", ["Repeating the name aloud", "Writing it down", "Looking away", "Waiting"], ["לחזור על השם בקול", "לרשום אותו", "להסתכל הצידה", "לחכות"], "נאמר 'repeat the name aloud'."]],
     ),
     L(
-      "This is the evening forecast. A cold front is moving in from the north and will bring heavy rain to the coast by midnight. Inland, temperatures will fall sharply, and travelers should expect strong winds on the high roads. By tomorrow afternoon, the weather should clear, with sunshine returning across most of the region.",
-      "זו תחזית הערב. חזית קרה נעה מהצפון ותביא גשם כבד לחוף עד חצות. בפנים הארץ הטמפרטורות ירדו בחדות, ונוסעים צריכים לצפות לרוחות חזקות בכבישים הגבוהים. עד מחר אחר הצהריים מזג האוויר אמור להתבהר, והשמש תשוב לזרוח ברוב האזור.",
+      "This is the evening forecast. A cold front is moving in from the north and will bring heavy rain to the coast by midnight. Inland, temperatures will fall sharply, and travelers should expect strong winds on mountain roads. By tomorrow afternoon, the weather should clear, with sunshine returning across most of the region.",
+      "זו תחזית הערב. חזית קרה נעה מהצפון ותביא גשם כבד לחוף עד חצות. בפנים הארץ הטמפרטורות ירדו בחדות, ונוסעים צריכים לצפות לרוחות חזקות בכבישי ההרים. עד מחר אחר הצהריים מזג האוויר אמור להתבהר, והשמש תשוב לזרוח ברוב האזור.",
       [["What will arrive by midnight?", "מה יגיע עד חצות?", ["Heavy rain on the coast", "Snow", "Sunshine", "Fog"], ["גשם כבד בחוף", "שלג", "שמש", "ערפל"], "נאמר 'heavy rain to the coast'."], ["When will the weather clear?", "מתי מזג האוויר יתבהר?", ["Tomorrow afternoon", "Tonight", "Next week", "Never"], ["מחר אחר הצהריים", "הלילה", "בשבוע הבא", "אף פעם"], "נאמר 'tomorrow afternoon'."]],
     ),
     L(
       "I used to think that being busy meant being important. I answered messages at dinner and worked late every night. Then, a doctor told me that my body was exhausted. I now keep one evening a week completely free, and strangely, I get more done in the other six days than I did before.",
       "פעם חשבתי שלהיות עסוק פירושו להיות חשוב. עניתי להודעות בארוחת ערב ועבדתי עד מאוחר כל לילה. אז רופא אמר לי שהגוף שלי מותש. עכשיו אני משאיר ערב אחד בשבוע פנוי לגמרי, ובאופן מוזר אני מספיק יותר בששת הימים האחרים מאשר קודם.",
-      [["What did he used to believe?", "במה הוא האמין פעם?", ["Busy means important", "Rest is bad", "Doctors are wrong", "Work is easy"], ["עסוק פירושו חשוב", "לנוח זה רע", "רופאים טועים", "העבודה קלה"], "נאמר 'being busy meant being important'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Keeps one evening free", "Works more", "Travels", "Sleeps all day"], ["משאיר ערב אחד פנוי", "עובד יותר", "מטייל", "ישן כל היום"], "נאמר 'one evening a week completely free'."]],
+      [["What did he use to believe?", "במה הוא האמין פעם?", ["Busy means important", "Rest is bad", "Doctors are wrong", "Work is easy"], ["עסוק פירושו חשוב", "לנוח זה רע", "רופאים טועים", "העבודה קלה"], "נאמר 'being busy meant being important'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Keeps one evening free", "Works more", "Travels", "Sleeps all day"], ["משאיר ערב אחד פנוי", "עובד יותר", "מטייל", "ישן כל היום"], "נאמר 'one evening a week completely free'."]],
     ),
     L(
       "Welcome to the science museum. Our new exhibition explores how the human eye works. You will see a model of the retina, try a series of optical illusions, and learn why two people can look at the same image and see different things. The exhibition is open daily, and guided tours begin every hour.",
