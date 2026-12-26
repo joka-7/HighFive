@@ -39,8 +39,8 @@ export const MORE_READINGS20 = {
     R(
       "My Grandfather's Radio (הרדיו של סבא)",
       "My grandfather had an old radio on the kitchen shelf, and every evening he listened to the news. When he died, I took it home. The radio did not work, so I took it to a repair shop. The old man in the shop fixed it in an afternoon. Now the news fills my kitchen again, and for a moment, I feel that he is sitting beside me.",
-      "לסבא שלי היה רדיו ישן על מדף המטבח, ובכל ערב הוא הקשיב לחדשות. כשהוא מת, לקחתי אותו הביתה. הרדיו לא עבד, אז לקחתי אותו לחנות תיקונים. הזקן בחנות תיקן אותו תוך אחר צהריים. עכשיו החדשות ממלאות את המטבח שלי שוב, ולרגע אני מרגיש שהוא יושב לידי.",
-      [["shelf", "noun", "לוח על הקיר לדברים", "The radio is on the shelf.", "מדף"], ["repair", "verb", "לתקן", "I repair old radios.", "לתקן"]],
+      "לסבא שלי היה רדיו ישן על מדף המטבח, ובכל ערב הוא הקשיב לחדשות. כשהוא מת, לקחתי אותו הביתה. הרדיו לא עבד, אז לקחתי אותו לחנות תיקונים. הזקן בחנות תיקן אותו באחר צהריים אחד. עכשיו החדשות ממלאות את המטבח שלי שוב, ולרגע אני מרגיש שהוא יושב לידי.",
+      [["shelf", "noun", "לוח על הקיר לדברים", "The radio is on the shelf.", "מדף"], ["repair", "verb", "לגרום למשהו שבור לעבוד שוב", "I repair old radios.", "לתקן"]],
       [["What did the grandfather do every evening?", "מה סבא עשה בכל ערב?", ["Listened to the news", "Cooked", "Read a book", "Walked"], ["הקשיב לחדשות", "בישל", "קרא ספר", "הלך"], "כתוב 'every evening he listened to the news'."], ["Who fixed the radio?", "מי תיקן את הרדיו?", ["An old man in a shop", "The writer", "A friend", "His father"], ["זקן בחנות", "הכותב", "חבר", "אביו"], "כתוב 'The old man in the shop fixed it'."]],
     ),
     R(
@@ -48,7 +48,7 @@ export const MORE_READINGS20 = {
       "I prepared for the interview for a week, but when I sat in the room, my mind went blank. The manager noticed and asked me a simple question: what do you enjoy doing in your free time? I started to talk about cooking, and slowly I relaxed. In the end, they did not hire me because of my answers, but because I was honest about being nervous.",
       "התכוננתי לראיון שבוע, אבל כשישבתי בחדר, המוח שלי התרוקן. המנהל שם לב ושאל שאלה פשוטה: מה אתה אוהב לעשות בזמן הפנוי? התחלתי לדבר על בישול, ולאט לאט נרגעתי. בסוף הם קיבלו אותי לא בגלל התשובות שלי, אלא בגלל שהייתי כן לגבי זה שאני לחוץ.",
       [["interview", "noun", "שיחה לפני קבלה לעבודה", "I have an interview today.", "ראיון"], ["honest", "adjective", "אומר את האמת", "She is an honest person.", "כן"]],
-      [["What happened when he sat in the room?", "מה קרה כשהוא ישב בחדר?", ["His mind went blank", "He fell asleep", "He ran away", "He cried"], ["המוח שלו התרוקן", "הוא נרדם", "הוא ברח", "הוא בכה"], "כתוב 'my mind went blank'."], ["Why did they hire him?", "למה הם קיבלו אותו?", ["He was honest about being nervous", "He knew everything", "He was early", "He was rich"], ["הוא היה כן לגבי הלחץ שלו", "הוא ידע הכול", "הוא היה מוקדם", "הוא היה עשיר"], "כתוב 'because I was honest about being nervous'."]],
+      [["What happened when he sat in the room?", "מה קרה כשהוא ישב בחדר?", ["His mind went blank", "He fell asleep", "He ran away", "He cried"], ["המוח שלו התרוקן", "הוא נרדם", "הוא ברח", "הוא בכה"], "כתוב 'my mind went blank'."], ["Why did they hire him?", "למה הם קיבלו אותו?", ["He was honest about being nervous", "He knew everything", "He was early", "He was rich"], ["הוא היה כן לגבי הלחץ שלו", "הוא ידע הכול", "הוא הגיע מוקדם", "הוא היה עשיר"], "כתוב 'because I was honest about being nervous'."]],
     ),
     R(
       "Paying by Phone (משלמים בטלפון)",
@@ -69,28 +69,28 @@ export const MORE_READINGS20 = {
       "Three years ago a colleague gave me a small plant for my desk. I almost forgot about it, but I watered it every Friday. Today it is as tall as I am and covers the whole window. Visitors always ask me what my secret is, and I tell them that I have none. A little attention, given regularly, is more powerful than a lot of attention given rarely.",
       "לפני שלוש שנים עמית נתן לי צמח קטן לשולחן. כמעט שכחתי ממנו, אבל השקיתי אותו בכל יום שישי. היום הוא גבוה כמוני ומכסה את כל החלון. מבקרים תמיד שואלים אותי מה הסוד שלי, ואני אומר להם שאין לי. מעט תשומת לב, שניתנת בקביעות, חזקה יותר מהרבה תשומת לב שניתנת לעיתים רחוקות.",
       [["water", "verb", "לתת מים לצמח", "Water the flowers.", "להשקות"], ["regularly", "adverb", "באותו זמן שוב ושוב", "Exercise regularly.", "בקביעות"]],
-      [["How often did he water the plant?", "באיזו תדירות הוא השקה את הצמח?", ["Every Friday", "Every day", "Once a month", "Never"], ["בכל יום שישי", "כל יום", "פעם בחודש", "אף פעם"], "כתוב 'watered it every Friday'."], ["What is the lesson of the story?", "מהו הלקח של הסיפור?", ["Regular small attention is powerful", "Plants need sun", "Gifts are bad", "Work is hard"], ["תשומת לב קטנה וקבועה חזקה", "צמחים צריכים שמש", "מתנות רעות", "עבודה קשה"], "כתוב 'A little attention, given regularly'."]],
+      [["How often did he water the plant?", "באיזו תדירות הוא השקה את הצמח?", ["Every Friday", "Every day", "Once a month", "Never"], ["בכל יום שישי", "כל יום", "פעם בחודש", "אף פעם"], "כתוב 'watered it every Friday'."], ["What is the lesson of the story?", "מהו הלקח של הסיפור?", ["Regular small attention is powerful", "Plants need sun", "Gifts are bad", "Work is hard"], ["לתשומת לב קטנה וקבועה יש כוח רב", "צמחים צריכים שמש", "מתנות הן דבר רע", "עבודה קשה"], "כתוב 'A little attention, given regularly'."]],
     ),
     R(
       "The Last Day at School (היום האחרון בבית הספר)",
       "On the last day of school, our teacher asked each of us to write a letter to ourselves, to be opened in ten years. I wrote that I hoped to be a pilot. Last month the teacher called and sent me the letter. I am now an accountant, and I have never flown a plane. But I laughed when I read it, and I booked my first flying lesson the same day.",
       "ביום האחרון בבית הספר המורה שלנו ביקשה מכל אחד לכתוב מכתב לעצמו, שייפתח בעוד עשר שנים. כתבתי שאני מקווה להיות טייס. בחודש שעבר המורה התקשרה ושלחה לי את המכתב. אני עכשיו רואה חשבון ומעולם לא הטסתי מטוס. אבל צחקתי כשקראתי אותו, וקבעתי את שיעור הטיסה הראשון שלי באותו יום.",
-      [["accountant", "noun", "מי שעובד עם מספרים וכסף", "My uncle is an accountant.", "רואה חשבון"], ["pilot", "noun", "מי שמוביל מטוס", "The pilot is flying.", "טייס"]],
+      [["accountant", "noun", "מי שעובד עם מספרים וכסף", "My uncle is an accountant.", "רואה חשבון"], ["pilot", "noun", "מי שמטיס מטוס", "The pilot is flying.", "טייס"]],
       [["What did the writer hope to be at school?", "מה הכותב קיווה להיות בבית הספר?", ["A pilot", "A doctor", "A teacher", "A cook"], ["טייס", "רופא", "מורה", "טבח"], "כתוב 'I hoped to be a pilot'."], ["What did he do after reading the letter?", "מה הוא עשה אחרי שקרא את המכתב?", ["Booked a flying lesson", "Quit his job", "Wrote a new letter", "Called a friend"], ["קבע שיעור טיסה", "התפטר", "כתב מכתב חדש", "התקשר לחבר"], "כתוב 'booked my first flying lesson'."]],
     ),
     R(
       "Why I Left Social Media (למה עזבתי רשתות חברתיות)",
       "I left social media a year ago and never went back. I used to spend two hours a day looking at the lives of people I hardly knew, and I always ended up feeling worse. Now I call my friends or meet them. It is more work, and I miss some news. But I have more time, and my head is quieter than it has been for a long time.",
-      "עזבתי את הרשתות החברתיות לפני שנה ולא חזרתי. נהגתי לבלות שעתיים ביום בהסתכלות על חייהם של אנשים שבקושי הכרתי, ותמיד הרגשתי גרוע יותר. עכשיו אני מתקשר לחברים או פוגש אותם. זו יותר עבודה, ואני מפספס כמה חדשות. אבל יש לי יותר זמן והראש שלי שקט יותר מאשר היה זמן רב.",
+      "עזבתי את הרשתות החברתיות לפני שנה ולא חזרתי. נהגתי לבלות שעתיים ביום בהסתכלות על חייהם של אנשים שבקושי הכרתי, ותמיד הרגשתי גרוע יותר. עכשיו אני מתקשר לחברים או פוגש אותם. זו יותר עבודה, ואני מפספס כמה חדשות. אבל יש לי יותר זמן והראש שלי שקט יותר משהיה זה זמן רב.",
       [["hardly", "adverb", "כמעט לא", "I hardly know him.", "בקושי"], ["media", "noun", "אמצעים לשידור חדשות", "Social media is popular.", "מדיה"]],
       [["How much time did he spend on social media?", "כמה זמן הוא בילה ברשתות?", ["Two hours a day", "Ten minutes", "All day", "Never"], ["שעתיים ביום", "עשר דקות", "כל היום", "אף פעם"], "כתוב 'two hours a day'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Calls or meets friends", "Reads the news", "Writes blogs", "Sleeps more"], ["מתקשר או פוגש חברים", "קורא חדשות", "כותב בלוגים", "ישן יותר"], "כתוב 'I call my friends or meet them'."]],
     ),
     R(
       "A New Machine at Work (מכונה חדשה בעבודה)",
-      "Last month our factory installed a new machine that does the work of five people. The workers were worried about their jobs. The manager promised that nobody would be fired and offered training for new positions. Half a year later, the same workers manage three machines, and they earn more. It is not always as terrible as people expect.",
-      "בחודש שעבר המפעל שלנו התקין מכונה חדשה שעושה את עבודתם של חמישה אנשים. העובדים דאגו לעבודה שלהם. המנהל הבטיח שאיש לא יפוטר והציע הכשרה לתפקידים חדשים. חצי שנה אחר כך אותם עובדים מנהלים שלוש מכונות, והם מרוויחים יותר. זה לא תמיד נורא כמו שאנשים מצפים.",
+      "Last year our factory installed a new machine that does the work of five people. The workers were worried about their jobs. The manager promised that nobody would be fired and offered training for new positions. Half a year later, the same workers manage three machines, and they earn more. It is not always as terrible as people expect.",
+      "בשנה שעברה המפעל שלנו התקין מכונה חדשה שעושה את עבודתם של חמישה אנשים. העובדים חששו למקומות העבודה שלהם. המנהל הבטיח שאיש לא יפוטר והציע הכשרה לתפקידים חדשים. חצי שנה אחר כך אותם עובדים מנהלים שלוש מכונות, והם מרוויחים יותר. זה לא תמיד נורא כמו שאנשים מצפים.",
       [["install", "verb", "להרכיב ולהפעיל", "They installed a new machine.", "להתקין"], ["fire", "verb", "לסיים עבודה של אדם", "He was fired last week.", "לפטר"]],
-      [["How many people does the machine replace?", "כמה אנשים המכונה מחליפה?", ["Five", "One", "Fifty", "Ten"], ["חמישה", "אחד", "חמישים", "עשרה"], "כתוב 'the work of five people'."], ["What did the manager promise?", "מה המנהל הבטיח?", ["That nobody would be fired", "More machines", "A holiday", "A party"], ["שאיש לא יפוטר", "עוד מכונות", "חופשה", "מסיבה"], "כתוב 'nobody would be fired'."]],
+      [["How many people does the machine replace?", "כמה אנשים המכונה מחליפה?", ["Five", "One", "Fifty", "Ten"], ["חמישה", "אחד", "חמישים", "עשרה"], "כתוב 'the work of five people'."], ["What did the manager promise?", "מה המנהל הבטיח?", ["That nobody would be fired", "More machines", "A vacation", "A party"], ["שאיש לא יפוטר", "עוד מכונות", "חופשה", "מסיבה"], "כתוב 'nobody would be fired'."]],
     ),
     R(
       "The Teacher Who Believed in Me (המורה שהאמינה בי)",
@@ -109,14 +109,14 @@ export const MORE_READINGS20 = {
     R(
       "A Quiet Revolution (מהפכה שקטה)",
       "In our company, we started a rule that emails are not sent after six in the evening or on weekends. At first, people worried that work would suffer. Instead, it improved. Workers came on Monday rested, and fewer people got sick. Nobody could prove why, but everyone felt it. The rule was the smallest change we ever made, and the most important.",
-      "בחברה שלנו התחלנו כלל שלפיו לא שולחים מיילים אחרי שש בערב או בסופי שבוע. בהתחלה אנשים חששו שהעבודה תיפגע. במקום זה היא השתפרה. העובדים הגיעו ביום שני רעננים, ופחות אנשים חלו. אף אחד לא יכול היה להוכיח למה, אבל כולם הרגישו זאת. הכלל היה השינוי הקטן ביותר שעשינו, והחשוב ביותר.",
+      "בחברה שלנו הנהגנו כלל שלפיו לא שולחים מיילים אחרי שש בערב או בסופי שבוע. בהתחלה אנשים חששו שהעבודה תיפגע. במקום זה היא השתפרה. העובדים הגיעו ביום שני רעננים, ופחות אנשים חלו. אף אחד לא יכול היה להוכיח למה, אבל כולם הרגישו זאת. הכלל היה השינוי הקטן ביותר שעשינו, והחשוב ביותר.",
       [["suffer", "verb", "לקבל נזק", "Our work did not suffer.", "לסבול"], ["prove", "verb", "להראות שמשהו נכון", "I can prove it.", "להוכיח"]],
       [["What is the new rule?", "מהו הכלל החדש?", ["No emails after six or on weekends", "No meetings", "No phones", "Shorter days"], ["אין מיילים אחרי שש או בסופי שבוע", "אין פגישות", "אין טלפונים", "ימים קצרים יותר"], "כתוב 'emails are not sent after six'."], ["What happened to the workers?", "מה קרה לעובדים?", ["They came to work rested", "They quit", "They worked less", "They were angry"], ["הם הגיעו רעננים", "הם התפטרו", "הם עבדו פחות", "הם כעסו"], "כתוב 'came on Monday rested'."]],
     ),
     R(
       "Reading the Contract (קוראים את החוזה)",
-      "When I rented my first apartment, I signed the contract without reading it. Three months later, I discovered that I had to pay for repairs that I thought belonged to the owner. It was an expensive lesson. Since then I read every line, and I ask a friend to read it too. A few minutes of reading can save months of worry.",
-      "כששכרתי את הדירה הראשונה שלי, חתמתי על החוזה בלי לקרוא אותו. שלושה חודשים אחר כך גיליתי שאני צריך לשלם על תיקונים שחשבתי שהם של הבעלים. זה היה שיעור יקר. מאז אני קורא כל שורה ומבקש מחבר לקרוא גם. כמה דקות של קריאה יכולות לחסוך חודשים של דאגה.",
+      "When I rented my first apartment, I signed the contract without reading it. Three months later, I discovered that I had to pay for repairs that I thought were the owner's responsibility. It was an expensive lesson. Since then I read every line, and I ask a friend to read it too. A few minutes of reading can save months of worry.",
+      "כששכרתי את הדירה הראשונה שלי, חתמתי על החוזה בלי לקרוא אותו. שלושה חודשים אחר כך גיליתי שאני צריך לשלם על תיקונים שחשבתי שהם באחריות הבעלים. זה היה לקח יקר. מאז אני קורא כל שורה ומבקש מחבר לקרוא גם. כמה דקות של קריאה יכולות לחסוך חודשים של דאגה.",
       [["contract", "noun", "הסכם כתוב", "I signed the contract.", "חוזה"], ["discover", "verb", "למצוא משהו שלא ידעת", "He discovered the problem.", "לגלות"]],
       [["What did he not do before signing?", "מה הוא לא עשה לפני החתימה?", ["Read the contract", "Visit the apartment", "Pay", "Ask the price"], ["לקרוא את החוזה", "לבקר בדירה", "לשלם", "לשאול את המחיר"], "כתוב 'signed the contract without reading it'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Reads every line", "Signs fast", "Hires a lawyer", "Avoids renting"], ["קורא כל שורה", "חותם מהר", "שוכר עורך דין", "נמנע משכירות"], "כתוב 'I read every line'."]],
     ),
@@ -153,7 +153,7 @@ export const MORE_READINGS20 = {
       "In the age of phones, nobody prints pictures anymore, but my parents still have a big photo album. On rainy Sundays, we sit together and turn the pages. I see my mother as a girl, my father with long hair and myself as a baby. A screen can hold thousands of pictures, but a heavy album, somehow, holds more.",
       "בעידן הטלפונים אף אחד כבר לא מדפיס תמונות, אבל להורים שלי עדיין יש אלבום תמונות גדול. בימי ראשון גשומים אנחנו יושבים יחד ומדפדפים. אני רואה את אמא שלי כילדה, את אבא שלי עם שיער ארוך ואת עצמי כתינוק. מסך יכול להחזיק אלפי תמונות, אבל אלבום כבד, איכשהו, מחזיק יותר.",
       [["album", "noun", "ספר לתמונות", "We looked at the album.", "אלבום"], ["print", "verb", "להוציא על נייר", "Print the photo.", "להדפיס"]],
-      [["When do they look at the album?", "מתי הם מסתכלים באלבום?", ["On rainy Sundays", "Every morning", "At night", "In summer"], ["בימי ראשון גשומים", "כל בוקר", "בלילה", "בקיץ"], "כתוב 'On rainy Sundays'."], ["What does the writer think about albums?", "מה הכותב חושב על אלבומים?", ["They hold more than a screen", "They are old", "They are heavy", "They are useless"], ["הם מחזיקים יותר ממסך", "הם ישנים", "הם כבדים", "הם חסרי תועלת"], "כתוב 'a heavy album, somehow, holds more'."]],
+      [["When do they look at the album?", "מתי הם מסתכלים באלבום?", ["On rainy Sundays", "Every morning", "At night", "In summer"], ["בימי ראשון גשומים", "כל בוקר", "בלילה", "בקיץ"], "כתוב 'On rainy Sundays'."], ["What does the writer think about albums?", "מה הכותב חושב על אלבומים?", ["They hold more than a screen", "They are old", "They are boring", "They are useless"], ["הם מחזיקים יותר ממסך", "הם ישנים", "הם משעממים", "הם חסרי תועלת"], "כתוב 'a heavy album, somehow, holds more'."]],
     ),
     R(
       "The Delivery Man (שליח המשלוחים)",
@@ -177,7 +177,7 @@ export const MORE_READINGS20 = {
       [["What do people post in the group?", "מה אנשים מפרסמים בקבוצה?", ["Things they do not need", "Their problems", "News", "Jokes"], ["דברים שהם לא צריכים", "הבעיות שלהם", "חדשות", "בדיחות"], "כתוב 'things they do not need'."], ["How fast did people answer?", "כמה מהר אנשים ענו?", ["In ten minutes", "In a week", "In a day", "Never"], ["תוך עשר דקות", "בשבוע", "ביום", "אף פעם"], "כתוב 'in ten minutes, five people answered'."]],
     ),
     R(
-      "A Late Night Study (לימודים בלילה)",
+      "Studying Late at Night (לימודים בלילה)",
       "I studied for my degree at night while working during the day. Many times I fell asleep on the book. It took me six years instead of three. At the graduation ceremony, my mother cried and said that she was proud of me, but I was proud of something else: that I never gave up, even when I was very tired.",
       "למדתי לתואר שלי בלילות בזמן שעבדתי ביום. פעמים רבות נרדמתי על הספר. זה לקח לי שש שנים במקום שלוש. בטקס הסיום אמא שלי בכתה ואמרה שהיא גאה בי, אבל אני הייתי גאה במשהו אחר: שלא ויתרתי אף פעם, גם כשהייתי עייף מאוד.",
       [["degree", "noun", "תואר אקדמי", "She has a degree in law.", "תואר"], ["graduation", "noun", "טקס סיום לימודים", "We went to the graduation.", "סיום לימודים"]],
@@ -207,13 +207,13 @@ export const MORE_READINGS20 = {
     R(
       "The Wrong Number (המספר הלא נכון)",
       "Someone sent me a message by mistake: \u201cThe cake is ready. Come at five.\u201d I told them that they had the wrong number. The person apologized and said they were making a birthday cake for their grandmother. I wished them luck, and the next day, I received a picture of a happy old woman with a big smile. A wrong number gave me the best part of my week.",
-      "מישהו שלח לי הודעה בטעות: \u201cהעוגה מוכנה. בוא בחמש.\u201d אמרתי להם שהמספר שגוי. האדם התנצל ואמר שהם מכינים עוגת יום הולדת לסבתא שלהם. איחלתי להם בהצלחה, ולמחרת קיבלתי תמונה של אישה זקנה מאושרת עם חיוך גדול. מספר שגוי נתן לי את החלק הכי טוב בשבוע שלי.",
+      "מישהו שלח לי הודעה בטעות: \u201cהעוגה מוכנה. בוא בחמש.\u201d אמרתי לו שהמספר שגוי. האדם התנצל ואמר שהוא מכין עוגת יום הולדת לסבתא שלו. איחלתי לו בהצלחה, ולמחרת קיבלתי תמונה של אישה זקנה מאושרת עם חיוך גדול. מספר שגוי נתן לי את החלק הכי טוב בשבוע שלי.",
       [["mistake", "noun", "דבר שנעשה בטעות", "It was a mistake.", "טעות"], ["wish", "verb", "לאחל משהו טוב", "I wish you luck.", "לאחל"]],
       [["What did the message say?", "מה ההודעה אמרה?", ["The cake is ready", "Come to work", "I am sorry", "Call me"], ["העוגה מוכנה", "בוא לעבודה", "אני מצטער", "התקשר אליי"], "כתוב 'The cake is ready. Come at five.'."], ["What did he receive the next day?", "מה הוא קיבל למחרת?", ["A picture of a happy old woman", "A cake", "A gift", "A call"], ["תמונה של אישה זקנה מאושרת", "עוגה", "מתנה", "שיחה"], "כתוב 'a picture of a happy old woman'."]],
     ),
     R(
       "Working From a Cafe (עובדים מבית קפה)",
-      "Some people say that they cannot work in a noisy cafe, but I do my best work there. The sound of the coffee machine and quiet voices around me helps me concentrate. At home, I look for excuses to wash dishes. In the cafe, there are no dishes, only me and my screen. I leave at the end of the day with a lot of work done.",
+      "Some people say that they cannot work in a noisy cafe, but I do my best work there. The sound of the coffee machine and quiet voices around me help me concentrate. At home, I look for excuses to wash dishes. In the cafe, there are no dishes, only me and my screen. I leave at the end of the day with a lot of work done.",
       "יש אנשים שאומרים שהם לא יכולים לעבוד בבית קפה רועש, אבל אני עושה שם את העבודה הכי טובה שלי. הקול של מכונת הקפה וקולות שקטים סביבי עוזרים לי להתרכז. בבית אני מחפש תירוצים לשטוף כלים. בבית הקפה אין כלים, רק אני והמסך שלי. אני יוצא בסוף היום עם הרבה עבודה גמורה.",
       [["concentrate", "verb", "להתמקד במשהו", "I cannot concentrate here.", "להתרכז"], ["noisy", "adjective", "עם הרבה רעש", "The street is noisy.", "רועש"]],
       [["Where does he do his best work?", "איפה הוא עושה את העבודה הכי טובה?", ["In a cafe", "At home", "In a library", "In a park"], ["בבית קפה", "בבית", "בספרייה", "בפארק"], "כתוב 'I do my best work there'."], ["Why does he not work well at home?", "למה הוא לא עובד טוב בבית?", ["He finds excuses to wash dishes", "It is cold", "It is dark", "He has no desk"], ["הוא מוצא תירוצים לשטוף כלים", "קר", "חשוך", "אין לו שולחן"], "כתוב 'I look for excuses to wash dishes'."]],
@@ -238,7 +238,7 @@ export const MORE_READINGS20 = {
 export const MORE_LISTENINGS20 = {
   B1: [
     L(
-      "Hello, thank you for calling the customer service. Our office is open from nine to five, Monday to Friday. If you have a question about your order, press one. For problems with a payment, press two. To talk to a person, please stay on the line.",
+      "Hello, thank you for calling customer service. Our office is open from nine to five, Monday to Friday. If you have a question about your order, press one. For problems with a payment, press two. To talk to a person, please stay on the line.",
       "שלום, תודה שהתקשרתם לשירות הלקוחות. המשרד שלנו פתוח מתשע עד חמש, מיום שני עד יום שישי. אם יש לכם שאלה על ההזמנה, הקישו אחת. לבעיות בתשלום, הקישו שתיים. כדי לדבר עם אדם, הישארו על הקו.",
       [["What should you press for payment problems?", "מה להקיש לבעיות בתשלום?", ["Two", "One", "Three", "Nine"], ["שתיים", "אחת", "שלוש", "תשע"], "נאמר 'For problems with a payment, press two'."], ["When is the office open?", "מתי המשרד פתוח?", ["From nine to five", "At night", "On weekends", "All day and night"], ["מתשע עד חמש", "בלילה", "בסופי שבוע", "כל היום והלילה"], "נאמר 'open from nine to five'."]],
     ),
@@ -249,13 +249,13 @@ export const MORE_LISTENINGS20 = {
     ),
     L(
       "I used to write everything on paper: lists, plans and even my shopping notes. Then I discovered a notes app on my phone, and I never looked back. Everything is in one place, and I never lose it. But I admit that I still write birthday cards by hand.",
-      "פעם כתבתי הכול על נייר: רשימות, תוכניות ואפילו פתקי קניות. אז גיליתי אפליקציית פתקים בטלפון ולא הסתכלתי אחורה. הכול במקום אחד ואני אף פעם לא מאבד. אבל אני מודה שאני עדיין כותב כרטיסי יום הולדת ביד.",
+      "פעם כתבתי הכול על נייר: רשימות, תוכניות ואפילו פתקי קניות. אז גיליתי אפליקציית פתקים בטלפון ולא הסתכלתי אחורה. הכול במקום אחד ואני אף פעם לא מאבד כלום. אבל אני מודה שאני עדיין כותב כרטיסי יום הולדת ביד.",
       [["What did he use before the app?", "במה הוא השתמש לפני האפליקציה?", ["Paper", "A computer", "A phone", "A board"], ["נייר", "מחשב", "טלפון", "לוח"], "נאמר 'write everything on paper'."], ["What does he still write by hand?", "מה הוא עדיין כותב ביד?", ["Birthday cards", "Shopping lists", "Plans", "Emails"], ["כרטיסי יום הולדת", "רשימות קניות", "תוכניות", "מיילים"], "נאמר 'birthday cards by hand'."]],
     ),
     L(
-      "When you ask for a loan, the bank checks how much you earn and how much you already owe. If the amount is too high, they may refuse. Before you sign, read the interest carefully. A small difference in the interest can mean thousands of dollars after a few years.",
-      "כשמבקשים הלוואה, הבנק בודק כמה אתם מרוויחים וכמה אתם כבר חייבים. אם הסכום גבוה מדי, הם עשויים לסרב. לפני שחותמים, קראו בקפידה את הריבית. הבדל קטן בריבית יכול להיות אלפי דולרים אחרי כמה שנים.",
-      [["What does the bank check?", "מה הבנק בודק?", ["How much you earn and owe", "Your age", "Your address", "Your job title"], ["כמה אתה מרוויח וחייב", "את גילך", "את כתובתך", "את תפקידך"], "נאמר 'how much you earn and how much you already owe'."], ["What should you read carefully?", "מה צריך לקרוא בקפידה?", ["The interest", "The date", "The color", "The name"], ["את הריבית", "את התאריך", "את הצבע", "את השם"], "נאמר 'read the interest carefully'."]],
+      "When you ask for a loan, the bank checks how much you earn and how much you already owe. If the amount is too high, they may refuse. Before you sign, check the interest rate carefully. A small difference in the interest can mean thousands of dollars after a few years.",
+      "כשמבקשים הלוואה, הבנק בודק כמה אתם מרוויחים וכמה אתם כבר חייבים. אם הסכום גבוה מדי, הם עשויים לסרב. לפני שחותמים, קראו בקפידה את הריבית. הבדל קטן בריבית יכול להסתכם באלפי דולרים אחרי כמה שנים.",
+      [["What does the bank check?", "מה הבנק בודק?", ["How much you earn and owe", "Your age", "Your address", "Your job title"], ["כמה אתה מרוויח וחייב", "את גילך", "את כתובתך", "את תפקידך"], "נאמר 'how much you earn and how much you already owe'."], ["What should you check carefully?", "מה צריך לקרוא בקפידה?", ["The interest rate", "The date", "The color", "The name"], ["את הריבית", "את התאריך", "את הצבע", "את השם"], "נאמר 'check the interest rate carefully'."]],
     ),
     L(
       "Welcome to the first day of the course. My name is Miriam, and I will be your teacher for the next three months. We will meet twice a week, on Tuesday and Thursday evenings. Please bring a notebook and a pen, and do not be afraid to ask questions.",
@@ -265,7 +265,7 @@ export const MORE_LISTENINGS20 = {
     L(
       "I had a problem with my internet last week. I called the company, and they told me to turn the router off and on. It did not help. Then they sent a technician, who found out that the cable outside was damaged. It took him ten minutes to fix it, and I wasted two days.",
       "הייתה לי בעיה באינטרנט בשבוע שעבר. התקשרתי לחברה, והם אמרו לי לכבות ולהדליק את הנתב. זה לא עזר. אז הם שלחו טכנאי, שגילה שהכבל בחוץ ניזוק. לקח לו עשר דקות לתקן, ואני בזבזתי יומיים.",
-      [["What did the company first suggest?", "מה החברה הציעה קודם?", ["Turn the router off and on", "Buy a new one", "Wait", "Call again"], ["לכבות ולהדליק את הנתב", "לקנות חדש", "לחכות", "להתקשר שוב"], "נאמר 'turn the router off and on'."], ["What was the real problem?", "מהי הבעיה האמיתית?", ["A damaged cable outside", "The computer", "The phone", "The password"], ["כבל פגום בחוץ", "המחשב", "הטלפון", "הסיסמה"], "נאמר 'the cable outside was damaged'."]],
+      [["What did the company first suggest?", "מה החברה הציעה קודם?", ["Turn the router off and on", "Buy a new one", "Wait", "Call again"], ["לכבות ולהדליק את הנתב", "לקנות חדש", "לחכות", "להתקשר שוב"], "נאמר 'turn the router off and on'."], ["What was the real problem?", "מה הייתה הבעיה האמיתית?", ["A damaged cable outside", "The computer", "The phone", "The password"], ["כבל פגום בחוץ", "המחשב", "הטלפון", "הסיסמה"], "נאמר 'the cable outside was damaged'."]],
     ),
     L(
       "The local newspaper reports that the number of young people who read books is growing. Libraries now offer evening programs, and sales of paper books have risen. Experts say that after years of screens, people are looking for something slower and quieter.",
@@ -279,8 +279,8 @@ export const MORE_LISTENINGS20 = {
     ),
     L(
       "My brother is a programmer, and he says that his job is mostly looking for mistakes. He writes a few lines, and then he spends hours finding out why they do not work. The best programmers, he says, are not the ones who never make mistakes, but the ones who are patient with them.",
-      "אחי הוא מתכנת, והוא אומר שהעבודה שלו היא בעיקר חיפוש טעויות. הוא כותב כמה שורות, ואז מבלה שעות בגילוי למה הן לא עובדות. המתכנתים הטובים ביותר, הוא אומר, אינם אלה שאף פעם לא טועים, אלא אלה שסבלניים כלפי הטעויות.",
-      [["What is his brother's job?", "מה העבודה של אחיו?", ["Programmer", "Teacher", "Doctor", "Driver"], ["מתכנת", "מורה", "רופא", "נהג"], "נאמר 'My brother is a programmer'."], ["What makes a good programmer?", "מה עושה מתכנת טוב?", ["Being patient with mistakes", "Never making mistakes", "Typing fast", "Working at night"], ["סבלנות כלפי טעויות", "אף פעם לא לטעות", "להקליד מהר", "לעבוד בלילה"], "נאמר 'the ones who are patient with them'."]],
+      "אחי הוא מתכנת, והוא אומר שהעבודה שלו היא בעיקר חיפוש טעויות. הוא כותב כמה שורות, ואז מבלה שעות בניסיון להבין למה הן לא עובדות. המתכנתים הטובים ביותר, הוא אומר, אינם אלה שאף פעם לא טועים, אלא אלה שסבלניים כלפי הטעויות.",
+      [["What is his brother's job?", "מה העבודה של אחיו?", ["Programmer", "Teacher", "Doctor", "Driver"], ["מתכנת", "מורה", "רופא", "נהג"], "נאמר 'My brother is a programmer'."], ["What makes a good programmer?", "מה הופך מתכנת לטוב?", ["Being patient with mistakes", "Never making mistakes", "Typing fast", "Working at night"], ["סבלנות כלפי טעויות", "אף פעם לא לטעות", "להקליד מהר", "לעבוד בלילה"], "נאמר 'the ones who are patient with them'."]],
     ),
     L(
       "To reset your password, click on the link at the bottom of the page. We will send you an email with a code. Type the code into the box, then choose a new password. Make sure it is long and different from your old one. Never share it with anyone.",
@@ -304,7 +304,7 @@ export const MORE_LISTENINGS20 = {
     ),
     L(
       "My neighbor opened a small shop selling only umbrellas. People laughed at him, because who needs a shop with just one product? But on rainy days, there is a long line outside the door, and he sells more than most big stores. He says that doing one thing well is better than doing everything badly.",
-      "השכן שלי פתח חנות קטנה שמוכרת רק מטריות. אנשים צחקו עליו, כי מי צריך חנות עם מוצר אחד בלבד? אבל בימים גשומים יש תור ארוך מחוץ לדלת, והוא מוכר יותר מרוב החנויות הגדולות. הוא אומר שלעשות דבר אחד טוב עדיף על לעשות הכול רע.",
+      "השכן שלי פתח חנות קטנה שמוכרת רק מטריות. אנשים צחקו עליו, כי מי צריך חנות עם מוצר אחד בלבד? אבל בימים גשומים יש תור ארוך מחוץ לדלת, והוא מוכר יותר מרוב החנויות הגדולות. הוא אומר שעדיף לעשות דבר אחד טוב מאשר לעשות הכול רע.",
       [["What does the shop sell?", "מה החנות מוכרת?", ["Only umbrellas", "Shoes", "Books", "Food"], ["רק מטריות", "נעליים", "ספרים", "אוכל"], "נאמר 'selling only umbrellas'."], ["When is there a long line?", "מתי יש תור ארוך?", ["On rainy days", "On Sundays", "At night", "In summer"], ["בימים גשומים", "בימי ראשון", "בלילה", "בקיץ"], "נאמר 'on rainy days, there is a long line'."]],
     ),
     L(
@@ -320,16 +320,16 @@ export const MORE_LISTENINGS20 = {
     L(
       "The meeting starts at ten, and it should end at eleven. Please be on time, because we have a lot to discuss. First, the manager will talk about the plans for next month. Then we will hear from each team. At the end, there will be time for questions.",
       "הפגישה מתחילה בעשר, והיא אמורה להסתיים באחת עשרה. בבקשה הגיעו בזמן, כי יש לנו הרבה לדון בו. קודם המנהלת תדבר על התוכניות לחודש הבא. אחר כך נשמע מכל צוות. בסוף יהיה זמן לשאלות.",
-      [["How long is the meeting?", "כמה זמן הפגישה?", ["One hour", "Ten minutes", "Three hours", "All day"], ["שעה", "עשר דקות", "שלוש שעות", "כל היום"], "נאמר 'starts at ten... end at eleven'."], ["Who speaks first?", "מי מדברת ראשונה?", ["The manager", "Each team", "A guest", "The assistant"], ["המנהלת", "כל צוות", "אורח", "העוזר"], "נאמר 'the manager will talk'."]],
+      [["How long is the meeting?", "כמה זמן הפגישה?", ["One hour", "Ten minutes", "Three hours", "All day"], ["שעה", "עשר דקות", "שלוש שעות", "כל היום"], "נאמר 'starts at ten... end at eleven'."], ["Who speaks first?", "מי מדבר ראשון?", ["The manager", "Each team", "A guest", "The assistant"], ["המנהלת", "כל צוות", "אורח", "העוזר"], "נאמר 'the manager will talk'."]],
     ),
     L(
       "Today I want to talk about how to write a good email. Keep it short, start with the main point and end with a clear request. Do not write in capital letters, because it looks like shouting. And always read it again before you send it.",
-      "היום אני רוצה לדבר על איך לכתוב מייל טוב. שמרו אותו קצר, התחילו בנקודה העיקרית וסיימו בבקשה ברורה. אל תכתבו באותיות גדולות, כי זה נראה כמו צעקה. ותמיד קראו אותו שוב לפני שאתם שולחים.",
+      "היום אני רוצה לדבר על איך לכתוב מייל טוב. כתבו בקצרה, התחילו בנקודה העיקרית וסיימו בבקשה ברורה. אל תכתבו באותיות גדולות, כי זה נראה כמו צעקה. ותמיד קראו אותו שוב לפני שאתם שולחים.",
       [["How should the email start?", "איך המייל צריך להתחיל?", ["With the main point", "With a joke", "With a question", "With a greeting only"], ["בנקודה העיקרית", "בבדיחה", "בשאלה", "רק בברכה"], "נאמר 'start with the main point'."], ["Why not use capital letters?", "למה לא להשתמש באותיות גדולות?", ["It looks like shouting", "It is hard to read", "It is long", "It is old"], ["זה נראה כמו צעקה", "קשה לקרוא", "זה ארוך", "זה ישן"], "נאמר 'it looks like shouting'."]],
     ),
     L(
       "I always keep one coin in my wallet that my father gave me when I was ten. It is not worth much, but he told me that it will bring me luck if I never spend it. Many times I was almost out of money, but I never touched it. I think it is not about luck, but about remembering him.",
-      "אני תמיד שומר מטבע אחד בארנק שאבא שלי נתן לי כשהייתי בן עשר. הוא לא שווה הרבה, אבל הוא אמר לי שהוא יביא לי מזל אם לא אוציא אותו. פעמים רבות כמעט נגמר לי הכסף, אבל מעולם לא נגעתי בו. אני חושב שזה לא עניין של מזל, אלא של זכירתו.",
+      "אני תמיד שומר מטבע אחד בארנק שאבא שלי נתן לי כשהייתי בן עשר. הוא לא שווה הרבה, אבל הוא אמר לי שהוא יביא לי מזל אם לא אוציא אותו. פעמים רבות כמעט נגמר לי הכסף, אבל מעולם לא נגעתי בו. אני חושב שזה לא עניין של מזל, אלא דרך לזכור אותו.",
       [["Who gave him the coin?", "מי נתן לו את המטבע?", ["His father", "His mother", "A friend", "A teacher"], ["אביו", "אמו", "חבר", "מורה"], "נאמר 'my father gave me'."], ["What does the coin mean to him?", "מה המטבע אומר לו?", ["A way to remember his father", "Money", "A game", "A tool"], ["דרך לזכור את אביו", "כסף", "משחק", "כלי"], "נאמר 'remembering him'."]],
     ),
     L(
@@ -340,7 +340,7 @@ export const MORE_LISTENINGS20 = {
     L(
       "I do not like to talk on the phone, so I usually send messages. But last week I called my grandfather, who does not use a phone for texts. He was so happy to hear my voice that he talked for an hour. I understood that some people need a voice more than words.",
       "אני לא אוהב לדבר בטלפון, אז בדרך כלל אני שולח הודעות. אבל בשבוע שעבר התקשרתי לסבא שלי, שלא משתמש בטלפון להודעות. הוא היה כל כך שמח לשמוע את הקול שלי שהוא דיבר שעה. הבנתי שיש אנשים שצריכים קול יותר ממילים.",
-      [["Why did he call his grandfather?", "למה הוא התקשר לסבא?", ["His grandfather does not use texts", "He had news", "It was a birthday", "He needed help"], ["סבא לא משתמש בהודעות", "הייתה לו חדשה", "זה היה יום הולדת", "הוא צריך עזרה"], "נאמר 'does not use a phone for texts'."], ["How long did they talk?", "כמה זמן הם דיברו?", ["An hour", "A minute", "All night", "Five minutes"], ["שעה", "דקה", "כל הלילה", "חמש דקות"], "נאמר 'he talked for an hour'."]],
+      [["Why did he call his grandfather?", "למה הוא התקשר לסבא?", ["His grandfather does not use texts", "He had news", "It was a birthday", "He needed help"], ["סבא לא משתמש בהודעות", "היו לו חדשות", "זה היה יום הולדת", "הוא היה צריך עזרה"], "נאמר 'does not use a phone for texts'."], ["How long did they talk?", "כמה זמן הם דיברו?", ["An hour", "A minute", "All night", "Five minutes"], ["שעה", "דקה", "כל הלילה", "חמש דקות"], "נאמר 'he talked for an hour'."]],
     ),
     L(
       "The new library opens on Monday, and it has something special: a quiet room for people who want to work, a room for children and a cafe where you can talk. Membership is free for students and costs ten dollars a year for adults.",
@@ -350,7 +350,7 @@ export const MORE_LISTENINGS20 = {
     L(
       "When I got my first job, I was so nervous that I arrived an hour early and waited outside. The security guard saw me and invited me in for a cup of tea. He told me that he had worked in the same place for thirty years, and that the secret is to be kind. I have never forgotten it.",
       "כשקיבלתי את העבודה הראשונה שלי, הייתי כל כך לחוץ שהגעתי שעה מוקדם וחיכיתי בחוץ. מאבטח ראה אותי והזמין אותי להיכנס לכוס תה. הוא סיפר לי שהוא עבד באותו מקום שלושים שנה, ושהסוד הוא להיות אדיב. מעולם לא שכחתי.",
-      [["How early did he arrive?", "כמה מוקדם הוא הגיע?", ["An hour early", "Ten minutes", "Late", "On time"], ["שעה מוקדם", "עשר דקות", "באיחור", "בזמן"], "נאמר 'an hour early'."], ["What was the guard's secret?", "מהו הסוד של המאבטח?", ["Be kind", "Work hard", "Be rich", "Be early"], ["להיות אדיב", "לעבוד קשה", "להיות עשיר", "להיות מוקדם"], "נאמר 'the secret is to be kind'."]],
+      [["How early did he arrive?", "כמה מוקדם הוא הגיע?", ["An hour early", "Ten minutes", "Late", "On time"], ["שעה מוקדם", "עשר דקות", "באיחור", "בזמן"], "נאמר 'an hour early'."], ["What was the guard's secret?", "מהו הסוד של המאבטח?", ["Be kind", "Work hard", "Be rich", "Be early"], ["להיות אדיב", "לעבוד קשה", "להיות עשיר", "להקדים"], "נאמר 'the secret is to be kind'."]],
     ),
     L(
       "My manager has a rule: no phones in meetings. At first, I thought it would be impossible, but now the meetings are shorter and better. People listen to each other, and nobody asks you to repeat what you just said. The rule is simple, but it works.",
@@ -360,7 +360,7 @@ export const MORE_LISTENINGS20 = {
     L(
       "A friend of mine started a tiny business selling homemade jam. She began with ten jars and sold them to neighbors. Now she sells in three shops, and she makes a hundred jars every week. She says that the hardest part was not the cooking, but the courage to start.",
       "חברה שלי התחילה עסק זעיר למכירת ריבה ביתית. היא התחילה עם עשר צנצנות ומכרה אותן לשכנים. עכשיו היא מוכרת בשלוש חנויות ומכינה מאה צנצנות בכל שבוע. היא אומרת שהחלק הקשה ביותר לא היה הבישול, אלא האומץ להתחיל.",
-      [["What does she sell?", "מה היא מוכרת?", ["Homemade jam", "Bread", "Cakes", "Soup"], ["ריבה ביתית", "לחם", "עוגות", "מרק"], "נאמר 'homemade jam'."], ["What was the hardest part?", "מהו החלק הקשה ביותר?", ["The courage to start", "The cooking", "The money", "The shops"], ["האומץ להתחיל", "הבישול", "הכסף", "החנויות"], "נאמר 'the courage to start'."]],
+      [["What does she sell?", "מה היא מוכרת?", ["Homemade jam", "Bread", "Cakes", "Soup"], ["ריבה ביתית", "לחם", "עוגות", "מרק"], "נאמר 'homemade jam'."], ["What was the hardest part?", "מה היה החלק הקשה ביותר?", ["The courage to start", "The cooking", "The money", "The shops"], ["האומץ להתחיל", "הבישול", "הכסף", "החנויות"], "נאמר 'the courage to start'."]],
     ),
     L(
       "In many offices, people eat lunch at their desks. In our office, we have a long table in the kitchen where everyone eats together. At first, it felt strange, but I now know more about my colleagues than about my neighbors. A shared lunch is a simple way to build a team.",
@@ -375,7 +375,7 @@ export const MORE_LISTENINGS20 = {
     L(
       "I usually find the best ideas when I walk, not when I sit at the desk. When I am stuck on a problem, I put on my shoes and walk around the block. After twenty minutes, the answer often comes by itself. My colleagues now call this my walking office.",
       "אני בדרך כלל מוצא את הרעיונות הטובים ביותר כשאני הולך, לא כשאני יושב ליד השולחן. כשאני תקוע בבעיה, אני נועל נעליים והולך סביב הבלוק. אחרי עשרים דקות התשובה לעיתים קרובות מגיעה מעצמה. העמיתים שלי קוראים לזה עכשיו המשרד המהלך שלי.",
-      [["When does he find the best ideas?", "מתי הוא מוצא את הרעיונות הטובים?", ["When he walks", "When he sits", "At night", "In meetings"], ["כשהוא הולך", "כשהוא יושב", "בלילה", "בפגישות"], "נאמר 'when I walk'."], ["What do colleagues call it?", "איך העמיתים קוראים לזה?", ["His walking office", "A break", "A game", "A habit"], ["המשרד המהלך שלו", "הפסקה", "משחק", "הרגל"], "נאמר 'my walking office'."]],
+      [["When does he find the best ideas?", "מתי הוא מוצא את הרעיונות הטובים ביותר?", ["When he walks", "When he sits", "At night", "In meetings"], ["כשהוא הולך", "כשהוא יושב", "בלילה", "בפגישות"], "נאמר 'when I walk'."], ["What do colleagues call it?", "איך העמיתים קוראים לזה?", ["His walking office", "A break", "A game", "A habit"], ["המשרד המהלך שלו", "הפסקה", "משחק", "הרגל"], "נאמר 'my walking office'."]],
     ),
   ],
 };

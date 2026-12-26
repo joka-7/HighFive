@@ -16,7 +16,7 @@ export const MORE_READINGS4 = {
       "It is winter. There is snow on the street. I wear a warm coat and a hat. My friend and I make a snowman. Then we drink hot tea at home.",
       "עכשיו חורף. יש שלג ברחוב. אני לובש מעיל חם וכובע. אני והחבר שלי בונים איש שלג. אחר כך אנחנו שותים תה חם בבית.",
       [g("winter", "noun", "העונה הקרה", "Cold winter.", "חורף"), g("warm", "adjective", "חמים", "A warm coat.", "חמים"), g("snowman", "noun", "בובת שלג", "Build a snowman.", "איש שלג")],
-      [q("What is the weather?", "מה מזג האוויר?", ["Hot", "Snowy", "Rainy", "Cloudy"], ["חם", "מושלג", "גשום", "מעונן"], 1, "'There is snow on the street'."), q("What do they do?", "מה הם עושים?", ["Swim", "Make a snowman", "Run", "Sleep"], ["שוחים", "בונים איש שלג", "רצים", "ישנים"], 1, "'make a snowman'.")]),
+      [q("What is the weather like?", "מה מזג האוויר?", ["Hot", "Snowy", "Rainy", "Cloudy"], ["חם", "מושלג", "גשום", "מעונן"], 1, "'There is snow on the street'."), q("What do they do?", "מה הם עושים?", ["Swim", "Make a snowman", "Run", "Sleep"], ["שוחים", "בונים איש שלג", "רצים", "ישנים"], 1, "'make a snowman'.")]),
   ],
   A2: [
     R("Learning to Cook (ללמוד לבשל)",
@@ -28,7 +28,7 @@ export const MORE_READINGS4 = {
       "Every evening my neighbor's cat visits our garden. At first my mother was not happy, but now she leaves out a little food. The cat is not ours, yet it feels like part of the family.",
       "כל ערב החתול של השכן מבקר בגינה שלנו. בהתחלה אמא שלי לא הייתה מרוצה, אבל עכשיו היא משאירה לו בחוץ קצת אוכל. החתול לא שלנו, ובכל זאת הוא כבר כמו חלק מהמשפחה.",
       [g("visits", "verb", "מבקר", "The cat visits us.", "מבקר"), g("leaves out", "phrase", "משאיר בחוץ", "She leaves out food.", "משאירה בחוץ"), g("part", "noun", "חלק", "Part of the team.", "חלק")],
-      [q("Where does the cat visit?", "איפה החתול מבקר?", ["The kitchen", "Our garden", "The street", "The roof"], ["במטבח", "בגינה שלנו", "ברחוב", "על הגג"], 1, "'visits our garden'."), q("How does the mother feel now?", "איך האמא מרגישה עכשיו?", ["Angry", "She leaves out food for it", "Afraid", "Sad"], ["כועסת", "היא משאירה לו בחוץ אוכל", "מפחדת", "עצובה"], 1, "'now she leaves out a little food'.")]),
+      [q("Where does the cat visit?", "איפה החתול מבקר?", ["The kitchen", "Our garden", "The street", "The roof"], ["במטבח", "בגינה שלנו", "ברחוב", "על הגג"], 1, "'visits our garden'."), q("How does the mother feel now?", "איך האמא מרגישה עכשיו?", ["Angry", "Happier about the cat", "Afraid", "Sad"], ["כועסת", "מרוצה יותר מהחתול", "מפחדת", "עצובה"], 1, "'now she leaves out a little food'.")]),
   ],
   B1: [
     R("The Library Card (כרטיס הספרייה)",
@@ -87,7 +87,7 @@ export const MORE_LISTENINGS4 = {
       [q("What is for lunch?", "מה יש לארוחת הצהריים?", ["Rice", "Soup and bread", "Cake", "Fish"], ["אורז", "מרק ולחם", "עוגה", "דג"], 1, "'soup and bread'."), q("What should you do first?", "מה צריך לעשות קודם?", ["Sit down", "Wash your hands", "Drink water", "Sing"], ["לשבת", "לשטוף ידיים", "לשתות מים", "לשיר"], 1, "'wash your hands first'.")]),
     L("Hello! I like soccer and music. My favorite color is green. I have a brother.",
       "שלום! אני אוהב כדורגל ומוזיקה. הצבע האהוב עליי הוא ירוק. יש לי אח.",
-      [q("What does he like?", "מה הוא אוהב?", ["soccer and music", "Books only", "Cooking", "Swimming"], ["כדורגל ומוזיקה", "רק ספרים", "בישול", "שחייה"], 0, "'I like soccer and music'."), q("What is his favorite color?", "מה הצבע האהוב עליו?", ["Red", "Green", "Blue", "Yellow"], ["אדום", "ירוק", "כחול", "צהוב"], 1, "'My favorite color is green'.")]),
+      [q("What does he like?", "מה הוא אוהב?", ["Soccer and music", "Books only", "Cooking", "Swimming"], ["כדורגל ומוזיקה", "רק ספרים", "בישול", "שחייה"], 0, "'I like soccer and music'."), q("What is his favorite color?", "מה הצבע האהוב עליו?", ["Red", "Green", "Blue", "Yellow"], ["אדום", "ירוק", "כחול", "צהוב"], 1, "'My favorite color is green'.")]),
   ],
   A2: [
     L("Hi, this is the pharmacy. Your medicine is ready. Take the medicine twice a day, after meals. We close at seven.",

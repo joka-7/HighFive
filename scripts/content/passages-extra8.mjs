@@ -14,7 +14,7 @@ export const MORE_READINGS8 = {
       [g("bag", "noun", "תיק", "A school bag.", "תיק"), g("heavy", "adjective", "כבד", "It is heavy.", "כבד"), g("carry", "verb", "לשאת, לסחוב", "I carry it.", "לשאת/לסחוב")],
       [
         q("What color is the bag?", "באיזה צבע התיק?", ["Red", "Blue", "Green", "Black"], ["אדום", "כחול", "ירוק", "שחור"], 1, "'a blue school bag'."),
-        q("When is the bag heavy?", "מתי התיק כבד?", ["On Fridays", "On Mondays", "On Sundays", "Every night"], ["בימי שישי", "בימי שני", "בימי ראשון", "כל ערב"], 1, "'heavy on Mondays'."),
+        q("When is the bag heavy?", "מתי התיק כבד?", ["On Fridays", "On Mondays", "On Sundays", "Every night"], ["בימי שישי", "בימי שני", "בימי ראשון", "כל לילה"], 1, "'heavy on Mondays'."),
       ]),
     R("The Little Red Ball (הכדור האדום הקטן)",
       "My dog Rex loves his little red ball. I throw it and he runs fast. He brings it back to me every time. We play in the garden until the sun goes down.",
@@ -55,7 +55,7 @@ export const MORE_READINGS8 = {
       "אתמול בלילה החשמל נפל בזמן סערה. כל הבית נהיה פתאום חשוך. הדלקנו כמה נרות ושיחקנו יחד בקלפים. באופן מוזר, זה הפך לאחד הערבים הכי נעימים שהיו לנו מזה חודשים.",
       [g("dark", "adjective", "בלי אור", "The room is dark at night.", "חשוך"), g("candle", "noun", "נר", "Light a candle.", "נר"), g("strangely", "adverb", "באופן מוזר", "Strangely nice.", "באופן מוזר")],
       [
-        q("Why did the power go out?", "למה החשמל נפל?", ["A fault", "During a storm", "No reason", "Repairs"], ["תקלה", "בזמן סערה", "בלי סיבה", "תיקונים"], 1, "'the power went out during a storm'."),
+        q("Why did the power go out?", "למה החשמל נפל?", ["A fault", "Because of a storm", "No reason", "Repairs"], ["תקלה", "בגלל סערה", "בלי סיבה", "תיקונים"], 1, "'the power went out during a storm'."),
         q("What did the family do?", "מה המשפחה עשתה?", ["Slept", "Lit candles and played cards", "Left the house", "Watched TV"], ["ישנה", "הדליקה נרות ושיחקה בקלפים", "יצאה מהבית", "צפתה בטלוויזיה"], 1, "'We lit some candles and played cards'."),
       ]),
     R("A Job Interview (ראיון עבודה)",
@@ -93,12 +93,12 @@ export const MORE_READINGS8 = {
   ],
   B1: [
     R("Giving Blood (תורמים דם)",
-      "A blood truck stopped outside my office last month, and a colleague asked me to go with her. I was nervous about the needle, but the nurse talked to me the whole time, and it was over in ten minutes. Afterwards they gave me juice and a cookie. I have already written the next date in my diary.",
+      "A blood donation bus stopped outside my office last month, and a colleague asked me to go with her. I was nervous about the needle, but the nurse talked to me the whole time, and it was over in ten minutes. Afterwards they gave me juice and a cookie. I have already written the next date in my planner.",
       "בחודש שעבר ניידת תרומות דם עצרה מחוץ למשרד שלי, ועמיתה ביקשה ממני ללכת איתה. חששתי מהמחט, אבל האחות דיברה איתי כל הזמן, וזה נגמר תוך עשר דקות. אחר כך נתנו לי מיץ וביסקוויט. כבר רשמתי ביומן את התאריך הבא.",
-      [g("needle", "noun", "מחט", "I was nervous about the needle.", "מחט"), g("colleague", "noun", "עמית לעבודה", "A colleague asked me.", "עמית"), g("diary", "noun", "יומן", "It is in my diary.", "יומן")],
+      [g("needle", "noun", "מחט", "I was nervous about the needle.", "מחט"), g("colleague", "noun", "עמית לעבודה", "A colleague asked me.", "עמית"), g("planner", "noun", "יומן לרישום פגישות", "It is in my planner.", "יומן")],
       [
         q("Why was the writer nervous?", "למה הכותב חשש?", ["Because of the needle", "Because of the nurse", "Because of work", "Because of the cost"], ["בגלל המחט", "בגלל האחות", "בגלל העבודה", "בגלל המחיר"], 0, "'I was nervous about the needle'."),
-        q("What did the writer do about the next time?", "מה עשה הכותב לגבי הפעם הבאה?", ["Forgot about it", "Wrote the date down", "Said no", "Asked for money"], ["שכח מזה", "רשם את התאריך", "סירב", "ביקש כסף"], 1, "'written the next date in my diary'."),
+        q("What did the writer do about the next time?", "מה עשה הכותב לגבי הפעם הבאה?", ["Forgot about it", "Wrote the date down", "Said no", "Asked for money"], ["שכח מזה", "רשם את התאריך", "סירב", "ביקש כסף"], 1, "'written the next date in my planner'."),
       ]),
     R("The Second-Hand Bookshop (חנות הספרים המשומשים)",
       "There is an old bookshop near my home where every book has already lived another life. I love finding notes in the margins left by strangers. Buying a used book feels like joining a quiet conversation that began long before me.",
@@ -113,13 +113,13 @@ export const MORE_READINGS8 = {
       "הכלב שלי מעיר אותי בחמש, בין אם אני רוצה ובין אם לא. בהתחלה התמרמרתי על הטיולים המוקדמים האלה. היום אני מוקיר אותם: הרחובות הריקים, האוויר הקריר, העיר לפני שהיא נזכרת להיות עמוסה. הוא נתן לי את הבקרים שלא ידעתי שאני רוצה.",
       [g("empty", "adjective", "בלי אנשים או דברים", "The street is empty.", "ריק"), g("resent", "verb", "לכעוס על, להתמרמר", "I resented it.", "להתמרמר על"), g("treasure", "verb", "להוקיר, לאהוב מאוד", "I treasure them.", "להוקיר")],
       [
-        q("When does the dog wake the writer?", "מתי הכלב מעיר את הכותב?", ["At seven", "At five", "At noon", "At dawn-plus"], ["בשבע", "בחמש", "בצהריים", "קצת אחרי עלות השחר"], 1, "'wakes me at five'."),
+        q("When does the dog wake the writer?", "מתי הכלב מעיר את הכותב?", ["At seven", "At five", "At noon", "Shortly after sunrise"], ["בשבע", "בחמש", "בצהריים", "קצת אחרי הזריחה"], 1, "'wakes me at five'."),
         q("How does the writer feel about the walks now?", "מה הכותב מרגיש כלפי הטיולים עכשיו?", ["Annoyed", "Treasures them", "Bored", "Tired"], ["מתעצבן", "מוקיר אותם", "משועמם", "עייף"], 1, "'Now I treasure them'."),
       ]),
     R("Learning an Instrument as an Adult (ללמוד נגינה בגיל מבוגר)",
       "I started learning the piano at forty. My fingers are slow and my progress is humbling. But there is a special freedom in being a beginner again, with nothing to prove and everything to discover. I play badly, and I love it.",
       "התחלתי ללמוד פסנתר בגיל ארבעים. האצבעות שלי איטיות וההתקדמות שלי מלמדת אותי ענווה. אבל יש חופש מיוחד בלהיות שוב מתחיל, בלי שום דבר להוכיח ועם הכול לגלות. אני מנגן רע, ואני אוהב את זה.",
-      [g("freedom", "noun", "היכולת לעשות מה שרוצים", "A hobby gives me freedom.", "חופש"), g("humbling", "adjective", "מצניע, מלמד ענווה", "A humbling progress.", "מצניע/מלמד ענווה"), g("beginner", "noun", "מתחיל", "A beginner again.", "מתחיל")],
+      [g("freedom", "noun", "היכולת לעשות מה שרוצים", "A hobby gives me freedom.", "חופש"), g("humbling", "adjective", "גורם לאדם להרגיש צנוע", "A humbling experience.", "מלמד ענווה"), g("beginner", "noun", "מתחיל", "A beginner again.", "מתחיל")],
       [
         q("When did the writer start the piano?", "מתי הכותב התחיל לנגן בפסנתר?", ["At twenty", "At forty", "As a child", "At sixty"], ["בגיל עשרים", "בגיל ארבעים", "בילדות", "בגיל שישים"], 1, "'started learning the piano at forty'."),
         q("What is special about being a beginner?", "מה מיוחד בלהיות מתחיל?", ["It is fast", "Freedom, with nothing to prove", "It is easy", "It is cheap"], ["זה מהיר", "חופש, בלי שום דבר להוכיח", "זה קל", "זה זול"], 1, "'nothing to prove and everything to discover'."),
@@ -129,7 +129,7 @@ export const MORE_READINGS8 = {
       "הטלפון שלי היה רוטט כל כמה דקות ומושך את תשומת הלב שלי לכל הכיוונים. יום אחד כיביתי כמעט את כל ההתראות. השקט היה מוזר בהתחלה, ואחר כך נפלא. היום אני בודק דברים כשאני בוחר לעשות זאת — לא כשמסך דורש זאת.",
       [g("notification", "noun", "התראה, הודעה", "Turn off notifications.", "התראה"), g("buzz", "verb", "לזמזם, לרטוט", "The phone buzzed.", "לזמזם/לרטוט"), g("demand", "verb", "לדרוש", "The screen demands it.", "לדרוש")],
       [
-        q("What did the phone used to do?", "מה הטלפון היה עושה?", ["Stay silent", "Buzz every few minutes", "Switch off", "Ring loudly"], ["נשאר שקט", "רוטט כל כמה דקות", "נכבה", "מצלצל בקול רם"], 1, "'buzz every few minutes'."),
+        q("What did the phone use to do?", "מה הטלפון היה עושה?", ["Stay silent", "Buzz every few minutes", "Switch off", "Ring loudly"], ["נשאר שקט", "רוטט כל כמה דקות", "נכבה", "מצלצל בקול רם"], 1, "'buzz every few minutes'."),
         q("How does the writer check things now?", "איך הכותב בודק דברים עכשיו?", ["Constantly", "When they choose to", "Never", "Every minute"], ["כל הזמן", "כשהוא בוחר לעשות זאת", "אף פעם", "כל דקה"], 1, "'I check things when I choose to now'."),
       ]),
   ],
@@ -218,7 +218,7 @@ export const MORE_LISTENINGS8 = {
     L("Hello! It is time for music. Please take a drum or a bell. We will sing a happy song together. Are you ready?",
       "שלום! הגיע הזמן למוזיקה. בבקשה קחו תוף או פעמון. נשיר יחד שיר שמח. אתם מוכנים?",
       [
-        q("What time is it?", "איזה זמן עכשיו?", ["Lunch time", "Music time", "Bed time", "Story time"], ["זמן ארוחת צהריים", "זמן מוזיקה", "זמן שינה", "זמן סיפור"], 1, "'it is time for music'."),
+        q("What is it time for?", "מה עושים עכשיו?", ["Lunch time", "Music time", "Bed time", "Story time"], ["זמן ארוחת צהריים", "זמן מוזיקה", "זמן שינה", "זמן סיפור"], 1, "'it is time for music'."),
         q("What can the children take?", "מה הילדים יכולים לקחת?", ["A book", "A drum or a bell", "A ball", "A pen"], ["ספר", "תוף או פעמון", "כדור", "עט"], 1, "'take a drum or a bell'."),
       ]),
     L("This is the train to the zoo. The doors are closing now. Please keep your ticket. We arrive in ten minutes.",
@@ -257,7 +257,7 @@ export const MORE_LISTENINGS8 = {
       "שלום, כאן הספרייה. הספר שהזמנת הגיע. בבקשה אסוף אותו תוך שבעה ימים, אחרת הוא יחזור למדף.",
       [
         q("What has arrived?", "מה הגיע?", ["A fine", "The reserved book", "A card", "A letter"], ["קנס", "הספר שהוזמן", "כרטיס", "מכתב"], 1, "'The book you reserved has arrived'."),
-        q("How long to collect it?", "כמה זמן יש כדי לאסוף אותו?", ["Three days", "Seven days", "One day", "A month"], ["שלושה ימים", "שבעה ימים", "יום אחד", "חודש"], 1, "'within seven days'."),
+        q("How long do you have to collect it?", "כמה זמן יש כדי לאסוף אותו?", ["Three days", "Seven days", "One day", "A month"], ["שלושה ימים", "שבעה ימים", "יום אחד", "חודש"], 1, "'within seven days'."),
       ]),
     L("Attention, please. The museum closes in thirty minutes. The last entry to the dinosaur hall is in ten minutes. Thank you for visiting.",
       "לתשומת לבכם, בבקשה. המוזיאון נסגר בעוד 30 דקות. הכניסה האחרונה לאולם הדינוזאורים היא בעוד 10 דקות. תודה שביקרתם.",
@@ -324,9 +324,9 @@ export const MORE_LISTENINGS8 = {
         q("Understanding why something happened is not the same as what?", "להבין למה משהו קרה אינו אותו דבר כמו מה?", ["Studying it", "Excusing it", "Recording it", "Teaching it"], ["ללמוד אותו", "להצדיק אותו", "לתעד אותו", "ללמד אותו"], 1, "'not the same as excusing it'."),
       ]),
     L("On teamwork: a group where everyone agrees quickly isn't harmonious, it's asleep. Healthy disagreement, voiced early and respectfully, is how teams catch the flaws that polite silence would let through.",
-      "על עבודת צוות: קבוצה שבה כולם מסכימים מהר היא לא הרמונית, היא ישנה. מחלוקת בריאה, שמושמעת מוקדם ובכבוד, היא הדרך שבה צוותים תופסים את הפגמים ששתיקה מנומסת הייתה מעבירה הלאה.",
+      "על עבודת צוות: קבוצה שבה כולם מסכימים מהר היא לא הרמונית, היא רדומה. מחלוקת בריאה, שמושמעת מוקדם ובכבוד, היא הדרך שבה צוותים תופסים את הפגמים ששתיקה מנומסת הייתה מעבירה הלאה.",
       [
-        q("What does quick agreement suggest?", "על מה מרמזת הסכמה מהירה?", ["Harmony", "The group is asleep", "Success", "Skill"], ["הרמוניה", "הקבוצה ישנה", "הצלחה", "מיומנות"], 1, "'isn't harmonious, it's asleep'."),
+        q("What does quick agreement suggest?", "על מה מרמזת הסכמה מהירה?", ["Harmony", "The group is asleep", "Success", "Skill"], ["הרמוניה", "הקבוצה רדומה", "הצלחה", "מיומנות"], 1, "'isn't harmonious, it's asleep'."),
         q("What does healthy disagreement help teams do?", "במה עוזרת מחלוקת בריאה לצוותים?", ["Waste time", "Catch flaws polite silence would miss", "Argue more", "Avoid work"], ["לבזבז זמן", "לתפוס פגמים ששתיקה מנומסת הייתה מפספסת", "להתווכח יותר", "להתחמק מעבודה"], 1, "'catch the flaws that polite silence would let through'."),
       ]),
   ],
@@ -358,7 +358,7 @@ export const MORE_LISTENINGS8 = {
         q("How do we comfort ourselves?", "איך אנחנו מנחמים את עצמנו?", ["By admitting ignorance", "By dressing uncertainty up as risk", "By waiting", "By guessing"], ["בכך שאנחנו מודים בבורות", "בכך שאנחנו מלבישים את אי-הוודאות בתחפושת של סיכון", "בכך שאנחנו מחכים", "בכך שאנחנו מנחשים"], 1, "'dressing the second up as the first'."),
       ]),
     L("There's a subtle trap in hindsight: once we know how a story ended, it feels as though it could never have gone otherwise. This 'creeping determinism' erases the genuine uncertainty that the people involved actually faced, and makes us harsher judges than we have any right to be.",
-      "יש מלכודת עדינה בחוכמה שבדיעבד: ברגע שאנחנו יודעים איך סיפור הסתיים, נדמה שהוא לא יכול היה להתגלגל אחרת. ה״דטרמיניזם הזוחל״ הזה מוחק את אי-הוודאות האמיתית שהאנשים המעורבים התמודדו איתה בפועל, והופך אותנו לשופטים קשים יותר ממה שיש לנו כל זכות להיות.",
+      "יש מלכודת עדינה בחוכמה שבדיעבד: ברגע שאנחנו יודעים איך סיפור הסתיים, נדמה שהוא לא יכול היה להתגלגל אחרת. ה״דטרמיניזם הזוחל״ הזה מוחק את אי-הוודאות האמיתית שהאנשים המעורבים התמודדו איתה בפועל, והופך אותנו לשופטים קשים יותר ממה שיש לנו זכות להיות.",
       [
         q("What does hindsight make events feel like?", "איך גורמת החוכמה שבדיעבד לאירועים להיראות?", ["Surprising", "As though they could never have gone otherwise", "Random", "Unimportant"], ["מפתיעים", "כאילו לא יכלו להתגלגל אחרת", "אקראיים", "לא חשובים"], 1, "'it feels as though it could never have gone otherwise'."),
         q("What does 'creeping determinism' erase?", "מה מוחק ״הדטרמיניזם הזוחל״?", ["The facts", "The genuine uncertainty people faced", "The ending", "The dates"], ["את העובדות", "את אי-הוודאות האמיתית שהאנשים התמודדו איתה", "את הסוף", "את התאריכים"], 1, "'erases the genuine uncertainty that the people involved actually faced'."),

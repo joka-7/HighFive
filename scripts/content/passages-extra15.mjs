@@ -90,7 +90,7 @@ export const MORE_READINGS15 = {
     R(
       "The School Choir (מקהלת בית הספר)",
       "I joined the school choir in September. We practice twice a week in the music room. At first I was shy, but our teacher is very kind and she helps everyone. Next month we are going to sing at the holiday concert, and my family is coming to listen.",
-      "הצטרפתי למקהלת בית הספר בספטמבר. אנחנו מתאמנים פעמיים בשבוע בחדר המוזיקה. בהתחלה הייתי ביישנית, אבל המורה שלנו נחמדה מאוד והיא עוזרת לכולם. בחודש הבא אנחנו הולכים לשיר בקונצרט החג, והמשפחה שלי באה להקשיב.",
+      "הצטרפתי למקהלת בית הספר בספטמבר. אנחנו מתאמנים פעמיים בשבוע בחדר המוזיקה. בהתחלה הייתי ביישנית, אבל המורה שלנו נחמדה מאוד והיא עוזרת לכולם. בחודש הבא אנחנו נשיר בקונצרט החג, והמשפחה שלי באה להקשיב.",
       [
         g("choir", "noun", "קבוצה של זמרים", "I joined the school choir.", "מקהלה"),
         g("practice", "verb", "לעשות שוב ושוב כדי להשתפר", "We practice twice a week.", "להתאמן"),
@@ -103,7 +103,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "The Soccer Final (גמר הכדורגל)",
-      "Last Saturday our school team played in the final. We were losing one-nil until the last five minutes. Then my friend scored a beautiful goal, and a minute later I scored another. We won two-one, and everyone ran to the field.",
+      "Last Saturday our school team played in the final. We were losing one-nothing until the last five minutes. Then my friend scored a beautiful goal, and a minute later I scored another. We won two-one, and everyone ran to the field.",
       "בשבת שעברה קבוצת בית הספר שלנו שיחקה בגמר. היינו בפיגור אחד-אפס עד חמש הדקות האחרונות. אז החבר שלי הבקיע שער יפה, ודקה אחר כך אני הבקעתי עוד אחד. ניצחנו שתיים-אחד, וכולם רצו אל המגרש.",
       [
         g("final", "noun", "המשחק האחרון בתחרות", "Our team played in the final.", "גמר"),
@@ -111,7 +111,7 @@ export const MORE_READINGS15 = {
         g("goal", "noun", "שער בכדורגל", "He scored a beautiful goal.", "שער"),
       ],
       [
-        q("What was the score before the last five minutes?", "מה הייתה התוצאה לפני חמש הדקות האחרונות?", ["They were losing 1-0", "They were winning 1-0", "It was 0-0", "They were losing 3-0"], ["הם היו בפיגור 1-0", "הם ניצחו 1-0", "זה היה 0-0", "הם הפסידו 3-0"], 0, "כתוב 'losing one-nil'."),
+        q("What was the score before the last five minutes?", "מה הייתה התוצאה לפני חמש הדקות האחרונות?", ["They were losing 1-0", "They were winning 1-0", "It was 0-0", "They were losing 3-0"], ["הם היו בפיגור 1-0", "הם היו ביתרון 1-0", "זה היה 0-0", "הם היו בפיגור 3-0"], 0, "כתוב 'losing one-nothing'."),
         q("What was the final score?", "מה התוצאה הסופית?", ["Two-one to the writer's team", "One-two", "Two-two", "Three-one"], ["שתיים-אחד לקבוצה של הכותב", "אחד-שתיים", "שתיים-שתיים", "שלוש-אחד"], 0, "כתוב 'We won two-one'."),
       ],
     ),
@@ -131,22 +131,22 @@ export const MORE_READINGS15 = {
     ),
     R(
       "Homework Club (מועדון שיעורי בית)",
-      "After school I go to the homework club in the library. A student from the university helps us with math and English. It is quiet there, and I can finish my work before dinner. I think my marks are getting better because of it.",
+      "After school I go to the homework club in the library. A student from the university helps us with math and English. It is quiet there, and I can finish my work before dinner. I think my grades are getting better because of it.",
       "אחרי בית הספר אני הולך למועדון שיעורי הבית בספרייה. סטודנט מהאוניברסיטה עוזר לנו בחשבון ובאנגלית. שקט שם, ואני יכול לסיים את העבודה לפני ארוחת הערב. אני חושב שהציונים שלי משתפרים בזכות זה.",
       [
         g("club", "noun", "קבוצה שנפגשת לפעילות", "I go to the homework club.", "מועדון"),
         g("university", "noun", "מקום ללימודים אחרי בית הספר", "A student from the university helps us.", "אוניברסיטה"),
-        g("mark", "noun", "ציון", "My marks are getting better.", "ציון"),
+        g("grade", "noun", "ציון", "My grades are getting better.", "ציון"),
       ],
       [
         q("Who helps the children at the club?", "מי עוזר לילדים במועדון?", ["A university student", "A teacher", "A parent", "A doctor"], ["סטודנט מהאוניברסיטה", "מורה", "הורה", "רופא"], 0, "כתוב 'A student from the university'."),
-        q("What does the writer think about his marks?", "מה הכותב חושב על הציונים שלו?", ["They are getting better", "They are getting worse", "They are the same", "He has no marks"], ["הם משתפרים", "הם מתדרדרים", "הם אותו דבר", "אין לו ציונים"], 0, "כתוב 'my marks are getting better'."),
+        q("What does the writer think about his grades?", "מה הכותב חושב על הציונים שלו?", ["They are getting better", "They are getting worse", "They are the same", "He has no grades"], ["הם משתפרים", "הם מתדרדרים", "הם אותו דבר", "אין לו ציונים"], 0, "כתוב 'my grades are getting better'."),
       ],
     ),
     R(
       "My Grandfather's Stories (הסיפורים של סבא)",
       "My grandfather grew up in a small village by the sea. He told me that he walked to school every day and caught fish before breakfast. I love his stories, even when I have heard them many times. Last week I wrote some of them down in a notebook.",
-      "סבא שלי גדל בכפר קטן ליד הים. הוא סיפר לי שהוא הלך לבית הספר בכל יום ותפס דגים לפני ארוחת הבוקר. אני אוהב את הסיפורים שלו, גם כשאני שומע אותם הרבה פעמים. בשבוע שעבר כתבתי כמה מהם במחברת.",
+      "סבא שלי גדל בכפר קטן ליד הים. הוא סיפר לי שהוא הלך לבית הספר בכל יום ותפס דגים לפני ארוחת הבוקר. אני אוהב את הסיפורים שלו, גם כשכבר שמעתי אותם הרבה פעמים. בשבוע שעבר כתבתי כמה מהם במחברת.",
       [
         g("village", "noun", "מקום קטן מאוד עם מעט בתים", "He grew up in a village.", "כפר"),
         g("catch", "verb", "לתפוס", "He caught fish before breakfast.", "לתפוס"),
@@ -159,15 +159,15 @@ export const MORE_READINGS15 = {
     ),
     R(
       "Moving Rooms (מחליפים חדרים)",
-      "Last month my little sister and I changed rooms. Mine is bigger, but hers has a balcony, so I wanted it. We moved all our furniture on Saturday, and my father helped us carry the heavy bed. Now I read on the balcony every evening.",
-      "בחודש שעבר אחותי הקטנה ואני החלפנו חדרים. שלי גדול יותר, אבל לשלה יש מרפסת, אז רציתי אותו. העברנו את כל הרהיטים ביום שבת, ואבא שלי עזר לנו לשאת את המיטה הכבדה. עכשיו אני קורא במרפסת בכל ערב.",
+      "Last month my little sister and I changed rooms. Mine was bigger, but hers had a balcony, so I wanted it. We moved all our furniture on Saturday, and my father helped us carry the heavy bed. Now I read on the balcony every evening.",
+      "בחודש שעבר אחותי הקטנה ואני החלפנו חדרים. שלי היה גדול יותר, אבל לשלה הייתה מרפסת, אז רציתי אותו. העברנו את כל הרהיטים ביום שבת, ואבא שלי עזר לנו לשאת את המיטה הכבדה. עכשיו אני קורא במרפסת בכל ערב.",
       [
         g("balcony", "noun", "מקום פתוח מחוץ לחדר", "Her room has a balcony.", "מרפסת"),
         g("furniture", "noun", "שולחנות, כיסאות ומיטות", "We moved all the furniture.", "רהיטים"),
         g("heavy", "adjective", "שוקל הרבה", "My father carried the heavy bed.", "כבד"),
       ],
       [
-        q("Why did the writer want the sister's room?", "למה הכותב רצה את החדר של אחותו?", ["It has a balcony", "It is bigger", "It is newer", "It is warmer"], ["יש בו מרפסת", "הוא גדול יותר", "הוא חדש יותר", "הוא חם יותר"], 0, "כתוב 'hers has a balcony'."),
+        q("Why did the writer want the sister's room?", "למה הכותב רצה את החדר של אחותו?", ["It has a balcony", "It is bigger", "It is newer", "It is warmer"], ["יש בו מרפסת", "הוא גדול יותר", "הוא חדש יותר", "הוא חם יותר"], 0, "כתוב 'hers had a balcony'."),
         q("Who helped carry the bed?", "מי עזר לשאת את המיטה?", ["The father", "The mother", "A neighbor", "A friend"], ["האבא", "האמא", "שכן", "חבר"], 0, "כתוב 'my father helped us'."),
       ],
     ),
@@ -186,7 +186,7 @@ export const MORE_READINGS15 = {
       ],
     ),
     R(
-      "Sunday Cleaning Day (יום ניקיון בימי ראשון)",
+      "Sunday Cleaning Day (יום הניקיון של יום ראשון)",
       "In our house everybody has a job on Sunday morning. I wash the floors, my brother takes out the garbage, and my sister cleans the bathroom. My parents cook while we work. When we finish, we all sit down and eat lunch together.",
       "בבית שלנו לכל אחד יש משימה בבוקר יום ראשון. אני שוטף את הרצפות, אחי מוציא את הזבל, ואחותי מנקה את חדר האמבטיה. ההורים שלי מבשלים בזמן שאנחנו עובדים. כשאנחנו מסיימים, כולנו יושבים ואוכלים ארוחת צהריים ביחד.",
       [
@@ -201,7 +201,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "A Quiet Evening at Home (ערב שקט בבית)",
-      "Last night there was a power cut, so we had no electricity for two hours. My mother lit some candles, and we sat in the living room and played cards. I did not miss the television at all. We laughed more than usual, and nobody wanted the lights to come back.",
+      "Last night there was a power outage, so we had no electricity for two hours. My mother lit some candles, and we sat in the living room and played cards. I did not miss the television at all. We laughed more than usual, and nobody wanted the lights to come back.",
       "אתמול בלילה הייתה הפסקת חשמל, ולכן לא היה לנו חשמל שעתיים. אמא שלי הדליקה כמה נרות, ואנחנו ישבנו בסלון ושיחקנו קלפים. לא התגעגעתי לטלוויזיה בכלל. צחקנו יותר מהרגיל, ואף אחד לא רצה שהאור יחזור.",
       [
         g("candle", "noun", "נר", "My mother lit some candles.", "נר"),
@@ -229,8 +229,8 @@ export const MORE_READINGS15 = {
     ),
     R(
       "A Family Trip to the North (טיול משפחתי לצפון)",
-      "During the spring vacation we drove to the north of the country. We stayed in a small guesthouse near a river and walked in the forest every morning. My little brother found a frog by the water, and we took a photo before we let it go. It was the best vacation we have ever had.",
-      "בחופשת האביב נסענו לצפון הארץ. התארחנו בבית הארחה קטן ליד נהר והלכנו ביער בכל בוקר. אחי הקטן מצא צפרדע ליד המים, וצילמנו תמונה לפני ששחררנו אותו. זו הייתה החופשה הכי טובה שהייתה לנו אי פעם.",
+      "During the spring vacation we drove to the north of the country. We stayed in a small guesthouse near a river and walked in the forest every morning. My little brother found a frog by the water, and we took a photo before we let it go. It was the best vacation we had ever had.",
+      "בחופשת האביב נסענו לצפון הארץ. התארחנו בבית הארחה קטן ליד נהר והלכנו ביער בכל בוקר. אחי הקטן מצא צפרדע ליד המים, וצילמנו תמונה לפני ששחררנו אותה. זו הייתה החופשה הכי טובה שהייתה לנו אי פעם.",
       [
         g("forest", "noun", "מקום עם הרבה עצים", "We walked in the forest.", "יער"),
         g("river", "noun", "מים שזורמים", "The guesthouse is near a river.", "נהר"),
@@ -252,12 +252,12 @@ export const MORE_READINGS15 = {
       ],
       [
         q("What did the writer forget?", "מה הכותב שכח?", ["The sugar", "The eggs", "The flour", "The milk"], ["את הסוכר", "את הביצים", "את הקמח", "את החלב"], 0, "כתוב 'I forgot the sugar'."),
-        q("What did the mother say?", "מה האמא אמרה?", ["The best part was that I tried", "The cake was perfect", "It was too sweet", "She was angry"], ["שהחלק הכי טוב הוא שניסיתי", "שהעוגה מושלמת", "שהיא מתוקה מדי", "שהיא כועסת"], 0, "כתוב 'the best part was that I tried'."),
+        q("What did the mother say?", "מה האמא אמרה?", ["The best part was that the writer tried", "The cake was perfect", "It was too sweet", "She was angry"], ["שהחלק הכי טוב הוא שהכותב ניסה", "שהעוגה מושלמת", "שהיא מתוקה מדי", "שהיא כועסת"], 0, "כתוב 'the best part was that I tried'."),
       ],
     ),
     R(
       "Trying Sushi (טועמים סושי)",
-      "Yesterday my friend took me to a sushi restaurant for the first time. I was afraid of raw fish, so I ordered a roll with vegetables. The waiter showed me how to eat with two sticks. By the end I had tried fish too, and I liked it.",
+      "Yesterday my friend took me to a sushi restaurant for the first time. I was afraid of raw fish, so I ordered a roll with vegetables. The waiter showed me how to eat with chopsticks. By the end I had tried fish too, and I liked it.",
       "אתמול החבר שלי לקח אותי למסעדת סושי בפעם הראשונה. פחדתי מדג נא, ולכן הזמנתי רול עם ירקות. המלצר הראה לי איך לאכול עם שני מקלות. בסוף טעמתי גם דג, ואהבתי.",
       [
         g("restaurant", "noun", "מקום לאכול בו", "We went to a sushi restaurant.", "מסעדה"),
@@ -266,16 +266,16 @@ export const MORE_READINGS15 = {
       ],
       [
         q("Why did the writer order a roll with vegetables?", "למה הכותב הזמין רול עם ירקות?", ["He was afraid of raw fish", "He was not hungry", "It was cheap", "It was the only choice"], ["הוא פחד מדג נא", "הוא לא היה רעב", "זה היה זול", "זו הייתה הברירה היחידה"], 0, "כתוב 'I was afraid of raw fish'."),
-        q("What did the waiter show him?", "מה המלצר הראה לו?", ["How to eat with two sticks", "How to cook rice", "How to cut fish", "How to pay"], ["איך לאכול עם שני מקלות", "איך לבשל אורז", "איך לחתוך דג", "איך לשלם"], 0, "כתוב 'how to eat with two sticks'."),
+        q("What did the waiter show him?", "מה המלצר הראה לו?", ["How to eat with chopsticks", "How to cook rice", "How to cut fish", "How to pay"], ["איך לאכול עם שני מקלות", "איך לבשל אורז", "איך לחתוך דג", "איך לשלם"], 0, "כתוב 'how to eat with chopsticks'."),
       ],
     ),
     R(
       "The Best Hummus (החומוס הכי טוב)",
-      "My uncle says that he makes the best hummus in the city. He cooks the beans for hours. Then he adds lemon, garlic and a lot of tahini. Every Saturday we sit at his table and finish three plates.",
-      "הדוד שלי אומר שהוא מכין את החומוס הכי טוב בעיר. הוא מבשל את השעועית שעות. אחר כך הוא מוסיף לימון, שום והרבה טחינה. בכל שבת אנחנו יושבים ליד השולחן שלו וגומרים שלוש צלחות.",
+      "My uncle says that he makes the best hummus in the city. He cooks the chickpeas for hours. Then he adds lemon, garlic and a lot of tahini. Every Saturday we sit at his table and finish three plates.",
+      "הדוד שלי אומר שהוא מכין את החומוס הכי טוב בעיר. הוא מבשל את גרגירי החומוס שעות. אחר כך הוא מוסיף לימון, שום והרבה טחינה. בכל שבת אנחנו יושבים ליד השולחן שלו וגומרים שלוש צלחות.",
       [
         g("garlic", "noun", "ירק עם ריח חזק", "He adds garlic.", "שום"),
-        g("bean", "noun", "זרע קטן לבישול", "He cooks the beans.", "שעועית"),
+        g("chickpea", "noun", "זרע קטן ועגול שמכינים ממנו חומוס", "He cooks the chickpeas.", "גרגיר חומוס"),
         g("plate", "noun", "כלי שאוכלים ממנו", "We finish three plates.", "צלחת"),
       ],
       [
@@ -300,7 +300,7 @@ export const MORE_READINGS15 = {
     R(
       "Shabbat Dinner Preparations (הכנות לארוחת שבת)",
       "On Friday afternoon the whole family helps to prepare dinner. My grandmother bakes bread, my father cooks fish, and I set the table with the good plates. By six o'clock the house smells wonderful. When the candles are lit, everything becomes quiet and calm.",
-      "בשישי אחר הצהריים כל המשפחה עוזרת להכין את ארוחת הערב. סבתא שלי אופה לחם, אבא שלי מבשל דג, ואני מערכת את השולחן עם הצלחות היפות. עד שש הבית מריח נהדר. כשהנרות מודלקים, הכול נהיה שקט ורגוע.",
+      "בשישי אחר הצהריים כל המשפחה עוזרת להכין את ארוחת הערב. סבתא שלי אופה לחם, אבא שלי מבשל דג, ואני מערכת את השולחן עם הצלחות היפות. בשש הבית כבר מריח נהדר. כשהנרות מודלקים, הכול נהיה שקט ורגוע.",
       [
         g("prepare", "verb", "להכין מראש", "We prepare dinner.", "להכין"),
         g("bake", "verb", "לבשל בתנור", "My grandmother bakes bread.", "לאפות"),
@@ -313,7 +313,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "The Fruit Stall (דוכן הפירות)",
-      "Near my school there is a small fruit stall. The man who works there always gives me a free piece of whatever is in season. In summer it is watermelon, and in winter it is orange. I do not have much money, but I go there every day just to talk to him.",
+      "Near my school there is a small fruit stall. The man who works there always gives me a free piece of whatever is in season. In summer it is watermelon, and in winter it is an orange. I do not have much money, but I go there every day just to talk to him.",
       "ליד בית הספר שלי יש דוכן פירות קטן. האיש שעובד שם תמיד נותן לי חתיכה חינם של מה שבעונה. בקיץ זה אבטיח, ובחורף זה תפוז. אין לי הרבה כסף, אבל אני הולך לשם כל יום רק כדי לדבר איתו.",
       [
         g("stall", "noun", "דוכן קטן שמוכרים בו", "There is a fruit stall.", "דוכן"),
@@ -328,7 +328,7 @@ export const MORE_READINGS15 = {
     R(
       "Pizza Night (ערב פיצה)",
       "Every two weeks, on Friday, we have pizza night at our house. We make the dough ourselves and everyone chooses their own toppings. My brother always puts banana on his, and the rest of us think it is strange. Last time we made six pizzas and finished all of them.",
-      "אחת לשבועיים, ביום שישי, יש לנו ערב פיצה בבית. אנחנו מכינים את הבצק בעצמנו וכל אחד בוחר את התוספות שלו. אחי תמיד שם בננה על שלו, והשאר חושבים שזה מוזר. בפעם האחרונה הכנו שש פיצות וגמרנו את כולן.",
+      "אחת לשבועיים, ביום שישי, יש לנו ערב פיצה בבית. אנחנו מכינים את הבצק בעצמנו וכל אחד בוחר את התוספות שלו. אחי תמיד שם בננה על הפיצה שלו, וכל השאר חושבים שזה מוזר. בפעם האחרונה הכנו שש פיצות וגמרנו את כולן.",
       [
         g("dough", "noun", "בצק", "We make the dough ourselves.", "בצק"),
         g("topping", "noun", "מה שמוסיפים על הפיצה", "Everyone chooses their own toppings.", "תוספת"),
@@ -342,7 +342,7 @@ export const MORE_READINGS15 = {
     R(
       "Learning to Surf (לומדים לגלוש)",
       "This summer my cousin taught me how to surf. The first day I fell off the board about twenty times and drank a lot of salty water. By the end of the week I could stand up for a few seconds. Now I am saving money to buy my own board.",
-      "בקיץ הזה בן הדוד שלי לימד אותי לגלוש. ביום הראשון נפלתי מהגלשן בערך עשרים פעמים ושתיתי הרבה מים מלוחים. בסוף השבוע יכולתי לעמוד כמה שניות. עכשיו אני חוסך כסף כדי לקנות גלשן משלי.",
+      "בקיץ הזה בן הדוד שלי לימד אותי לגלוש. ביום הראשון נפלתי מהגלשן בערך עשרים פעמים ושתיתי הרבה מים מלוחים. עד סוף השבוע כבר יכולתי לעמוד כמה שניות. עכשיו אני חוסך כסף כדי לקנות גלשן משלי.",
       [
         g("surf", "verb", "לרכוב על גלים", "My cousin taught me to surf.", "לגלוש"),
         g("board", "noun", "קרש לגלישה", "I fell off the board.", "גלשן"),
@@ -397,7 +397,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "Basketball Practice (אימון כדורסל)",
-      "I play basketball for a local team. We practice on Monday and Thursday evenings, and our coach is very strict. She makes us run ten times around the hall before we touch the ball. It is hard work, but we won the league last year.",
+      "I play basketball for a local team. We practice on Monday and Thursday evenings, and our coach is very strict. She makes us run ten times around the gym before we touch the ball. It is hard work, but we won the league last year.",
       "אני משחק כדורסל בקבוצה מקומית. אנחנו מתאמנים בערבי יום שני וחמישי, והמאמנת שלנו קפדנית מאוד. היא גורמת לנו לרוץ עשרה סיבובים באולם לפני שאנחנו נוגעים בכדור. זו עבודה קשה, אבל זכינו בליגה בשנה שעברה.",
       [
         g("coach", "noun", "מי שמאמן קבוצה", "Our coach is strict.", "מאמנת"),
@@ -406,13 +406,13 @@ export const MORE_READINGS15 = {
       ],
       [
         q("When does the team practice?", "מתי הקבוצה מתאמנת?", ["Monday and Thursday evenings", "Every morning", "Friday afternoons", "Weekends only"], ["בערבי יום שני וחמישי", "כל בוקר", "בשישי אחר הצהריים", "רק בסופי שבוע"], 0, "כתוב 'Monday and Thursday evenings'."),
-        q("What does the coach make them do first?", "מה המאמנת גורמת להם לעשות קודם?", ["Run ten times around the hall", "Play a game", "Sleep", "Sing"], ["לרוץ עשרה סיבובים באולם", "לשחק משחק", "לישון", "לשיר"], 0, "כתוב 'run ten times around the hall'."),
+        q("What does the coach make them do first?", "מה המאמנת גורמת להם לעשות קודם?", ["Run ten times around the gym", "Play a game", "Sleep", "Sing"], ["לרוץ עשרה סיבובים באולם", "לשחק משחק", "לישון", "לשיר"], 0, "כתוב 'run ten times around the gym'."),
       ],
     ),
     R(
       "Table Tennis with Dad (טניס שולחן עם אבא)",
       "My father and I have a small table tennis table in the garage. Every evening after dinner we play five games. He used to beat me easily, but now I win about half of them. He says I am getting too good, and he pretends to be angry.",
-      "לאבא שלי ולי יש שולחן טניס קטן במוסך. בכל ערב אחרי ארוחת הערב אנחנו משחקים חמישה משחקים. פעם הוא ניצח אותי בקלות, אבל עכשיו אני מנצח בערך חצי מהם. הוא אומר שאני נהיה טוב מדי, ומעמיד פנים שהוא כועס.",
+      "לאבא שלי ולי יש שולחן טניס קטן במוסך. בכל ערב אחרי ארוחת הערב אנחנו משחקים חמישה משחקים. פעם הוא ניצח אותי בקלות, אבל עכשיו אני מנצח בערך בחצי מהם. הוא אומר שאני נהיה טוב מדי, ומעמיד פנים שהוא כועס.",
       [
         g("garage", "noun", "מקום לחנות בו מכונית", "We have a table in the garage.", "מוסך"),
         g("beat", "verb", "לנצח", "He used to beat me.", "לנצח"),
@@ -420,7 +420,7 @@ export const MORE_READINGS15 = {
       ],
       [
         q("Where do they play?", "איפה הם משחקים?", ["In the garage", "In the garden", "In the kitchen", "At school"], ["במוסך", "בגינה", "במטבח", "בבית הספר"], 0, "כתוב 'in the garage'."),
-        q("How many games does the writer win now?", "כמה משחקים הכותב מנצח עכשיו?", ["About half", "Nothing", "All of them", "One"], ["בערך חצי", "אף אחד", "את כולם", "אחד"], 0, "כתוב 'about half of them'."),
+        q("How many games does the writer win now?", "בכמה משחקים הכותב מנצח עכשיו?", ["About half", "No games", "All of them", "One"], ["בערך בחצי", "באף משחק", "בכולם", "באחד"], 0, "כתוב 'about half of them'."),
       ],
     ),
     R(
@@ -468,14 +468,14 @@ export const MORE_READINGS15 = {
     R(
       "Independence Day Barbecue (על האש ביום העצמאות)",
       "On Independence Day we always have a barbecue in the park. My uncle brings the meat, my aunt brings salads, and the children bring the ball. We sit on blankets, eat until we are full, and watch the planes fly over. In the evening everyone goes home sunburnt and happy.",
-      "ביום העצמאות אנחנו תמיד עושים על האש בפארק. הדוד שלי מביא את הבשר, הדודה שלי מביאה סלטים, והילדים מביאים את הכדורגל. אנחנו יושבים על שמיכות, אוכלים עד שאנחנו שבעים, וצופים במטוסים שעוברים מעלינו. בערב כולם חוזרים הביתה שרופים מהשמש ושמחים.",
+      "ביום העצמאות אנחנו תמיד עושים על האש בפארק. הדוד שלי מביא את הבשר, הדודה שלי מביאה סלטים, והילדים מביאים את הכדור. אנחנו יושבים על שמיכות, אוכלים עד שאנחנו שבעים, וצופים במטוסים שעוברים מעלינו. בערב כולם חוזרים הביתה שרופים מהשמש ושמחים.",
       [
         g("barbecue", "noun", "בישול בשר על אש בחוץ", "We have a barbecue in the park.", "על האש"),
         g("meat", "noun", "בשר", "My uncle brings the meat.", "בשר"),
         g("plane", "noun", "כלי טיס", "We watch the planes fly over.", "מטוס"),
       ],
       [
-        q("What does the uncle bring?", "מה הדוד מביא?", ["The meat", "Salads", "The soccer", "Drinks"], ["את הבשר", "סלטים", "את הכדורגל", "משקאות"], 0, "כתוב 'My uncle brings the meat'."),
+        q("What does the uncle bring?", "מה הדוד מביא?", ["The meat", "Salads", "The ball", "Drinks"], ["את הבשר", "סלטים", "את הכדור", "משקאות"], 0, "כתוב 'My uncle brings the meat'."),
         q("What do they watch?", "במה הם צופים?", ["Planes flying over", "A soccer game", "A movie", "A concert"], ["במטוסים שעוברים", "במשחק כדורגל", "בסרט", "בקונצרט"], 0, "כתוב 'watch the planes fly over'."),
       ],
     ),
@@ -509,10 +509,10 @@ export const MORE_READINGS15 = {
     ),
     R(
       "The Night Market (השוק בלילה)",
-      "On Thursday evenings there is a night market near our house. The shops sell spices, fruit, clothes and hot food, and musicians play on the corners. My mother likes to buy fresh vegetables, and I like the smell of hot bread. We usually come home with more bags than we planned.",
+      "On Thursday evenings there is a night market near our house. People sell spices, fruit, clothes and hot food, and musicians play on the corners. My mother likes to buy fresh vegetables, and I like the smell of hot bread. We usually come home with more bags than we planned.",
       "בערבי יום חמישי יש שוק לילה ליד הבית שלנו. הדוכנים מוכרים תבלינים, פירות, בגדים ואוכל חם, ונגנים מנגנים בפינות. אמא שלי אוהבת לקנות ירקות טריים, ואני אוהב את הריח של לחם חם. בדרך כלל אנחנו חוזרים הביתה עם יותר שקיות ממה שתכננו.",
       [
-        g("spice", "noun", "תבלין", "The shops sell spices.", "תבלין"),
+        g("spice", "noun", "תבלין", "People sell spices.", "תבלין"),
         g("musician", "noun", "אדם שמנגן", "Musicians play on the corners.", "נגן"),
         g("market", "noun", "מקום מכירה", "There is a night market.", "שוק"),
       ],
@@ -523,7 +523,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "The Airport Delay (עיכוב בשדה התעופה)",
-      "Our flight to London was delayed for four hours, so we waited at the airport. My little brother ran around the shops, and I read a magazine. At last they called our flight, and we got on the plane tired but excited. The delay felt long, but the holiday was worth it.",
+      "Our flight to London was delayed for four hours, so we waited at the airport. My little brother ran around the shops, and I read a magazine. At last they called our flight, and we got on the plane tired but excited. The delay felt long, but the vacation was worth it.",
       "הטיסה שלנו ללונדון התעכבה בארבע שעות, ולכן חיכינו בשדה התעופה. אחי הקטן רץ בין החנויות, ואני קראתי מגזין. סוף סוף קראו לטיסה שלנו, ועלינו למטוס עייפים אבל מתרגשים. העיכוב הרגיש ארוך, אבל החופשה הייתה שווה את זה.",
       [
         g("flight", "noun", "נסיעה במטוס", "Our flight was delayed.", "טיסה"),
@@ -552,7 +552,7 @@ export const MORE_READINGS15 = {
     R(
       "The Alarm Clock (השעון המעורר)",
       "My alarm clock rings at six thirty every morning, but I press the button and go back to sleep. Last week I did this three times and missed my bus. Now I put the clock on the other side of the room, so I have to get out of bed to stop it. It works, but I still do not like it.",
-      "השעון המעורר שלי מצלצל בשש וחצי בכל בוקר, אבל אני לוחץ על הכפתור וחוזר לישון. בשבוע שעבר עשיתי את זה שלוש פעמים ופספסתי את האוטובוס. עכשיו אני שם את השעון בצד השני של החדר, ולכן אני חייב לצאת מהמיטה כדי להפסיק אותו. זה עובד, אבל אני עדיין לא אוהב את זה.",
+      "השעון המעורר שלי מצלצל בשש וחצי בכל בוקר, אבל אני לוחץ על הכפתור וחוזר לישון. בשבוע שעבר עשיתי את זה שלוש פעמים ופספסתי את האוטובוס. עכשיו אני שם את השעון בצד השני של החדר, ולכן אני חייב לצאת מהמיטה כדי לכבות אותו. זה עובד, אבל אני עדיין לא אוהב את זה.",
       [
         g("alarm", "noun", "צליל שמעיר אותך", "My alarm rings at six thirty.", "מעורר"),
         g("press", "verb", "ללחוץ", "I press the button.", "ללחוץ"),
@@ -565,7 +565,7 @@ export const MORE_READINGS15 = {
     ),
     R(
       "Losing My Wallet (איבדתי את הארנק)",
-      "On the bus yesterday I realized that my wallet was missing. It had my student card, forty shekels and a photo of my family. I walked back the same way and asked at the bus station. Luckily, a kind woman had handed it in, and nothing was missing.",
+      "On the bus yesterday I realized that my wallet was missing. It had my student card, forty shekels and a photo of my family. I walked back the same way and asked at the bus station. Luckily, a kind woman had turned it in, and nothing was missing.",
       "באוטובוס אתמול הבנתי שהארנק שלי חסר. היו בו כרטיס הסטודנט שלי, ארבעים שקלים ותמונה של המשפחה שלי. חזרתי באותה דרך ושאלתי בתחנת האוטובוסים. למזלי, אישה נחמדה מסרה אותו, ושום דבר לא חסר.",
       [
         g("wallet", "noun", "ארנק", "My wallet was missing.", "ארנק"),
@@ -574,7 +574,7 @@ export const MORE_READINGS15 = {
       ],
       [
         q("What was in the wallet?", "מה היה בארנק?", ["A student card, forty shekels and a photo", "A phone", "A key", "A ticket"], ["כרטיס סטודנט, ארבעים שקלים ותמונה", "טלפון", "מפתח", "כרטיס נסיעה"], 0, "כתוב 'student card, forty shekels and a photo'."),
-        q("Who handed in the wallet?", "מי מסרה את הארנק?", ["A kind woman", "The driver", "A boy", "A police officer"], ["אישה נחמדה", "הנהג", "ילד", "שוטר"], 0, "כתוב 'a kind woman had handed it in'."),
+        q("Who turned in the wallet?", "מי מסרה את הארנק?", ["A kind woman", "The driver", "A boy", "A police officer"], ["אישה נחמדה", "הנהג", "ילד", "שוטר"], 0, "כתוב 'a kind woman had turned it in'."),
       ],
     ),
     R(
@@ -594,7 +594,7 @@ export const MORE_READINGS15 = {
     R(
       "A Rainy Saturday (שבת גשומה)",
       "It rained all day on Saturday, so we could not go to the beach. My brother and I built a fort from blankets and chairs in the living room. We read comics inside it and ate cookies. By evening we had forgotten all about the weather.",
-      "ירד גשם כל יום שבת, ולכן לא יכולנו ללכת לים. אחי ואני בנינו מבצר משמיכות וכיסאות בסלון. קראנו בו קומיקס ואכלנו עוגיות. עד הערב כבר שכחנו לגמרי מהמזג האוויר.",
+      "ירד גשם כל יום שבת, ולכן לא יכולנו ללכת לים. אחי ואני בנינו מבצר משמיכות וכיסאות בסלון. קראנו בו קומיקס ואכלנו עוגיות. עד הערב כבר שכחנו לגמרי ממזג האוויר.",
       [
         g("fort", "noun", "בית קטן שבונים מדברים", "We built a fort.", "מבצר"),
         g("comic", "noun", "ספר עם ציורים וסיפור", "We read comics.", "קומיקס"),
@@ -608,14 +608,14 @@ export const MORE_READINGS15 = {
     R(
       "A Visit to the Doctor (ביקור אצל הרופא)",
       "I had a fever and a bad cough, so my mother took me to the doctor. The doctor looked in my ears and listened to my chest. She said it was a normal cold and told me to rest and drink a lot. After three days I felt much better and went back to school.",
-      "היה לי חום ושיעול, ולכן אמא שלי לקחה אותי לרופאה. היא הסתכלה לי באוזניים והקשיבה לחזה שלי. היא אמרה שזו הצטננות רגילה והורתה לי לנוח ולשתות הרבה. אחרי שלושה ימים הרגשתי הרבה יותר טוב וחזרתי לבית הספר.",
+      "היה לי חום ושיעול חזק, ולכן אמא שלי לקחה אותי לרופאה. היא הסתכלה לי באוזניים והקשיבה לחזה שלי. היא אמרה שזו הצטננות רגילה והורתה לי לנוח ולשתות הרבה. אחרי שלושה ימים הרגשתי הרבה יותר טוב וחזרתי לבית הספר.",
       [
         g("fever", "noun", "חום גבוה בגוף", "I had a fever.", "חום"),
         g("rest", "verb", "לנוח", "She told me to rest.", "לנוח"),
         g("chest", "noun", "החלק הקדמי של הגוף", "She listened to my chest.", "חזה"),
       ],
       [
-        q("What did the doctor say?", "מה הרופאה אמרה?", ["It was a normal cold", "It was serious", "I needed to go to hospital", "I was fine"], ["זו הצטננות רגילה", "זה רציני", "הייתי צריך ללכת לבית חולים", "הייתי בסדר"], 0, "כתוב 'a normal cold'."),
+        q("What did the doctor say?", "מה הרופאה אמרה?", ["It was a normal cold", "It was serious", "I needed to go to the hospital", "I was fine"], ["זו הצטננות רגילה", "זה רציני", "הייתי צריך ללכת לבית חולים", "הייתי בסדר"], 0, "כתוב 'a normal cold'."),
         q("How long did it take to feel better?", "כמה זמן לקח להרגיש טוב יותר?", ["Three days", "One day", "A week", "A month"], ["שלושה ימים", "יום", "שבוע", "חודש"], 0, "כתוב 'After three days'."),
       ],
     ),
@@ -624,7 +624,7 @@ export const MORE_READINGS15 = {
       "I wanted a new pair of shoes, so I looked at several websites. The prices were different everywhere, and I spent two hours comparing them. In the end I ordered a pair that was on sale. They arrived three days later, and they fit perfectly.",
       "רציתי זוג נעליים חדש, ולכן הסתכלתי בכמה אתרים. המחירים היו שונים בכל מקום, וביליתי שעתיים בהשוואת המחירים. בסוף הזמנתי זוג שהיה במבצע. הנעליים הגיעו שלושה ימים אחר כך והתאימו בצורה מושלמת.",
       [
-        g("website", "noun", "דף באינטרנט", "I looked at several websites.", "אתר"),
+        g("website", "noun", "מקום באינטרנט עם דפים ומידע", "I looked at several websites.", "אתר"),
         g("compare", "verb", "לבדוק מה שונה", "I spent two hours comparing prices.", "להשוות"),
         g("sale", "noun", "מחיר נמוך זמני", "They were on sale.", "מבצע"),
       ],
@@ -649,8 +649,8 @@ export const MORE_READINGS15 = {
     ),
     R(
       "The Neighbor's Garden (הגינה של השכנה)",
-      "While my neighbor is away, I look after her garden. Every evening I water the plants and pick the ripe tomatoes. She says I can keep half of them. Last week I made a salad with our own vegetables, and it tasted better than anything from the shop.",
-      "בזמן ששכנתי נמצאת מחוץ לבית, אני מטפל בגינה שלה. בכל ערב אני משקה את הצמחים וקוטף את העגבניות הבשלות. היא אומרת שאני יכול לשמור חצי מהן. בשבוע שעבר הכנתי סלט מהירקות שלנו, והוא היה טעים יותר מכל דבר מהחנות.",
+      "While my neighbor is away, I look after her garden. Every evening I water the plants and pick the ripe tomatoes. She says I can keep half of them. Last week I made a salad with our own vegetables, and it tasted better than anything from the store.",
+      "בזמן שהשכנה שלי בנסיעה, אני מטפל בגינה שלה. בכל ערב אני משקה את הצמחים וקוטף את העגבניות הבשלות. היא אומרת שאני יכול לשמור חצי מהן. בשבוע שעבר הכנתי סלט מהירקות שלנו, והוא היה טעים יותר מכל דבר מהחנות.",
       [
         g("garden", "noun", "מקום עם צמחים", "I look after her garden.", "גינה"),
         g("ripe", "adjective", "בשל ומוכן לאכילה", "I pick the ripe tomatoes.", "בשל"),
@@ -658,7 +658,7 @@ export const MORE_READINGS15 = {
       ],
       [
         q("What does the writer do every evening?", "מה הכותב עושה בכל ערב?", ["Waters the plants and picks tomatoes", "Cooks dinner", "Cleans the house", "Goes shopping"], ["משקה את הצמחים וקוטף עגבניות", "מבשל ארוחת ערב", "מנקה את הבית", "עושה קניות"], 0, "כתוב 'water the plants and pick the ripe tomatoes'."),
-        q("How much can he keep?", "כמה הוא יכול לשמור?", ["Half of the tomatoes", "All of them", "Nothing", "One"], ["חצי מהעגבניות", "את כולן", "כלום", "אחת"], 0, "כתוב 'keep half of them'."),
+        q("How many tomatoes can he keep?", "כמה עגבניות הוא יכול לשמור?", ["Half of the tomatoes", "All of them", "No tomatoes", "One"], ["חצי מהעגבניות", "את כולן", "אף עגבנייה", "אחת"], 0, "כתוב 'keep half of them'."),
       ],
     ),
     R(
@@ -677,11 +677,11 @@ export const MORE_READINGS15 = {
     ),
     R(
       "Saving Money (חוסכים כסף)",
-      "I want to buy a new bicycle, so I started saving money three months ago. I keep half of my pocket money every week and I do small jobs for the neighbors. My piggy bank is almost full. In two more weeks I will have enough to go to the shop.",
+      "I want to buy a new bicycle, so I started saving money three months ago. I keep half of my allowance every week and I do small jobs for the neighbors. My piggy bank is almost full. In two more weeks I will have enough to go to the shop.",
       "אני רוצה לקנות אופניים חדשים, ולכן התחלתי לחסוך כסף לפני שלושה חודשים. אני שומר חצי מדמי הכיס שלי בכל שבוע ועושה עבודות קטנות לשכנים. קופת החיסכון שלי כמעט מלאה. בעוד שבועיים יהיה לי מספיק כדי ללכת לחנות.",
       [
         g("save", "verb", "לשמור כסף", "I started saving money.", "לחסוך"),
-        g("pocket money", "noun", "כסף שמקבלים מההורים", "I keep half of my pocket money.", "דמי כיס"),
+        g("allowance", "noun", "כסף שמקבלים מההורים", "I keep half of my allowance.", "דמי כיס"),
         g("enough", "adjective", "מספיק", "I will have enough money.", "מספיק"),
       ],
       [
@@ -700,16 +700,16 @@ export const MORE_READINGS15 = {
       ],
       [
         q("How long did the drill take?", "כמה זמן התרגיל לקח?", ["Four minutes", "Ten minutes", "One hour", "One minute"], ["ארבע דקות", "עשר דקות", "שעה", "דקה"], 0, "כתוב 'only four minutes'."),
-        q("Why did the teacher count the students?", "למה המורה ספרה את התלמידים?", ["To make sure nobody was missing", "To give a mark", "To start a game", "To take a photo"], ["כדי לוודא שאף אחד לא חסר", "כדי לתת ציון", "כדי להתחיל משחק", "כדי לצלם"], 0, "כתוב 'to make sure nobody was missing'."),
+        q("Why did the teacher count the students?", "למה המורה ספרה את התלמידים?", ["To make sure nobody was missing", "To give a grade", "To start a game", "To take a photo"], ["כדי לוודא שאף אחד לא חסר", "כדי לתת ציון", "כדי להתחיל משחק", "כדי לצלם"], 0, "כתוב 'to make sure nobody was missing'."),
       ],
     ),
     R(
       "Alone on the Bus (לבד באוטובוס)",
       "Last month I took the bus to my grandmother's house alone for the first time. My mother wrote the stop on a piece of paper and made me call her twice. I sat near the driver and watched every street carefully. When I got off, my grandmother was waiting with a big hug.",
-      "בחודש שעבר נסעתי באוטובוס לבית של סבתא שלי לבד בפעם הראשונה. אמא שלי כתבה את התחנה על פיסת נייר וגרמה לי להתקשר אליה פעמיים. ישבתי ליד הנהג והסתכלתי על כל רחוב בזהירות. כשירדתי, סבתא שלי חיכתה עם חיבוק גדול.",
+      "בחודש שעבר נסעתי באוטובוס לבית של סבתא שלי לבד בפעם הראשונה. אמא שלי כתבה את התחנה על פיסת נייר ודרשה שאתקשר אליה פעמיים. ישבתי ליד הנהג והסתכלתי על כל רחוב בתשומת לב. כשירדתי, סבתא שלי חיכתה עם חיבוק גדול.",
       [
         g("alone", "adverb", "בלי אף אחד", "I took the bus alone.", "לבד"),
-        g("carefully", "adverb", "בזהירות", "I watched every street carefully.", "בזהירות"),
+        g("carefully", "adverb", "כשמתרכזים ושמים לב", "I watched every street carefully.", "בתשומת לב"),
         g("stop", "noun", "מקום שהאוטובוס עוצר בו", "My mother wrote the stop.", "תחנה"),
       ],
       [
@@ -724,10 +724,10 @@ export const MORE_READINGS15 = {
 export const MORE_LISTENINGS15 = {
   A2: [
     L(
-      "Hello, this is the swimming pool. Your son left his towel and goggles in the changing room yesterday. We are keeping them at the front desk until Friday. Please come and collect them when you can. The pool is open every day from seven in the morning until nine at night.",
-      "שלום, זו הבריכה. הבן שלך השאיר אתמול את המגבת ואת המשקפיים שלו בחדר ההלבשה. אנחנו שומרים אותם בדלפק הקבלה עד יום שישי. בבקשה בואו לקחת אותם כשתוכלו. הבריכה פתוחה כל יום משבע בבוקר עד תשע בערב.",
+      "Hello, this is the swimming pool. Your son left his towel and goggles in the locker room yesterday. We are keeping them at the front desk until Friday. Please come and collect them when you can. The pool is open every day from seven in the morning until nine at night.",
+      "שלום, זו הבריכה. הבן שלך השאיר אתמול את המגבת ואת משקפי השחייה שלו בחדר ההלבשה. אנחנו שומרים אותם בדלפק הקבלה עד יום שישי. בבקשה בואו לקחת אותם כשתוכלו. הבריכה פתוחה כל יום משבע בבוקר עד תשע בערב.",
       [
-        q("What did the boy leave?", "מה הילד השאיר?", ["A towel and goggles", "A bag and a hat", "A phone", "A book"], ["מגבת ומשקפיים", "תיק וכובע", "טלפון", "ספר"], 0, "נאמר 'his towel and goggles'."),
+        q("What did the boy leave?", "מה הילד השאיר?", ["A towel and goggles", "A bag and a hat", "A phone", "A book"], ["מגבת ומשקפי שחייה", "תיק וכובע", "טלפון", "ספר"], 0, "נאמר 'his towel and goggles'."),
         q("Until when will the pool keep them?", "עד מתי הבריכה תשמור אותם?", ["Until Friday", "Until Monday", "Until tomorrow", "For a month"], ["עד יום שישי", "עד יום שני", "עד מחר", "לחודש"], 0, "נאמר 'until Friday'."),
       ],
     ),
@@ -757,7 +757,7 @@ export const MORE_LISTENINGS15 = {
     ),
     L(
       "Hello, team. Tomorrow's basketball practice is moved from the school hall to the sports center because of the exams. We start at six, not five. Please bring your own water and a clean shirt. If you cannot come, call me by tonight. See you there!",
-      "שלום, קבוצה. האימון של מחר בכדורסל עובר מאולם בית הספר למרכז הספורט בגלל המבחנים. אנחנו מתחילים בשש, לא בחמש. בבקשה הביאו מים משלכם וחולצה נקייה. אם אתם לא יכולים לבוא, התקשרו אליי עד הערב. נתראה שם!",
+      "שלום, קבוצה. אימון הכדורסל של מחר עובר מאולם בית הספר למרכז הספורט בגלל המבחנים. אנחנו מתחילים בשש, לא בחמש. בבקשה הביאו מים משלכם וחולצה נקייה. אם אתם לא יכולים לבוא, התקשרו אליי עד הערב. נתראה שם!",
       [
         q("Where is the practice tomorrow?", "איפה האימון מחר?", ["At the sports center", "At the school hall", "At the park", "At the pool"], ["במרכז הספורט", "באולם בית הספר", "בפארק", "בבריכה"], 0, "נאמר 'to the sports center'."),
         q("What time does it start?", "באיזו שעה זה מתחיל?", ["At six", "At five", "At seven", "At four"], ["בשש", "בחמש", "בשבע", "בארבע"], 0, "נאמר 'We start at six'."),
@@ -781,18 +781,18 @@ export const MORE_LISTENINGS15 = {
     ),
     L(
       "Welcome to the tour of the old city. First we will walk down this street to the market. Please stay together and do not stop to take photos in the middle of the road. After the market we will visit two small museums. The tour finishes at one o'clock.",
-      "ברוכים הבאים לסיור בעיר העתיקה. קודם נלך ברחוב הזה אל השוק. בבקשה הישארו ביחד ואל תעצרו לצלם באמצע הדרך. אחרי השוק נבקר בשני מוזיאונים קטנים. הסיור מסתיים באחת.",
+      "ברוכים הבאים לסיור בעיר העתיקה. קודם נלך ברחוב הזה אל השוק. בבקשה הישארו ביחד ואל תעצרו לצלם באמצע הכביש. אחרי השוק נבקר בשני מוזיאונים קטנים. הסיור מסתיים באחת.",
       [
         q("Where will they go first?", "לאן הם ילכו קודם?", ["To the market", "To a museum", "To a park", "To a restaurant"], ["לשוק", "למוזיאון", "לפארק", "למסעדה"], 0, "נאמר 'to the market'."),
-        q("How many museums will they visit?", "כמה מוזיאונים הם יבקרו?", ["Two", "One", "Three", "Five"], ["שניים", "אחד", "שלושה", "חמישה"], 0, "נאמר 'two small museums'."),
+        q("How many museums will they visit?", "בכמה מוזיאונים הם יבקרו?", ["Two", "One", "Three", "Five"], ["שניים", "אחד", "שלושה", "חמישה"], 0, "נאמר 'two small museums'."),
       ],
     ),
     L(
-      "This is a message for passengers on bus number twelve. Because of road works, the bus will not stop at the hospital today. You can get off at the park and walk for five minutes. The bus will also be about ten minutes late. We are sorry for the problem.",
+      "This is a message for passengers on bus number twelve. Because of road work, the bus will not stop at the hospital today. You can get off at the park and walk for five minutes. The bus will also be about ten minutes late. We are sorry for the problem.",
       "זו הודעה לנוסעי אוטובוס מספר שתים עשרה. בגלל עבודות בכביש, האוטובוס לא יעצור היום ליד בית החולים. אפשר לרדת ליד הפארק וללכת חמש דקות. האוטובוס גם יאחר בערך בעשר דקות. אנחנו מצטערים על הבעיה.",
       [
-        q("Why will the bus not stop at the hospital?", "למה האוטובוס לא יעצור ליד בית החולים?", ["There are road works", "It is broken", "It is full", "The driver is sick"], ["יש עבודות בכביש", "הוא שבור", "הוא מלא", "הנהג חולה"], 0, "נאמר 'Because of road works'."),
-        q("How long is the bus going to be late?", "בכמה זמן האוטובוס יאחר?", ["About ten minutes", "About one hour", "About five minutes", "All day"], ["בערך עשר דקות", "בערך שעה", "בערך חמש דקות", "כל היום"], 0, "נאמר 'about ten minutes late'."),
+        q("Why will the bus not stop at the hospital?", "למה האוטובוס לא יעצור ליד בית החולים?", ["There is road work", "It is broken", "It is full", "The driver is sick"], ["יש עבודות בכביש", "הוא שבור", "הוא מלא", "הנהג חולה"], 0, "נאמר 'Because of road work'."),
+        q("How late is the bus going to be?", "בכמה זמן האוטובוס יאחר?", ["About ten minutes", "About one hour", "About five minutes", "All day"], ["בערך עשר דקות", "בערך שעה", "בערך חמש דקות", "כל היום"], 0, "נאמר 'about ten minutes late'."),
       ],
     ),
     L(
@@ -805,7 +805,7 @@ export const MORE_LISTENINGS15 = {
     ),
     L(
       "Hi, this is the doctor's office. I am calling to remind you about your appointment tomorrow at ten fifteen. Please bring your health card and arrive five minutes early. If you cannot come, call us today so that we can give your time to someone else. Thank you.",
-      "היי, זה משרד הרופא. אני מתקשרת להזכיר לכם את התור שלכם מחר בעשר ורבע. בבקשה הביאו את כרטיס הבריאות והגיעו חמש דקות מוקדם. אם אתם לא יכולים לבוא, התקשרו אלינו היום כדי שנוכל לתת את הזמן שלכם למישהו אחר. תודה.",
+      "היי, זאת מרפאת הרופא. אני מתקשרת להזכיר לכם את התור שלכם מחר בעשר ורבע. בבקשה הביאו את כרטיס הבריאות והגיעו חמש דקות מוקדם. אם אתם לא יכולים לבוא, התקשרו אלינו היום כדי שנוכל לתת את התור שלכם למישהו אחר. תודה.",
       [
         q("When is the appointment?", "מתי התור?", ["Tomorrow at ten fifteen", "Today at ten", "Tomorrow at nine", "Friday at ten"], ["מחר בעשר ורבע", "היום בעשר", "מחר בתשע", "ביום שישי בעשר"], 0, "נאמר 'tomorrow at ten fifteen'."),
         q("What must the patient bring?", "מה המטופל צריך להביא?", ["His health card", "His phone", "A friend", "Money"], ["את כרטיס הבריאות שלו", "את הטלפון שלו", "חבר", "כסף"], 0, "נאמר 'your health card'."),
@@ -836,15 +836,15 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "Welcome to the national park. The path to the river is about two kilometers long and takes forty minutes. Please stay on the path and do not pick the flowers. There is a picnic area near the entrance, and the toilets are next to the car park. Have a lovely day.",
+      "Welcome to the national park. The path to the river is about two kilometers long and takes forty minutes. Please stay on the path and do not pick the flowers. There is a picnic area near the entrance, and the restrooms are next to the parking lot. Have a lovely day.",
       "ברוכים הבאים לפארק הלאומי. השביל לנהר באורך של כשני קילומטרים והוא לוקח ארבעים דקות. בבקשה הישארו על השביל ואל תקטפו פרחים. יש אזור פיקניק ליד הכניסה, והשירותים ליד החניה. שיהיה לכם יום נעים.",
       [
         q("How long does the walk to the river take?", "כמה זמן ההליכה לנהר לוקחת?", ["Forty minutes", "Ten minutes", "Two hours", "Five minutes"], ["ארבעים דקות", "עשר דקות", "שעתיים", "חמש דקות"], 0, "נאמר 'takes forty minutes'."),
-        q("Where is the picnic area?", "איפה אזור הפיקניק?", ["Near the entrance", "Near the river", "Next to the toilets", "In the forest"], ["ליד הכניסה", "ליד הנהר", "ליד השירותים", "ביער"], 0, "נאמר 'near the entrance'."),
+        q("Where is the picnic area?", "איפה אזור הפיקניק?", ["Near the entrance", "Near the river", "Next to the restrooms", "In the forest"], ["ליד הכניסה", "ליד הנהר", "ליד השירותים", "ביער"], 0, "נאמר 'near the entrance'."),
       ],
     ),
     L(
-      "Good afternoon, students. I have some news about next week's trip. We are going to leave at seven o'clock from the school gate, so please do not be late. Bring a packed lunch, a bottle of water and a hat. Wear comfortable shoes because we will walk a lot. The bus will bring us back at four.",
+      "Good afternoon, students. I have some news about next week's trip. We are going to leave at seven o'clock from the school gate, so please do not be late. Bring a bag lunch, a bottle of water and a hat. Wear comfortable shoes because we will walk a lot. The bus will bring us back at four.",
       "אחר צהריים טובים, תלמידים. יש לי חדשות על הטיול של השבוע הבא. אנחנו יוצאים בשבע משער בית הספר, אז בבקשה אל תאחרו. הביאו ארוחת צהריים מהבית, בקבוק מים וכובע. נעלו נעליים נוחות כי נלך הרבה. האוטובוס יחזיר אותנו בארבע.",
       [
         q("What time does the bus leave?", "באיזו שעה האוטובוס יוצא?", ["At seven o'clock", "At eight", "At nine", "At six"], ["בשבע", "בשמונה", "בתשע", "בשש"], 0, "נאמר 'at seven o'clock'."),
@@ -868,8 +868,8 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "Hello, this is a message from the school office. Tomorrow is the photo day, and every student should wear the school uniform. If your child does not have a clean shirt, please call us today. The photographer will arrive at eight and will take the class photos before the first lesson.",
-      "שלום, זו הודעה ממשרד בית הספר. מחר הוא יום הצילום, וכל תלמיד צריך ללבוש את מדי בית הספר. אם לילד שלכם אין חולצה נקייה, בבקשה התקשרו אלינו היום. הצלם יגיע בשמונה ויצלם את תמונות הכיתות לפני השיעור הראשון.",
+      "Hello, this is a message from the school office. Tomorrow is photo day, and every student should wear the school uniform. If your child does not have a clean shirt, please call us today. The photographer will arrive at eight and will take the class photos before the first lesson.",
+      "שלום, זו הודעה ממזכירות בית הספר. מחר הוא יום הצילום, וכל תלמיד צריך ללבוש את מדי בית הספר. אם לילד שלכם אין חולצה נקייה, בבקשה התקשרו אלינו היום. הצלם יגיע בשמונה ויצלם את תמונות הכיתות לפני השיעור הראשון.",
       [
         q("What must students wear tomorrow?", "מה התלמידים צריכים ללבוש מחר?", ["The school uniform", "Sports clothes", "A white shirt", "Anything they like"], ["את מדי בית הספר", "בגדי ספורט", "חולצה לבנה", "מה שהם רוצים"], 0, "נאמר 'the school uniform'."),
         q("When will the photographer arrive?", "מתי הצלם יגיע?", ["At eight", "At nine", "At seven", "At ten"], ["בשמונה", "בתשע", "בשבע", "בעשר"], 0, "נאמר 'arrive at eight'."),
@@ -885,9 +885,9 @@ export const MORE_LISTENINGS15 = {
     ),
     L(
       "Attention, all passengers. The train to the airport is now arriving at platform three. Please let people get off first. Keep your bags with you and do not leave anything on the seats. The next train to the airport leaves in twenty minutes. Thank you for traveling with us.",
-      "תשומת לב, כל הנוסעים. הרכבת לשדה התעופה מגיעה כעת לרציף שלוש. בבקשה תנו לאנשים לרדת קודם. שמרו את התיקים אצלכם ואל תשאירו דבר על המושבים. הרכבת הבאה לשדה התעופה יוצאת בעוד עשרים דקות. תודה שנסעתם איתנו.",
+      "לתשומת לב כל הנוסעים: הרכבת לשדה התעופה מגיעה כעת לרציף שלוש. בבקשה תנו לאנשים לרדת קודם. שמרו את התיקים אצלכם ואל תשאירו דבר על המושבים. הרכבת הבאה לשדה התעופה יוצאת בעוד עשרים דקות. תודה שנסעתם איתנו.",
       [
-        q("Which platform is the train arriving at?", "לאיזה רציף הרכבת מגיעה?", ["Platform three", "Platform one", "Platform two", "Platform five"], ["רציף שלוש", "רציף אחד", "רציף שניים", "רציף חמש"], 0, "נאמר 'platform three'."),
+        q("Which platform is the train arriving at?", "לאיזה רציף הרכבת מגיעה?", ["Platform three", "Platform one", "Platform two", "Platform five"], ["רציף שלוש", "רציף אחת", "רציף שתיים", "רציף חמש"], 0, "נאמר 'platform three'."),
         q("When does the next train leave?", "מתי הרכבת הבאה יוצאת?", ["In twenty minutes", "In ten minutes", "In an hour", "Tomorrow"], ["בעוד עשרים דקות", "בעוד עשר דקות", "בעוד שעה", "מחר"], 0, "נאמר 'in twenty minutes'."),
       ],
     ),
@@ -904,14 +904,14 @@ export const MORE_LISTENINGS15 = {
       "שלום, זה המוסך. המכונית שלך מוכנה. החלפנו שמן ותיקנו את הבלמים. אפשר לקחת אותה בכל שעה לפני שש הערב. בבקשה זכרו להביא את הקבלה מהפעם הקודמת, כי אז זה יהיה זול יותר.",
       [
         q("What did the garage fix?", "מה המוסך תיקן?", ["The brakes", "The lights", "The engine", "The windows"], ["את הבלמים", "את האורות", "את המנוע", "את החלונות"], 0, "נאמר 'fixed the brakes'."),
-        q("How can it be cheaper?", "איך זה יכול להיות זול יותר?", ["By bringing the old receipt", "By paying cash", "By coming early", "By calling first"], ["על ידי הבאת הקבלה הישנה", "על ידי תשלום במזומן", "על ידי הגעה מוקדמת", "על ידי התקשרות קודם"], 0, "נאמר 'bring the receipt from last time'."),
+        q("How can it be cheaper?", "איך זה יכול להיות זול יותר?", ["By bringing the old receipt", "By paying cash", "By coming early", "By calling first"], ["על ידי הבאת הקבלה הישנה", "על ידי תשלום במזומן", "על ידי הגעה מוקדמת", "אם מתקשרים קודם"], 0, "נאמר 'bring the receipt from last time'."),
       ],
     ),
     L(
       "Hi, it is the dentist's office. I am calling to change your appointment. The dentist is ill, so we can't see you tomorrow. We can see you on Thursday at four instead. If that is not good for you, we also have time next Monday at nine. Please call us back before the end of the day.",
-      "היי, זה משרד רופא השיניים. אני מתקשרת כדי לשנות את התור שלכם. רופא השיניים חולה, ולכן אי אפשר לראות אתכם מחר. אפשר לראות אתכם ביום חמישי בארבע במקום. אם זה לא מתאים לכם, יש לנו גם זמן ביום שני הבא בתשע. בבקשה התקשרו אלינו חזרה עד סוף היום.",
+      "היי, זאת מרפאת השיניים. אני מתקשרת כדי לשנות את התור שלכם. רופא השיניים חולה, ולכן לא נוכל לקבל אתכם מחר. במקום זאת נוכל לקבל אתכם ביום חמישי בארבע. אם זה לא מתאים לכם, יש לנו גם זמן ביום שני הבא בתשע. בבקשה התקשרו אלינו חזרה עד סוף היום.",
       [
-        q("Why is the appointment changed?", "למה התור שונה?", ["The dentist is ill", "The office is closed", "The patient called", "There is a holiday"], ["רופא השיניים חולה", "המשרד סגור", "המטופל התקשר", "יש חג"], 0, "נאמר 'The dentist is ill'."),
+        q("Why is the appointment changed?", "למה התור שונה?", ["The dentist is ill", "The office is closed", "The patient called", "There is a holiday"], ["רופא השיניים חולה", "המרפאה סגורה", "המטופל התקשר", "יש חג"], 0, "נאמר 'The dentist is ill'."),
         q("What is the first time they offer?", "מהו הזמן הראשון שמציעים?", ["Thursday at four", "Monday at nine", "Friday at ten", "Tomorrow at four"], ["יום חמישי בארבע", "יום שני בתשע", "יום שישי בעשר", "מחר בארבע"], 0, "נאמר 'Thursday at four'."),
       ],
     ),
@@ -924,26 +924,26 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "This is a message for everyone in class nine. The history work is for next Wednesday, not Friday. Please give it to me on paper and send a copy by email as well. Late work will lose points for each day. If you have a problem, speak to me before that day.",
+      "This is a message for everyone in ninth grade. The history work is for next Wednesday, not Friday. Please give it to me on paper and send a copy by email as well. Late work will lose points for each day. If you have a problem, speak to me before that day.",
       "זו הודעה לכולם בכיתה ט'. עבודת ההיסטוריה היא ליום רביעי הבא, לא ליום שישי. בבקשה תנו אותה לי על נייר ושלחו גם עותק במייל. עבודות מאוחרות יאבדו נקודות על כל יום. אם יש לכם בעיה, דברו איתי לפני אותו יום.",
       [
-        q("When is the work for?", "ליום מתי העבודה?", ["Next Wednesday", "Next Friday", "Tomorrow", "Next Monday"], ["ביום רביעי הבא", "ביום שישי הבא", "מחר", "ביום שני הבא"], 0, "נאמר 'for next Wednesday'."),
+        q("When is the work due?", "למתי צריך להגיש את העבודה?", ["Next Wednesday", "Next Friday", "Tomorrow", "Next Monday"], ["ביום רביעי הבא", "ביום שישי הבא", "מחר", "ביום שני הבא"], 0, "נאמר 'for next Wednesday'."),
         q("What happens to late work?", "מה קורה לעבודות מאוחרות?", ["It loses points each day", "It is not read", "Nothing", "It gets an extra day"], ["היא מאבדת נקודות על כל יום", "היא לא נקראת", "כלום", "היא מקבלת יום נוסף"], 0, "נאמר 'lose points for each day'."),
       ],
     ),
     L(
-      "Hi, this is the sports shop. The shoes you ordered have arrived. They are the white ones in size ten. You can come to take them from Sunday to Thursday between nine and six. You have two weeks to change them if they do not fit.",
+      "Hi, this is the sports shop. The shoes you ordered have arrived. They are the white ones in size ten. You can come to take them from Sunday to Thursday between nine and six. You have two weeks to exchange them if they do not fit.",
       "היי, זו חנות הספורט. הנעליים שהזמנת הגיעו. אלה הלבנות במידה עשר. אפשר לבוא לקחת אותן מיום ראשון עד חמישי בין תשע לשש. יש לך שבועיים להחליף אותן אם הן לא מתאימות.",
       [
         q("What size are the shoes?", "באיזו מידה הנעליים?", ["Ten", "Nine", "Eleven", "Twelve"], ["עשר", "תשע", "אחת עשרה", "שתים עשרה"], 0, "נאמר 'size ten'."),
-        q("How long does the customer have to change them?", "כמה זמן יש ללקוח להחליף אותן?", ["Two weeks", "One week", "One month", "Three days"], ["שבועיים", "שבוע", "חודש", "שלושה ימים"], 0, "נאמר 'two weeks'."),
+        q("How long does the customer have to exchange them?", "כמה זמן יש ללקוח להחליף אותן?", ["Two weeks", "One week", "One month", "Three days"], ["שבועיים", "שבוע", "חודש", "שלושה ימים"], 0, "נאמר 'two weeks'."),
       ],
     ),
     L(
       "Good morning, and welcome to the airport. The check-in desks for the flight to Paris are numbers one to five. Please have your passport and your ticket ready. Each person can take one small bag on the plane and one big suitcase. The gate closes one hour before the plane leaves.",
-      "בוקר טוב, וברוכים הבאים לשדה התעופה. דלפקי הצ'ק-אין לטיסה לפריז הם מספר אחד עד חמש. בבקשה הכינו את הדרכון והכרטיס. כל אדם יכול לקחת תיק קטן אחד למטוס ומזוודה גדולה אחת. השער נסגר שעה לפני שהמטוס ממריא.",
+      "בוקר טוב, וברוכים הבאים לשדה התעופה. דלפקי הצ'ק-אין לטיסה לפריז הם מספר אחת עד חמש. בבקשה הכינו את הדרכון והכרטיס. כל אדם יכול לקחת תיק קטן אחד למטוס ומזוודה גדולה אחת. השער נסגר שעה לפני שהמטוס ממריא.",
       [
-        q("Which desks are for the flight to Paris?", "אילו דלפקים הם לטיסה לפריז?", ["One to five", "Six to ten", "Eight to twelve", "Five to ten"], ["אחד עד חמש", "שש עד עשר", "שמונה עד שתים עשרה", "חמש עד עשר"], 0, "נאמר 'numbers one to five'."),
+        q("Which desks are for the flight to Paris?", "אילו דלפקים הם לטיסה לפריז?", ["One to five", "Six to ten", "Eight to twelve", "Five to ten"], ["אחת עד חמש", "שש עד עשר", "שמונה עד שתים עשרה", "חמש עד עשר"], 0, "נאמר 'numbers one to five'."),
         q("When does the gate close?", "מתי השער נסגר?", ["One hour before the plane leaves", "When the plane leaves", "Two hours before", "Ten minutes before"], ["שעה לפני שהמטוס ממריא", "כשהמטוס ממריא", "שעתיים לפני", "עשר דקות לפני"], 0, "נאמר 'one hour before the plane leaves'."),
       ],
     ),
@@ -964,11 +964,11 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "Hi, this is the pharmacy. Your medicine is ready. Please take one pill in the morning and one pill in the evening, after you eat. Do not take more than two in one day. If you still feel ill after three days, you should see a doctor again. We are open until eight tonight.",
-      "היי, זה בית המרקחת. התרופה שלכם מוכנה. בבקשה קחו כדור אחד בבוקר ואחד בערב, אחרי שאתם אוכלים. אל תקחו יותר משני כדורים ביום אחד. אם אתם עדיין מרגישים רע אחרי שלושה ימים, כדאי לראות רופא שוב. אנחנו פתוחים עד שמונה הערב.",
+      "Hi, this is the pharmacy. Your medicine is ready. Please take one pill in the morning and one pill in the evening, after you eat. Do not take more than two in one day. If you still feel sick after three days, you should see a doctor again. We are open until eight tonight.",
+      "היי, זה בית המרקחת. התרופה שלכם מוכנה. בבקשה קחו כדור אחד בבוקר ואחד בערב, אחרי שאתם אוכלים. אל תקחו יותר משני כדורים ביום אחד. אם אתם עדיין מרגישים רע אחרי שלושה ימים, כדאי ללכת שוב לרופא. אנחנו פתוחים עד שמונה הערב.",
       [
         q("How many pills can you take in one day?", "כמה כדורים אפשר לקחת ביום אחד?", ["Two", "Four", "One", "Three"], ["שניים", "ארבעה", "אחד", "שלושה"], 0, "נאמר 'Do not take more than two in one day'."),
-        q("What should you do after three days if you feel ill?", "מה כדאי לעשות אחרי שלושה ימים אם אתם מרגישים רע?", ["See a doctor again", "Take more medicine", "Wait a week", "Go to school"], ["לראות רופא שוב", "לקחת עוד תרופה", "לחכות שבוע", "ללכת לבית הספר"], 0, "נאמר 'see a doctor again'."),
+        q("What should you do after three days if you feel sick?", "מה כדאי לעשות אחרי שלושה ימים אם אתם מרגישים רע?", ["See a doctor again", "Take more medicine", "Wait a week", "Go to school"], ["ללכת שוב לרופא", "לקחת עוד תרופה", "לחכות שבוע", "ללכת לבית הספר"], 0, "נאמר 'see a doctor again'."),
       ],
     ),
     L(
@@ -997,7 +997,7 @@ export const MORE_LISTENINGS15 = {
     ),
     L(
       "I have a busy week. On Monday I have a math test, and on Tuesday I play in a soccer match. On Wednesday I go to the dentist, and on Thursday we have a school trip to the zoo. By Friday I will be very tired, so I plan to sleep until noon on Saturday.",
-      "יש לי שבוע עמוס. ביום שני יש לי מבחן חשבון, וביום שלישי אני משחק במשחק כדורגל. ביום רביעי אני הולך לרופא השיניים, וביום חמישי יש לנו טיול בית ספר לגן החיות. עד יום שישי אהיה עייף מאוד, ולכן אני מתכנן לישון עד הצהריים בשבת.",
+      "יש לי שבוע עמוס. ביום שני יש לי מבחן חשבון, וביום שלישי אני משחק במשחק כדורגל. ביום רביעי אני הולך לרופא השיניים, וביום חמישי יש לנו טיול בית ספר לגן החיות. ביום שישי כבר אהיה עייף מאוד, ולכן אני מתכנן לישון עד הצהריים בשבת.",
       [
         q("What does he have on Wednesday?", "מה יש לו ביום רביעי?", ["A visit to the dentist", "A soccer match", "A math test", "A school trip"], ["ביקור אצל רופא השיניים", "משחק כדורגל", "מבחן חשבון", "טיול בית ספר"], 0, "נאמר 'On Wednesday I go to the dentist'."),
         q("What does he plan for Saturday?", "מה הוא מתכנן לשבת?", ["To sleep until noon", "To play soccer", "To study", "To go to the zoo"], ["לישון עד הצהריים", "לשחק כדורגל", "ללמוד", "ללכת לגן החיות"], 0, "נאמר 'sleep until noon on Saturday'."),
@@ -1044,7 +1044,7 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "Dear students, this is your headteacher. Tomorrow there will be no school because of the strong storm. The roads may be dangerous, and some trees may fall. Please stay at home and do your homework online. We will tell you by message if school is open on Friday. Stay safe.",
+      "Dear students, this is your principal. Tomorrow there will be no school because of the strong storm. The roads may be dangerous, and some trees may fall. Please stay at home and do your homework online. We will tell you by message if school is open on Friday. Stay safe.",
       "תלמידים יקרים, זו המנהלת שלכם. מחר לא יהיו לימודים בגלל הסערה החזקה. הכבישים עלולים להיות מסוכנים, וייתכן שעצים יפלו. בבקשה הישארו בבית ועשו שיעורי בית באינטרנט. נודיע לכם בהודעה אם בית הספר פתוח ביום שישי. הישארו בטוחים.",
       [
         q("Why is there no school tomorrow?", "למה אין לימודים מחר?", ["There is a strong storm", "It is a holiday", "The teachers are sick", "The school is being repaired"], ["יש סערה חזקה", "זה חג", "המורים חולים", "בית הספר בתיקון"], 0, "נאמר 'because of the strong storm'."),
@@ -1060,11 +1060,11 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "I really love my school, but there are a few things I would like to change. First, the lessons start too early, at seven thirty. Second, we do not have enough time for lunch. Third, the playground is small, and we have only one ball. If I were the headteacher, I would start at nine.",
-      "אני ממש אוהב את בית הספר שלי, אבל יש כמה דברים שהייתי רוצה לשנות. קודם, השיעורים מתחילים מוקדם מדי, בשבע וחצי. שנית, אין לנו מספיק זמן לארוחת צהריים. שלישית, המגרש קטן, ויש לנו רק כדורגל אחד. אילו הייתי המנהל, הייתי מתחיל בתשע.",
+      "I really love my school, but there are a few things I would like to change. First, the lessons start too early, at seven thirty. Second, we do not have enough time for lunch. Third, the playground is small, and we have only one ball. If I were the principal, I would start at nine.",
+      "אני ממש אוהב את בית הספר שלי, אבל יש כמה דברים שהייתי רוצה לשנות. ראשית, השיעורים מתחילים מוקדם מדי, בשבע וחצי. שנית, אין לנו מספיק זמן לארוחת צהריים. שלישית, המגרש קטן, ויש לנו רק כדור אחד. אילו הייתי המנהל, הייתי מתחיל בתשע.",
       [
         q("What time do lessons start?", "באיזו שעה השיעורים מתחילים?", ["Seven thirty", "Eight", "Nine", "Seven"], ["שבע וחצי", "שמונה", "תשע", "שבע"], 0, "נאמר 'seven thirty'."),
-        q("What would he do as headteacher?", "מה הוא היה עושה כמנהל?", ["Start at nine", "Close the school", "Buy more footballs", "Add more lessons"], ["היה מתחיל בתשע", "היה סוגר את בית הספר", "היה קונה עוד כדורגלים", "היה מוסיף שיעורים"], 0, "נאמר 'I would start at nine'."),
+        q("What would he do as principal?", "מה הוא היה עושה כמנהל?", ["Start at nine", "Close the school", "Buy more balls", "Add more lessons"], ["היה מתחיל בתשע", "היה סוגר את בית הספר", "היה קונה עוד כדורים", "היה מוסיף שיעורים"], 0, "נאמר 'I would start at nine'."),
       ],
     ),
     L(
@@ -1103,7 +1103,7 @@ export const MORE_LISTENINGS15 = {
       "Last summer I worked in my uncle's ice cream shop. I got up at six every morning and washed the floors before we opened. At first it was hard, but I learned to be polite to every customer. I saved enough money to buy a new phone, and my uncle said I was his best worker.",
       "בקיץ שעבר עבדתי בחנות הגלידה של הדוד שלי. קמתי בשש בכל בוקר ושטפתי את הרצפות לפני שפתחנו. בהתחלה זה היה קשה, אבל למדתי להיות מנומס לכל לקוח. חסכתי מספיק כסף לקנות טלפון חדש, והדוד שלי אמר שאני העובד הכי טוב שלו.",
       [
-        q("What time did the writer get up?", "באיזו שעה הכותב קם?", ["At six", "At seven", "At five", "At eight"], ["בשש", "בשבע", "בחמש", "בשמונה"], 0, "נאמר 'at six every morning'."),
+        q("What time did the speaker get up?", "באיזו שעה הדובר קם?", ["At six", "At seven", "At five", "At eight"], ["בשש", "בשבע", "בחמש", "בשמונה"], 0, "נאמר 'at six every morning'."),
         q("What did he buy with his money?", "מה הוא קנה בכסף?", ["A new phone", "A bike", "A computer", "Clothes"], ["טלפון חדש", "אופניים", "מחשב", "בגדים"], 0, "נאמר 'a new phone'."),
       ],
     ),
@@ -1116,10 +1116,10 @@ export const MORE_LISTENINGS15 = {
       ],
     ),
     L(
-      "Hello, I am calling about the lesson tomorrow. I am sorry, but I can't come because I am ill. The doctor said I must stay at home for three days. Could you send me the homework by email? I promise I will study and catch up next week. Thank you for understanding.",
-      "שלום, אני מתקשרת בקשר לשיעור מחר. אני מצטערת, אבל אני לא יכולה לבוא כי אני חולה. הרופא אמר שאני חייבת להישאר בבית שלושה ימים. אפשר לשלוח לי את שיעורי הבית במייל? אני מבטיחה שאלמד ואתעדכן בשבוע הבא. תודה על ההבנה.",
+      "Hello, I am calling about the lesson tomorrow. I am sorry, but I can't come because I am sick. The doctor said I must stay at home for three days. Could you send me the homework by email? I promise I will study and catch up next week. Thank you for understanding.",
+      "שלום, אני מתקשרת בקשר לשיעור מחר. אני מצטערת, אבל אני לא יכולה לבוא כי אני חולה. הרופא אמר שאני חייבת להישאר בבית שלושה ימים. אפשר לשלוח לי את שיעורי הבית במייל? אני מבטיחה שאלמד ואשלים את החומר בשבוע הבא. תודה על ההבנה.",
       [
-        q("Why can the speaker not come?", "למה הדוברת לא יכולה לבוא?", ["She is ill", "She is on vacation", "She is busy", "She forgot"], ["היא חולה", "היא בחופשה", "היא עסוקה", "היא שכחה"], 0, "נאמר 'I am ill'."),
+        q("Why can the speaker not come?", "למה הדוברת לא יכולה לבוא?", ["She is sick", "She is on vacation", "She is busy", "She forgot"], ["היא חולה", "היא בחופשה", "היא עסוקה", "היא שכחה"], 0, "נאמר 'I am sick'."),
         q("What does she ask for?", "מה היא מבקשת?", ["The homework by email", "A new teacher", "Extra time", "A phone call"], ["את שיעורי הבית במייל", "מורה חדש", "זמן נוסף", "שיחת טלפון"], 0, "נאמר 'send me the homework by email'."),
       ],
     ),

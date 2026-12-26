@@ -41,7 +41,7 @@ export const MORE_READINGS9 = {
       ],
       [
         q("What is the weather today?", "מה מזג האוויר היום?", ["Hot", "Very cold", "Warm", "Cloudy"], ["חם", "מאוד קר", "חמים", "מעונן"], 1, "כתוב 'Today it is very cold'."),
-        q("Who makes the tea?", "מי מכינה את התה?", ["The mother", "The sister", "The father", "The writer"], ["האמא", "האחות", "האבא", "הכותב"], 1, "כתוב 'My sister makes hot tea'."),
+        q("Who makes the tea?", "מי מכין את התה?", ["The mother", "The sister", "The father", "The writer"], ["האמא", "האחות", "האבא", "הכותב"], 1, "כתוב 'My sister makes hot tea'."),
       ],
     ),
     R(
@@ -69,7 +69,7 @@ export const MORE_READINGS9 = {
       ],
       [
         q("Who makes the soup?", "מי מכין את המרק?", ["The mother", "The father", "The sister", "The writer"], ["האמא", "האבא", "האחות", "הכותב"], 1, "כתוב 'My father makes soup'."),
-        q("What happens after dinner?", "מה קורה אחרי ארוחת הערב?", ["They sleep", "The writer washes the plates", "They go out", "They cook again"], ["הם הולכים לישון", "הכותב שוטף את הצלחות", "הם יוצאים", "הם מבשלים שוב"], 1, "כתוב 'I wash the plates'."),
+        q("What happens after dinner?", "מה קורה אחרי ארוחת הערב?", ["They sleep", "The writer washes the plates", "They go out", "They cook again"], ["הם ישנים", "הכותב שוטף את הצלחות", "הם יוצאים", "הם מבשלים שוב"], 1, "כתוב 'I wash the plates'."),
       ],
     ),
   ],
@@ -77,14 +77,14 @@ export const MORE_READINGS9 = {
     R(
       "The Long Walk Home (ההליכה הארוכה הביתה)",
       "Yesterday I missed the last bus, so I had to walk home. It took almost an hour, but the streets were quiet and the air was cool. By the time I arrived, I felt calm instead of tired. Now I sometimes choose to walk on purpose.",
-      "אתמול פספסתי את האוטובוס האחרון, ולכן נאלצתי ללכת הביתה ברגל. זה לקח כמעט שעה, אבל הרחובות היו שקטים והאוויר היה קריר. עד שהגעתי, הרגשתי רגוע במקום עייף. עכשיו אני לפעמים בוחר ללכת ברגל בכוונה.",
+      "אתמול פספסתי את האוטובוס האחרון, ולכן נאלצתי ללכת הביתה ברגל. זה לקח כמעט שעה, אבל הרחובות היו שקטים והאוויר היה קריר. כשהגעתי, כבר הרגשתי רגוע במקום עייף. עכשיו אני לפעמים בוחר ללכת ברגל בכוונה.",
       [
         g("miss", "verb", "לא להספיק להגיע בזמן", "I missed the bus.", "לפספס"),
         g("quiet", "adjective", "בלי רעש", "The street was quiet.", "שקט"),
         g("calm", "adjective", "רגוע, בלי לחץ", "I felt calm.", "רגוע"),
       ],
       [
-        q("Why did the writer walk home?", "למה הכותב הלך הביתה ברגל?", ["For exercise", "The last bus was missed", "The bus was full", "It was a short way"], ["בשביל ספורט", "הוא פספס את האוטובוס האחרון", "האוטובוס היה מלא", "הדרך הייתה קצרה"], 1, "כתוב 'I missed the last bus'."),
+        q("Why did the writer walk home?", "למה הכותב הלך הביתה ברגל?", ["For exercise", "He missed the last bus", "The bus was full", "It was a short way"], ["בשביל ספורט", "הוא פספס את האוטובוס האחרון", "האוטובוס היה מלא", "הדרך הייתה קצרה"], 1, "כתוב 'I missed the last bus'."),
         q("How did the writer feel at the end?", "איך הרגיש הכותב בסוף?", ["Angry", "Calm", "Afraid", "Bored"], ["כועס", "רגוע", "מפוחד", "משועמם"], 1, "כתוב 'I felt calm instead of tired'."),
       ],
     ),
@@ -106,7 +106,7 @@ export const MORE_READINGS9 = {
     R(
       "Learning to Say No (ללמוד להגיד לא)",
       "For years I said yes to everything, and then I had no time left for myself. A friend told me that saying no is also a way of being honest. It felt rude at first, but nobody was angry. Now my week has space in it again.",
-      "במשך שנים אמרתי כן להכול, ואז לא נשאר לי זמן לעצמי. חבר אמר לי שלהגיד לא זו גם דרך להיות כן. בהתחלה זה הרגיש גס, אבל אף אחד לא כעס. עכשיו יש שוב מקום בשבוע שלי.",
+      "במשך שנים אמרתי כן להכול, ואז לא נשאר לי זמן לעצמי. חבר אמר לי שלהגיד לא זו גם דרך להיות ישר עם אנשים. בהתחלה זה הרגיש גס, אבל אף אחד לא כעס. עכשיו יש שוב מקום בשבוע שלי.",
       [
         g("honest", "adjective", "אומר את האמת", "Be honest with me.", "כן/ישר"),
         g("rude", "adjective", "לא מנומס", "It felt rude.", "גס רוח"),
@@ -136,7 +136,7 @@ export const MORE_READINGS9 = {
     R(
       "The Cost of Cheap Clothes (המחיר של בגדים זולים)",
       "A cheap shirt looks like a bargain until you count how often you replace it. Clothes made quickly tend to lose their shape after a few washes, so the real cost per year is higher than it seems. Buying less but better is not only about money — it also produces far less waste. The hardest part is resisting the feeling that a low price is always a win.",
-      "חולצה זולה נראית כמו מציאה עד שסופרים כל כמה זמן מחליפים אותה. בגדים שמיוצרים במהירות נוטים לאבד את צורתם אחרי כמה כביסות, כך שהעלות האמיתית לשנה גבוהה ממה שנדמה. לקנות פחות אבל טוב יותר זה לא רק עניין של כסף — זה גם מייצר הרבה פחות פסולת. החלק הקשה הוא לעמוד בתחושה שמחיר נמוך הוא תמיד ניצחון.",
+      "חולצה זולה נראית כמו מציאה עד שסופרים כל כמה זמן מחליפים אותה. בגדים שמיוצרים במהירות נוטים לאבד את צורתם אחרי כמה כביסות, כך שהעלות האמיתית לשנה גבוהה ממה שנדמה. לקנות פחות אבל טוב יותר זה לא רק עניין של כסף — זה גם מייצר הרבה פחות פסולת. החלק הקשה ביותר הוא להתנגד לתחושה שמחיר נמוך הוא תמיד ניצחון.",
       [
         g("bargain", "noun", "קנייה זולה במיוחד", "This coat was a bargain.", "מציאה"),
         g("replace", "verb", "להחליף במשהו אחר", "I replace my shoes every year.", "להחליף"),
@@ -163,7 +163,7 @@ export const MORE_READINGS9 = {
     ),
     R(
       "Leaving the Map Closed (להשאיר את המפה סגורה)",
-      "When I visit a new city, I used to follow the map on my phone from the first minute. Recently I tried something different: for one afternoon I kept the phone in my pocket and chose streets that looked interesting. I got lost twice and had to ask for directions. However, those conversations turned out to be the part of the trip I remember best.",
+      "When I visited a new city, I used to follow the map on my phone from the first minute. Recently I tried something different: for one afternoon I kept the phone in my pocket and chose streets that looked interesting. I got lost twice and had to ask for directions. However, those conversations turned out to be the part of the trip I remember best.",
       "כשהייתי מבקר בעיר חדשה, נהגתי לעקוב אחרי המפה בטלפון מהרגע הראשון. לאחרונה ניסיתי משהו אחר: במשך אחר צהריים שלם השארתי את הטלפון בכיס ובחרתי רחובות שנראו מעניינים. הלכתי לאיבוד פעמיים ונאלצתי לשאול איך להגיע. אבל דווקא השיחות האלה התבררו כחלק מהטיול שאני זוכר הכי טוב.",
       [
         g("directions", "noun", "הוראות איך להגיע למקום", "I asked for directions.", "הוראות הגעה"),
@@ -207,7 +207,7 @@ export const MORE_READINGS9 = {
     ),
     R(
       "Cities That Slow Cars Down (ערים שמאטות מכוניות)",
-      "Several European cities have lowered urban speed limits to thirty kilometers per hour, and the results have been striking. Serious injuries fell sharply, while average journey times barely changed, because in dense traffic the limiting factor is junctions rather than top speed. Residents who initially objected often became the policy's strongest defenders once the streets grew quieter. The case illustrates how strongly public opinion can shift after a measure is actually experienced.",
+      "Several European cities have lowered urban speed limits to thirty kilometers per hour, and the results have been striking. Serious injuries fell sharply, while average travel times barely changed, because in dense traffic the limiting factor is intersections rather than top speed. Residents who initially objected often became the policy's strongest defenders once the streets grew quieter. The case illustrates how strongly public opinion can shift after a measure is actually experienced.",
       "כמה ערים באירופה הורידו את מגבלת המהירות העירונית לשלושים קילומטרים לשעה, והתוצאות היו מרשימות. פציעות קשות ירדו בחדות, בעוד שזמני הנסיעה הממוצעים כמעט לא השתנו, משום שבתנועה צפופה הגורם המגביל הוא הצמתים ולא המהירות המרבית. תושבים שהתנגדו בתחילה הפכו לא פעם למגיניה החזקים ביותר של המדיניות ברגע שהרחובות נעשו שקטים יותר. המקרה ממחיש עד כמה דעת הקהל יכולה להשתנות אחרי שאמצעי כלשהו נחווה בפועל.",
       [
         g("striking", "adjective", "מרשים ובולט מאוד", "The results were striking.", "מרשים"),
@@ -215,7 +215,7 @@ export const MORE_READINGS9 = {
         g("object", "verb", "להתנגד למשהו", "Residents objected at first.", "להתנגד"),
       ],
       [
-        q("Why did journey times barely change?", "למה זמני הנסיעה כמעט לא השתנו?", ["Fewer cars", "Junctions limit speed, not the top limit", "New roads", "Better engines"], ["פחות מכוניות", "הצמתים מגבילים, לא המהירות המרבית", "כבישים חדשים", "מנועים טובים יותר"], 1, "כתוב 'the limiting factor is junctions'."),
+        q("Why did travel times barely change?", "למה זמני הנסיעה כמעט לא השתנו?", ["Fewer cars", "Intersections are the limiting factor, not top speed", "New roads", "Better engines"], ["פחות מכוניות", "הצמתים מגבילים, לא המהירות המרבית", "כבישים חדשים", "מנועים טובים יותר"], 1, "כתוב 'the limiting factor is intersections'."),
         q("What happened to residents who objected?", "מה קרה לתושבים שהתנגדו?", ["They moved away", "Many became strong supporters", "They sued the city", "Nothing changed"], ["הם עברו דירה", "רבים הפכו לתומכים חזקים", "הם תבעו את העירייה", "שום דבר לא השתנה"], 1, "כתוב 'became the policy's strongest defenders'."),
       ],
     ),
@@ -252,7 +252,7 @@ export const MORE_READINGS9 = {
     R(
       "When Incentives Backfire (כשתמריצים פועלים נגד המטרה)",
       "A reward intended to solve a problem can occasionally deepen it. In a frequently retold example, officials offered payment for dead snakes, only to discover that enterprising residents had begun breeding them. Whether or not every detail of the story is accurate, the pattern it describes is familiar: people respond to the incentive actually offered rather than to the intention behind it. Designing a sound policy therefore requires imagining how a reasonable person might exploit it. That exercise is uncomfortable, since it assumes ingenuity where planners had hoped for cooperation.",
-      "תגמול שנועד לפתור בעיה עלול לפעמים להעמיק אותה. בדוגמה שמרבים לספר, פקידים הציעו תשלום עבור נחשים מתים, וגילו שתושבים יזמים התחילו לגדל אותם. בין אם כל פרט בסיפור מדויק ובין אם לא, הדפוס שהוא מתאר מוכר: אנשים מגיבים לתמריץ שהוצע בפועל ולא לכוונה שמאחוריו. לכן תכנון מדיניות טובה מחייב לדמיין איך אדם סביר עשוי לנצל אותה. זהו תרגיל לא נוח, משום שהוא מניח תושייה היכן שהמתכננים קיוו לשיתוף פעולה.",
+      "תגמול שנועד לפתור בעיה עלול לפעמים להעמיק אותה. בדוגמה שמרבים לספר, פקידים הציעו תשלום עבור נחשים מתים, וגילו שתושבים בעלי יוזמה התחילו לגדל אותם. בין אם כל פרט בסיפור מדויק ובין אם לא, הדפוס שהוא מתאר מוכר: אנשים מגיבים לתמריץ שהוצע בפועל ולא לכוונה שמאחוריו. לכן תכנון מדיניות טובה מחייב לדמיין איך אדם סביר עשוי לנצל אותה. זהו תרגיל לא נוח, משום שהוא מניח תושייה היכן שהמתכננים קיוו לשיתוף פעולה.",
       [
         g("incentive", "noun", "תמריץ, גמול שמעודד פעולה", "A financial incentive.", "תמריץ"),
         g("breed", "verb", "לגדל ולהרבות בעלי חיים", "They breed snakes.", "לגדל"),
@@ -294,7 +294,7 @@ export const MORE_READINGS9 = {
     R(
       "Silence in Negotiation (שתיקה במשא ומתן)",
       "Skilled negotiators exploit a simple asymmetry: most people find silence intolerable and rush to fill it, often with a concession nobody asked for. Holding a pause after an offer therefore transfers pressure across the table at no cost. The technique is neither aggressive nor deceptive, which is why it survives repeated exposure. Its main limitation is cultural — in settings where pauses are ordinary, the silence simply reads as thought.",
-      "מנהלי משא ומתן מיומנים מנצלים אי סימטריה פשוטה: רוב האנשים מתקשים לשאת שתיקה וממהרים למלא אותה, לא פעם בוויתור שאיש לא ביקש. לכן החזקת הפסקה אחרי הצעה מעבירה לחץ אל הצד השני בלי שום מחיר. הטכניקה אינה תוקפנית ואינה מטעה, ולכן היא שורדת חשיפה חוזרת. מגבלתה העיקרית היא תרבותית — בסביבות שבהן הפסקות הן דבר רגיל, השתיקה פשוט נקראת כמחשבה.",
+      "מנהלי משא ומתן מיומנים מנצלים אי סימטריה פשוטה: רוב האנשים מתקשים לשאת שתיקה וממהרים למלא אותה, לא פעם בוויתור שאיש לא ביקש. לכן החזקת הפסקה אחרי הצעה מעבירה לחץ אל הצד השני בלי שום מחיר. הטכניקה אינה תוקפנית ואינה מטעה, ולכן היא שורדת חשיפה חוזרת. מגבלתה העיקרית היא תרבותית — בסביבות שבהן הפסקות הן דבר רגיל, השתיקה פשוט מתפרשת כהרהור.",
       [
         g("asymmetry", "noun", "אי שוויון בין צדדים", "A simple asymmetry.", "אי סימטריה"),
         g("concession", "noun", "ויתור במשא ומתן", "A concession nobody asked for.", "ויתור"),
@@ -309,12 +309,12 @@ export const MORE_READINGS9 = {
   C2: [
     R(
       "The Archive and the Absence (הארכיון וההיעדר)",
-      "Every archive is an argument disguised as a collection, since what was kept was chosen and what was discarded rarely announces itself. Historians working on marginal communities therefore read as much for silences as for statements, treating gaps as evidence in their own right. The danger is symmetrical: absence can be over-read as suppression when it merely reflects indifference. Rigour here consists less in resolving that ambiguity than in refusing to pretend it has been resolved.",
+      "Every archive is an argument disguised as a collection, since what was kept was chosen and what was discarded rarely announces itself. Historians working on marginal communities therefore read as much for silences as for statements, treating gaps as evidence in their own right. The danger is symmetrical: absence can be over-read as suppression when it merely reflects indifference. Rigor here consists less in resolving that ambiguity than in refusing to pretend it has been resolved.",
       "כל ארכיון הוא טיעון שמתחפש לאוסף, שכן מה שנשמר נבחר ומה שהושלך כמעט אף פעם אינו מכריז על עצמו. לכן היסטוריונים שעוסקים בקהילות שוליים קוראים לא פחות את השתיקות מאשר את האמירות, ומתייחסים לפערים כאל עדות בפני עצמה. הסכנה סימטרית: היעדר עלול להיקרא ביתר כדיכוי כשהוא משקף אך ורק אדישות. הקפדנות כאן מתבטאת פחות ביישוב העמימות הזאת ויותר בסירוב להעמיד פנים שהיא יושבה.",
       [
         g("archive", "noun", "אוסף מסמכים היסטורי", "Every archive is an argument.", "ארכיון"),
         g("suppression", "noun", "השתקה או דיכוי", "Absence read as suppression.", "דיכוי"),
-        g("rigor", "noun", "קפדנות מתודולוגית", "Rigour consists in refusing.", "קפדנות"),
+        g("rigor", "noun", "קפדנות מתודולוגית", "Rigor consists in refusing.", "קפדנות"),
       ],
       [
         q("Why is an archive called an argument?", "למה ארכיון מכונה טיעון?", ["It is written by scholars", "What was kept was chosen", "It contains debates", "It is often wrong"], ["הוא נכתב על ידי חוקרים", "מה שנשמר נבחר", "הוא מכיל ויכוחים", "הוא לרוב שגוי"], 1, "כתוב 'what was kept was chosen'."),
@@ -412,7 +412,7 @@ export const MORE_LISTENINGS9 = {
       ],
     ),
     L(
-      "Hi everyone. On Friday our class has a cake sale to raise money for the school library. Please bring one cake or a box of cookies. Each piece will cost three shekels.",
+      "Hi everyone. On Friday our class is having a bake sale to raise money for the school library. Please bring one cake or a box of cookies. Each piece will cost three shekels.",
       "שלום לכולם. ביום שישי הכיתה שלנו עורכת מכירת עוגות כדי לאסוף כסף לספריית בית הספר. בבקשה הביאו עוגה אחת או קופסת עוגיות. כל חתיכה תעלה שלושה שקלים.",
       [
         q("Why is the class selling cakes?", "למה הכיתה מוכרת עוגות?", ["For a trip", "For the school library", "For a party", "For a teacher"], ["בשביל טיול", "בשביל ספריית בית הספר", "בשביל מסיבה", "בשביל מורה"], 1, "נאמר 'to raise money for the school library'."),
@@ -420,8 +420,8 @@ export const MORE_LISTENINGS9 = {
       ],
     ),
     L(
-      "I ordered a jacket online and the wrong size arrived. I called the shop and they were very polite about it. A new one is coming on Thursday and I keep the old one until then.",
-      "הזמנתי מעיל באינטרנט והגיעה המידה הלא נכונה. התקשרתי לחנות והם היו מאוד אדיבים בעניין. חדש מגיע ביום חמישי ואני שומר את הישן עד אז.",
+      "I ordered a jacket online and the wrong size arrived. I called the shop and they were very polite about it. A new one is coming on Thursday and I'm keeping the old one until then.",
+      "הזמנתי מעיל באינטרנט והגיעה המידה הלא נכונה. התקשרתי לחנות והם היו מאוד אדיבים בעניין. מעיל חדש יגיע ביום חמישי ואני שומר את הישן עד אז.",
       [
         q("What was the problem?", "מה הייתה הבעיה?", ["The wrong color", "The wrong size", "A late delivery", "A high price"], ["צבע לא נכון", "מידה לא נכונה", "משלוח מאוחר", "מחיר גבוה"], 1, "נאמר 'the wrong size arrived'."),
         q("When is the new jacket coming?", "מתי מגיע המעיל החדש?", ["Tuesday", "Thursday", "Friday", "Sunday"], ["יום שלישי", "יום חמישי", "יום שישי", "יום ראשון"], 1, "נאמר 'coming on Thursday'."),
@@ -439,7 +439,7 @@ export const MORE_LISTENINGS9 = {
   B1: [
     L(
       "We tried a four-day week for six months. Output stayed roughly the same, but meetings were cut in half because nobody had time to waste. The main complaint was that Mondays became noticeably heavier.",
-      "ניסינו שבוע עבודה בן ארבעה ימים במשך שישה חודשים. התפוקה נשארה בערך זהה, אבל הפגישות קוצצו בחצי כי לאיש לא היה זמן לבזבז. התלונה העיקרית הייתה שימי שני נעשו כבדים בהרבה.",
+      "ניסינו שבוע עבודה בן ארבעה ימים במשך שישה חודשים. התפוקה נשארה בערך זהה, אבל הפגישות קוצצו בחצי כי לאיש לא היה זמן לבזבז. התלונה העיקרית הייתה שימי שני נעשו עמוסים יותר באופן מורגש.",
       [
         q("What happened to output?", "מה קרה לתפוקה?", ["It fell sharply", "It stayed roughly the same", "It doubled", "It was not measured"], ["היא ירדה בחדות", "היא נשארה בערך זהה", "היא הוכפלה", "היא לא נמדדה"], 1, "נאמר 'Output stayed roughly the same'."),
         q("What was the main complaint?", "מה הייתה התלונה העיקרית?", ["Lower pay", "Heavier Mondays", "More meetings", "Longer days"], ["שכר נמוך יותר", "ימי שני כבדים יותר", "יותר פגישות", "ימים ארוכים יותר"], 1, "נאמר 'Mondays became noticeably heavier'."),
@@ -447,7 +447,7 @@ export const MORE_LISTENINGS9 = {
     ),
     L(
       "The library now lends tools as well as books. You can borrow a drill for three days at no cost, which makes sense when you consider how rarely most people use one. Membership numbers have grown ever since.",
-      "הספרייה משאילה עכשיו גם כלי עבודה ולא רק ספרים. אפשר לשאול מקדחה לשלושה ימים בחינם, וזה הגיוני כשחושבים כמה נדיר שאנשים משתמשים בה. מספר המנויים גדל מאז.",
+      "הספרייה משאילה עכשיו גם כלי עבודה ולא רק ספרים. אפשר לשאול מקדחה לשלושה ימים בחינם, וזה הגיוני כשחושבים כמה נדיר שרוב האנשים משתמשים בה. מספר המנויים גדל מאז.",
       [
         q("What can you borrow now?", "מה אפשר לשאול עכשיו?", ["Only books", "Tools as well as books", "Furniture", "Cars"], ["רק ספרים", "גם כלי עבודה וגם ספרים", "רהיטים", "מכוניות"], 1, "נאמר 'lends tools as well as books'."),
         q("What happened to membership?", "מה קרה למספר המנויים?", ["It fell", "It has grown", "It stayed flat", "It is unknown"], ["הוא ירד", "הוא גדל", "הוא נשאר יציב", "לא ידוע"], 1, "נאמר 'Membership numbers have grown'."),
@@ -472,11 +472,11 @@ export const MORE_LISTENINGS9 = {
   ],
   B2: [
     L(
-      "The trial compared two teaching methods across eleven schools. The difference in outcomes was small but consistent, which matters more than a single dramatic result. Crucially, the cheaper method performed just as well, so the policy recommendation was straightforward.",
-      "הניסוי השווה בין שתי שיטות הוראה באחד עשר בתי ספר. ההפרש בתוצאות היה קטן אך עקבי, וזה חשוב יותר מתוצאה דרמטית בודדת. חשוב מכך, השיטה הזולה יותר הניבה תוצאות זהות, ולכן המלצת המדיניות הייתה פשוטה.",
+      "The trial compared two teaching methods across eleven schools. The difference in outcomes was small but consistent, which matters more than a single dramatic result. Crucially, the cheaper method performed at least as well, so the policy recommendation was straightforward.",
+      "הניסוי השווה בין שתי שיטות הוראה באחד עשר בתי ספר. ההפרש בתוצאות היה קטן אך עקבי, וזה חשוב יותר מתוצאה דרמטית בודדת. חשוב מכך, השיטה הזולה יותר הצליחה לפחות באותה מידה, ולכן המלצת המדיניות הייתה פשוטה.",
       [
         q("What was notable about the difference?", "מה היה בולט בהפרש?", ["It was dramatic", "It was small but consistent", "It disappeared", "It was negative"], ["הוא היה דרמטי", "הוא היה קטן אך עקבי", "הוא נעלם", "הוא היה שלילי"], 1, "נאמר 'small but consistent'."),
-        q("Why was the recommendation straightforward?", "למה ההמלצה הייתה פשוטה?", ["Only one school took part", "The cheaper method performed just as well", "Results were dramatic", "Costs were equal"], ["רק בית ספר אחד השתתף", "השיטה הזולה הניבה תוצאות זהות", "התוצאות היו דרמטיות", "העלויות היו שוות"], 1, "נאמר 'the cheaper method performed just as well'."),
+        q("Why was the recommendation straightforward?", "למה ההמלצה הייתה פשוטה?", ["Only one school took part", "The cheaper method performed at least as well", "Results were dramatic", "Costs were equal"], ["רק בית ספר אחד השתתף", "השיטה הזולה יותר הצליחה לפחות באותה מידה", "התוצאות היו דרמטיות", "העלויות היו שוות"], 1, "נאמר 'the cheaper method performed at least as well'."),
       ],
     ),
     L(
@@ -506,10 +506,10 @@ export const MORE_LISTENINGS9 = {
   ],
   C1: [
     L(
-      "The committee's remit was narrow, yet its recommendations reshaped procurement across the whole sector. That happens more often than people assume: a technical body sets a default, and the default outlives every argument that produced it.",
+      "The committee's mandate was narrow, yet its recommendations reshaped procurement across the whole sector. That happens more often than people assume: a technical body sets a default, and the default outlives every argument that produced it.",
       "סמכות הוועדה הייתה צרה, ובכל זאת המלצותיה עיצבו מחדש את הרכש בכל המגזר. זה קורה יותר משמקובל לחשוב: גוף טכני קובע ברירת מחדל, וברירת המחדל שורדת את כל הוויכוחים שהולידו אותה.",
       [
-        q("What was the committee's remit?", "מה הייתה סמכות הוועדה?", ["Very broad", "Narrow", "Undefined", "Temporary"], ["רחבה מאוד", "צרה", "לא מוגדרת", "זמנית"], 1, "נאמר 'The committee's remit was narrow'."),
+        q("What was the committee's mandate?", "מה הייתה סמכות הוועדה?", ["Very broad", "Narrow", "Undefined", "Temporary"], ["רחבה מאוד", "צרה", "לא מוגדרת", "זמנית"], 1, "נאמר 'The committee's mandate was narrow'."),
         q("What outlives the arguments?", "מה שורד את הוויכוחים?", ["The committee", "The default it sets", "The budget", "The report"], ["הוועדה", "ברירת המחדל שהיא קובעת", "התקציב", "הדוח"], 1, "נאמר 'the default outlives every argument'."),
       ],
     ),
@@ -517,23 +517,23 @@ export const MORE_LISTENINGS9 = {
       "What struck me about the exhibition was the curator's restraint. Almost nothing was explained, and the labels gave only dates. Visitors were left to do the interpretive work themselves, which some found frustrating and others found unusually respectful.",
       "מה שהרשים אותי בתערוכה היה האיפוק של האוצר. כמעט שום דבר לא הוסבר, והתוויות נתנו רק תאריכים. המבקרים נותרו לעשות את עבודת הפרשנות בעצמם, מה שחלקם מצאו מתסכל ואחרים מצאו מכבד באופן חריג.",
       [
-        q("What characterized the curator's approach?", "מה איפיין את גישת האוצר?", ["Detailed explanation", "Restraint", "Loud design", "Chronology"], ["הסבר מפורט", "איפוק", "עיצוב רועש", "כרונולוגיה"], 1, "נאמר 'the curator's restraint'."),
+        q("What characterized the curator's approach?", "מה אפיין את גישת האוצר?", ["Detailed explanation", "Restraint", "Loud design", "Chronology"], ["הסבר מפורט", "איפוק", "עיצוב רועש", "כרונולוגיה"], 1, "נאמר 'the curator's restraint'."),
         q("How did visitors react?", "איך הגיבו המבקרים?", ["All were pleased", "Reactions were divided", "All complained", "Nobody noticed"], ["כולם היו מרוצים", "התגובות היו חלוקות", "כולם התלוננו", "איש לא שם לב"], 1, "נאמר 'some found frustrating and others found unusually respectful'."),
       ],
     ),
     L(
       "Peer review is often defended as a filter, but it functions better as a conversation. Reviewers rarely detect fraud; what they do reliably is force an author to state assumptions that would otherwise stay implicit.",
-      "ביקורת עמיתים מוגנת לרוב כמסננת, אך היא מתפקדת טוב יותר כשיחה. מבקרים כמעט אף פעם אינם מגלים הונאה; מה שהם עושים באופן אמין הוא לאלץ מחבר לנסח הנחות שאחרת היו נשארות מרומזות.",
+      "לעיתים קרובות מצדיקים את ביקורת העמיתים כמסנן, אך היא מתפקדת טוב יותר כשיחה. מבקרים כמעט אף פעם אינם מגלים הונאה; מה שהם עושים באופן אמין הוא לאלץ מחבר לנסח הנחות שאחרת היו נשארות מרומזות.",
       [
-        q("How is peer review usually defended?", "איך בדרך כלל מגנים על ביקורת עמיתים?", ["As a conversation", "As a filter", "As a formality", "As a ranking"], ["כשיחה", "כמסננת", "כפורמליות", "כדירוג"], 1, "נאמר 'defended as a filter'."),
+        q("How is peer review usually defended?", "איך בדרך כלל מגנים על ביקורת עמיתים?", ["As a conversation", "As a filter", "As a formality", "As a ranking"], ["כשיחה", "כמסנן", "כפורמליות", "כדירוג"], 1, "נאמר 'defended as a filter'."),
         q("What do reviewers reliably do?", "מה מבקרים עושים באופן אמין?", ["Detect fraud", "Force assumptions to be stated", "Improve style", "Shorten papers"], ["מגלים הונאה", "מאלצים לנסח הנחות", "משפרים סגנון", "מקצרים מאמרים"], 1, "נאמר 'force an author to state assumptions'."),
       ],
     ),
     L(
       "The restoration took eleven years, largely because the team refused to guess. Where evidence for the original color was missing, they left the surface deliberately blank rather than inventing a plausible answer.",
-      "השימור נמשך אחת עשרה שנים, בעיקר משום שהצוות סירב לנחש. במקומות שבהם חסרו עדויות לצבע המקורי, הם השאירו את המשטח ריק במכוון במקום להמציא תשובה סבירה.",
+      "השחזור נמשך אחת עשרה שנים, בעיקר משום שהצוות סירב לנחש. במקומות שבהם חסרו עדויות לצבע המקורי, הם השאירו את המשטח ריק במכוון במקום להמציא תשובה סבירה.",
       [
-        q("Why did the restoration take so long?", "למה השימור ארך זמן רב כל כך?", ["Lack of funding", "The team refused to guess", "Bad weather", "Legal disputes"], ["מחסור במימון", "הצוות סירב לנחש", "מזג אוויר רע", "סכסוכים משפטיים"], 1, "נאמר 'the team refused to guess'."),
+        q("Why did the restoration take so long?", "למה השחזור ארך זמן רב כל כך?", ["Lack of funding", "The team refused to guess", "Bad weather", "Legal disputes"], ["מחסור במימון", "הצוות סירב לנחש", "מזג אוויר רע", "סכסוכים משפטיים"], 1, "נאמר 'the team refused to guess'."),
         q("What did they do where evidence was missing?", "מה הם עשו במקום שבו חסרו עדויות?", ["Guessed the color", "Left the surface blank", "Copied another work", "Used modern paint"], ["ניחשו את הצבע", "השאירו את המשטח ריק", "העתיקו יצירה אחרת", "השתמשו בצבע מודרני"], 1, "נאמר 'they left the surface deliberately blank'."),
       ],
     ),

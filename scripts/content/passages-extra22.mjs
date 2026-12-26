@@ -35,7 +35,7 @@ export const MORE_READINGS22 = {
     ),
     R(
       "My Teacher's Handwriting (כתב היד של המורה)",
-      "My old teacher had the worst handwriting I have ever seen. When she returned our papers, we spent more time trying to read her comments than to learn from them. One day, a student asked her to write more clearly. She laughed and said that she would try. The next week, her notes looked like a pattern of small, tired birds.",
+      "My old teacher had the worst handwriting I have ever seen. When she returned our papers, we spent more time trying to read her comments than learning from them. One day, a student asked her to write more clearly. She laughed and said that she would try. The next week, her notes looked like a pattern of small, tired birds.",
       "למורה הישנה שלי היה כתב היד הגרוע ביותר שראיתי. כשהיא החזירה את העבודות, בילינו יותר זמן בניסיון לקרוא את ההערות שלה מאשר ללמוד מהן. יום אחד תלמיד ביקש ממנה לכתוב בצורה ברורה יותר. היא צחקה ואמרה שתנסה. בשבוע שאחרי, ההערות שלה נראו כמו דוגמה של ציפורים קטנות ועייפות.",
       [["comment", "noun", "מה שכותבים או אומרים על משהו", "She wrote a comment.", "הערה"], ["pattern", "noun", "צורה שחוזרת", "A pattern of birds.", "דוגמה"]],
       [["What was wrong with the teacher's writing?", "מה לא היה בסדר בכתב של המורה?", ["It was hard to read", "It was too small", "It was in pencil", "It was too long"], ["קשה לקרוא אותו", "הוא היה קטן מדי", "הוא היה בעיפרון", "הוא היה ארוך מדי"], "כתוב 'trying to read her comments'."], ["How did the teacher react?", "איך המורה הגיבה?", ["She laughed and said she would try", "She was angry", "She quit", "She ignored it"], ["היא צחקה ואמרה שתנסה", "היא כעסה", "היא התפטרה", "היא התעלמה"], "כתוב 'She laughed and said that she would try'."]],
@@ -43,7 +43,7 @@ export const MORE_READINGS22 = {
     R(
       "The Wedding Dress (שמלת הכלה)",
       "My grandmother kept her wedding dress in a box for sixty years. When my cousin decided to get married, she asked if she could wear it. We took it out carefully, and it still smelled of lavender. It needed only a few small changes. At the wedding, when she walked in, the whole room became quiet, and I saw my grandmother cry.",
-      "סבתא שלי שמרה את שמלת הכלה שלה בקופסה שישים שנה. כשבת הדודה שלי החליטה להתחתן, היא שאלה אם היא יכולה ללבוש אותה. הוצאנו אותה בזהירות והיא עדיין הריחה מלבנדר. היא הייתה צריכה רק כמה שינויים קטנים. בחתונה, כשהיא נכנסה, כל החדר השתתק, וראיתי את סבתא בוכה.",
+      "סבתא שלי שמרה את שמלת הכלה שלה בקופסה שישים שנה. כשבת הדודה שלי החליטה להתחתן, היא שאלה אם היא יכולה ללבוש אותה. הוצאנו אותה בזהירות והיא עדיין הריחה כמו לבנדר. היא הייתה צריכה רק כמה שינויים קטנים. בחתונה, כשהיא נכנסה, כל החדר השתתק, וראיתי את סבתא בוכה.",
       [["lavender", "noun", "צמח סגול עם ריח נעים", "I like the smell of lavender.", "לבנדר"], ["careful", "adjective", "עושה משהו בלי לגרום נזק", "Be careful with it.", "זהיר"]],
       [["How long was the dress in the box?", "כמה זמן השמלה הייתה בקופסה?", ["Sixty years", "Six years", "A week", "One year"], ["שישים שנה", "שש שנים", "שבוע", "שנה"], "כתוב 'for sixty years'."], ["What happened when the cousin walked in?", "מה קרה כשבת הדודה נכנסה?", ["The room became quiet", "Everybody laughed", "The music started", "She fell"], ["החדר השתתק", "כולם צחקו", "המוזיקה התחילה", "היא נפלה"], "כתוב 'the whole room became quiet'."]],
     ),
@@ -52,19 +52,19 @@ export const MORE_READINGS22 = {
       "On the day my daughter was born, I wrote her a letter. I wrote about the weather, about how afraid and happy I felt, and about all the things I hoped for her. I put it in a drawer, and I plan to give it to her when she is eighteen. I hope that she will understand how much love can fit on a single page.",
       "ביום שבו נולדה בתי כתבתי לה מכתב. כתבתי על מזג האוויר, על כמה פחדתי ושמחתי ועל כל הדברים שקיוויתי בשבילה. הנחתי אותו במגירה, ואני מתכנן לתת לה אותו כשתהיה בת שמונה עשרה. אני מקווה שהיא תבין כמה אהבה יכולה להיכנס בעמוד אחד.",
       [["hope", "verb", "לרצות שמשהו טוב יקרה", "I hope you are well.", "לקוות"], ["page", "noun", "צד אחד של נייר בספר", "Read page ten.", "עמוד"]],
-      [["When did the writer write the letter?", "מתי הכותב כתב את המכתב?", ["On the day she was born", "On her birthday", "Last year", "Yesterday"], ["ביום שבו נולדה", "ביום ההולדת שלה", "בשנה שעברה", "אתמול"], "כתוב 'On the day my daughter was born'."], ["When will he give it to her?", "מתי הוא ייתן לה אותו?", ["When she is eighteen", "When she is ten", "Tomorrow", "Never"], ["כשתהיה בת שמונה עשרה", "כשתהיה בת עשר", "מחר", "אף פעם"], "כתוב 'when she is eighteen'."]],
+      [["When did the writer write the letter?", "מתי הכותב כתב את המכתב?", ["On the day she was born", "On her first birthday", "Last year", "Yesterday"], ["ביום שבו נולדה", "ביום ההולדת הראשון שלה", "בשנה שעברה", "אתמול"], "כתוב 'On the day my daughter was born'."], ["When will he give it to her?", "מתי הוא ייתן לה אותו?", ["When she is eighteen", "When she is ten", "Tomorrow", "Never"], ["כשתהיה בת שמונה עשרה", "כשתהיה בת עשר", "מחר", "אף פעם"], "כתוב 'when she is eighteen'."]],
     ),
     R(
       "The Choir (המקהלה)",
       "I joined a choir because a friend dragged me. I thought I had a terrible voice, and I stood at the back, hardly opening my mouth. After a month, the conductor asked me to sing alone for a few notes. I trembled, but I did it. She smiled and said, \u201cNo voice is terrible when it is honest.\u201d I have not missed a rehearsal since.",
-      "הצטרפתי למקהלה כי חבר גרר אותי. חשבתי שהקול שלי נורא, ועמדתי מאחור, בקושי פותח את הפה. אחרי חודש המנצחת ביקשה ממני לשיר לבד כמה צלילים. רעדתי, אבל עשיתי את זה. היא חייכה ואמרה, \u201cאין קול נורא כשהוא כן.\u201d מאז לא החמצתי חזרה.",
+      "הצטרפתי למקהלה כי חבר גרר אותי. חשבתי שהקול שלי נורא, ועמדתי מאחור, בקושי פותח את הפה. אחרי חודש המנצחת ביקשה ממני לשיר לבד כמה צלילים. רעדתי, אבל עשיתי את זה. היא חייכה ואמרה, \u201cשום קול אינו נורא כשהוא כן.\u201d מאז לא החמצתי חזרה.",
       [["choir", "noun", "קבוצה של אנשים ששרים", "She sings in a choir.", "מקהלה"], ["rehearsal", "noun", "תרגול לפני הופעה", "We have a rehearsal tonight.", "חזרה"]],
-      [["Why did he join the choir?", "למה הוא הצטרף למקהלה?", ["A friend dragged him", "He loved singing", "He wanted money", "It was a job"], ["חבר גרר אותו", "הוא אהב לשיר", "הוא רצה כסף", "זו הייתה עבודה"], "כתוב 'because a friend dragged me'."], ["What did the conductor say?", "מה המנצחת אמרה?", ["No voice is terrible when it is honest", "You are the best", "Sing louder", "Leave"], ["אין קול נורא כשהוא כן", "אתה הכי טוב", "שר חזק יותר", "עזוב"], "כתוב 'No voice is terrible when it is honest'."]],
+      [["Why did he join the choir?", "למה הוא הצטרף למקהלה?", ["A friend dragged him", "He loved singing", "He wanted money", "It was a job"], ["חבר גרר אותו", "הוא אהב לשיר", "הוא רצה כסף", "זו הייתה עבודה"], "כתוב 'because a friend dragged me'."], ["What did the conductor say?", "מה המנצחת אמרה?", ["No voice is terrible when it is honest", "You are the best", "Sing louder", "Leave"], ["אין קול נורא כשהוא כן", "אתה הכי טוב", "שיר חזק יותר", "עזוב"], "כתוב 'No voice is terrible when it is honest'."]],
     ),
     R(
       "The Lunch Box (קופסת האוכל)",
       "Every morning, my mother packed a lunch box for me with a small note inside. Some days it said, \u201cGood luck on your test.\u201d On other days, it said only, \u201cSmile.\u201d I thought it was embarrassing and hid the notes from my friends. Now that I have moved away, I would give anything to open a lunch box and find one more.",
-      "בכל בוקר אמא שלי ארזה לי קופסת אוכל עם פתק קטן בפנים. בימים מסוימים היה כתוב, \u201cבהצלחה במבחן.\u201d בימים אחרים היה כתוב רק, \u201cחייך.\u201d חשבתי שזה מביך והסתרתי את הפתקים מהחברים. עכשיו כשעברתי דירה, הייתי נותן הכול כדי לפתוח קופסת אוכל ולמצוא עוד אחד.",
+      "בכל בוקר אמא שלי ארזה לי קופסת אוכל עם פתק קטן בפנים. בימים מסוימים היה כתוב, \u201cבהצלחה במבחן.\u201d בימים אחרים היה כתוב רק, \u201cחייך.\u201d חשבתי שזה מביך והסתרתי את הפתקים מהחברים. עכשיו כשאני כבר גר רחוק מהבית, הייתי נותן הכול כדי לפתוח קופסת אוכל ולמצוא עוד אחד.",
       [["note", "noun", "הודעה קצרה", "I left a note.", "פתק"], ["embarrassing", "adjective", "גורם להרגיש לא נוח", "It was embarrassing.", "מביך"]],
       [["What did the mother put in the lunch box?", "מה אמא שמה בקופסת האוכל?", ["A small note", "A toy", "Money", "A photo"], ["פתק קטן", "צעצוע", "כסף", "תמונה"], "כתוב 'with a small note inside'."], ["How does the writer feel now?", "איך הכותב מרגיש עכשיו?", ["He misses the notes", "He is angry", "He is bored", "He is embarrassed"], ["הוא מתגעגע לפתקים", "הוא כועס", "הוא משועמם", "הוא נבוך"], "כתוב 'I would give anything to... find one more'."]],
     ),
@@ -77,10 +77,10 @@ export const MORE_READINGS22 = {
     ),
     R(
       "A Picnic With Grandfather (פיקניק עם סבא)",
-      "My grandfather is ninety, and last Sunday we took him on a picnic by the river. He sat in a chair, wearing his best hat, and told us about the time he caught a fish bigger than himself. We all knew the story by heart, but nobody stopped him. At the end, he said that it was the best day of his year.",
-      "סבא שלי בן תשעים, ובשבוע שעבר לקחנו אותו לפיקניק ליד הנהר. הוא ישב בכיסא, חובש את הכובע הכי טוב שלו, וסיפר לנו על הפעם שבה תפס דג גדול ממנו. כולנו ידענו את הסיפור בעל פה, אבל אף אחד לא עצר אותו. בסוף הוא אמר שזה היום הכי טוב של השנה שלו.",
+      "My grandfather is ninety, and last Sunday we took him on a picnic by the river. He sat in a chair, wearing his best hat, and told us about the time he caught a fish bigger than himself. We all knew the story by heart, but nobody stopped him, because we wanted him to be happy. At the end, he said that it was the best day of his year.",
+      "סבא שלי בן תשעים, וביום ראשון שעבר לקחנו אותו לפיקניק ליד הנהר. הוא ישב בכיסא, חובש את הכובע הכי טוב שלו, וסיפר לנו על הפעם שבה תפס דג גדול ממנו. כולנו ידענו את הסיפור בעל פה, אבל אף אחד לא עצר אותו, כי רצינו שהוא יהיה שמח. בסוף הוא אמר שזה היום הכי טוב של השנה שלו.",
       [["by heart", "phrase", "בלי לקרוא", "I know the song by heart.", "בעל פה"], ["fish", "noun", "חיה שחיה במים", "He caught a big fish.", "דג"]],
-      [["How old is the grandfather?", "בן כמה סבא?", ["Ninety", "Seventy", "Nineteen", "Fifty"], ["תשעים", "שבעים", "תשע עשרה", "חמישים"], "כתוב 'ninety'."], ["Why did nobody stop him?", "למה אף אחד לא עצר אותו?", ["They wanted him to be happy", "They were tired", "They did not hear", "They were busy"], ["הם רצו שהוא יהיה שמח", "הם היו עייפים", "הם לא שמעו", "הם היו עסוקים"], "כתוב 'nobody stopped him'."]],
+      [["How old is the grandfather?", "בן כמה סבא?", ["Ninety", "Seventy", "Nineteen", "Fifty"], ["תשעים", "שבעים", "תשע עשרה", "חמישים"], "כתוב 'ninety'."], ["Why did nobody stop him?", "למה אף אחד לא עצר אותו?", ["They wanted him to be happy", "They were tired", "They did not hear", "They were busy"], ["הם רצו שהוא יהיה שמח", "הם היו עייפים", "הם לא שמעו", "הם היו עסוקים"], "כתוב 'because we wanted him to be happy'."]],
     ),
     R(
       "An Old Friendship (ידידות ישנה)",
@@ -92,8 +92,8 @@ export const MORE_READINGS22 = {
     R(
       "The First Day of School (היום הראשון בבית הספר)",
       "On my daughter's first day of school, she wore a new backpack that was almost as big as her. At the door, she did not cry, but I did. She looked at me and said, \u201cDo not worry, Dad. I will be back after lunch.\u201d I watched her walk into the building and realized that it is the parents who need more time to get used to it.",
-      "ביום הראשון של בתי בבית הספר היא לבשה תיק גב חדש שהיה כמעט גדול כמוה. בדלת היא לא בכתה, אבל אני כן. היא הסתכלה עליי ואמרה, \u201cאל תדאג, אבא. אחזור אחרי ארוחת הצהריים.\u201d צפיתי בה נכנסת לבניין והבנתי שההורים הם אלה שצריכים יותר זמן להתרגל.",
-      [["backpack", "noun", "תיק שנושאים על הגב", "She has a new backpack.", "תיק גב"], ["worry", "verb", "לדאוג", "Do not worry.", "לדאוג"]],
+      "ביום הראשון של בתי בבית הספר היא נשאה תיק גב חדש שהיה כמעט גדול כמוה. בדלת היא לא בכתה, אבל אני כן. היא הסתכלה עליי ואמרה, \u201cאל תדאג, אבא. אחזור אחרי ארוחת הצהריים.\u201d צפיתי בה נכנסת לבניין והבנתי שההורים הם אלה שצריכים יותר זמן להתרגל.",
+      [["backpack", "noun", "תיק שנושאים על הגב", "She has a new backpack.", "תיק גב"], ["worry", "verb", "לחשוב על דברים רעים שעלולים לקרות", "Do not worry.", "לדאוג"]],
       [["Who cried at the door?", "מי בכה בדלת?", ["The father", "The daughter", "The teacher", "Both"], ["האבא", "הבת", "המורה", "שניהם"], "כתוב 'she did not cry, but I did'."], ["Who needs more time to get used to school?", "מי צריך יותר זמן להתרגל?", ["The parents", "The children", "The teachers", "Nobody"], ["ההורים", "הילדים", "המורים", "אף אחד"], "כתוב 'the parents who need more time'."]],
     ),
     R(
@@ -113,14 +113,14 @@ export const MORE_READINGS22 = {
     R(
       "Two Languages at Home (שתי שפות בבית)",
       "At home we speak two languages. With my mother, I speak the language of her country, and with my father, the language of his. When I was small, I mixed them, and everyone laughed. Now I move easily from one to the other, and I realize that each language gives me a different personality, a different sense of humor and a different home.",
-      "בבית אנחנו מדברים שתי שפות. עם אמא שלי אני מדבר בשפה של המדינה שלה, ועם אבא שלי בשפה של שלו. כשהייתי קטן ערבבתי אותן וכולם צחקו. עכשיו אני עובר בקלות מאחת לשנייה, ואני מבין שכל שפה נותנת לי אישיות אחרת, חוש הומור אחר ובית אחר.",
+      "בבית אנחנו מדברים שתי שפות. עם אמא שלי אני מדבר בשפה של המדינה שלה, ועם אבא שלי בשפה של המדינה שלו. כשהייתי קטן ערבבתי אותן וכולם צחקו. עכשיו אני עובר בקלות מאחת לשנייה, ואני מבין שכל שפה נותנת לי אישיות אחרת, חוש הומור אחר ובית אחר.",
       [["mix", "verb", "לשים ביחד", "Do not mix them.", "לערבב"], ["personality", "noun", "האופי של אדם", "She has a strong personality.", "אישיות"]],
       [["How many languages are spoken at home?", "כמה שפות מדברים בבית?", ["Two", "One", "Three", "Four"], ["שתיים", "אחת", "שלוש", "ארבע"], "כתוב 'two languages'."], ["What does each language give him?", "מה כל שפה נותנת לו?", ["A different personality", "More money", "More friends", "A job"], ["אישיות אחרת", "יותר כסף", "יותר חברים", "עבודה"], "כתוב 'a different personality'."]],
     ),
     R(
       "Theater Night (ערב תיאטרון)",
-      "I had never been to the theater until my aunt bought tickets for my birthday. I expected to be bored, but from the first minute I could not move. The actors were so close that I could see their breathing, and when the play ended, I forgot to clap. Only after a long silence, the whole room stood up and made a noise like thunder.",
-      "מעולם לא הייתי בתיאטרון עד שהדודה שלי קנתה כרטיסים ליום ההולדת שלי. ציפיתי להשתעמם, אבל מהדקה הראשונה לא יכולתי לזוז. השחקנים היו כל כך קרובים שיכולתי לראות את הנשימה שלהם, וכשהמחזה נגמר, שכחתי למחוא כפיים. רק אחרי שתיקה ארוכה כל החדר קם ועשה רעש כמו רעם.",
+      "I had never been to the theater until my aunt bought tickets for my birthday. I expected to be bored, but from the first minute I could not move. The actors were so close that I could see their breathing, and when the play ended, I forgot to clap. Only after a long silence did the whole room stand up and make a noise like thunder.",
+      "מעולם לא הייתי בתיאטרון עד שהדודה שלי קנתה כרטיסים ליום ההולדת שלי. ציפיתי להשתעמם, אבל מהדקה הראשונה לא יכולתי לזוז. השחקנים היו כל כך קרובים שיכולתי לראות את הנשימה שלהם, וכשהמחזה נגמר, שכחתי למחוא כפיים. רק אחרי שתיקה ארוכה כל הקהל קם ועשה רעש כמו רעם.",
       [["theater", "noun", "מקום להצגות", "We went to the theater.", "תיאטרון"], ["clap", "verb", "להכות ידיים", "The crowd clapped.", "למחוא כפיים"]],
       [["Who bought the tickets?", "מי קנתה את הכרטיסים?", ["His aunt", "His mother", "A friend", "His wife"], ["הדודה שלו", "אמו", "חבר", "אשתו"], "כתוב 'my aunt bought tickets'."], ["Why did he forget to clap?", "למה הוא שכח למחוא כפיים?", ["He was amazed", "He was bored", "He was asleep", "He was angry"], ["הוא היה מרותק", "הוא היה משועמם", "הוא ישן", "הוא כעס"], "כתוב 'I forgot to clap'."]],
     ),
@@ -141,16 +141,16 @@ export const MORE_READINGS22 = {
     R(
       "The Painter's Gift (המתנה של הצייר)",
       "A friend of mine paints beautiful pictures, but she never shows them. For my wedding, she gave me a picture of the place where we met. I was speechless. It was not perfect, but it contained something that no photo can: the warmth of an afternoon, seen through the eyes of a person who loves us. It hangs above our bed.",
-      "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. היא לא הייתה מושלמת, אבל היה בה משהו שאף צילום לא יכול: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
+      "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. היא לא הייתה מושלמת, אבל היה בה משהו שאף צילום לא יכול להכיל: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
       [["speechless", "adjective", "לא יכול להגיד כלום", "I was speechless.", "ללא מילים"], ["warmth", "noun", "תחושה נעימה", "The warmth of the sun.", "חום"]],
       [["What did the friend give for the wedding?", "מה החברה נתנה לחתונה?", ["A painting of their meeting place", "Money", "A book", "A cake"], ["ציור של מקום הפגישה", "כסף", "ספר", "עוגה"], "כתוב 'a picture of the place where we met'."], ["Where does it hang?", "איפה זה תלוי?", ["Above their bed", "In the kitchen", "At work", "In the hall"], ["מעל המיטה שלהם", "במטבח", "בעבודה", "במסדרון"], "כתוב 'above our bed'."]],
     ),
     R(
       "Learning to Dance (לומדים לרקוד)",
       "At my cousin's wedding, everyone was dancing, and I sat alone at a table. An old woman took my hand and said, \u201cDo not think, just move.\u201d I laughed, and I stood up. I had no idea what I was doing, but nobody cared. When the music stopped, my shirt was wet, my face was red and I felt more alive than I had in years.",
-      "בחתונה של בן הדוד שלי כולם רקדו ואני ישבתי לבד ליד שולחן. אישה זקנה לקחה את היד שלי ואמרה, \u201cאל תחשוב, פשוט זוז.\u201d צחקתי וקמתי. לא היה לי מושג מה אני עושה, אבל לאף אחד לא היה אכפת. כשהמוזיקה נעצרה, החולצה שלי הייתה רטובה, הפנים שלי אדומות והרגשתי חי יותר ממה שהרגשתי שנים.",
+      "בחתונה של בן הדוד שלי כולם רקדו ואני ישבתי לבד ליד שולחן. אישה זקנה לקחה את היד שלי ואמרה, \u201cאל תחשוב, פשוט זוז.\u201d צחקתי וקמתי. לא היה לי מושג מה אני עושה, אבל לאף אחד לא היה אכפת. כשהמוזיקה נעצרה, החולצה שלי הייתה רטובה, הפנים שלי אדומות והרגשתי חי יותר משהרגשתי זה שנים.",
       [["alone", "adverb", "בלי אף אחד", "She sat alone.", "לבד"], ["idea", "noun", "מחשבה או תוכנית", "I had no idea.", "מושג"]],
-      [["What did the old woman say?", "מה האישה הזקנה אמרה?", ["Do not think, just move", "Sit down", "Go home", "Sing"], ["אל תחשוב, פשוט זוז", "שב", "לך הביתה", "שר"], "כתוב 'Do not think, just move'."], ["How did he feel at the end?", "איך הוא הרגיש בסוף?", ["More alive than in years", "Tired and sad", "Ashamed", "Angry"], ["חי יותר משנים", "עייף ועצוב", "נבוך", "כועס"], "כתוב 'more alive than I had in years'."]],
+      [["What did the old woman say?", "מה האישה הזקנה אמרה?", ["Do not think, just move", "Sit down", "Go home", "Sing"], ["אל תחשוב, פשוט זוז", "שב", "לך הביתה", "שיר"], "כתוב 'Do not think, just move'."], ["How did he feel at the end?", "איך הוא הרגיש בסוף?", ["More alive than in years", "Tired and sad", "Ashamed", "Angry"], ["חי יותר משהרגיש זה שנים", "עייף ועצוב", "נבוך", "כועס"], "כתוב 'more alive than I had in years'."]],
     ),
     R(
       "The Quiet Student (התלמיד השקט)",
@@ -171,7 +171,7 @@ export const MORE_READINGS22 = {
       "After my operation, a nurse took special care of me. When I left, I wrote her a note to say thank you, but I did not know her last name. A few days later, I received an answer from the hospital: she had put my note on the wall in the staff room, because, she said, it reminded her why she does the job.",
       "אחרי הניתוח אחות טיפלה בי במיוחד. כשעזבתי, כתבתי לה פתק תודה, אבל לא ידעתי את שם משפחתה. כמה ימים אחר כך קיבלתי תשובה מבית החולים: היא תלתה את הפתק שלי על הקיר בחדר הצוות, כי, כך אמרה, הוא מזכיר לה למה היא עושה את העבודה.",
       [["staff", "noun", "קבוצת העובדים", "The staff is friendly.", "צוות"], ["remind", "verb", "לגרום לזכור", "It reminds me of home.", "להזכיר"]],
-      [["Why did he write the note?", "למה הוא כתב את הפתק?", ["To thank the nurse", "To complain", "To ask for help", "To say goodbye"], ["להודות לאחות", "להתלונן", "לבקש עזרה", "להיפרד"], "כתוב 'to say thank you'."], ["Where did the nurse put the note?", "איפה האחות שמה את הפתק?", ["On the wall in the staff room", "In a drawer", "In the bin", "At home"], ["על הקיר בחדר הצוות", "במגירה", "בפח", "בבית"], "כתוב 'on the wall in the staff room'."]],
+      [["Why did he write the note?", "למה הוא כתב את הפתק?", ["To thank the nurse", "To complain", "To ask for help", "To say goodbye"], ["להודות לאחות", "להתלונן", "לבקש עזרה", "להיפרד"], "כתוב 'to say thank you'."], ["Where did the nurse put the note?", "איפה האחות שמה את הפתק?", ["On the wall in the staff room", "In a drawer", "In the trash", "At home"], ["על הקיר בחדר הצוות", "במגירה", "בפח", "בבית"], "כתוב 'on the wall in the staff room'."]],
     ),
     R(
       "The Art Lesson (שיעור האמנות)",
@@ -190,22 +190,22 @@ export const MORE_READINGS22 = {
     R(
       "An Unexpected Visitor (אורח לא צפוי)",
       "One evening there was a knock on my door, and an old man I did not know stood there. He said that he had lived in my apartment fifty years ago and had passed by to look at the building. I invited him in for tea. He walked from room to room, touching the walls, and told me stories that made my small kitchen feel like a museum.",
-      "בערב אחד נשמעה דפיקה בדלת שלי, ושם עמד אדם זקן שלא הכרתי. הוא אמר שגר בדירה שלי לפני חמישים שנה ועבר ליד כדי להסתכל על הבניין. הזמנתי אותו להיכנס לתה. הוא עבר מחדר לחדר, נגע בקירות וסיפר לי סיפורים שהפכו את המטבח הקטן שלי למוזיאון.",
+      "בערב אחד נשמעה דפיקה בדלת שלי, ושם עמד אדם זקן שלא הכרתי. הוא אמר שגר בדירה שלי לפני חמישים שנה ובא כדי להסתכל על הבניין. הזמנתי אותו להיכנס לתה. הוא עבר מחדר לחדר, נגע בקירות וסיפר לי סיפורים שגרמו למטבח הקטן שלי להרגיש כמו מוזיאון.",
       [["invite", "verb", "לבקש ממישהו לבוא", "We invite friends for dinner.", "להזמין"], ["museum", "noun", "מקום עם דברים ישנים", "We went to the museum.", "מוזיאון"]],
-      [["Who knocked on the door?", "מי דפק בדלת?", ["An old man", "A neighbor", "A child", "The police"], ["זקן", "שכן", "ילד", "המשטרה"], "כתוב 'an old man I did not know'."], ["Why did he come?", "למה הוא בא?", ["He had lived there fifty years ago", "He was lost", "He sold things", "He needed help"], ["הוא גר שם לפני חמישים שנה", "הוא הלך לאיבוד", "הוא מכר דברים", "הוא צריך עזרה"], "כתוב 'lived in my apartment fifty years ago'."]],
+      [["Who knocked on the door?", "מי דפק בדלת?", ["An old man", "A neighbor", "A child", "The police"], ["זקן", "שכן", "ילד", "המשטרה"], "כתוב 'an old man I did not know'."], ["Why did he come?", "למה הוא בא?", ["He had lived there fifty years ago", "He was lost", "He sold things", "He needed help"], ["הוא גר שם לפני חמישים שנה", "הוא הלך לאיבוד", "הוא מכר דברים", "הוא היה צריך עזרה"], "כתוב 'lived in my apartment fifty years ago'."]],
     ),
     R(
-      "The Sunday Market Cheese (הגבינה בשוק)",
+      "The Sunday Market Cheese (הגבינה בשוק של יום ראשון)",
       "At the market, there is a woman who makes cheese in her own kitchen. She offers a small piece to everyone who passes, and you cannot resist it. When I asked her how she makes it, she said that the secret is not the recipe, but the cows: they must be happy. I do not know if it is true, but I always leave with two kilos.",
-      "בשוק יש אישה שמכינה גבינה במטבח שלה. היא מציעה חתיכה קטנה לכל מי שעובר, ואי אפשר לעמוד בפני זה. כששאלתי אותה איך היא מכינה, היא אמרה שהסוד אינו המתכון אלא הפרות: הן חייבות להיות שמחות. אני לא יודע אם זה נכון, אבל אני תמיד יוצא עם שני קילו.",
+      "בשוק יש אישה שמכינה גבינה במטבח שלה. היא מציעה חתיכה קטנה לכל מי שעובר, ואי אפשר לעמוד בפני זה. כששאלתי אותה איך היא מכינה אותה, היא אמרה שהסוד אינו המתכון אלא הפרות: הן חייבות להיות שמחות. אני לא יודע אם זה נכון, אבל אני תמיד יוצא עם שני קילו.",
       [["resist", "verb", "לא להיכנע", "I cannot resist cake.", "לעמוד בפני"], ["secret", "noun", "דבר שלא מספרים", "It is a family secret.", "סוד"]],
       [["What does the woman offer?", "מה האישה מציעה?", ["A small piece of cheese", "Bread", "Milk", "Fruit"], ["חתיכה קטנה של גבינה", "לחם", "חלב", "פירות"], "כתוב 'a small piece to everyone'."], ["What is her secret?", "מהו הסוד שלה?", ["Happy cows", "A special recipe", "A cold room", "Salt"], ["פרות שמחות", "מתכון מיוחד", "חדר קר", "מלח"], "כתוב 'the cows: they must be happy'."]],
     ),
     R(
       "An Honest Mirror (מראה כנה)",
-      "When I bought a new coat, the saleswoman said it looked wonderful. My friend, however, said nothing and looked at me with a sad smile. At home, I tried it again in front of the mirror and understood. It was too big and too gray, and it made me look tired. I returned it the next day, grateful for a friend who is also a mirror.",
-      "כשקניתי מעיל חדש, המוכרת אמרה שהוא נראה נפלא. החבר שלי, לעומת זאת, לא אמר דבר והסתכל עליי בחיוך עצוב. בבית ניסיתי אותו שוב מול המראה והבנתי. הוא היה גדול מדי ואפור מדי, והוא גרם לי להיראות עייף. החזרתי אותו למחרת, אסיר תודה על חבר שהוא גם מראה.",
-      [["mirror", "noun", "זכוכית שרואים בה את עצמך", "Look in the mirror.", "מראה"], ["return", "verb", "להחזיר", "I returned the coat.", "להחזיר"]],
+      "When I bought a new coat, the saleswoman said it looked wonderful. My friend, however, said nothing and looked at me with a sad smile. At home, I tried it on again in front of the mirror and understood. It was too big and too gray, and it made me look tired. I returned it the next day, grateful for a friend who is also a mirror.",
+      "כשקניתי מעיל חדש, המוכרת אמרה שהוא נראה נפלא. החבר שלי, לעומת זאת, לא אמר דבר והסתכל עליי בחיוך עצוב. בבית מדדתי אותו שוב מול המראה והבנתי. הוא היה גדול מדי ואפור מדי, והוא גרם לי להיראות עייף. החזרתי אותו למחרת, אסיר תודה על חבר שהוא גם מראה.",
+      [["mirror", "noun", "זכוכית שרואים בה את עצמך", "Look in the mirror.", "מראה"], ["return", "verb", "לתת או להביא משהו בחזרה למקום שממנו הגיע", "I returned the coat.", "להחזיר"]],
       [["What did the saleswoman say?", "מה המוכרת אמרה?", ["It looked wonderful", "It was too big", "It was cheap", "It was old"], ["זה נראה נפלא", "זה גדול מדי", "זה זול", "זה ישן"], "כתוב 'it looked wonderful'."], ["What did he do the next day?", "מה הוא עשה למחרת?", ["Returned the coat", "Wore it", "Sold it", "Lost it"], ["החזיר את המעיל", "לבש אותו", "מכר אותו", "איבד אותו"], "כתוב 'I returned it the next day'."]],
     ),
     R(
@@ -218,8 +218,8 @@ export const MORE_READINGS22 = {
     R(
       "The Letter I Did Not Send (המכתב שלא שלחתי)",
       "When I was angry at a friend, I wrote a long letter full of hard words. I put it in an envelope but decided to wait until morning. The next day, I read it again and was ashamed. I tore it up and called him instead. We talked for an hour, and I never regretted that I had waited one night.",
-      "כשכעסתי על חבר, כתבתי מכתב ארוך מלא מילים קשות. הכנסתי אותו למעטפה אבל החלטתי לחכות עד הבוקר. למחרת קראתי אותו שוב והתביישתי. קרעתי אותו והתקשרתי אליו במקום. דיברנו שעה, ולא התחרטתי שחיכיתי לילה אחד.",
-      [["envelope", "noun", "נייר שמכניסים בו מכתב", "Put the letter in an envelope.", "מעטפה"], ["ashamed", "adjective", "מרגיש גרוע על משהו שעשה", "I felt ashamed.", "נבוך"]],
+      "כשכעסתי על חבר, כתבתי מכתב ארוך מלא מילים קשות. הכנסתי אותו למעטפה אבל החלטתי לחכות עד הבוקר. למחרת קראתי אותו שוב והתביישתי. קרעתי אותו והתקשרתי אליו במקום. דיברנו שעה, ומעולם לא התחרטתי שחיכיתי לילה אחד.",
+      [["envelope", "noun", "נייר שמכניסים בו מכתב", "Put the letter in an envelope.", "מעטפה"], ["ashamed", "adjective", "מרגיש גרוע על משהו שעשה", "I felt ashamed.", "מתבייש"]],
       [["What did he decide to do with the letter?", "מה הוא החליט לעשות עם המכתב?", ["Wait until morning", "Send it at once", "Show a friend", "Keep it"], ["לחכות עד הבוקר", "לשלוח מיד", "להראות לחבר", "לשמור"], "כתוב 'decided to wait until morning'."], ["What did he do instead?", "מה הוא עשה במקום?", ["Called his friend", "Wrote another letter", "Visited him", "Forgot it"], ["התקשר לחבר", "כתב מכתב אחר", "ביקר אותו", "שכח"], "כתוב 'called him instead'."]],
     ),
   ],
@@ -228,7 +228,7 @@ export const MORE_READINGS22 = {
 export const MORE_LISTENINGS22 = {
   B1: [
     L(
-      "Welcome to the school open day. This morning, the parents can visit the classrooms and meet the teachers. At eleven o'clock, there will be a short concert by the children's choir. After that, tea and cake will be served in the hall, and the principal would like to talk to everyone.",
+      "Welcome to the school open house. This morning, the parents can visit the classrooms and meet the teachers. At eleven o'clock, there will be a short concert by the children's choir. After that, tea and cake will be served in the hall, and the principal would like to talk to everyone.",
       "ברוכים הבאים ליום הפתוח של בית הספר. הבוקר ההורים יכולים לבקר בכיתות ולפגוש את המורים. בשעה אחת עשרה יהיה קונצרט קצר של מקהלת הילדים. אחר כך יוגשו תה ועוגה באולם, והמנהל ירצה לדבר עם כולם.",
       [["What happens at eleven?", "מה קורה בשעה אחת עשרה?", ["A concert by the choir", "A meeting", "A game", "Lunch"], ["קונצרט של המקהלה", "פגישה", "משחק", "ארוחת צהריים"], "נאמר 'a short concert by the children's choir'."], ["What will be served after that?", "מה יוגש אחר כך?", ["Tea and cake", "Lunch", "Juice", "Fruit"], ["תה ועוגה", "ארוחת צהריים", "מיץ", "פירות"], "נאמר 'tea and cake will be served'."]],
     ),
@@ -255,7 +255,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "I want to thank my teacher, Mrs. Cohen, who believed in me when nobody else did. She stayed after school to help me with my reading, and she never made me feel stupid. Today I am a teacher myself, and when a child struggles, I remember her patient voice.",
       "אני רוצה להודות למורה שלי, גברת כהן, שהאמינה בי כשאף אחד אחר לא האמין. היא נשארה אחרי בית הספר כדי לעזור לי בקריאה, ומעולם לא גרמה לי להרגיש טיפש. היום אני בעצמי מורה, וכשילד מתקשה, אני זוכר את הקול הסבלני שלה.",
-      [["What did the teacher help with?", "במה המורה עזרה?", ["Reading", "Math", "Sport", "Music"], ["קריאה", "חשבון", "ספורט", "מוזיקה"], "נאמר 'help me with my reading'."], ["What is the speaker today?", "מה הדובר היום?", ["A teacher", "A doctor", "A pilot", "A writer"], ["מורה", "רופא", "טייס", "סופר"], "נאמר 'I am a teacher myself'."]],
+      [["What did the teacher help with?", "במה המורה עזרה?", ["Reading", "Math", "Sports", "Music"], ["קריאה", "חשבון", "ספורט", "מוזיקה"], "נאמר 'help me with my reading'."], ["What is the speaker today?", "מה הדובר היום?", ["A teacher", "A doctor", "A pilot", "A writer"], ["מורה", "רופא", "טייס", "סופר"], "נאמר 'I am a teacher myself'."]],
     ),
     L(
       "My brother and I do not look alike, and we do not like the same things. He loves silence, and I love noise. He reads, and I run. But when we need each other, we are the first to call. I have learned that you can be very different and still be on the same side.",
@@ -268,7 +268,7 @@ export const MORE_LISTENINGS22 = {
       [["What is special about today?", "מה מיוחד בהיום?", ["The last day of school", "A holiday", "A concert", "A test"], ["היום האחרון בבית הספר", "חג", "קונצרט", "מבחן"], "נאמר 'the last day of school'."], ["When will they see each other again?", "מתי הם יתראו שוב?", ["In September", "Tomorrow", "In June", "In winter"], ["בספטמבר", "מחר", "ביוני", "בחורף"], "נאמר 'See you in September'."]],
     ),
     L(
-      "My neighbor invited us for dinner, and we brought a cake. When we arrived, she told us that she did not eat candy. We were embarrassed, but her husband took a big piece and said that he would eat for two. We laughed, and the evening became one of the nicest in years.",
+      "My neighbor invited us for dinner, and we brought a cake. When we arrived, she told us that she did not eat sugar. We were embarrassed, but her husband took a big piece and said that he would eat for two. We laughed, and the evening became one of the nicest in years.",
       "השכנה שלי הזמינה אותנו לארוחת ערב, והבאנו עוגה. כשהגענו, היא אמרה לנו שהיא לא אוכלת מתוקים. היינו נבוכים, אבל בעלה לקח חתיכה גדולה ואמר שיאכל בשביל שניים. צחקנו, והערב הפך לאחד הנעימים בשנים.",
       [["What did they bring?", "מה הם הביאו?", ["A cake", "Flowers", "Wine", "Bread"], ["עוגה", "פרחים", "יין", "לחם"], "נאמר 'we brought a cake'."], ["What did the husband do?", "מה הבעל עשה?", ["Took a big piece", "Left", "Refused", "Cried"], ["לקח חתיכה גדולה", "עזב", "סירב", "בכה"], "נאמר 'took a big piece'."]],
     ),
@@ -283,8 +283,8 @@ export const MORE_LISTENINGS22 = {
       [["What is the first thing to know?", "מהו הדבר הראשון שצריך לדעת?", ["Who your audience is", "How long to speak", "What to wear", "Where to stand"], ["מי הקהל שלך", "כמה זמן לדבר", "מה ללבוש", "איפה לעמוד"], "נאמר 'who your audience is'."], ["Where should you practice?", "איפה כדאי להתאמן?", ["In front of a mirror", "In the car", "At school", "Outside"], ["מול מראה", "במכונית", "בבית ספר", "בחוץ"], "נאמר 'in front of a mirror'."]],
     ),
     L(
-      "Every morning, my grandmother calls me at seven just to say good morning. At first, I thought it was funny, because she never has anything to say. But on the day she did not call, I felt that something was missing. Now I call her at seven the next morning, to say good morning too.",
-      "בכל בוקר סבתא שלי מתקשרת אליי בשבע רק כדי להגיד בוקר טוב. בהתחלה חשבתי שזה מצחיק, כי אין לה אף פעם מה להגיד. אבל ביום שבו היא לא התקשרה, הרגשתי שמשהו חסר. עכשיו אני מתקשר אליה בשבע למחרת, כדי להגיד גם אני בוקר טוב.",
+      "Every morning, my grandmother calls me at seven just to say good morning. At first, I thought it was funny, because she never has anything to say. But on the day she did not call, I felt that something was missing. Now, on some mornings, I call her at seven, to say good morning too.",
+      "בכל בוקר סבתא שלי מתקשרת אליי בשבע רק כדי להגיד בוקר טוב. בהתחלה חשבתי שזה מצחיק, כי אין לה אף פעם מה להגיד. אבל ביום שבו היא לא התקשרה, הרגשתי שמשהו חסר. עכשיו, בחלק מהבקרים, אני מתקשר אליה בשבע, כדי להגיד גם אני בוקר טוב.",
       [["When does the grandmother call?", "מתי סבתא מתקשרת?", ["At seven every morning", "At night", "On Sundays", "At noon"], ["בשבע כל בוקר", "בלילה", "בימי ראשון", "בצהריים"], "נאמר 'at seven just to say good morning'."], ["What does he do now?", "מה הוא עושה עכשיו?", ["Calls her too", "Visits her", "Writes to her", "Ignores her"], ["מתקשר אליה גם", "מבקר אותה", "כותב לה", "מתעלם ממנה"], "נאמר 'I call her at seven'."]],
     ),
     L(
@@ -295,7 +295,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "My father was a man of few words, but every Friday he made pancakes for the whole family. It was his way of saying that he loved us. After he died, I tried to make his pancakes, and they were not the same. But the smell filled the kitchen, and for a moment, he was there.",
       "אבא שלי היה איש של מעט מילים, אבל בכל יום שישי הוא הכין פנקייקים לכל המשפחה. זו הייתה הדרך שלו להגיד שהוא אוהב אותנו. אחרי שמת ניסיתי להכין את הפנקייקים שלו, והם לא היו אותו דבר. אבל הריח מילא את המטבח, ולרגע הוא היה שם.",
-      [["What did the father make every Friday?", "מה אבא הכין בכל יום שישי?", ["Pancakes", "Soup", "Bread", "Cake"], ["פנקייקים", "מרק", "לחם", "עוגה"], "נאמר 'every Friday he made pancakes'."], ["What did the smell do?", "מה הריח עשה?", ["It made it feel as if he were there", "It made him sad", "It made him hungry", "It made him sick"], ["זה הרגיש כאילו הוא שם", "זה עצב אותו", "זה גרם לו רעב", "זה גרם לו לחלות"], "נאמר 'for a moment, he was there'."]],
+      [["What did the father make every Friday?", "מה אבא הכין בכל יום שישי?", ["Pancakes", "Soup", "Bread", "Cake"], ["פנקייקים", "מרק", "לחם", "עוגה"], "נאמר 'every Friday he made pancakes'."], ["What did the smell do?", "מה הריח עשה?", ["It made it feel as if he were there", "It made him sad", "It made him hungry", "It made him sick"], ["זה הרגיש כאילו הוא שם", "זה עצב אותו", "הוא גרם לו להיות רעב", "זה גרם לו לחלות"], "נאמר 'for a moment, he was there'."]],
     ),
     L(
       "We have a tradition in my family: on New Year's Eve, each person writes a wish on a small piece of paper, and we put them all in a box. The next year, we open the box and read them aloud. Some wishes come true, and some make us laugh. It is the best part of our year.",
@@ -304,7 +304,7 @@ export const MORE_LISTENINGS22 = {
     ),
     L(
       "I once lived in a house with seven roommates. It was loud, messy and sometimes impossible. But on cold nights, we sat on the kitchen floor with one big pot of soup and talked until the early morning. I have lived in quiet apartments since then, and I miss that noise.",
-      "פעם גרתי בבית עם שבעה שותפים. היה רועש, מבולגן ולפעמים בלתי אפשרי. אבל בלילות קרים ישבנו על רצפת המטבח עם סיר גדול אחד של מרק ודיברנו עד הבוקר המוקדם. מאז גרתי בדירות שקטות, ואני מתגעגע לרעש הזה.",
+      "פעם גרתי בבית עם שבעה שותפים. היה רועש, מבולגן ולפעמים בלתי אפשרי. אבל בלילות קרים ישבנו על רצפת המטבח עם סיר גדול אחד של מרק ודיברנו עד לפנות בוקר. מאז גרתי בדירות שקטות, ואני מתגעגע לרעש הזה.",
       [["How many roommates did he have?", "כמה שותפים היו לו?", ["Seven", "Two", "Ten", "One"], ["שבעה", "שניים", "עשרה", "אחד"], "נאמר 'seven roommates'."], ["What does he miss?", "למה הוא מתגעגע?", ["The noise", "The soup", "The silence", "The cold"], ["לרעש", "למרק", "לשקט", "לקור"], "נאמר 'I miss that noise'."]],
     ),
     L(
@@ -320,7 +320,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "Our town has an old tradition: on the longest day of the year, everyone gathers on the hill to watch the sunset. There is no program, no speeches and no music. People just sit and watch. When the sun disappears, someone starts to clap, and soon the whole hill applauds the day.",
       "לעיר שלנו יש מסורת ישנה: ביום הארוך ביותר בשנה כולם מתכנסים על הגבעה לצפות בשקיעה. אין תוכנית, אין נאומים ואין מוזיקה. אנשים פשוט יושבים וצופים. כשהשמש נעלמת, מישהו מתחיל למחוא כפיים, ועד מהרה כל הגבעה מוחאת כפיים ליום.",
-      [["When is the tradition?", "מתי המסורת?", ["On the longest day of the year", "At New Year", "On a birthday", "In winter"], ["ביום הארוך ביותר בשנה", "בראש השנה", "ביום הולדת", "בחורף"], "נאמר 'the longest day of the year'."], ["What happens when the sun disappears?", "מה קורה כשהשמש נעלמת?", ["People clap", "People leave", "Music starts", "People sing"], ["אנשים מוחאים כפיים", "אנשים עוזבים", "מוזיקה מתחילה", "אנשים שרים"], "נאמר 'someone starts to clap'."]],
+      [["When is the tradition?", "מתי המסורת?", ["On the longest day of the year", "On New Year's Day", "On a birthday", "In winter"], ["ביום הארוך ביותר בשנה", "בראש השנה", "ביום הולדת", "בחורף"], "נאמר 'the longest day of the year'."], ["What happens when the sun disappears?", "מה קורה כשהשמש נעלמת?", ["People clap", "People leave", "Music starts", "People sing"], ["אנשים מוחאים כפיים", "אנשים עוזבים", "מוזיקה מתחילה", "אנשים שרים"], "נאמר 'someone starts to clap'."]],
     ),
     L(
       "In the afternoon, my daughter showed me a drawing of our family. In it, I was very tall and had a huge smile, and I held a balloon. I realized that this is how she sees me: big, happy and holding something light. I put the drawing on the wall of my office.",
@@ -335,7 +335,7 @@ export const MORE_LISTENINGS22 = {
     L(
       "I have a small notebook where I write one sentence every night about my day. Most of the sentences are boring: it rained, I ate soup. But when I read them after a year, I find that the boring days were the happiest, and I did not notice.",
       "יש לי מחברת קטנה שבה אני כותב כל לילה משפט אחד על היום שלי. רוב המשפטים משעממים: ירד גשם, אכלתי מרק. אבל כשאני קורא אותם אחרי שנה, אני מגלה שהימים המשעממים היו הכי שמחים, ולא שמתי לב.",
-      [["How many sentences does he write each night?", "כמה משפטים הוא כותב בכל לילה?", ["One", "Ten", "Five", "None"], ["אחד", "עשרה", "חמישה", "אף אחד"], "נאמר 'one sentence every night'."], ["What does he find after a year?", "מה הוא מגלה אחרי שנה?", ["Boring days were the happiest", "He was sad", "He forgot", "He was tired"], ["הימים המשעממים היו השמחים ביותר", "הוא היה עצוב", "הוא שכח", "הוא היה עייף"], "נאמר 'the boring days were the happiest'."]],
+      [["How many sentences does he write each night?", "כמה משפטים הוא כותב בכל לילה?", ["One", "Ten", "Five", "None"], ["אחד", "עשרה", "חמישה", "אף משפט"], "נאמר 'one sentence every night'."], ["What does he find after a year?", "מה הוא מגלה אחרי שנה?", ["Boring days were the happiest", "He was sad", "He forgot", "He was tired"], ["הימים המשעממים היו השמחים ביותר", "הוא היה עצוב", "הוא שכח", "הוא היה עייף"], "נאמר 'the boring days were the happiest'."]],
     ),
     L(
       "The town library has started a new program: old people read stories to children every Saturday. The children listen with open mouths, and the old people feel useful. A boy of six said that he loves the stories, and that the readers smell like apples.",
@@ -369,18 +369,18 @@ export const MORE_LISTENINGS22 = {
     ),
     L(
       "Our family has a rule at dinner: everyone must tell one good thing that happened that day. Sometimes the answer is small, like finding a coin or seeing a rainbow. But the rule makes us look for good things all day long, and we go to bed with a lighter heart.",
-      "במשפחה שלנו יש כלל בארוחת הערב: כל אחד חייב לספר דבר טוב אחד שקרה באותו יום. לפעמים התשובה קטנה, כמו מציאת מטבע או ראיית קשת. אבל הכלל גורם לנו לחפש דברים טובים כל היום, ואנחנו הולכים לישון בלב קל יותר.",
+      "במשפחה שלנו יש כלל בארוחת הערב: כל אחד חייב לספר דבר טוב אחד שקרה באותו יום. לפעמים התשובה קטנה, כמו למצוא מטבע או לראות קשת. אבל הכלל גורם לנו לחפש דברים טובים כל היום, ואנחנו הולכים לישון בלב קל יותר.",
       [["What must everyone tell at dinner?", "מה כל אחד חייב לספר בארוחה?", ["One good thing from the day", "A joke", "A story", "A secret"], ["דבר טוב אחד מהיום", "בדיחה", "סיפור", "סוד"], "נאמר 'one good thing that happened that day'."], ["What does the rule make them do?", "מה הכלל גורם להם לעשות?", ["Look for good things all day", "Eat faster", "Talk less", "Cook more"], ["לחפש דברים טובים כל היום", "לאכול מהר יותר", "לדבר פחות", "לבשל יותר"], "נאמר 'look for good things all day long'."]],
     ),
     L(
       "I was always late, and my friends gave up on me. Last year I made a small change: I set my watch ten minutes ahead. I know that it is a trick and that my brain knows it too, but somehow it works. I arrive on time, and my friends are slowly beginning to trust me again.",
       "תמיד איחרתי, והחברים שלי ויתרו עליי. בשנה שעברה עשיתי שינוי קטן: כיוונתי את השעון עשר דקות קדימה. אני יודע שזה תרגיל ושהמוח שלי יודע גם, אבל איכשהו זה עובד. אני מגיע בזמן, והחברים שלי מתחילים לסמוך עליי שוב לאט לאט.",
-      [["What was his problem?", "מהי הבעיה שלו?", ["He was always late", "He forgot names", "He was shy", "He talked too much"], ["הוא תמיד איחר", "הוא שכח שמות", "הוא היה ביישן", "הוא דיבר יותר מדי"], "נאמר 'I was always late'."], ["What trick did he use?", "באיזה תרגיל הוא השתמש?", ["Set his watch ten minutes ahead", "Used an alarm", "Left earlier", "Took a taxi"], ["כיוון את השעון עשר דקות קדימה", "השתמש בשעון מעורר", "יצא מוקדם יותר", "לקח מונית"], "נאמר 'set my watch ten minutes ahead'."]],
+      [["What was his problem?", "מה הייתה הבעיה שלו?", ["He was always late", "He forgot names", "He was shy", "He talked too much"], ["הוא תמיד איחר", "הוא שכח שמות", "הוא היה ביישן", "הוא דיבר יותר מדי"], "נאמר 'I was always late'."], ["What trick did he use?", "באיזה תרגיל הוא השתמש?", ["Set his watch ten minutes ahead", "Used an alarm", "Left earlier", "Took a taxi"], ["כיוון את השעון עשר דקות קדימה", "השתמש בשעון מעורר", "יצא מוקדם יותר", "לקח מונית"], "נאמר 'set my watch ten minutes ahead'."]],
     ),
     L(
-      "My grandfather had a small blue notebook where he wrote the name of every person who helped him in life. After he died, we found it with more than three hundred names. Among them was the baker, the neighbor and a stranger who once gave him a ride. Now we read it on his birthday.",
+      "My grandfather had a small blue notebook where he wrote the name of every person who helped him in life. After he died, we found it with more than three hundred names. Among them were the baker, the neighbor and a stranger who once gave him a ride. Now we read it on his birthday.",
       "לסבא שלי הייתה מחברת כחולה קטנה שבה כתב את שמו של כל אדם שעזר לו בחיים. אחרי שמת מצאנו אותה עם יותר משלוש מאות שמות. ביניהם היו האופה, השכן וזר שפעם הסיע אותו. עכשיו אנחנו קוראים אותה ביום ההולדת שלו.",
-      [["What did he write in the notebook?", "מה הוא כתב במחברת?", ["Names of people who helped him", "His plans", "Recipes", "Jokes"], ["שמות של אנשים שעזרו לו", "תוכניות", "מתכונים", "בדיחות"], "נאמר 'the name of every person who helped him'."], ["When do they read it?", "מתי הם קוראים אותה?", ["On his birthday", "Every night", "At New Year", "Never"], ["ביום ההולדת שלו", "כל לילה", "בראש השנה", "אף פעם"], "נאמר 'on his birthday'."]],
+      [["What did he write in the notebook?", "מה הוא כתב במחברת?", ["Names of people who helped him", "His plans", "Recipes", "Jokes"], ["שמות של אנשים שעזרו לו", "תוכניות", "מתכונים", "בדיחות"], "נאמר 'the name of every person who helped him'."], ["When do they read it?", "מתי הם קוראים אותה?", ["On his birthday", "Every night", "On New Year's Day", "Never"], ["ביום ההולדת שלו", "כל לילה", "בראש השנה", "אף פעם"], "נאמר 'on his birthday'."]],
     ),
     L(
       "I have started to cook for my neighbor, who is old and lives alone. At first, I brought her soup once a week. Now she waits for me at the door, and we eat together. She tells me about her youth, and I tell her about my work. Both of us, I think, were more alone than we knew.",
@@ -389,13 +389,13 @@ export const MORE_LISTENINGS22 = {
     ),
     L(
       "When I finished my degree, I thought that learning was over. But a year later, I started to learn the guitar, then Spanish, and then to bake bread. I realized that the end of school is not the end of learning, only the end of someone telling you what to learn.",
-      "כשסיימתי את התואר חשבתי שהלמידה נגמרה. אבל שנה אחר כך התחלתי ללמוד גיטרה, אחר כך ספרדית ואחר כך לאפות לחם. הבנתי שסוף בית הספר אינו סוף הלמידה, רק סוף זה שמישהו אומר לך מה ללמוד.",
+      "כשסיימתי את התואר חשבתי שהלמידה נגמרה. אבל שנה אחר כך התחלתי ללמוד גיטרה, אחר כך ספרדית ואחר כך לאפות לחם. הבנתי שסוף בית הספר אינו סוף הלמידה, אלא רק הסוף של התקופה שבה מישהו אומר לך מה ללמוד.",
       [["What did he start learning?", "מה הוא התחיל ללמוד?", ["Guitar, Spanish and baking", "Law", "Medicine", "Painting"], ["גיטרה, ספרדית ואפייה", "משפטים", "רפואה", "ציור"], "נאמר 'the guitar, then Spanish, and then to bake bread'."], ["What did he realize?", "מה הוא הבין?", ["The end of school is not the end of learning", "Learning is hard", "School is useless", "He knew everything"], ["סוף בית הספר אינו סוף הלמידה", "ללמוד קשה", "בית ספר חסר תועלת", "הוא ידע הכול"], "נאמר 'not the end of learning'."]],
     ),
     L(
       "There was a boy in my class who always drew on his desk, and the teacher always punished him. Years later, I saw his name on a poster for an art show in the city. I went, and in the first room, there was a huge painting of a school desk covered in tiny drawings. I stood there for a long time.",
       "היה בכיתה שלי ילד שתמיד צייר על השולחן, והמורה תמיד העניש אותו. שנים אחר כך ראיתי את שמו על כרזה של תערוכת אמנות בעיר. הלכתי, ובחדר הראשון היה ציור ענק של שולחן בית ספר מכוסה בציורים זעירים. עמדתי שם זמן רב.",
-      [["What did the boy do at school?", "מה הילד עשה בבית הספר?", ["Drew on his desk", "Slept", "Talked", "Ran"], ["צייר על השולחן", "ישן", "דיבר", "רץ"], "נאמר 'always drew on his desk'."], ["What did the writer see at the art show?", "מה הכותב ראה בתערוכה?", ["A painting of a school desk", "A portrait", "A garden", "A boat"], ["ציור של שולחן בית ספר", "דיוקן", "גינה", "סירה"], "נאמר 'a huge painting of a school desk'."]],
+      [["What did the boy do at school?", "מה הילד עשה בבית הספר?", ["Drew on his desk", "Slept", "Talked", "Ran"], ["צייר על השולחן", "ישן", "דיבר", "רץ"], "נאמר 'always drew on his desk'."], ["What did the speaker see at the art show?", "מה הדובר ראה בתערוכה?", ["A painting of a school desk", "A portrait", "A garden", "A boat"], ["ציור של שולחן בית ספר", "דיוקן", "גינה", "סירה"], "נאמר 'a huge painting of a school desk'."]],
     ),
     L(
       "Last week my friend and I walked for hours in the rain without talking much. Neither of us was in a good mood. In the end, we stopped at a small cafe, ordered hot chocolate and laughed for no reason. Sometimes friendship is only the ability to be quiet together.",

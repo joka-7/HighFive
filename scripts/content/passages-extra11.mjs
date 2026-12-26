@@ -76,7 +76,7 @@ export const MORE_READINGS11 = {
       [
         g("storm", "noun", "מזג אוויר עם רוח וגשם חזקים", "The storm is big.", "סערה"),
         g("roof", "noun", "החלק העליון של הבית", "The rain is on the roof.", "גג"),
-        g("afraid", "adjective", "מפחד", "I am a little afraid.", "מפחדת"),
+        g("afraid", "adjective", "מרגיש פחד", "I am a little afraid.", "מפחד"),
       ],
       [
         q("How does the writer feel?", "איך הכותבת מרגישה?", ["A little afraid", "Very happy", "Bored", "Hungry"], ["קצת מפחדת", "שמחה מאוד", "משועממת", "רעבה"], 0, "כתוב 'I am a little afraid'."),
@@ -88,7 +88,7 @@ export const MORE_READINGS11 = {
       "I get a letter from my cousin. She lives in a big city. She writes about her school and her new dog. I read the letter two times and then I write to her.",
       "אני מקבלת מכתב מבת הדודה שלי. היא גרה בעיר גדולה. היא כותבת על בית הספר שלה ועל הכלב החדש שלה. אני קוראת את המכתב פעמיים ואחר כך כותבת לה.",
       [
-        g("letter", "noun", "הודעה כתובה בנייר", "I get a letter.", "מכתב"),
+        g("letter", "noun", "הודעה כתובה על נייר", "I get a letter.", "מכתב"),
         g("write", "verb", "ליצור מילים בעט", "I write to her.", "לכתוב"),
         g("city", "noun", "מקום גדול עם הרבה אנשים", "She lives in a big city.", "עיר"),
       ],
@@ -100,15 +100,15 @@ export const MORE_READINGS11 = {
     R(
       "Feeding the Ducks (מאכילים את הברווזים)",
       "On Sunday we go to the lake with some bread. There are many ducks on the water. They come near and they eat the bread. My little brother laughs and says, \"Quack, quack!\"",
-      "ביום ראשון אנחנו הולכים לאגם עם קצת לחם. יש הרבה ברווזים על המים. הם מתקרבים ואוכלים את הלחם. אחי הקטן צוחק ואומר: \"קווא, קווא!\"",
+      "ביום ראשון אנחנו הולכים לאגם עם קצת לחם. יש הרבה ברווזים על המים. הם מתקרבים ואוכלים את הלחם. אחי הקטן צוחק ואומר: \"גע, גע!\"",
       [
         g("duck", "noun", "ציפור שחיה על המים", "The duck is on the lake.", "ברווז"),
-        g("lake", "noun", "מים גדולים באמצע האדמה", "We go to the lake.", "אגם"),
+        g("lake", "noun", "מקום גדול עם מים שיש סביבו אדמה", "We go to the lake.", "אגם"),
         g("bread", "noun", "אוכל שאופים מקמח", "I bring some bread.", "לחם"),
       ],
       [
         q("What do they bring to the lake?", "מה הם מביאים לאגם?", ["Bread", "Fish", "A ball", "A kite"], ["לחם", "דגים", "כדור", "עפיפון"], 0, "כתוב 'with some bread'."),
-        q("What does the little brother say?", "מה אומר האח הקטן?", ["Quack, quack!", "Hello!", "Stop!", "Thank you!"], ["קווא, קווא!", "שלום!", "עצור!", "תודה!"], 0, "כתוב 'Quack, quack!'."),
+        q("What does the little brother say?", "מה אומר האח הקטן?", ["Quack, quack!", "Hello!", "Stop!", "Thank you!"], ["גע, גע!", "שלום!", "עצור!", "תודה!"], 0, "כתוב 'Quack, quack!'."),
       ],
     ),
     R(
@@ -211,7 +211,7 @@ export const MORE_READINGS11 = {
     ),
     R(
       "The Broken Cup (הכוס השבורה)",
-      "I drop a cup in the kitchen and it is broken. I am very sad. My father says, \"It is only a cup. Are you okay?\" Then we pick up the pieces together.",
+      "I drop a cup in the kitchen and it breaks. I am very sad. My father says, \"It is only a cup. Are you okay?\" Then we pick up the pieces together.",
       "אני מפילה כוס במטבח והיא נשברת. אני עצובה מאוד. אבא שלי אומר: \"זו רק כוס. את בסדר?\" אחר כך אנחנו אוספים את החתיכות ביחד.",
       [
         g("drop", "verb", "להפיל בלי כוונה", "I drop a cup.", "להפיל"),
@@ -240,7 +240,7 @@ export const MORE_READINGS11 = {
     R(
       "The Tall Tree (העץ הגבוה)",
       "In our yard there is a very tall tree. It is older than my father. In summer we sit under it and it gives us shade. In autumn it has yellow leaves.",
-      "בחצר שלנו יש עץ גבוה מאוד. הוא מבוגר יותר מאבא שלי. בקיץ אנחנו יושבים תחתיו והוא נותן לנו צל. בסתיו יש לו עלים צהובים.",
+      "בחצר שלנו יש עץ גבוה מאוד. הוא זקן יותר מאבא שלי. בקיץ אנחנו יושבים תחתיו והוא נותן לנו צל. בסתיו יש לו עלים צהובים.",
       [
         g("tall", "adjective", "גבוה", "The tree is tall.", "גבוה"),
         g("yard", "noun", "שטח ליד הבית", "The tree is in the yard.", "חצר"),
@@ -267,16 +267,16 @@ export const MORE_READINGS11 = {
     ),
     R(
       "Sending a Card (שולחים כרטיס ברכה)",
-      "My aunt has a birthday on Sunday. I buy a card at the shop. I write, \"Happy birthday, I love you!\" Then my father takes the card to the mail box.",
-      "לדודה שלי יש יום הולדת ביום ראשון. אני קונה כרטיס ברכה בחנות. אני כותב: \"יום הולדת שמח, אני אוהב אותך!\" אחר כך אבא לוקח את הכרטיס לתיבת הדואר.",
+      "My aunt has a birthday on Sunday. I buy a card at the shop. I write, \"Happy birthday, I love you!\" Then my father takes the card to the post office.",
+      "לדודה שלי יש יום הולדת ביום ראשון. אני קונה כרטיס ברכה בחנות. אני כותב: \"יום הולדת שמח, אני אוהב אותך!\" אחר כך אבא לוקח את הכרטיס לדואר.",
       [
         g("card", "noun", "נייר מקופל עם ברכה", "I buy a card.", "כרטיס ברכה"),
-        g("mail", "noun", "מכתבים ודברים שנשלחים", "He takes it to the mail box.", "דואר"),
+        g("mail", "noun", "מכתבים ודברים שנשלחים", "The mail comes every day.", "דואר"),
         g("happy", "adjective", "שמח", "Happy birthday!", "שמח"),
       ],
       [
         q("Who has a birthday?", "למי יש יום הולדת?", ["The aunt", "The mother", "The teacher", "A friend"], ["לדודה", "לאמא", "למורה", "לחבר"], 0, "כתוב 'My aunt has a birthday'."),
-        q("Who takes the card to the mail box?", "מי לוקח את הכרטיס לתיבת הדואר?", ["The father", "The writer", "The aunt", "The sister"], ["האבא", "הכותב", "הדודה", "האחות"], 0, "כתוב 'my father takes the card'."),
+        q("Who takes the card to the post office?", "מי לוקח את הכרטיס לדואר?", ["The father", "The writer", "The aunt", "The sister"], ["האבא", "הכותב", "הדודה", "האחות"], 0, "כתוב 'my father takes the card'."),
       ],
     ),
     R(
@@ -300,7 +300,7 @@ export const MORE_READINGS11 = {
       [
         g("visit", "verb", "ללכת לראות מישהו", "We visit my aunt.", "לבקר"),
         g("apartment", "noun", "דירה בבניין", "She lives in a small apartment.", "דירה"),
-        g("market", "noun", "מקום מכירה של אוכל", "The apartment is near the market.", "שוק"),
+        g("market", "noun", "מקום שמוכרים בו אוכל", "The apartment is near the market.", "שוק"),
       ],
       [
         q("Where does the aunt live?", "איפה הדודה גרה?", ["In a small apartment near the market", "In a big house", "On a farm", "Near the sea"], ["בדירה קטנה ליד השוק", "בבית גדול", "בחווה", "ליד הים"], 0, "כתוב 'a small apartment near the market'."),
@@ -310,7 +310,7 @@ export const MORE_READINGS11 = {
     R(
       "The Street Where I Live (הרחוב שבו אני גר)",
       "I live on a quiet street. There are small houses and green trees on both sides. At the end of the street there is a shop. I know all the people and they all say hello to me.",
-      "אני גר ברחוב שקט. יש בתים קטנים ועצים ירוקים משני הצדדים. בסוף הרחוב יש חנות. אני מכיר את כל האנשים והם כולם אומרים לי שלום.",
+      "אני גר ברחוב שקט. יש בתים קטנים ועצים ירוקים משני הצדדים. בסוף הרחוב יש חנות. אני מכיר את כל האנשים וכולם אומרים לי שלום.",
       [
         g("quiet", "adjective", "בלי רעש", "My street is quiet.", "שקט"),
         g("house", "noun", "מקום שגרים בו", "There are small houses.", "בית"),
@@ -373,7 +373,7 @@ export const MORE_READINGS11 = {
         g("goodbye", "noun", "מילה שאומרים כשהולכים", "I say goodbye.", "להתראות"),
       ],
       [
-        q("What do the children do?", "מה הילדים עושים?", ["They play games and eat cake", "They write a test", "They read", "They sleep"], ["הם משחקים ואוכלים עוגה", "הם כותבים מבחן", "הם קוראים", "הם ישנים"], 0, "כתוב 'We play games and eat cake'."),
+        q("What do the children do?", "מה הילדים עושים?", ["They play games and eat cake", "They take a test", "They read", "They sleep"], ["הם משחקים ואוכלים עוגה", "הם עושים מבחן", "הם קוראים", "הם ישנים"], 0, "כתוב 'We play games and eat cake'."),
         q("What time of year is it now?", "איזו עונה עכשיו?", ["Summer", "Winter", "Autumn", "Spring"], ["קיץ", "חורף", "סתיו", "אביב"], 0, "כתוב 'Now it is summer'."),
       ],
     ),
@@ -430,7 +430,7 @@ export const MORE_READINGS11 = {
       ],
       [
         q("What does the writer put in the pan first?", "מה הכותב שם קודם במחבת?", ["A little butter", "Salt", "Bread", "Water"], ["קצת חמאה", "מלח", "לחם", "מים"], 0, "כתוב 'First I put a little butter'."),
-        q("How many eggs does the writer use?", "כמה ביצים הכותב משתמש?", ["Two", "One", "Six", "Ten"], ["שתיים", "אחת", "שש", "עשר"], 0, "כתוב 'I break two eggs'."),
+        q("How many eggs does the writer use?", "בכמה ביצים הכותב משתמש?", ["Two", "One", "Six", "Ten"], ["שתיים", "אחת", "שש", "עשר"], 0, "כתוב 'I break two eggs'."),
       ],
     ),
     R(
@@ -450,7 +450,7 @@ export const MORE_READINGS11 = {
     R(
       "The Boy and the Bird (הילד והציפור)",
       "A small bird sits near my window every morning. I put a little bread near the window. The bird eats it and sings a song. I call the bird my friend.",
-      "ציפור קטנה יושבת ליד החלון שלי בכל בוקר. אני שם קצת לחם ליד החלון. הציפור אוכלת אותו ושרה שיר. אני קורא לציפור החבר שלי.",
+      "ציפור קטנה יושבת ליד החלון שלי בכל בוקר. אני שם קצת לחם ליד החלון. הציפור אוכלת אותו ושרה שיר. אני קורא לציפור החברה שלי.",
       [
         g("window", "noun", "פתח בקיר", "A bird sits on my window.", "חלון"),
         g("bird", "noun", "חיה עם כנפיים", "The bird sings.", "ציפור"),
@@ -490,7 +490,7 @@ export const MORE_READINGS11 = {
       ],
     ),
     R(
-      "A Blue Bird at My Window (ציפור כחולה על החלון)",
+      "A Blue Bird at My Window (ציפור כחולה ליד החלון שלי)",
       "This morning I see a blue bird on the tree near my window. It is small and very pretty. I take my camera and take a photo. I show it to my class at school.",
       "הבוקר אני רואה ציפור כחולה על העץ ליד החלון שלי. היא קטנה ויפה מאוד. אני לוקח את המצלמה ומצלם תמונה. אני מראה אותה לכיתה שלי בבית הספר.",
       [
@@ -555,8 +555,8 @@ export const MORE_READINGS11 = {
         g("bright", "adjective", "מאיר מאוד", "It is bright.", "בהיר"),
       ],
       [
-        q("How is the moon tonight?", "איך הירח הלילה?", ["Big and round", "Small and red", "Not in the sky", "Yellow and small"], ["גדול ועגול", "קטן ואדום", "לא בשמיים", "צהוב וקטן"], 0, "כתוב 'the moon is big and round'."),
-        q("What does the grandfather say the moon is like?", "למה הסבא אומר שהירח דומה?", ["A big white plate", "A ball", "A cake", "A clock"], ["צלחת לבנה גדולה", "כדור", "עוגה", "שעון"], 0, "כתוב 'like a big white plate'."),
+        q("What is the moon like tonight?", "איך הירח הלילה?", ["Big and round", "Small and red", "Not in the sky", "Yellow and small"], ["גדול ועגול", "קטן ואדום", "לא בשמיים", "צהוב וקטן"], 0, "כתוב 'the moon is big and round'."),
+        q("What does the grandfather say the moon is like?", "לפי הסבא, לאיזה דבר הירח דומה?", ["A big white plate", "A ball", "A cake", "A clock"], ["צלחת לבנה גדולה", "כדור", "עוגה", "שעון"], 0, "כתוב 'like a big white plate'."),
       ],
     ),
     R(
@@ -604,7 +604,7 @@ export const MORE_READINGS11 = {
     R(
       "Our Classroom (הכיתה שלנו)",
       "Our classroom is on the second floor. It has big windows and twenty small desks. On the wall there are posters and pictures. I like it because it is always bright.",
-      "הכיתה שלנו בקומה השנייה. יש בה חלונות גדולים ועשרים שולחנות קטנים. על הקיר יש כרזות ותמונות. אני אוהב אותה כי תמיד בהיר בה.",
+      "הכיתה שלנו בקומה השנייה. יש בה חלונות גדולים ועשרים שולחנות קטנים. על הקיר יש כרזות ותמונות. אני אוהב אותה כי היא תמיד מוארת.",
       [
         g("floor", "noun", "קומה בבניין", "Our room is on the second floor.", "קומה"),
         g("desk", "noun", "שולחן כתיבה", "There are small desks.", "שולחן כתיבה"),
@@ -612,7 +612,7 @@ export const MORE_READINGS11 = {
       ],
       [
         q("Where is the classroom?", "איפה הכיתה?", ["On the second floor", "On the first floor", "In the garden", "On the roof"], ["בקומה השנייה", "בקומה הראשונה", "בגינה", "על הגג"], 0, "כתוב 'on the second floor'."),
-        q("Why does the writer like it?", "למה הכותב אוהב אותה?", ["It is always bright", "It is very small", "It is quiet", "It is cold"], ["תמיד בהיר בה", "היא קטנה מאוד", "היא שקטה", "היא קרה"], 0, "כתוב 'it is always bright'."),
+        q("Why does the writer like it?", "למה הכותב אוהב אותה?", ["It is always bright", "It is very small", "It is quiet", "It is cold"], ["היא תמיד מוארת", "היא קטנה מאוד", "היא שקטה", "היא קרה"], 0, "כתוב 'it is always bright'."),
       ],
     ),
     R(
@@ -632,7 +632,7 @@ export const MORE_READINGS11 = {
     R(
       "Helping Dad in the Garden (עוזר לאבא בגינה)",
       "On Saturday I help my father in the garden. We put small plants in the ground. I give them water every day. After a month we have red tomatoes and green onions.",
-      "בשבת אני עוזר לאבא שלי בגינה. אנחנו שמים שתילים קטנים באדמה. אני נותן להם מים בכל יום. אחרי חודש יש לנו עגבניות אדומות ובצלים ירוקים.",
+      "בשבת אני עוזר לאבא שלי בגינה. אנחנו שמים שתילים קטנים באדמה. אני נותן להם מים בכל יום. אחרי חודש יש לנו עגבניות אדומות ובצל ירוק.",
       [
         g("plant", "noun", "צמח קטן", "We put small plants in the ground.", "שתיל"),
         g("ground", "noun", "האדמה", "We put plants in the ground.", "אדמה"),
@@ -640,7 +640,7 @@ export const MORE_READINGS11 = {
       ],
       [
         q("What does the writer do every day?", "מה הכותב עושה בכל יום?", ["He gives the plants water", "He plays soccer", "He cooks", "He reads"], ["הוא משקה את השתילים", "הוא משחק כדורגל", "הוא מבשל", "הוא קורא"], 0, "כתוב 'I give them water every day'."),
-        q("What do they have after a month?", "מה יש להם אחרי חודש?", ["Red tomatoes and green onions", "Apples", "Flowers", "Oranges"], ["עגבניות אדומות ובצלים ירוקים", "תפוחים", "פרחים", "תפוזים"], 0, "כתוב 'red tomatoes and green onions'."),
+        q("What do they have after a month?", "מה יש להם אחרי חודש?", ["Red tomatoes and green onions", "Apples", "Flowers", "Oranges"], ["עגבניות אדומות ובצל ירוק", "תפוחים", "פרחים", "תפוזים"], 0, "כתוב 'red tomatoes and green onions'."),
       ],
     ),
     R(
@@ -668,7 +668,7 @@ export const MORE_READINGS11 = {
       ],
       [
         q("Where is the race?", "איפה התחרות?", ["At school", "At the sea", "At the lake", "At home"], ["בבית הספר", "בים", "באגם", "בבית"], 0, "כתוב 'a swimming race at school'."),
-        q("What place does the writer get?", "איזה מקום הכותב מקבל?", ["Second", "First", "The same", "Last"], ["שני", "ראשון", "אותו מקום", "אחרון"], 0, "כתוב 'I am second'."),
+        q("What place does the writer get?", "לאיזה מקום הכותב מגיע?", ["Second", "First", "The same", "Last"], ["שני", "ראשון", "אותו מקום", "אחרון"], 0, "כתוב 'I am second'."),
       ],
     ),
     R(
@@ -702,7 +702,7 @@ export const MORE_READINGS11 = {
     R(
       "Going to Bed Early (הולכים לישון מוקדם)",
       "Tomorrow I have a big test, so I go to bed early. I brush my teeth and wash my face. My mother says good night and puts out the light. I close my eyes and sleep.",
-      "מחר יש לי מבחן גדול, ולכן אני הולך לישון מוקדם. אני מצחצח שיניים ושוטף את הפנים. אמא שלי אומרת לילה טוב וכובה את האור. אני עוצם עיניים וישן.",
+      "מחר יש לי מבחן גדול, ולכן אני הולך לישון מוקדם. אני מצחצח שיניים ושוטף את הפנים. אמא שלי אומרת לילה טוב ומכבה את האור. אני עוצם עיניים וישן.",
       [
         g("early", "adverb", "לפני הזמן הרגיל", "I go to bed early.", "מוקדם"),
         g("test", "noun", "מבחן", "I have a test tomorrow.", "מבחן"),
@@ -710,7 +710,7 @@ export const MORE_READINGS11 = {
       ],
       [
         q("Why does the writer go to bed early?", "למה הכותב הולך לישון מוקדם?", ["He has a test tomorrow", "He is sick", "He is bored", "It is cold"], ["יש לו מבחן מחר", "הוא חולה", "הוא משועמם", "קר"], 0, "כתוב 'Tomorrow I have a big test'."),
-        q("What does the mother do?", "מה האמא עושה?", ["She says good night and puts out the light", "She reads a story", "She sings", "She cooks"], ["היא אומרת לילה טוב וכובה את האור", "היא קוראת סיפור", "היא שרה", "היא מבשלת"], 0, "כתוב 'says good night and puts out the light'."),
+        q("What does the mother do?", "מה האמא עושה?", ["She says good night and puts out the light", "She reads a story", "She sings", "She cooks"], ["היא אומרת לילה טוב ומכבה את האור", "היא קוראת סיפור", "היא שרה", "היא מבשלת"], 0, "כתוב 'says good night and puts out the light'."),
       ],
     ),
   ],
@@ -740,7 +740,7 @@ export const MORE_LISTENINGS11 = {
       "זה החבר הכי טוב שלי. הוא גבוה ויש לו שיער שחור קצר. הוא אוהב כדורגל והוא מצחיק מאוד. אנחנו יושבים יחד בכיתה ואוכלים ארוחת צהריים יחד.",
       [
         q("What does the friend look like?", "איך החבר נראה?", ["Tall with short black hair", "Short with long hair", "Fat with brown hair", "Old with white hair"], ["גבוה עם שיער שחור קצר", "נמוך עם שיער ארוך", "שמן עם שיער חום", "זקן עם שיער לבן"], 0, "נאמר 'tall and he has short black hair'."),
-        q("What does he like?", "מה הוא אוהב?", ["soccer", "Swimming", "Music", "Reading"], ["כדורגל", "שחייה", "מוזיקה", "קריאה"], 0, "נאמר 'He likes soccer'."),
+        q("What does he like?", "מה הוא אוהב?", ["Soccer", "Swimming", "Music", "Reading"], ["כדורגל", "שחייה", "מוזיקה", "קריאה"], 0, "נאמר 'He likes soccer'."),
       ],
     ),
     L(
@@ -800,7 +800,7 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "Class, open your books at page eight. Look at the picture of the farm. Find three animals and write their names. You have ten minutes. Start now, please.",
+      "Class, open your books to page eight. Look at the picture of the farm. Find three animals and write their names. You have ten minutes. Start now, please.",
       "כיתה, פתחו את הספרים בעמוד שמונה. הסתכלו על התמונה של החווה. מצאו שלוש חיות וכתבו את השמות שלהן. יש לכם עשר דקות. התחילו עכשיו, בבקשה.",
       [
         q("Which page must they open?", "איזה עמוד הם צריכים לפתוח?", ["Page eight", "Page ten", "Page three", "Page two"], ["עמוד שמונה", "עמוד עשר", "עמוד שלוש", "עמוד שתיים"], 0, "נאמר 'page eight'."),
@@ -836,7 +836,7 @@ export const MORE_LISTENINGS11 = {
       "ברוכים הבאים לגן החיות. האריות אוכלים בארבע. הפילים אוכלים בחמש. בבקשה אל תאכילו את החיות. הישארו עם הקבוצה ויום נעים.",
       [
         q("When do the lions eat?", "מתי האריות אוכלים?", ["At four o'clock", "At five o'clock", "At two o'clock", "At six o'clock"], ["בארבע", "בחמש", "בשתיים", "בשש"], 0, "נאמר 'The lions eat at four o'clock'."),
-        q("What must people not do?", "מה אנשים לא צריכים לעשות?", ["Feed the animals", "Take photos", "Walk", "Talk"], ["להאכיל את החיות", "לצלם", "ללכת", "לדבר"], 0, "נאמר 'do not feed the animals'."),
+        q("What must people not do?", "מה אסור לאנשים לעשות?", ["Feed the animals", "Take photos", "Walk", "Talk"], ["להאכיל את החיות", "לצלם", "ללכת", "לדבר"], 0, "נאמר 'do not feed the animals'."),
       ],
     ),
     L(
@@ -852,7 +852,7 @@ export const MORE_LISTENINGS11 = {
       "אני תלמיד. בית הספר שלי ליד הפארק. אני הולך לבית הספר עם החבר שלי בכל בוקר. יש לנו שישה שיעורים בכל יום. השיעור האהוב עליי הוא מוזיקה.",
       [
         q("How does the speaker go to school?", "איך הדובר מגיע לבית הספר?", ["He walks", "He takes a bus", "He runs", "He takes a taxi"], ["הוא הולך ברגל", "הוא נוסע באוטובוס", "הוא רץ", "הוא נוסע במונית"], 0, "נאמר 'I walk to school'."),
-        q("What is his favorite lesson?", "מהו השיעור האהוב עליו?", ["Music", "Science", "Math", "Sport"], ["מוזיקה", "מדעים", "חשבון", "ספורט"], 0, "נאמר 'My favorite lesson is music'."),
+        q("What is his favorite lesson?", "מהו השיעור האהוב עליו?", ["Music", "Science", "Math", "PE"], ["מוזיקה", "מדעים", "חשבון", "ספורט"], 0, "נאמר 'My favorite lesson is music'."),
       ],
     ),
     L(
@@ -876,7 +876,7 @@ export const MORE_LISTENINGS11 = {
       "שלום לכולם. הרכבת לעיר מאחרת היום. היא מגיעה בארבע וחצי. בבקשה חכו ליד הדלת. אל תתקרבו לרכבת. אנחנו מצטערים.",
       [
         q("When does the train come?", "מתי הרכבת מגיעה?", ["At half past four", "At four o'clock", "At six o'clock", "At nine o'clock"], ["בארבע וחצי", "בארבע", "בשש", "בתשע"], 0, "נאמר 'at half past four'."),
-        q("What is the problem?", "מה הבעיה?", ["The train is late", "The train is full", "The train is broken", "There is no train"], ["הרכבת מאחרת", "הרכבת מלאה", "הרכבת שבורה", "אין רכבת"], 0, "נאמר 'The train to the city is late today'."),
+        q("What is the problem?", "מה הבעיה?", ["The train is late", "The train is full", "The train is broken", "There is no train"], ["הרכבת מאחרת", "הרכבת מלאה", "הרכבת מקולקלת", "אין רכבת"], 0, "נאמר 'The train to the city is late today'."),
       ],
     ),
     L(
@@ -905,18 +905,18 @@ export const MORE_LISTENINGS11 = {
     ),
     L(
       "Hello. Can I speak to your mother, please? She is not at home? Okay. Please tell her Aunt Dina called. My number is on the paper near the phone. Thank you. Bye!",
-      "שלום. אפשר לדבר עם אמא שלך, בבקשה? היא לא בבית? בסדר. בבקשה תגידו לה שדודה דינה התקשרה. המספר שלי על הנייר ליד הטלפון. תודה. ביי!",
+      "שלום. אפשר לדבר עם אמא שלך, בבקשה? היא לא בבית? בסדר. בבקשה תגיד לה שדודה דינה התקשרה. המספר שלי על הנייר ליד הטלפון. תודה. ביי!",
       [
         q("Who does the speaker want to talk to?", "עם מי הדוברת רוצה לדבר?", ["The child's mother", "The child's teacher", "The child's friend", "The child's father"], ["עם אמא של הילד", "עם המורה של הילד", "עם החבר של הילד", "עם אבא של הילד"], 0, "נאמר 'Can I speak to your mother'."),
         q("Where is the number?", "איפה המספר?", ["On the paper near the phone", "In a book", "On the door", "On the wall"], ["על הנייר ליד הטלפון", "בספר", "על הדלת", "על הקיר"], 0, "נאמר 'on the paper near the phone'."),
       ],
     ),
     L(
-      "Hello, do you have these shoes in a bigger size? These are too small for me. Size nine? Yes, please. They are good. I take them. How much are they?",
+      "Hello, do you have these shoes in a bigger size? These are too small for me. Size nine? Yes, please. They are good. I'll take them. How much are they?",
       "שלום, יש לכם את הנעליים האלה במידה גדולה יותר? אלה קטנות מדי בשבילי. מידה תשע? כן, בבקשה. הן טובות. אני לוקח אותן. כמה הן עולות?",
       [
         q("What is the problem with the shoes?", "מה הבעיה עם הנעליים?", ["They are too small", "They are too big", "They are old", "They are broken"], ["הן קטנות מדי", "הן גדולות מדי", "הן ישנות", "הן שבורות"], 0, "נאמר 'These are too small for me'."),
-        q("What does the person do at the end?", "מה האדם עושה בסוף?", ["He takes the shoes", "He leaves the shop", "He tries a hat", "He calls his mother"], ["הוא לוקח את הנעליים", "הוא עוזב את החנות", "הוא מנסה כובע", "הוא מתקשר לאמא"], 0, "נאמר 'I take them'."),
+        q("What does the person do at the end?", "מה האדם עושה בסוף?", ["He takes the shoes", "He leaves the shop", "He tries on a hat", "He calls his mother"], ["הוא לוקח את הנעליים", "הוא עוזב את החנות", "הוא מודד כובע", "הוא מתקשר לאמא"], 0, "נאמר 'I'll take them'."),
       ],
     ),
     L(
@@ -945,7 +945,7 @@ export const MORE_LISTENINGS11 = {
     ),
     L(
       "These are our class rules. Come to school on time. Listen to the teacher. Do not run in the classroom. Share your things with your friends. Be kind to everyone.",
-      "אלה כללי הכיתה שלנו. בואו לבית הספר בזמן. הקשיבו למורה. אל תרצו בכיתה. חלקו את הדברים שלכם עם החברים. היו נחמדים לכולם.",
+      "אלה כללי הכיתה שלנו. בואו לבית הספר בזמן. הקשיבו למורה. אל תרוצו בכיתה. חלקו את הדברים שלכם עם החברים. היו נחמדים לכולם.",
       [
         q("What must the children do?", "מה הילדים צריכים לעשות?", ["Listen to the teacher", "Eat", "Run", "Sleep"], ["להקשיב למורה", "לאכול", "לרוץ", "לישון"], 0, "נאמר 'Listen to the teacher'."),
         q("What must they share?", "מה הם צריכים לחלוק?", ["Their things", "Their homework", "Their phones", "Their food only"], ["את הדברים שלהם", "את שיעורי הבית", "את הטלפונים", "רק את האוכל"], 0, "נאמר 'Share your things with your friends'."),
@@ -964,7 +964,7 @@ export const MORE_LISTENINGS11 = {
       "הגיע הזמן ללכת הביתה, כולם! הפארק נסגר בעוד עשר דקות. בבקשה קחו את הדברים והצעצועים שלכם. אל תשכחו כובעים ותיקים. נתראה מחר!",
       [
         q("When does the park close?", "מתי הפארק נסגר?", ["In ten minutes", "In one hour", "Tomorrow", "In two minutes"], ["בעוד עשר דקות", "בעוד שעה", "מחר", "בעוד שתי דקות"], 0, "נאמר 'The park closes in ten minutes'."),
-        q("What must the children not forget?", "מה הילדים לא צריכים לשכוח?", ["Their hats and bags", "Their shoes", "Their books", "Their coats"], ["כובעים ותיקים", "נעליים", "ספרים", "מעילים"], 0, "נאמר 'Do not forget your hats and your bags'."),
+        q("What must the children not forget?", "מה אסור לילדים לשכוח?", ["Their hats and bags", "Their shoes", "Their books", "Their coats"], ["כובעים ותיקים", "נעליים", "ספרים", "מעילים"], 0, "נאמר 'Do not forget your hats and your bags'."),
       ],
     ),
     L(
@@ -980,7 +980,7 @@ export const MORE_LISTENINGS11 = {
       "שלום. אפשר לבקר את סבא שלכם בבית החולים כל יום מארבע עד שש. בבקשה אל תביאו פרחים. בבקשה שמרו על שקט. שבו ליד המיטה ודברו איתו.",
       [
         q("When can you visit?", "מתי אפשר לבקר?", ["From four to six", "From nine to ten", "From two to three", "At night"], ["מארבע עד שש", "מתשע עד עשר", "משתיים עד שלוש", "בלילה"], 0, "נאמר 'from four to six'."),
-        q("What must people not bring?", "מה אנשים לא צריכים להביא?", ["Flowers", "Books", "Photos", "Water"], ["פרחים", "ספרים", "תמונות", "מים"], 0, "נאמר 'do not bring flowers'."),
+        q("What must people not bring?", "מה אסור לאנשים להביא?", ["Flowers", "Books", "Photos", "Water"], ["פרחים", "ספרים", "תמונות", "מים"], 0, "נאמר 'do not bring flowers'."),
       ],
     ),
     L(
@@ -1008,7 +1008,7 @@ export const MORE_LISTENINGS11 = {
       ],
     ),
     L(
-      "At the weekend I like to sleep late. Then I eat breakfast with my family. In the afternoon I play soccer with my friends. In the evening I watch a movie.",
+      "On the weekend I like to sleep late. Then I eat breakfast with my family. In the afternoon I play soccer with my friends. In the evening I watch a movie.",
       "בסוף השבוע אני אוהב לישון עד מאוחר. אחר כך אני אוכל ארוחת בוקר עם המשפחה. אחר הצהריים אני משחק כדורגל עם החברים. בערב אני רואה סרט.",
       [
         q("What does the speaker do in the afternoon?", "מה הדובר עושה אחר הצהריים?", ["He plays soccer", "He sleeps", "He watches a movie", "He cooks"], ["הוא משחק כדורגל", "הוא ישן", "הוא רואה סרט", "הוא מבשל"], 0, "נאמר 'I play soccer with my friends'."),
@@ -1097,10 +1097,10 @@ export const MORE_LISTENINGS11 = {
     ),
     L(
       "Today the weather is hot and the sky is blue. Many children are at the beach. They swim in the sea and play with balls. Some people sit under big umbrellas and read books.",
-      "היום מזג האוויר חם והשמיים כחולים. הרבה ילדים בים. הם שוחים בים ומשחקים עם כדורים. כמה אנשים יושבים מתחת למטריות גדולות וקוראים ספרים.",
+      "היום מזג האוויר חם והשמיים כחולים. הרבה ילדים בים. הם שוחים בים ומשחקים עם כדורים. כמה אנשים יושבים מתחת לשמשיות גדולות וקוראים ספרים.",
       [
         q("What do the children do?", "מה הילדים עושים?", ["They swim and play with balls", "They sleep", "They eat", "They read"], ["הם שוחים ומשחקים עם כדורים", "הם ישנים", "הם אוכלים", "הם קוראים"], 0, "נאמר 'swim in the sea and play with balls'."),
-        q("What do some people do under the umbrellas?", "מה כמה אנשים עושים מתחת למטריות?", ["They read books", "They cook", "They run", "They sing"], ["הם קוראים ספרים", "הם מבשלים", "הם רצים", "הם שרים"], 0, "נאמר 'read books'."),
+        q("What do some people do under the umbrellas?", "מה כמה אנשים עושים מתחת לשמשיות?", ["They read books", "They cook", "They run", "They sing"], ["הם קוראים ספרים", "הם מבשלים", "הם רצים", "הם שרים"], 0, "נאמר 'read books'."),
       ],
     ),
     L(
