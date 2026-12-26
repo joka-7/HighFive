@@ -1,7 +1,8 @@
 // Checks what learners actually get (src/data/offline/*.json, written by
 // scripts/generate-content.mjs) against the content rules in content-rules.mjs,
-// with the CEFR reference lists in scripts/content/cefr/. Prints every problem
-// and exits 1 when there is one:
+// with the CEFR reference lists in scripts/content/cefr/, and lists every word,
+// lesson or question nobody read in its current wording (content-approval.mjs).
+// Prints every problem and exits 1 when there is one:
 //
 //   npm run content:check
 
@@ -11,10 +12,14 @@ import { fileURLToPath } from "node:url";
 import { IRREGULAR_PLURALS, VERBS } from "./content/banks.mjs";
 import { IRREGULAR_PAST } from "./content-text.mjs";
 import { LEVEL_OVERRIDES } from "./content/level-overrides.mjs";
+import { SYNONYMS } from "./content/synonyms.mjs";
+import { unreadItems } from "./content-approval.mjs";
+import { readApproved, readJson, shippedItems } from "./shipped-content.mjs";
 import {
   LEVELS,
   STRICT_LEVELS,
   aboveLevelWords,
+  articleGiveaways,
   britishEverydayWords,
   britishSpellings,
   capitalGiveaways,
@@ -29,16 +34,15 @@ import {
   overlappingDistractors,
   mergeCefrIndexes,
   parseCefrCsv,
+  shownAnswers,
+  synonymDistractors,
   violations,
   withOverrides,
 } from "./content-rules.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const OFFLINE = join(ROOT, "src", "data", "offline");
 const CONTENT = join(ROOT, "scripts", "content");
 const QUARTERS = [1, 2, 3, 4];
-
-const readJson = (file) => JSON.parse(readFileSync(join(OFFLINE, file), "utf8"));
 
 const opening = (text) => `${String(text).split(/\s+/).slice(0, 8).join(" ")}…`;
 
@@ -95,6 +99,9 @@ function qualityChecks(level, irregulars) {
     clozeMisfits: unique(clozeMisfits(questions, irregulars)),
     overlappingDistractors: unique(overlappingDistractors(questions)),
     capitalGiveaways: unique(capitalGiveaways(questions)),
+    articleGiveaways: unique(articleGiveaways(questions)),
+    synonymDistractors: unique(synonymDistractors(questions, SYNONYMS)),
+    shownAnswers: unique(shownAnswers(questions)),
     britishSpelling: unique(learnerTexts(level).flatMap(({ items }) => items.flatMap(({ text }) => britishSpellings(text)))),
     britishWords: unique(learnerTexts(level).flatMap(({ items }) => items.flatMap(({ text }) => britishEverydayWords(text)))),
     capitalization: unique([
@@ -144,7 +151,10 @@ const cefr = withOverrides(
 );
 const irregulars = buildIrregulars(VERBS, IRREGULAR_PLURALS, IRREGULAR_PAST);
 
-const problems = violations(LEVELS.map((level) => checkLevel(level, cefr, irregulars)));
+const unread = LEVELS.flatMap((level) =>
+  unreadItems(shippedItems(level), readApproved(level)).map(({ id, where, text }) => `${level} unread ${where} [${id}]: ${opening(text)}`),
+);
+const problems = [...violations(LEVELS.map((level) => checkLevel(level, cefr, irregulars))), ...unread];
 for (const problem of problems) console.error(problem);
 if (problems.length) process.exitCode = 1;
 else console.log("All content rules pass.");

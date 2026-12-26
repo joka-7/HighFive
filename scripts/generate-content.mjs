@@ -10,7 +10,7 @@
 // comparative tables, so every correctIndex is correct by construction.
 // Vocabulary, reading and listening come from hand-written banks.
 
-import { writeFileSync, mkdirSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import {
@@ -61,8 +61,10 @@ import { LEVEL_MOVES } from "./content/wordbank-level-moves.mjs";
 import { WORDS_2026, TAGS_2026 } from "./content/wordbank-2026.mjs";
 import { READINGS_2026 } from "./content/passages-2026.mjs";
 import { GRAMMAR_2026, GRAMMAR_2026_RULES, SKILL_QUIZ_2026 } from "./content/exercises-2026.mjs";
-import { applyInflection, blankWordInText, canInflect, opensSentence, wordFormInText } from "./content-text.mjs";
-import { translationsShareMeaning } from "./content-rules.mjs";
+import { applyInflection, blankWordInText, canInflect, fitsArticle, opensSentence, wordFormInText } from "./content-text.mjs";
+import { SYNONYMS } from "./content/synonyms.mjs";
+import { areSynonyms, articleGiveaways, overlappingDistractors, shownAnswers, synonymDistractors, translationsShareMeaning } from "./content-rules.mjs";
+import { openQuestionBank, serializeQuestionBank } from "./question-bank.mjs";
 import { wordIndicesForDay } from "./content-schedule.mjs";
 import { applyCurriculumOrder } from "./content-order.mjs";
 import { A1_ORDER } from "./content/a1-order.mjs";
@@ -138,6 +140,10 @@ const merge = (rounds, level) => rounds.flatMap((r) => r[level] || []);
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, "..", "src", "data", "offline");
+
+const QUESTIONS_DIR = join(__dirname, "content", "questions");
+// npm run content:draft: write the bank questions new or edited cards are missing.
+const DRAFT = process.argv.includes("--draft");
 
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const DAYS = 365; // one full year per level
@@ -359,28 +365,27 @@ function inflectionKind(lemma, form) {
 }
 
 /** Ask which English word fits a real sentence — not a circular "which word is X". */
-function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, templateIndex = 0,
-                          hint = "") {
+function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, templateIndex = 0) {
   const full = sentenceForWord(w, level, templateIndex);
   const sentence = blankWordInText(full, w.word);
   const form = wordFormInText(full, w.word) ?? w.word;
-  const hintSuffix = hint ? ` ${hint}` : "";
   const context =
     contextNote === "from the passage"
       ? "מתוך הקטע"
       : contextNote
         ? contextNote
         : null;
-  const distinct = distractorPool.filter((d) => !translationsShareMeaning(wordTranslation(d, today, bank), w.translation));
+  const distinct = distractorPool.filter((d) => !meansTheSame({ word: d, translation: wordTranslation(d, today, bank) }, w));
   const kind = inflectionKind(w.word, form);
   const samePos = distinct.filter(
     (d) => findInBank(bank, d)?.partOfSpeech === w.partOfSpeech && canInflect(kind, d, w.partOfSpeech),
   );
   // "Thursday" or "TV" as the only capitalized option would give itself away.
   const capitalized = /^[A-Z]/.test(w.word)
-    ? bank.filter((b) => /^[A-Z]/.test(b.word) && b.partOfSpeech === w.partOfSpeech && !translationsShareMeaning(b.translation, w.translation)).map((b) => b.word)
+    ? bank.filter((b) => /^[A-Z]/.test(b.word) && b.partOfSpeech === w.partOfSpeech && !meansTheSame(b, w)).map((b) => b.word)
     : [];
-  const pool = [capitalized, samePos, distinct].find((words) => words.length >= 3) ?? distinct;
+  const fitting = (words) => words.filter((d) => fitsArticle(sentence, applyInflection(kind, d, IRREGULAR_PLURALS)));
+  const pool = [fitting(capitalized), fitting(samePos), samePos].find((words) => words.length >= 3) ?? distinct;
   const lemmaOf = new Map([[form, w.word]]);
   const picked = pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 3);
   const distractors = picked.map((d) => {
@@ -395,40 +400,17 @@ function buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level
   const hintHe = sentenceHe(w, level, templateIndex);
   const question = mcq(
     rng,
-    `Choose the right word: "${sentence}"${hintSuffix}`,
+    `Choose the right word: "${sentence}"`,
     form,
     distractors,
     formatExplanation(w),
     ["table", "chair", "window"],
     {
-      questionHe: `איזו מילה משלימה את המשפט: "${sentence}"?${hintSuffix}${context ? ` (${context})` : ""}`,
+      questionHe: `איזו מילה משלימה את המשפט: "${sentence}"?${context ? ` (${context})` : ""}`,
       optionHe: (opt) => wordTranslation(lemmaOf.get(opt) ?? opt, today, bank),
     },
   );
   return hintHe ? { ...question, hintHe } : question;
-}
-
-function uniqueExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, startTemplate,
-                          usedQuestions) {
-  const hints = [
-    "",
-    `(${w.definition})`,
-    w.partOfSpeech ? `(a ${w.partOfSpeech})` : "",
-    `(${w.word.length} letters)`,
-  ].filter((h, i, arr) => h !== "" || i === 0);
-  const templateCount = 5;
-  for (let t = 0; t < templateCount; t++) {
-    const ti = (startTemplate + t) % templateCount;
-    for (const hint of hints) {
-      const q = buildExampleMcq(rng, w, today, bank, distractorPool, contextNote, level, ti, hint);
-      if (!usedQuestions.has(q.question)) return q;
-    }
-  }
-  const fallback = buildExampleMcq(
-    rng, w, today, bank, distractorPool, contextNote, level, startTemplate,
-    `(today's word #${today.indexOf(w) + 1})`,
-  );
-  return fallback;
 }
 
 /**
@@ -453,6 +435,23 @@ function buildProgressiveReading(day, vocabulary, bank, level, rng, listening = 
   const q2 = buildExampleMcq(rng, w1, today, bank, distractorPool, "from the passage", level, shift + 1);
 
   return { title, text, textHe, glossary, questions: [q1, q2] };
+}
+
+/** Whether two cards are too close in meaning to be options of one question. */
+const meansTheSame = (a, b) => translationsShareMeaning(a.translation, b.translation) || areSynonyms(a.word, b.word, SYNONYMS);
+
+/** Whether a stored question still agrees with today's cards and the rules for its options. */
+function stillFits(question, taught) {
+  const englishOptions = !/[\u0590-\u05FF]/.test(question.options.join(""));
+  const shown = englishOptions ? (question.optionsHe ?? []) : question.options;
+  // A grammar question: its options are not the words of cards.
+  if (!shown.some((he) => /[\u0590-\u05FF]/.test(he))) return true;
+  return (
+    taught.explanations.has(question.explanation) &&
+    shown.every((he) => taught.translations.has(he)) &&
+    [articleGiveaways, shownAnswers, overlappingDistractors].every((rule) => rule([question]).length === 0) &&
+    synonymDistractors([question], SYNONYMS).length === 0
+  );
 }
 
 const bankIndexes = new WeakMap();
@@ -480,14 +479,14 @@ function skillRequirements(item) {
  * eligible day); odd days review a word taught on or before today, so nothing
  * advanced appears early and nothing repeats every eight days.
  */
-function dailyExtraQuestion(day, vocabulary, bank, skillBank, rng, used) {
+function dailyExtraQuestion(day, vocabulary, bank, level, rng, used, bankQuestions) {
   const firstDay = new Map();
   vocabulary.slice(0, day + 1).forEach(({ words }, d) => {
     for (const w of words) if (!firstDay.has(w.word.toLowerCase())) firstDay.set(w.word.toLowerCase(), d);
   });
   const bankWords = new Set(bank.map((w) => w.word.toLowerCase()));
   const taught = (word) => !bankWords.has(word) || firstDay.has(word);
-  const eligible = skillBank.filter((item) => skillRequirements(item).every(taught));
+  const eligible = SKILL_QUIZ_2026[level].filter((item) => skillRequirements(item).every(taught));
   if (day % 2 === 0 && eligible.length) {
     const { requires, ...item } = eligible[(day / 2) % eligible.length];
     return item;
@@ -495,7 +494,7 @@ function dailyExtraQuestion(day, vocabulary, bank, skillBank, rng, used) {
   const asked = new Set(used.map((q) => q.question));
   const seen = vocabulary.slice(0, day + 1).flatMap(({ words }) => words);
   for (let tries = 0; tries < 50; tries++) {
-    const q = buildMeaningMcq(rng, pick(rng, seen), bank);
+    const q = wordQuestion(bankQuestions, pick(rng, seen), "meaning", bank, level);
     if (!asked.has(q.question)) return q;
   }
   throw new Error(`day ${day + 1}: no review question distinct from the quiz`);
@@ -517,7 +516,7 @@ function pickDistinctlyTranslated(words, translationOf, answerTranslation, count
 
 /** "What does X mean?" — the options are Hebrew translations of other bank words, of the same part of speech when possible. */
 function buildMeaningMcq(rng, w, bank) {
-  const candidates = bank.filter((b) => b.word !== w.word && b.translation && !translationsShareMeaning(b.translation, w.translation));
+  const candidates = bank.filter((b) => b.word !== w.word && b.translation && !meansTheSame(b, w));
   const samePos = candidates.filter((b) => b.partOfSpeech === w.partOfSpeech);
   const others = shuffle(rng, samePos.length >= 3 ? samePos : candidates);
   const distractors = [...new Set(others.map((b) => b.translation))].slice(0, 3);
@@ -530,10 +529,11 @@ function buildMeaningMcq(rng, w, bank) {
 
 /** "Which word means <Hebrew>?" — the options are English words of the same part of speech when possible. */
 function buildReverseMcq(rng, w, today, bank, distractorPool) {
-  const samePos = distractorPool.filter((d) => findInBank(bank, d)?.partOfSpeech === w.partOfSpeech);
+  const distinct = distractorPool.filter((d) => !areSynonyms(d, w.word, SYNONYMS));
+  const samePos = distinct.filter((d) => findInBank(bank, d)?.partOfSpeech === w.partOfSpeech);
   const pick = (pool) => pickDistinctlyTranslated(shuffle(rng, pool), (d) => wordTranslation(d, today, bank), w.translation, 6);
   const samePosPicked = samePos.length >= 3 ? pick(samePos) : [];
-  const distractors = samePosPicked.length >= 3 ? samePosPicked : pick(distractorPool);
+  const distractors = samePosPicked.length >= 3 ? samePosPicked : pick(distinct);
   return mcq(rng, `Which word means "${w.translation}"?`, w.word, distractors, formatExplanation(w), [], {
     questionHe: `איזו מילה פירושה "${w.translation}"?`,
     optionHe: (opt) => wordTranslation(opt, today, bank),
@@ -546,25 +546,27 @@ function buildReverseMcq(rng, w, today, bank, distractorPool) {
 // English word for a Hebrew meaning.
 const QUIZ_KINDS = ["gap", "meaning", "reverse"];
 
-function buildProgressiveQuiz(day, vocabulary, bank, level, rng) {
-  const today = vocabulary[day].words;
-  const distractorPool = bank.map((w) => w.word).filter((w) => !today.some((t) => t.word === w));
+/** The fixed question of `kind` about `w`, built only when the bank is being drafted. */
+function wordQuestion(questions, w, kind, bank, level) {
+  return questions.wordQuestion(w, kind, () => {
+    const rng = rngFrom(`${level}:${kind}:${w.word}`);
+    if (kind === "meaning") return buildMeaningMcq(rng, w, bank);
+    const others = bank.map((b) => b.word).filter((word) => word !== w.word);
+    return kind === "reverse"
+      ? buildReverseMcq(rng, w, [w], bank, others)
+      : buildExampleMcq(rng, w, [w], bank, others, null, level);
+  });
+}
+
+function buildProgressiveQuiz(day, vocabulary, bank, level, bankQuestions) {
   const usedQuestions = new Set();
-  const questions = today.map((w, i) => {
+  const questions = vocabulary[day].words.map((w, i) => {
     const seenBefore = vocabulary.slice(0, day).filter((v) => v.words.some((x) => x.word === w.word)).length;
     const position = bank.findIndex((b) => b.word === w.word);
     const kind = QUIZ_KINDS[(Math.max(position, i) + seenBefore) % QUIZ_KINDS.length];
-    const other =
-      kind === "meaning"
-        ? buildMeaningMcq(rng, w, bank)
-        : kind === "reverse"
-          ? buildReverseMcq(rng, w, today, bank, distractorPool)
-          : null;
     // Two of today's words can share a translation; the second then gets a gap question.
-    const q =
-      other && !usedQuestions.has(other.question)
-        ? other
-        : uniqueExampleMcq(rng, w, today, bank, distractorPool, null, level, i, usedQuestions);
+    const taken = kind === "reverse" && usedQuestions.has(`Which word means "${w.translation}"?`);
+    const q = wordQuestion(bankQuestions, w, taken ? "gap" : kind, bank, level);
     usedQuestions.add(q.question);
     return q;
   });
@@ -891,7 +893,7 @@ function curriculum(levelIdx) {
 const CURRICULUM_ORDERS = { A1: A1_ORDER, A2: A2_ORDER, B1: B1_ORDER, B2: B2_ORDER, C1: C1_ORDER, C2: C2_ORDER };
 
 // --- Build everything for one level ------------------------------------------
-function buildLevel(level, levelIdx) {
+function buildLevel(level, levelIdx, bankQuestions) {
   const bankWords = [...WORD_BANKS[level], ...merge(WORD_ROUNDS, level)];
   const order = CURRICULUM_ORDERS[level];
   const allWords = order ? applyCurriculumOrder(bankWords, order, level) : bankWords;
@@ -919,28 +921,26 @@ function buildLevel(level, levelIdx) {
     vocabulary.push({ words: wordIndicesForDay(d, bank.length, 5).map((i) => bank[i]) });
   }
 
-  // Lessons: 365, rotating the curriculum; each has 3 freshly-generated Qs.
-  const lessons = [];
-  for (let d = 0; d < DAYS; d++) {
-    const topic = topics[d % topics.length];
-    const rng = rngFrom(`${level}:lesson:${d}`);
-    const questions = genDistinct(() => GEN[topic.key](rng, ctx, topic), 3);
-    lessons.push({ title: topic.title, explanation: topic.explanation, questions });
+  // Lessons: the written syllabi take the first course days; later days have
+  // the bank's practice lessons, drafted by rotating the curriculum's topics.
+  const lessons = [...writtenSyllabus(level)];
+  for (let d = lessons.length; d < DAYS; d++) {
+    lessons.push(bankQuestions.practiceLesson(d, () => {
+      const topic = topics[d % topics.length];
+      const rng = rngFrom(`${level}:lesson:${d}`);
+      const questions = genDistinct(() => GEN[topic.key](rng, ctx, topic), 3);
+      return { title: topic.title, explanation: topic.explanation, questions };
+    }));
   }
-  // The written A1–C2 syllabi take the first course days; later days keep
-  // the generated rotation until their weeks are written.
-  const written = writtenSyllabus(level) ?? [];
-  written.forEach((l, d) => (lessons[d] = l));
 
   // Quizzes: 365 progressive sets using today's vocabulary words, plus one
   // rotating 2026 skill question (second meaning, word family, confusing pair)
   // at the levels that have them.
-  const skillBank = SKILL_QUIZ_2026[level];
   const quizzes = [];
   for (let d = 0; d < DAYS; d++) {
     const rng = rngFrom(`${level}:quiz:${d}`);
-    const quiz = buildProgressiveQuiz(d, vocabulary, bank, level, rng);
-    quizzes.push(skillBank.length ? { questions: [...quiz.questions, dailyExtraQuestion(d, vocabulary, bank, skillBank, rng, quiz.questions)] } : quiz);
+    const quiz = buildProgressiveQuiz(d, vocabulary, bank, level, bankQuestions);
+    quizzes.push(SKILL_QUIZ_2026[level].length ? { questions: [...quiz.questions, dailyExtraQuestion(d, vocabulary, bank, level, rng, quiz.questions, bankQuestions)] } : quiz);
   }
 
   // Reading & Listening: 365 progressive sets using only cumulative vocabulary.
@@ -972,16 +972,16 @@ const WRITTEN_SYLLABUS = { A1: A1_GRAMMAR, A2: A2_GRAMMAR, B1: B1_GRAMMAR, B2: B
 
 // Most syllabi are written with the answer first, so the options are reordered here.
 function writtenSyllabus(level) {
-  return WRITTEN_SYLLABUS[level]?.map((l, d) => ({
+  return WRITTEN_SYLLABUS[level].map((l, d) => ({
     ...l,
     questions: l.questions.map((q, n) => shuffleOptions(q, rngFrom(`${level}:grammar:${d}:${n}`))),
   }));
 }
 
-function buildLevelTest(level, vocabulary) {
-  const written = writtenSyllabus(level);
+function buildLevelTest(level, vocabulary, bankQuestions) {
   // C2 is the top level, so there is nothing for a test to move the learner up to.
-  if (!written || level === "C2") return null;
+  if (level === "C2") return null;
+  const written = writtenSyllabus(level);
   const rng = rngFrom(`${level}:level-test`);
   const used = new Set();
   const step = written.length / LEVEL_TEST_GRAMMAR;
@@ -996,14 +996,10 @@ function buildLevelTest(level, vocabulary) {
     throw new Error(`${level} level test: no free grammar question in stretch ${k}`);
   });
   const bank = [...new Map(vocabulary.flatMap((v) => v.words).map((w) => [w.word, w])).values()];
-  const pool = bank.map((w) => w.word);
   const words = [];
   for (const w of shuffle(rng, bank)) {
     if (words.length === LEVEL_TEST_WORDS) break;
-    const q =
-      words.length % 2 === 0
-        ? buildMeaningMcq(rng, w, bank)
-        : buildReverseMcq(rng, w, [w], bank, pool.filter((x) => x !== w.word));
+    const q = wordQuestion(bankQuestions, w, words.length % 2 === 0 ? "meaning" : "reverse", bank, level);
     if (used.has(q.question)) continue;
     used.add(q.question);
     words.push(q);
@@ -1043,6 +1039,8 @@ function main() {
   const vocabIndex = {};
   const courseLength = {};
   const levelTests = {};
+  // What the cards up to the current level say; an option may come from a lower one.
+  const taught = { translations: new Set(), explanations: new Set() };
   for (let i = 0; i < LEVELS.length; i++) {
     const level = LEVELS[i];
 
@@ -1070,8 +1068,18 @@ function main() {
 
     courseLength[level] = Math.ceil(mergedBank.length / 5);
 
-    const { vocabulary, lessons, quizzes, readings, listenings, speakings } = buildLevel(level, i);
-    const levelTest = buildLevelTest(level, vocabulary);
+    const questionsPath = join(QUESTIONS_DIR, `${level.toLowerCase()}.json`);
+    for (const w of mergedBank) {
+      taught.translations.add(w.translation);
+      taught.explanations.add(formatExplanation(enrichWord(w, level)));
+    }
+    const bankQuestions = openQuestionBank(JSON.parse(readFileSync(questionsPath, "utf8")), {
+      draft: DRAFT,
+      stillFits: (question) => stillFits(question, taught),
+    });
+    const { vocabulary, lessons, quizzes, readings, listenings, speakings } = buildLevel(level, i, bankQuestions);
+    const levelTest = buildLevelTest(level, vocabulary, bankQuestions);
+    if (DRAFT) writeFileSync(questionsPath, serializeQuestionBank(bankQuestions.contents()));
     if (levelTest) {
       validateQuestionSet(levelTest.questions, LEVEL_TEST_GRAMMAR + LEVEL_TEST_WORDS, `${level} level test`);
       levelTest.questions.forEach((q, n) => validateQuestion(q, `${level} level test q${n}`));

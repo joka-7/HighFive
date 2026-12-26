@@ -667,7 +667,9 @@ stepping back through screens.
   listening, speaking): it fails on any word the CEFR lists put above the level
   unless it is taught at or below the level, a question term ("plural",
   "speaker"), a name, or in the reading's glossary. `docs/CONTENT.md` lists the
-  rules.
+  rules. The same command fails on wordings missing from
+  `scripts/content/approved/`; `scripts/content-approval.test.mjs` and
+  `scripts/question-bank.test.mjs` cover the fingerprints and the fixed question list.
 - **E2E** (`e2e/*.spec.ts`) run against a production build via `vite preview`,
   driven by Playwright; CI installs Chromium with `--with-deps` since GitHub's
   runners need the system libraries Playwright doesn't bundle.

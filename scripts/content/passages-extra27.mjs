@@ -18,8 +18,8 @@ export const MORE_READINGS27 = {
   B2: [
     R(
       "The Neighbor Who Waved (השכן שנופף)",
-      "Every morning, an old man waved at me from his window as I walked to the bus stop. I never knew his name, but the small gesture made my mornings brighter. One day, the window stayed empty. I knocked on his door and found that he was ill and alone. Since then, I bring him soup every week, and we both look forward to it.",
-      "בכל בוקר איש זקן נופף אליי מהחלון בזמן שהלכתי לתחנת האוטובוס. מעולם לא ידעתי את שמו, אבל המחווה הקטנה האירה את הבקרים שלי. יום אחד החלון נשאר ריק. דפקתי על דלתו ומצאתי שהוא חולה ובודד. מאז אני מביא לו מרק כל שבוע, ושנינו מחכים לזה.",
+      "Every morning, an old man waved at me from his window as I walked to the bus stop. I never knew his name, but the small gesture made my mornings brighter. One day, the window stayed empty. I knocked on his door and found that he was ill and alone. Now I bring him soup every week, and we both look forward to it.",
+      "בכל בוקר איש זקן נופף אליי מהחלון בזמן שהלכתי לתחנת האוטובוס. מעולם לא ידעתי את שמו, אבל המחווה הקטנה האירה את הבקרים שלי. יום אחד החלון נשאר ריק. דפקתי על דלתו ומצאתי שהוא חולה ולבד. עכשיו אני מביא לו מרק כל שבוע, ושנינו מחכים לזה.",
       [["gesture", "noun", "תנועה שמראה רגש", "A smile is a kind gesture.", "מחווה"], ["alone", "adjective", "בלי אנשים אחרים", "She lives alone.", "לבד"]],
       [["What did the old man do every morning?", "מה האיש הזקן עשה כל בוקר?", ["Waved from his window", "Called him", "Sold bread", "Sang"], ["נופף מהחלון", "התקשר אליו", "מכר לחם", "שר"], "כתוב 'waved at me from his window'."], ["What does the writer bring now?", "מה הכותב מביא עכשיו?", ["Soup", "Flowers", "Books", "Bread"], ["מרק", "פרחים", "ספרים", "לחם"], "כתוב 'bring him soup every week'."]],
     ),
@@ -34,8 +34,8 @@ export const MORE_READINGS27 = {
       "The Marathon Runner (רץ המרתון)",
       "At sixty, Alon ran his first marathon. He had never been an athlete, but after a heart problem, his doctor told him to walk daily. Walking became jogging, and jogging became a goal. The race took him almost six hours, but when he crossed the finish line, his children were waiting with a banner that said, Dad, we are proud.",
       "בגיל שישים אלון רץ את המרתון הראשון שלו. הוא מעולם לא היה ספורטאי, אבל אחרי בעיית לב הרופא אמר לו ללכת כל יום. ההליכה הפכה לריצה קלה, והריצה הפכה למטרה. המרוץ לקח לו כמעט שש שעות, אבל כשחצה את קו הסיום ילדיו חיכו עם שלט שכתוב עליו: אבא, אנחנו גאים.",
-      [["goal", "noun", "מה שרוצים להשיג", "My goal is to win.", "מטרה"], ["banner", "noun", "שלט גדול מבד", "They held a banner.", "דגל"]],
-      [["How old was Alon?", "בן כמה היה אלון?", ["Sixty", "Twenty", "Forty", "Ten"], ["שישים", "עשרים", "ארבעים", "עשר"], "כתוב 'At sixty'."], ["Why did he start walking?", "למה הוא התחיל ללכת?", ["After a heart problem", "To lose a job", "For a bet", "For fun"], ["אחרי בעיית לב", "כדי לאבד עבודה", "בהימור", "בשביל הכיף"], "כתוב 'after a heart problem'."]],
+      [["goal", "noun", "מה שרוצים להשיג", "My goal is to win.", "מטרה"], ["banner", "noun", "שלט גדול מבד", "They held a banner.", "שלט"]],
+      [["How old was Alon?", "בן כמה היה אלון?", ["Sixty", "Twenty", "Forty", "Ten"], ["שישים", "עשרים", "ארבעים", "עשר"], "כתוב 'At sixty'."], ["Why did he start walking?", "למה הוא התחיל ללכת?", ["After a heart problem", "To lose a job", "For a bet", "For fun"], ["אחרי בעיית לב", "כדי לאבד עבודה", "בגלל התערבות", "בשביל הכיף"], "כתוב 'after a heart problem'."]],
     ),
     R(
       "A Coffee with a Stranger (קפה עם זר)",
@@ -45,8 +45,8 @@ export const MORE_READINGS27 = {
       [["What did the sign say?", "מה כתוב בשלט?", ["Sit with someone new", "Be quiet", "No phones", "Pay first"], ["שבו עם מישהו חדש", "היו בשקט", "בלי טלפונים", "שלמו קודם"], "כתוב 'Sit with someone new today'."], ["What did they talk about?", "על מה הם דיברו?", ["Books and travel", "Money", "Work", "Weather"], ["ספרים וטיולים", "כסף", "עבודה", "מזג אוויר"], "כתוב 'books and travel'."]],
     ),
     R(
-      "The Football Match in the Rain (משחק הכדורגל בגשם)",
-      "The match was supposed to be canceled because of the storm, but both teams decided to play. The field turned into mud, and nobody could run properly. Players slid, fell and laughed more than they played. The final score was seven to six, and everyone agreed that it was the most fun they had ever had on a field.",
+      "The Soccer Game in the Rain (משחק הכדורגל בגשם)",
+      "The game was supposed to be canceled because of the storm, but both teams decided to play. The field turned into mud, and nobody could run properly. Players slid, fell and laughed more than they played. The final score was seven to six, and everyone agreed that it was the most fun they had ever had on a field.",
       "המשחק היה אמור להתבטל בגלל הסערה, אבל שתי הקבוצות החליטו לשחק. המגרש הפך לבוץ, ואף אחד לא יכול היה לרוץ כראוי. שחקנים החליקו, נפלו וצחקו יותר ממה ששיחקו. התוצאה הסופית הייתה שבע שש, והכול הסכימו שזה היה הכי כיף שהיה להם אי פעם על מגרש.",
       [["mud", "noun", "אדמה רטובה", "My boots were full of mud.", "בוץ"], ["slide", "verb", "לזוז בקלות על משטח חלק", "He slid on the ice.", "להחליק"]],
       [["What happened to the field?", "מה קרה למגרש?", ["It became mud", "It froze", "It burned", "It flooded"], ["הוא הפך לבוץ", "הוא קפא", "הוא נשרף", "הוא הוצף"], "כתוב 'turned into mud'."], ["What was the score?", "מה הייתה התוצאה?", ["Seven to six", "Zero to zero", "One to two", "Ten to nine"], ["שבע שש", "אפס אפס", "אחד שניים", "עשר תשע"], "כתוב 'seven to six'."]],
@@ -54,14 +54,14 @@ export const MORE_READINGS27 = {
     R(
       "A Gift That Was Not Wanted (מתנה שלא רצו)",
       "On my birthday, my aunt gave me a very ugly sweater. I smiled, said thank you and put it at the bottom of the closet. Ten years later, she passed away, and I found it again. I wore it that evening and realized that she had knitted every stitch by hand. It is now my favorite piece of clothing.",
-      "ביום ההולדת שלי דודתי נתנה לי סוודר מכוער מאוד. חייכתי, אמרתי תודה והנחתי אותו בתחתית הארון. עשר שנים אחר כך היא הלכה לעולמה, ומצאתי אותו שוב. לבשתי אותו באותו ערב והבנתי שהיא סרגה כל תפר ביד. הוא כעת פריט הלבוש האהוב עליי.",
+      "ביום ההולדת שלי דודתי נתנה לי סוודר מכוער מאוד. חייכתי, אמרתי תודה והנחתי אותו בתחתית הארון. עשר שנים אחר כך היא הלכה לעולמה, ומצאתי אותו שוב. לבשתי אותו באותו ערב והבנתי שהיא סרגה כל עין ביד. הוא כעת פריט הלבוש האהוב עליי.",
       [["knit", "verb", "לעשות בגד בחוטים", "Grandma knits socks.", "לסרוג"], ["realize", "verb", "להבין פתאום", "I realized my mistake.", "להבין"]],
-      [["What was the gift?", "מהי המתנה?", ["An ugly sweater", "A book", "A watch", "A ring"], ["סוודר מכוער", "ספר", "שעון", "טבעת"], "כתוב 'ugly sweater'."], ["What did he realize?", "מה הוא הבין?", ["She had knitted it by hand", "It was expensive", "It was too small", "It was old"], ["היא סרגה אותו ביד", "הוא יקר", "הוא קטן מדי", "הוא ישן"], "כתוב 'knitted every stitch by hand'."]],
+      [["What was the gift?", "מה הייתה המתנה?", ["An ugly sweater", "A book", "A watch", "A ring"], ["סוודר מכוער", "ספר", "שעון", "טבעת"], "כתוב 'ugly sweater'."], ["What did he realize?", "מה הוא הבין?", ["She had knitted it by hand", "It was expensive", "It was too small", "It was old"], ["היא סרגה אותו ביד", "הוא יקר", "הוא קטן מדי", "הוא ישן"], "כתוב 'knitted every stitch by hand'."]],
     ),
     R(
       "The Joy of Cooking Together (שמחת הבישול המשותף)",
       "On Sundays, our family cooks one large meal together. My father chops vegetables, my sister makes the sauce, and I am in charge of the dessert. The kitchen is noisy and messy, but it is the best part of the week. We talk about everything, and we often discover that the food tastes better when many hands have touched it.",
-      "בימי ראשון המשפחה שלנו מבשלת ארוחה גדולה אחת יחד. אבא חותך ירקות, אחותי מכינה את הרוטב, ואני אחראי לקינוח. המטבח רועש ומבולגן, אבל זה החלק הטוב של השבוע. אנחנו מדברים על הכול, ולעיתים קרובות מגלים שהאוכל טעים יותר כשידיים רבות נגעו בו.",
+      "בימי ראשון המשפחה שלנו מבשלת ארוחה גדולה אחת יחד. אבא חותך ירקות, אחותי מכינה את הרוטב, ואני אחראי לקינוח. המטבח רועש ומבולגן, אבל זה החלק הטוב ביותר של השבוע. אנחנו מדברים על הכול, ולעיתים קרובות מגלים שהאוכל טעים יותר כשידיים רבות נגעו בו.",
       [["chop", "verb", "לחתוך לחתיכות קטנות", "Chop the onions.", "לקצוץ"], ["messy", "adjective", "לא מסודר", "My room is messy.", "מבולגן"]],
       [["Who makes the sauce?", "מי מכין את הרוטב?", ["His sister", "His father", "His mother", "He does"], ["אחותו", "אבא שלו", "אמא שלו", "הוא"], "כתוב 'my sister makes the sauce'."], ["When does the family cook?", "מתי המשפחה מבשלת?", ["On Sundays", "On Mondays", "Every day", "Never"], ["בימי ראשון", "בימי שני", "כל יום", "אף פעם"], "כתוב 'On Sundays'."]],
     ),
@@ -69,8 +69,8 @@ export const MORE_READINGS27 = {
       "Why We Love Underdogs (למה אנחנו אוהבים את החלשים)",
       "People enjoy cheering for the team that is expected to lose. Psychologists say that this happens because we see ourselves in the weaker side. When an underdog wins, it feels like a victory for everyone who has been told that something is impossible. That is why such stories are told again and again, in films, books and sports.",
       "אנשים נהנים לעודד את הקבוצה שצפויה להפסיד. פסיכולוגים אומרים שזה קורה כי אנחנו רואים את עצמנו בצד החלש יותר. כשהחלש מנצח, זה מרגיש כמו ניצחון לכל מי שנאמר לו שמשהו בלתי אפשרי. לכן סיפורים כאלה מסופרים שוב ושוב, בסרטים, בספרים ובספורט.",
-      [["cheer", "verb", "לצעוק כדי לתמוך", "The crowd cheered the team.", "לעודד"], ["victory", "noun", "ניצחון", "It was a great victory.", "ניצחון"]],
-      [["Who do people cheer for?", "למי אנשים מעודדים?", ["The weaker team", "The richest team", "The oldest team", "The loudest team"], ["הקבוצה החלשה", "העשירה", "הוותיקה", "הרועשת"], "כתוב 'expected to lose'."], ["Why do we like underdogs?", "למה אנחנו אוהבים חלשים?", ["We see ourselves in them", "They are rich", "They are funny", "They are tall"], ["אנחנו רואים בהם את עצמנו", "הם עשירים", "הם מצחיקים", "הם גבוהים"], "כתוב 'we see ourselves in the weaker side'."]],
+      [["cheer", "verb", "לצעוק כדי לתמוך", "The crowd cheered the team.", "לעודד"], ["victory", "noun", "הצלחה בתחרות או במאבק", "It was a great victory.", "ניצחון"]],
+      [["Who do people cheer for?", "את מי אנשים מעודדים?", ["The weaker team", "The richest team", "The oldest team", "The loudest team"], ["הקבוצה החלשה", "הקבוצה העשירה ביותר", "הקבוצה הוותיקה ביותר", "הקבוצה הרועשת ביותר"], "כתוב 'expected to lose'."], ["Why do we like underdogs?", "למה אנחנו אוהבים חלשים?", ["We see ourselves in them", "They are rich", "They are funny", "They are tall"], ["אנחנו רואים בהם את עצמנו", "הם עשירים", "הם מצחיקים", "הם גבוהים"], "כתוב 'we see ourselves in the weaker side'."]],
     ),
     R(
       "The Surprise at the Market (ההפתעה בשוק)",
@@ -82,16 +82,16 @@ export const MORE_READINGS27 = {
     R(
       "A Chess Game in the Park (משחק שח בפארק)",
       "Every afternoon, two old friends meet at the same bench in the park to play chess. They have been playing for thirty years, and each knows the other's tricks. They rarely speak, but they say everything with the moves. When one of them was ill last winter, the other sat at the empty bench and waited until he returned.",
-      "בכל אחר צהריים שני חברים ותיקים נפגשים באותו ספסל בפארק לשחק שח. הם משחקים שלושים שנה, וכל אחד מכיר את התעלולים של השני. הם מדברים לעיתים רחוקות, אבל אומרים הכול דרך המהלכים. כשאחד מהם חלה בחורף האחרון, השני ישב ליד הספסל הריק וחיכה עד שחזר.",
-      [["bench", "noun", "מושב ארוך בחוץ", "We sat on a bench.", "ספסל"], ["trick", "noun", "דרך חכמה להצליח", "He knows a clever trick.", "תעלול"]],
-      [["How long have they played?", "כמה זמן הם משחקים?", ["Thirty years", "Three days", "One year", "Ten minutes"], ["שלושים שנה", "שלושה ימים", "שנה", "עשר דקות"], "כתוב 'thirty years'."], ["What did one do when the other was ill?", "מה אחד עשה כשהשני חלה?", ["Waited at the bench", "Went home", "Played alone", "Called"], ["חיכה בספסל", "הלך הביתה", "שיחק לבד", "התקשר"], "כתוב 'sat at the empty bench and waited'."]],
+      "בכל אחר צהריים שני חברים ותיקים נפגשים באותו ספסל בפארק לשחק שח. הם משחקים שלושים שנה, וכל אחד מכיר את הטריקים של השני. הם מדברים לעיתים רחוקות, אבל אומרים הכול דרך המהלכים. כשאחד מהם חלה בחורף האחרון, השני ישב ליד הספסל הריק וחיכה עד שחזר.",
+      [["bench", "noun", "מושב ארוך בחוץ", "We sat on a bench.", "ספסל"], ["trick", "noun", "דרך חכמה להצליח", "He knows a clever trick.", "טריק"]],
+      [["How long have they played?", "כמה זמן הם משחקים?", ["Thirty years", "Three days", "One year", "Ten minutes"], ["שלושים שנה", "שלושה ימים", "שנה", "עשר דקות"], "כתוב 'thirty years'."], ["What did one do when the other was ill?", "מה אחד עשה כשהשני חלה?", ["Waited at the bench", "Went home", "Played alone", "Called"], ["חיכה ליד הספסל", "הלך הביתה", "שיחק לבד", "התקשר"], "כתוב 'sat at the empty bench and waited'."]],
     ),
     R(
       "The Wedding That Went Wrong (החתונה שהשתבשה)",
       "The groom lost the rings, the cake arrived in pieces and it began to rain just before the ceremony. Guests ran inside, laughing, with wet hair and muddy shoes. The bride, who had planned everything for a year, simply smiled and said that now everyone would have a story to tell. Years later, they still call it the best wedding they ever attended.",
-      "החתן איבד את הטבעות, העוגה הגיעה בחתיכות והתחיל לרדת גשם ממש לפני הטקס. האורחים רצו פנימה, צוחקים, עם שיער רטוב ונעליים מלאות בוץ. הכלה, שתכננה הכול שנה, פשוט חייכה ואמרה שעכשיו לכולם יהיה סיפור לספר. שנים אחר כך עדיין קוראים לזו החתונה הטובה ביותר שבה השתתפו.",
+      "החתן איבד את הטבעות, העוגה הגיעה בחתיכות והתחיל לרדת גשם ממש לפני הטקס. האורחים רצו פנימה, צוחקים, עם שיער רטוב ונעליים מלאות בוץ. הכלה, שתכננה הכול שנה, פשוט חייכה ואמרה שעכשיו לכולם יהיה סיפור לספר. שנים אחר כך הם עדיין קוראים לה החתונה הטובה ביותר שבה השתתפו.",
       [["groom", "noun", "החתן בחתונה", "The groom wore a black suit.", "חתן"], ["ceremony", "noun", "אירוע רשמי", "The ceremony was short.", "טקס"]],
-      [["What went wrong?", "מה השתבש?", ["Rings lost, cake broken, rain", "Nothing", "The music", "The food"], ["הטבעות אבדו, העוגה נשברה, גשם", "שום דבר", "המוזיקה", "האוכל"], "כתוב 'lost the rings... rain'."], ["How did the bride react?", "איך הכלה הגיבה?", ["She smiled", "She cried", "She left", "She shouted"], ["היא חייכה", "היא בכתה", "היא עזבה", "היא צעקה"], "כתוב 'simply smiled'."]],
+      [["What went wrong?", "מה השתבש?", ["Rings lost, cake broken, rain", "Nothing", "The music", "The flowers"], ["הטבעות אבדו, העוגה נשברה, גשם", "שום דבר", "המוזיקה", "הפרחים"], "כתוב 'lost the rings... rain'."], ["How did the bride react?", "איך הכלה הגיבה?", ["She smiled", "She cried", "She left", "She shouted"], ["היא חייכה", "היא בכתה", "היא עזבה", "היא צעקה"], "כתוב 'simply smiled'."]],
     ),
     R(
       "Learning to Ride a Bike at Forty (לומדים לרכוב על אופניים בגיל ארבעים)",
@@ -110,7 +110,7 @@ export const MORE_READINGS27 = {
     R(
       "The Boy and the Stray Dog (הילד והכלב הנודד)",
       "A thin stray dog began to follow a boy to school every day. The boy shared his sandwich, and soon the dog waited at the gate until the end of class. His parents were worried about the cost, but after seeing how happy he was, they agreed to adopt it. The dog now sleeps at the foot of the boy's bed.",
-      "כלב משוטט ורזה התחיל ללוות ילד לבית הספר כל יום. הילד חלק את הכריך שלו, ובקרוב הכלב חיכה בשער עד סוף השיעורים. הוריו דאגו מהעלות, אבל אחרי שראו כמה הוא שמח הסכימו לאמץ אותו. הכלב ישן עכשיו למרגלות מיטת הילד.",
+      "כלב משוטט ורזה התחיל ללוות ילד לבית הספר כל יום. הילד חלק את הכריך שלו, ועד מהרה הכלב חיכה בשער עד סוף השיעורים. הוריו דאגו מהעלות, אבל אחרי שראו כמה הוא שמח הסכימו לאמץ אותו. הכלב ישן עכשיו למרגלות מיטת הילד.",
       [["stray", "adjective", "בלי בעלים", "A stray cat sat outside.", "משוטט"], ["adopt", "verb", "לקחת לבית", "They adopted a puppy.", "לאמץ"]],
       [["What did the boy share?", "מה הילד חלק?", ["His sandwich", "His toy", "His book", "His bed"], ["את הכריך שלו", "את הצעצוע שלו", "את הספר שלו", "את המיטה שלו"], "כתוב 'shared his sandwich'."], ["Why were the parents worried?", "למה ההורים דאגו?", ["The cost", "The noise", "The size", "The color"], ["העלות", "הרעש", "הגודל", "הצבע"], "כתוב 'worried about the cost'."]],
     ),
@@ -130,7 +130,7 @@ export const MORE_READINGS27 = {
     ),
     R(
       "A Lighthouse Keeper's Story (סיפורו של שומר המגדלור)",
-      "For forty years, Mr. Aron lived alone in a lighthouse on a rocky coast. Every night, he lit the lamp, and every morning, he wrote the weather in a notebook. Ships passed without knowing his name, but they trusted his light. When machines replaced him, he said that he did not mind, because he had never wanted to be famous, only useful.",
+      "For forty years, Mr. Aron lived alone in a lighthouse on a rocky coast. Every night, he lit the lamp, and every morning, he recorded the weather in a notebook. Ships passed without knowing his name, but they trusted his light. When machines replaced him, he said that he did not mind, because he had never wanted to be famous, only useful.",
       "במשך ארבעים שנה מר ארון חי לבד במגדלור על חוף סלעי. כל לילה הדליק את המנורה, וכל בוקר רשם את מזג האוויר במחברת. ספינות עברו בלי לדעת את שמו, אבל סמכו על האור שלו. כשמכונות החליפו אותו הוא אמר שלא אכפת לו, כי מעולם לא רצה להיות מפורסם, רק מועיל.",
       [["lighthouse", "noun", "מגדל עם אור לספינות", "The lighthouse stands by the sea.", "מגדלור"], ["rocky", "adjective", "מלא באבנים", "A rocky road.", "סלעי"]],
       [["How long did he work there?", "כמה זמן הוא עבד שם?", ["Forty years", "Four years", "One year", "Ten days"], ["ארבעים שנה", "ארבע שנים", "שנה", "עשרה ימים"], "כתוב 'forty years'."], ["What did he want to be?", "מה הוא רצה להיות?", ["Useful", "Famous", "Rich", "Strong"], ["מועיל", "מפורסם", "עשיר", "חזק"], "כתוב 'only useful'."]],
@@ -144,9 +144,9 @@ export const MORE_READINGS27 = {
     ),
     R(
       "The Street Artist (אמן הרחוב)",
-      "Every weekend, a young man draws enormous pictures on the pavement with chalk. Passers-by stop to watch, and children try to step inside the drawings. By evening, the rain or the feet of the crowd erase everything. The artist is not sad. He says that he prefers art that lives for a day and is enjoyed by everyone.",
-      "בכל סוף שבוע צעיר מצייר תמונות עצומות על המדרכה בעזרת גיר. עוברים ושבים עוצרים לצפות, וילדים מנסים לדרוך בתוך הציורים. עד הערב הגשם או רגלי ההמון מוחקים הכול. האמן לא עצוב. הוא אומר שהוא מעדיף אמנות שחיה יום אחד ונהנים ממנה כולם.",
-      [["pavement", "noun", "הדרך שהולכים עליה ליד הכביש", "He walked on the pavement.", "מדרכה"], ["erase", "verb", "למחוק", "Erase the board.", "למחוק"]],
+      "Every weekend, a young man draws enormous pictures on the sidewalk with chalk. Passersby stop to watch, and children try to step inside the drawings. By evening, the rain or the feet of the crowd erase everything. The artist is not sad. He says that he prefers art that lives for a day and is enjoyed by everyone.",
+      "בכל סוף שבוע צעיר מצייר תמונות עצומות על המדרכה בעזרת גיר. עוברים ושבים עוצרים לצפות, וילדים מנסים לדרוך בתוך הציורים. עד הערב הגשם או רגלי ההמון מוחקים הכול. האמן לא עצוב. הוא אומר שהוא מעדיף אמנות שחיה יום אחד ושכולם נהנים ממנה.",
+      [["sidewalk", "noun", "הדרך שהולכים עליה ליד הכביש", "He walked on the sidewalk.", "מדרכה"], ["erase", "verb", "להסיר משהו שכתוב או מצויר", "Erase the board.", "למחוק"]],
       [["What does he draw with?", "במה הוא מצייר?", ["Chalk", "Paint", "Pencil", "Pen"], ["גיר", "צבע", "עיפרון", "עט"], "כתוב 'with chalk'."], ["Why is he not sad?", "למה הוא לא עצוב?", ["He prefers art that lives a day", "He sold it", "He is rich", "He is tired"], ["הוא מעדיף אמנות שחיה יום", "הוא מכר אותה", "הוא עשיר", "הוא עייף"], "כתוב 'lives for a day'."]],
     ),
     R(
@@ -184,7 +184,7 @@ export const MORE_LISTENINGS27 = {
   B2: [
     L(
       "Welcome, everyone, to the first meeting of our neighborhood cooking club. Each month, one member will choose a dish and teach the others. We begin with a simple soup, because everybody can make one. Please bring a pot, a spoon and an apron. We will eat together at the end.",
-      "ברוכים הבאים, כולם, לפגישה הראשונה של מועדון הבישול של השכונה. בכל חודש חבר אחד יבחר מנה וילמד את האחרים. נתחיל במרק פשוט, כי כולם יכולים להכין אחד. אנא הביאו סיר, כף וסינר. נאכל יחד בסוף.",
+      "ברוכים הבאים לכולם לפגישה הראשונה של מועדון הבישול של השכונה. בכל חודש חבר אחד יבחר מנה וילמד את האחרים. נתחיל במרק פשוט, כי כולם יכולים להכין מרק כזה. אנא הביאו סיר, כף וסינר. נאכל יחד בסוף.",
       [["What will they cook first?", "מה הם יבשלו קודם?", ["A simple soup", "A cake", "A salad", "Bread"], ["מרק פשוט", "עוגה", "סלט", "לחם"], "נאמר 'a simple soup'."], ["What should members bring?", "מה החברים צריכים להביא?", ["A pot, a spoon and an apron", "A cake", "Wine", "A chair"], ["סיר, כף וסינר", "עוגה", "יין", "כיסא"], "נאמר 'a pot, a spoon and an apron'."]],
     ),
     L(
@@ -193,18 +193,18 @@ export const MORE_LISTENINGS27 = {
       [["What did the neighbor bring?", "מה השכנה הביאה?", ["A plate of food", "A letter", "Flowers", "Money"], ["צלחת אוכל", "מכתב", "פרחים", "כסף"], "נאמר 'a plate of food'."], ["What happened later?", "מה קרה מאוחר יותר?", ["He helped someone else", "He moved", "He got angry", "He forgot"], ["הוא עזר למישהו אחר", "הוא עבר דירה", "הוא כעס", "הוא שכח"], "נאמר 'help someone else'."]],
     ),
     L(
-      "This weekend, the city is organizing a free sports day for families. There will be races for children, a football game for teenagers and a slow walk for people over sixty. Prizes will be given for fun, not just for winning. Please bring a hat and plenty of water.",
+      "This weekend, the city is organizing a free sports day for families. There will be races for children, a soccer game for teenagers and a slow walk for people over sixty. Prizes will be given for fun, not just for winning. Please bring a hat and plenty of water.",
       "בסוף השבוע הזה העיר מארגנת יום ספורט חינם למשפחות. יהיו מרוצים לילדים, משחק כדורגל לבני נוער והליכה איטית לבני יותר משישים. פרסים יינתנו בשביל הכיף, לא רק על ניצחון. אנא הביאו כובע והרבה מים.",
       [["Who is the walk for?", "למי ההליכה?", ["People over sixty", "Children", "Teenagers", "Everyone"], ["מעל גיל שישים", "ילדים", "בני נוער", "כולם"], "נאמר 'for people over sixty'."], ["What are prizes for?", "על מה הפרסים?", ["Fun, not only winning", "Only winning", "Only speed", "Only age"], ["הכיף, לא רק ניצחון", "רק ניצחון", "רק מהירות", "רק גיל"], "נאמר 'for fun, not just for winning'."]],
     ),
     L(
       "I have a confession: I do not like birthdays. Every year, people expect me to be happy, and I feel pressure to enjoy it. This year, I decided to do something different. I spent the day alone in the mountains, with a book and a sandwich. It was the best birthday of my life.",
-      "יש לי הודאה: אני לא אוהב ימי הולדת. כל שנה אנשים מצפים ממני להיות שמח, ואני מרגיש לחץ ליהנות. השנה החלטתי לעשות משהו אחר. בילתי את היום לבד בהרים, עם ספר וכריך. זה היה יום ההולדת הטוב בחיי.",
+      "יש לי הודאה: אני לא אוהב ימי הולדת. כל שנה אנשים מצפים ממני להיות שמח, ואני מרגיש לחץ ליהנות. השנה החלטתי לעשות משהו אחר. ביליתי את היום לבד בהרים, עם ספר וכריך. זה היה יום ההולדת הטוב בחיי.",
       [["Why does he dislike birthdays?", "למה הוא לא אוהב ימי הולדת?", ["People expect him to be happy", "He is old", "He is poor", "He is busy"], ["אנשים מצפים שיהיה שמח", "הוא זקן", "הוא עני", "הוא עסוק"], "נאמר 'expect me to be happy'."], ["Where did he spend the day?", "איפה הוא בילה את היום?", ["In the mountains", "At home", "At work", "At a party"], ["בהרים", "בבית", "בעבודה", "במסיבה"], "נאמר 'in the mountains'."]],
     ),
     L(
       "Today's recipe is a simple apple cake that requires only five ingredients. First, mix the eggs and sugar until pale. Then add flour and the sliced apples. Bake for forty minutes at a medium temperature. The kitchen will smell wonderful, and you will not need any special skills.",
-      "המתכון של היום הוא עוגת תפוחים פשוטה שדורשת רק חמישה מרכיבים. קודם ערבבו את הביצים והסוכר עד שהן בהירות. אחר כך הוסיפו קמח ותפוחים פרוסים. אפו ארבעים דקות בטמפרטורה בינונית. המטבח יריח נפלא, ולא תצטרכו כישורים מיוחדים.",
+      "המתכון של היום הוא עוגת תפוחים פשוטה שדורשת רק חמישה מרכיבים. קודם ערבבו את הביצים והסוכר עד שהתערובת בהירה. אחר כך הוסיפו קמח ותפוחים פרוסים. אפו ארבעים דקות בטמפרטורה בינונית. המטבח יריח נפלא, ולא תצטרכו כישורים מיוחדים.",
       [["How many ingredients does the cake need?", "כמה מרכיבים העוגה דורשת?", ["Five", "Ten", "Two", "Twenty"], ["חמישה", "עשרה", "שניים", "עשרים"], "נאמר 'only five ingredients'."], ["How long should it bake?", "כמה זמן לאפות?", ["Forty minutes", "Ten minutes", "Two hours", "One hour"], ["ארבעים דקות", "עשר דקות", "שעתיים", "שעה"], "נאמר 'forty minutes'."]],
     ),
     L(
@@ -215,7 +215,7 @@ export const MORE_LISTENINGS27 = {
     L(
       "As a child, I was the slowest runner in my class. I used to finish last in every race, and the other children laughed. My father said that it did not matter, as long as I finished. Today, I run long races, and I still finish near the end, but I always smile at the finish line.",
       "כילד הייתי הרץ האיטי ביותר בכיתה. נהגתי לסיים אחרון בכל מרוץ, והילדים האחרים צחקו. אבא שלי אמר שלא משנה, כל עוד אני מסיים. היום אני רץ מרוצים ארוכים, ועדיין מסיים קרוב לסוף, אבל תמיד מחייך בקו הסיום.",
-      [["How did he finish races as a child?", "איך הוא סיים מרוצים כילד?", ["Last", "First", "Second", "He never ran"], ["אחרון", "ראשון", "שני", "הוא לא רץ"], "נאמר 'finish last'."], ["What did his father say?", "מה אביו אמר?", ["It does not matter if you finish", "Run faster", "Stop running", "Eat more"], ["לא משנה כל עוד מסיימים", "רוץ מהר יותר", "הפסק לרוץ", "אכול יותר"], "נאמר 'as long as I finished'."]],
+      [["How did he finish races as a child?", "איך הוא סיים מרוצים כילד?", ["Last", "First", "Second", "He never ran"], ["אחרון", "ראשון", "שני", "הוא לא רץ"], "נאמר 'finish last'."], ["What did his father say?", "מה אביו אמר?", ["It does not matter as long as you finish", "Run faster", "Stop running", "Eat more"], ["לא משנה כל עוד מסיימים", "רוץ מהר יותר", "הפסק לרוץ", "אכול יותר"], "נאמר 'as long as I finished'."]],
     ),
     L(
       "Our bakery is celebrating its fiftieth birthday this Saturday. Everyone is invited to taste the original recipe that my grandfather used in the first year. The first twenty customers will receive a small loaf for free, and children can decorate their own cookies at the back of the shop.",
@@ -248,7 +248,7 @@ export const MORE_LISTENINGS27 = {
       [["What should you not look at?", "במה לא להסתכל?", ["Your phone", "Their eyes", "The room", "The clock"], ["בטלפון", "בעיניים שלהם", "בחדר", "בשעון"], "נאמר 'do not look at your phone'."], ["What if you forget a name?", "מה אם שכחתם שם?", ["Ask again", "Guess", "Leave", "Stay silent"], ["לשאול שוב", "לנחש", "לעזוב", "לשתוק"], "נאמר 'simply ask again'."]],
     ),
     L(
-      "The football club is looking for volunteers to help the youth team. You do not need to be an expert. We need people who can carry equipment, bring water or simply cheer from the side. The children play every Saturday morning, and they always say that having parents there makes them braver.",
+      "The soccer club is looking for volunteers to help the youth team. You do not need to be an expert. We need people who can carry equipment, bring water or simply cheer from the side. The children play every Saturday morning, and they always say that having parents there makes them braver.",
       "מועדון הכדורגל מחפש מתנדבים שיעזרו לקבוצת הנוער. אין צורך להיות מומחים. אנחנו צריכים אנשים שיכולים לשאת ציוד, להביא מים או פשוט לעודד מהצד. הילדים משחקים כל שבת בבוקר, והם תמיד אומרים שנוכחות הורים גורמת להם להיות אמיצים יותר.",
       [["When do the children play?", "מתי הילדים משחקים?", ["Saturday morning", "Monday night", "Sunday noon", "Every day"], ["שבת בבוקר", "ליל שני", "ראשון בצהריים", "כל יום"], "נאמר 'every Saturday morning'."], ["What does having parents there do?", "מה נוכחות הורים עושה?", ["Makes the children braver", "Makes noise", "Costs money", "Slows the game"], ["הופכת את הילדים לאמיצים יותר", "יוצרת רעש", "עולה כסף", "מאטה את המשחק"], "נאמר 'makes them braver'."]],
     ),
@@ -270,16 +270,16 @@ export const MORE_LISTENINGS27 = {
     L(
       "My mother taught me that the best gift is time. She never gave expensive presents, but every Friday she took me for a walk and let me talk for as long as I liked. Today, I cannot remember a single present from my childhood, but I remember every one of those walks.",
       "אמא שלי לימדה אותי שהמתנה הטובה ביותר היא זמן. היא מעולם לא נתנה מתנות יקרות, אבל בכל יום שישי לקחה אותי להליכה ונתנה לי לדבר כל עוד רציתי. היום אני לא זוכר מתנה אחת מילדותי, אבל אני זוכר כל אחת מההליכות האלה.",
-      [["What is the best gift, she said?", "מהי המתנה הטובה ביותר לדבריה?", ["Time", "Money", "Toys", "Books"], ["זמן", "כסף", "צעצועים", "ספרים"], "נאמר 'the best gift is time'."], ["What did they do every Friday?", "מה הם עשו כל יום שישי?", ["Went for a walk", "Went shopping", "Cooked", "Watched television"], ["הלכו לטייל", "הלכו לקניות", "בישלו", "צפו בטלוויזיה"], "נאמר 'took me for a walk'."]],
+      [["What did she say is the best gift?", "מהי המתנה הטובה ביותר לדבריה?", ["Time", "Money", "Toys", "Books"], ["זמן", "כסף", "צעצועים", "ספרים"], "נאמר 'the best gift is time'."], ["What did they do every Friday?", "מה הם עשו כל יום שישי?", ["Went for a walk", "Went shopping", "Cooked", "Watched television"], ["הלכו לטייל", "הלכו לקניות", "בישלו", "צפו בטלוויזיה"], "נאמר 'took me for a walk'."]],
     ),
     L(
       "This is a reminder to all residents: from next month, trash will be collected on Tuesday and Friday, not on Monday. Please put your bins outside before seven in the morning. Bins with broken lids will not be collected, so check them carefully. Thank you for helping to keep our street clean.",
-      "זו תזכורת לכל התושבים: מהחודש הבא הזבל ייאסף בימי שלישי ושישי ולא ביום שני. אנא הוציאו את הפחים לפני שבע בבוקר. פחים עם מכסים שבורים לא ייאספו, אז בדקו אותם בקפידה. תודה על שמירה על ניקיון הרחוב שלנו.",
+      "זו תזכורת לכל התושבים: מהחודש הבא הזבל ייאסף בימי שלישי ושישי ולא ביום שני. אנא הוציאו את הפחים לפני שבע בבוקר. פחים עם מכסים שבורים לא ייאספו, אז בדקו אותם בקפידה. תודה שאתם עוזרים לשמור על ניקיון הרחוב שלנו.",
       [["When will trash be collected?", "מתי הזבל ייאסף?", ["Tuesday and Friday", "Monday", "Sunday", "Every day"], ["שלישי ושישי", "שני", "ראשון", "כל יום"], "נאמר 'Tuesday and Friday'."], ["Which bins will not be collected?", "אילו פחים לא ייאספו?", ["With broken lids", "Full ones", "Blue ones", "Heavy ones"], ["עם מכסים שבורים", "מלאים", "כחולים", "כבדים"], "נאמר 'broken lids will not be collected'."]],
     ),
     L(
       "I have never been good at drawing, but last year, I joined an evening art class for adults. At first, my pictures looked like those of a five-year-old. The teacher said that the point was not to draw well, but to look carefully. I now notice details that I never saw before.",
-      "אף פעם לא הייתי טוב בציור, אבל בשנה שעברה הצטרפתי לשיעור אמנות ערב למבוגרים. בהתחלה התמונות שלי נראו כמו של ילד בן חמש. המורה אמר שהנקודה היא לא לצייר יפה אלא להסתכל בקפידה. עכשיו אני שם לב לפרטים שמעולם לא ראיתי.",
+      "אף פעם לא הייתי טוב בציור, אבל בשנה שעברה הצטרפתי לשיעור ערב באמנות למבוגרים. בהתחלה התמונות שלי נראו כמו של ילד בן חמש. המורה אמר שהנקודה היא לא לצייר יפה אלא להסתכל בקפידה. עכשיו אני שם לב לפרטים שמעולם לא ראיתי.",
       [["What class did he join?", "לאיזה שיעור הוא הצטרף?", ["An art class", "A cooking class", "A music class", "A dance class"], ["שיעור אמנות", "שיעור בישול", "שיעור מוזיקה", "שיעור ריקוד"], "נאמר 'art class for adults'."], ["What did the teacher say?", "מה המורה אמר?", ["Look carefully", "Draw fast", "Use color", "Do not stop"], ["להסתכל בקפידה", "לצייר מהר", "להשתמש בצבע", "לא להפסיק"], "נאמר 'to look carefully'."]],
     ),
     L(
@@ -288,13 +288,13 @@ export const MORE_LISTENINGS27 = {
       [["Who knows neighbors by name?", "מי מכיר שכנים בשמם?", ["People in small villages", "City people", "Children", "Tourists"], ["אנשים בכפרים קטנים", "אנשי העיר", "ילדים", "תיירים"], "נאמר 'small villages... by name'."], ["What do some cities organize?", "מה כמה ערים מארגנות?", ["Street parties", "Races", "Exams", "Markets"], ["מסיבות רחוב", "מרוצים", "מבחנים", "שווקים"], "נאמר 'street parties'."]],
     ),
     L(
-      "Last night, our power failed, so we decided to play board games by candlelight. My brother won every game, and my sister accused him of cheating. We argued, we laughed, and at midnight, we realized that we had not touched our phones for five hours. It was the best evening in months.",
-      "אמש החשמל נפל, אז החלטנו לשחק משחקי קופסה לאור נרות. אחי ניצח בכל משחק, ואחותי האשימה אותו בהונאה. התווכחנו, צחקנו, ובחצות הבנו שלא נגענו בטלפונים חמש שעות. זה היה הערב הטוב ביותר בחודשים.",
-      [["What did they play?", "במה הם שיחקו?", ["Board games", "Football", "Cards only", "Video games"], ["משחקי קופסה", "כדורגל", "קלפים בלבד", "משחקי וידאו"], "נאמר 'board games'."], ["How long did they not touch phones?", "כמה זמן לא נגעו בטלפונים?", ["Five hours", "One hour", "A day", "Ten minutes"], ["חמש שעות", "שעה", "יום", "עשר דקות"], "נאמר 'five hours'."]],
+      "Last night, the power went out, so we decided to play board games by candlelight. My brother won every game, and my sister accused him of cheating. We argued, we laughed, and at midnight, we realized that we had not touched our phones for five hours. It was the best evening in months.",
+      "אמש החשמל נפל, אז החלטנו לשחק משחקי קופסה לאור נרות. אחי ניצח בכל משחק, ואחותי האשימה אותו ברמאות. התווכחנו, צחקנו, ובחצות הבנו שלא נגענו בטלפונים חמש שעות. זה היה הערב הטוב ביותר מזה חודשים.",
+      [["What did they play?", "במה הם שיחקו?", ["Board games", "Soccer", "Cards only", "Video games"], ["משחקי קופסה", "כדורגל", "קלפים בלבד", "משחקי וידאו"], "נאמר 'board games'."], ["How long did they not touch phones?", "כמה זמן לא נגעו בטלפונים?", ["Five hours", "One hour", "A day", "Ten minutes"], ["חמש שעות", "שעה", "יום", "עשר דקות"], "נאמר 'five hours'."]],
     ),
     L(
-      "When you are learning to play an instrument, practice a little every day rather than a lot once a week. The brain learns by repetition, and short daily sessions are far more effective. Even ten minutes help. After a month, you will be surprised how your fingers know where to go.",
-      "כשלומדים לנגן בכלי, התאמנו קצת כל יום ולא הרבה פעם בשבוע. המוח לומד בחזרה, ושיעורים קצרים יומיים יעילים הרבה יותר. אפילו עשר דקות עוזרות. אחרי חודש תופתעו איך האצבעות שלכם יודעות לאן ללכת.",
+      "When you are learning to play an instrument, practice a little every day rather than a lot once a week. The brain learns by repetition, and short daily sessions are far more effective. Even ten minutes help. After a month, you will be surprised at how your fingers know where to go.",
+      "כשלומדים לנגן בכלי, התאמנו קצת כל יום ולא הרבה פעם בשבוע. המוח לומד באמצעות חזרה, ואימונים יומיים קצרים יעילים הרבה יותר. אפילו עשר דקות עוזרות. אחרי חודש תופתעו איך האצבעות שלכם יודעות לאן ללכת.",
       [["How should you practice?", "איך כדאי להתאמן?", ["A little every day", "A lot once a week", "Only on weekends", "Never"], ["קצת כל יום", "הרבה פעם בשבוע", "רק בסופי שבוע", "אף פעם"], "נאמר 'a little every day'."], ["How much time already helps?", "כמה זמן כבר עוזר?", ["Ten minutes", "Ten hours", "One second", "One day"], ["עשר דקות", "עשר שעות", "שנייה", "יום"], "נאמר 'Even ten minutes help'."]],
     ),
     L(
@@ -309,7 +309,7 @@ export const MORE_LISTENINGS27 = {
     ),
     L(
       "I once spent a whole summer in a village without electricity. At first, I missed the television and the internet, but slowly I began to enjoy the evenings. We sat outside, watched the stars and listened to the old people telling stories. I returned home feeling lighter than when I left.",
-      "פעם בילתי קיץ שלם בכפר בלי חשמל. בהתחלה התגעגעתי לטלוויזיה ולאינטרנט, אבל לאט לאט התחלתי ליהנות מהערבים. ישבנו בחוץ, התבוננו בכוכבים והקשבנו לזקנים מספרים סיפורים. חזרתי הביתה מרגיש קל יותר מכפי שיצאתי.",
+      "פעם ביליתי קיץ שלם בכפר בלי חשמל. בהתחלה התגעגעתי לטלוויזיה ולאינטרנט, אבל לאט לאט התחלתי ליהנות מהערבים. ישבנו בחוץ, התבוננו בכוכבים והקשבנו לזקנים מספרים סיפורים. חזרתי הביתה מרגיש קל יותר מכפי שיצאתי.",
       [["What did the village lack?", "מה היה חסר בכפר?", ["Electricity", "Water", "Food", "People"], ["חשמל", "מים", "אוכל", "אנשים"], "נאמר 'without electricity'."], ["What did they do in the evenings?", "מה הם עשו בערבים?", ["Watched stars and listened to stories", "Watched television", "Worked", "Slept"], ["הסתכלו בכוכבים והקשיבו לסיפורים", "צפו בטלוויזיה", "עבדו", "ישנו"], "נאמר 'watched the stars and listened'."]],
     ),
   ],

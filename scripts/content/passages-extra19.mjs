@@ -17,8 +17,8 @@ export const MORE_READINGS19 = {
   B1: [
     R(
       "Sleeping Better (לישון טוב יותר)",
-      "For years I slept badly and blamed my job. Then a doctor asked me a simple question: what do you do in the hour before bed? I watched videos on my phone in the dark. After I changed to reading a paper book with a small lamp, I fell asleep faster. It was a small change, but it gave me back my nights.",
-      "במשך שנים ישנתי גרוע והאשמתי את העבודה שלי. אז רופא שאל אותי שאלה פשוטה: מה אתה עושה בשעה שלפני השינה? צפיתי בסרטונים בטלפון בחושך. אחרי ששיניתי לקריאת ספר מנייר עם מנורה קטנה, נרדמתי מהר יותר. זה היה שינוי קטן, אבל זה החזיר לי את הלילות.",
+      "For years I slept badly and blamed my job. Then a doctor asked me a simple question: what do you do in the hour before bed? I watched videos on my phone in the dark. After I switched to reading a paper book with a small lamp, I fell asleep faster. It was a small change, but it gave me back my nights.",
+      "במשך שנים ישנתי גרוע והאשמתי את העבודה שלי. אז רופא שאל אותי שאלה פשוטה: מה אתה עושה בשעה שלפני השינה? צפיתי בסרטונים בטלפון בחושך. אחרי שעברתי לקריאת ספר מנייר עם מנורה קטנה, נרדמתי מהר יותר. זה היה שינוי קטן, אבל זה החזיר לי את הלילות.",
       [["blame", "verb", "להגיד שמישהו אשם", "Do not blame me.", "להאשים"], ["lamp", "noun", "אור קטן ליד המיטה", "Turn on the lamp.", "מנורה"]],
       [["What did the writer do before bed?", "מה הכותב עשה לפני השינה?", ["Watched videos on his phone", "Ate dinner", "Went for a walk", "Cleaned the house"], ["צפה בסרטונים בטלפון", "אכל ארוחת ערב", "יצא לטיול", "ניקה את הבית"], "כתוב 'I watched videos on my phone'."], ["What helped him sleep?", "מה עזר לו לישון?", ["Reading a paper book", "A new bed", "A pill", "Music"], ["קריאת ספר מנייר", "מיטה חדשה", "כדור", "מוזיקה"], "כתוב 'reading a paper book with a small lamp'."]],
     ),
@@ -27,14 +27,14 @@ export const MORE_READINGS19 = {
       "I broke my arm falling off a bike, and for six weeks I could not write, cook or even tie my shoes. I learned how many things we do without thinking. My friends helped, but I also learned to ask for help, which was not easy for me. When the cast came off, my arm looked thin and weak, but I felt strangely grateful.",
       "שברתי את היד כשנפלתי מאופניים, ובמשך שישה שבועות לא יכולתי לכתוב, לבשל או אפילו לקשור שרוכים. למדתי כמה דברים אנחנו עושים בלי לחשוב. החברים עזרו, אבל למדתי גם לבקש עזרה, וזה לא היה קל לי. כשהגבס ירד, היד שלי נראתה דקה וחלשה, אבל הרגשתי תחושת הכרת תודה מוזרה.",
       [["cast", "noun", "חומר קשה שמגן על עצם שבורה", "He wore a cast for a month.", "גבס"], ["grateful", "adjective", "מרגיש תודה", "I am grateful for your help.", "אסיר תודה"]],
-      [["How long could he not use the arm?", "כמה זמן הוא לא יכול היה להשתמש ביד?", ["Six weeks", "Six days", "Six months", "One week"], ["שישה שבועות", "שישה ימים", "שישה חודשים", "שבוע"], "כתוב 'for six weeks'."], ["What was not easy for him?", "מה לא היה קל לו?", ["Asking for help", "Writing", "Walking", "Sleeping"], ["לבקש עזרה", "לכתוב", "ללכת", "לישון"], "כתוב 'learned to ask for help, which was not easy'."]],
+      [["How long could he not use the arm?", "כמה זמן הוא לא יכול היה להשתמש ביד?", ["Six weeks", "Six days", "Six months", "One week"], ["שישה שבועות", "שישה ימים", "שישה חודשים", "שבוע"], "כתוב 'for six weeks'."], ["What was not easy for him?", "מה לא היה קל לו?", ["Asking for help", "Reading", "Walking", "Sleeping"], ["לבקש עזרה", "לקרוא", "ללכת", "לישון"], "כתוב 'learned to ask for help, which was not easy'."]],
     ),
     R(
       "Eating Less Sugar (לאכול פחות סוכר)",
       "I used to put three spoons of sugar in my coffee and eat something sweet after every meal. When the doctor said my blood sugar was too high, I decided to try a month without candy. The first week was terrible. By the third week, an apple tasted incredibly sweet to me. My taste had changed, and so had my energy.",
-      "נהגתי לשים שלוש כפות סוכר בקפה ולאכול משהו מתוק אחרי כל ארוחה. כשהרופא אמר שרמת הסוכר בדם שלי גבוהה מדי, החלטתי לנסות חודש בלי מתוקים. השבוע הראשון היה נורא. עד השבוע השלישי תפוח טעם לי מתוק להפליא. הטעם שלי השתנה, וכך גם האנרגיה שלי.",
+      "נהגתי לשים שלוש כפיות סוכר בקפה ולאכול משהו מתוק אחרי כל ארוחה. כשהרופא אמר שרמת הסוכר בדם שלי גבוהה מדי, החלטתי לנסות חודש בלי מתוקים. השבוע הראשון היה נורא. בשבוע השלישי תפוח כבר היה מתוק להפליא בעיניי. הטעם שלי השתנה, וכך גם האנרגיה שלי.",
       [["sweet", "adjective", "בטעם סוכר", "This cake is very sweet.", "מתוק"], ["energy", "noun", "כוח לעשות דברים", "I have a lot of energy.", "אנרגיה"]],
-      [["How much sugar did he put in coffee?", "כמה סוכר הוא שם בקפה?", ["Three spoons", "One spoon", "None", "Ten spoons"], ["שלוש כפות", "כף אחת", "בכלל לא", "עשר כפות"], "כתוב 'three spoons of sugar'."], ["What happened by the third week?", "מה קרה עד השבוע השלישי?", ["An apple tasted very sweet", "He stopped his diet", "He lost his job", "He felt sick"], ["תפוח טעם מתוק מאוד", "הוא הפסיק את התזונה", "הוא איבד את העבודה", "הוא הרגיש חולה"], "כתוב 'an apple tasted incredibly sweet'."]],
+      [["How much sugar did he put in coffee?", "כמה סוכר הוא שם בקפה?", ["Three spoons", "One spoon", "None", "Ten spoons"], ["שלוש כפיות", "כפית אחת", "בכלל לא", "עשר כפיות"], "כתוב 'three spoons of sugar'."], ["What happened by the third week?", "מה קרה עד השבוע השלישי?", ["An apple tasted very sweet", "He stopped his diet", "He lost his job", "He felt sick"], ["תפוח היה מתוק מאוד", "הוא הפסיק את הדיאטה", "הוא איבד את העבודה", "הוא הרגיש חולה"], "כתוב 'an apple tasted incredibly sweet'."]],
     ),
     R(
       "My Grandmother's Walk (ההליכה של סבתא)",
@@ -58,11 +58,11 @@ export const MORE_READINGS19 = {
       [["How long was he afraid of the dentist?", "כמה זמן הוא פחד מרופא השיניים?", ["Twenty years", "Two days", "One year", "Five years"], ["עשרים שנה", "יומיים", "שנה", "חמש שנים"], "כתוב 'for twenty years'."], ["What could he do when he needed a break?", "מה הוא יכול היה לעשות כשהיה צריך הפסקה?", ["Raise a hand", "Leave", "Shout", "Call a friend"], ["להרים יד", "לעזוב", "לצעוק", "להתקשר לחבר"], "כתוב 'raise a hand whenever I needed a break'."]],
     ),
     R(
-      "Learning to Cook for One (לבשל לאדם אחד)",
+      "Learning to Cook for One (ללמוד לבשל לאדם אחד)",
       "When my children left home, I did not know how to cook for just one person. My first attempts gave me enough food for a week. Slowly, I learned to make smaller portions and to freeze the rest. Now I enjoy cooking for myself, and I light a candle on the table, because I deserve a nice dinner as much as any guest.",
       "כשהילדים שלי עזבו את הבית, לא ידעתי איך לבשל לאדם אחד בלבד. הניסיונות הראשונים שלי נתנו לי אוכל לשבוע. לאט לאט למדתי להכין מנות קטנות יותר ולהקפיא את השאר. עכשיו אני נהנה לבשל לעצמי, ואני מדליק נר על השולחן, כי מגיעה לי ארוחה נעימה כמו לכל אורח.",
-      [["portion", "noun", "כמות אוכל לאדם אחד", "A small portion of rice.", "מנה"], ["deserve", "verb", "להיות ראוי", "You deserve a rest.", "להגיע ל-"]],
-      [["What was the problem at first?", "מהי הייתה הבעיה בהתחלה?", ["Too much food", "Too little food", "No kitchen", "No time"], ["יותר מדי אוכל", "מעט מדי אוכל", "אין מטבח", "אין זמן"], "כתוב 'enough food for a week'."], ["What does the writer put on the table?", "מה הכותב שם על השולחן?", ["A candle", "Flowers", "A book", "A phone"], ["נר", "פרחים", "ספר", "טלפון"], "כתוב 'I light a candle on the table'."]],
+      [["portion", "noun", "כמות אוכל לאדם אחד", "A small portion of rice.", "מנה"], ["deserve", "verb", "כשמגיע לך משהו", "You deserve a rest.", "להיות ראוי ל-"]],
+      [["What was the problem at first?", "מה הייתה הבעיה בהתחלה?", ["Too much food", "Too little food", "No kitchen", "No time"], ["יותר מדי אוכל", "מעט מדי אוכל", "אין מטבח", "אין זמן"], "כתוב 'enough food for a week'."], ["What does the writer put on the table?", "מה הכותב שם על השולחן?", ["A candle", "Flowers", "A book", "A phone"], ["נר", "פרחים", "ספר", "טלפון"], "כתוב 'I light a candle on the table'."]],
     ),
     R(
       "A Cold in the Summer (הצטננות בקיץ)",
@@ -74,9 +74,9 @@ export const MORE_READINGS19 = {
     R(
       "The Morning Stretch (מתיחות בוקר)",
       "Ten minutes of stretching each morning changed my back. I used to wake up stiff, and by noon, I was in pain. I found a few easy exercises on the internet and did them next to my bed. After two weeks, I could touch my toes. My doctor was surprised, and so was I. The best medicine is sometimes the cheapest.",
-      "עשר דקות של מתיחות בכל בוקר שינו את הגב שלי. נהגתי להתעורר נוקשה, ועד הצהריים כאבתי. מצאתי כמה תרגילים קלים באינטרנט ועשיתי אותם ליד המיטה. אחרי שבועיים יכולתי לגעת באצבעות הרגליים. הרופא שלי הופתע, וגם אני. התרופה הטובה ביותר היא לפעמים הזולה ביותר.",
+      "עשר דקות של מתיחות בכל בוקר שינו את הגב שלי. נהגתי להתעורר נוקשה, ועד הצהריים כבר היו לי כאבים. מצאתי כמה תרגילים קלים באינטרנט ועשיתי אותם ליד המיטה. אחרי שבועיים יכולתי לגעת באצבעות הרגליים. הרופא שלי הופתע, וגם אני. התרופה הטובה ביותר היא לפעמים הזולה ביותר.",
       [["stretch", "verb", "למתוח את הגוף", "Stretch your arms.", "להימתח"], ["stiff", "adjective", "קשה לתנועה", "My back is stiff.", "נוקשה"]],
-      [["How long are the exercises?", "כמה זמן התרגילים?", ["Ten minutes", "One hour", "Two hours", "One minute"], ["עשר דקות", "שעה", "שעתיים", "דקה"], "כתוב 'Ten minutes of stretching'."], ["What could he do after two weeks?", "מה הוא יכול היה לעשות אחרי שבועיים?", ["Touch his toes", "Run a race", "Lift a car", "Swim far"], ["לגעת באצבעות הרגליים", "לרוץ מרוץ", "להרים מכונית", "לשחות רחוק"], "כתוב 'I could touch my toes'."]],
+      [["How long are the exercises?", "כמה זמן נמשכים התרגילים?", ["Ten minutes", "One hour", "Two hours", "One minute"], ["עשר דקות", "שעה", "שעתיים", "דקה"], "כתוב 'Ten minutes of stretching'."], ["What could he do after two weeks?", "מה הוא יכול היה לעשות אחרי שבועיים?", ["Touch his toes", "Run a race", "Lift a car", "Swim far"], ["לגעת באצבעות הרגליים", "לרוץ מרוץ", "להרים מכונית", "לשחות רחוק"], "כתוב 'I could touch my toes'."]],
     ),
     R(
       "The Salad Lunch (ארוחת צהריים של סלט)",
@@ -90,10 +90,10 @@ export const MORE_READINGS19 = {
       "I thought yoga was only for people who could already bend like rubber. At my first class, I fell over twice, and everyone around me was calm. The teacher smiled and said that yoga is not about the shape but about breathing. After three months my shoulders were lower, I slept better and I could finally stand on one leg for half a minute.",
       "חשבתי שיוגה היא רק לאנשים שכבר יכולים להתכופף כמו גומי. בשיעור הראשון שלי נפלתי פעמיים, וכולם סביבי היו רגועים. המורה חייכה ואמרה שיוגה אינה עניין של צורה אלא של נשימה. אחרי שלושה חודשים הכתפיים שלי היו נמוכות יותר, ישנתי טוב יותר ויכולתי סוף סוף לעמוד על רגל אחת חצי דקה.",
       [["bend", "verb", "לשנות צורה בלי לשבור", "Bend your knees.", "להתכופף"], ["breathing", "noun", "הכנסה והוצאה של אוויר", "Slow breathing helps.", "נשימה"]],
-      [["What did the writer think about yoga?", "מה הכותב חשב על יוגה?", ["Only for flexible people", "It was boring", "It was dangerous", "It was expensive"], ["רק לאנשים גמישים", "משעממת", "מסוכנת", "יקרה"], "כתוב 'only for people who could already bend'."], ["What is yoga about, according to the teacher?", "על מה יוגה, לפי המורה?", ["Breathing", "Shape", "Speed", "Strength"], ["נשימה", "צורה", "מהירות", "כוח"], "כתוב 'not about the shape but about breathing'."]],
+      [["What did the writer think about yoga?", "מה הכותב חשב על יוגה?", ["Only for flexible people", "It was boring", "It was dangerous", "It was expensive"], ["רק לאנשים גמישים", "משעממת", "מסוכנת", "יקרה"], "כתוב 'only for people who could already bend'."], ["What is yoga about, according to the teacher?", "מה העיקר ביוגה, לפי המורה?", ["Breathing", "Shape", "Speed", "Strength"], ["נשימה", "צורה", "מהירות", "כוח"], "כתוב 'not about the shape but about breathing'."]],
     ),
     R(
-      "The Doctor's Advice (העצה של הרופא)",
+      "The Doctor's Advice (העצה של הרופאה)",
       "My doctor never gives me pills first. She asks about my sleep, my food and my stress. When I complained about headaches, she told me to drink more water and to spend less time at the computer. I rolled my eyes, but two weeks later, my headaches were gone. Sometimes the simplest advice is also the hardest to follow.",
       "הרופאה שלי אף פעם לא נותנת לי כדורים קודם. היא שואלת על השינה, האוכל והלחץ שלי. כשהתלוננתי על כאבי ראש, היא אמרה לי לשתות יותר מים ולבלות פחות זמן ליד המחשב. גלגלתי עיניים, אבל שבועיים אחר כך כאבי הראש נעלמו. לפעמים העצה הפשוטה ביותר היא גם הקשה ביותר לביצוע.",
       [["complain", "verb", "להגיד שמשהו לא טוב", "He complained about the noise.", "להתלונן"], ["headache", "noun", "כאב בראש", "I have a headache.", "כאב ראש"]],
@@ -103,20 +103,20 @@ export const MORE_READINGS19 = {
       "Running With a Friend (רצים עם חבר)",
       "I could never run alone because I always found a reason to stay home. So my friend and I agreed to meet at six every morning. When it was raining, I almost stayed in bed, but I knew that he was waiting. Neither of us wants to be the one who cancels. A promise to someone else is stronger than a promise to myself.",
       "אף פעם לא הצלחתי לרוץ לבד כי תמיד מצאתי סיבה להישאר בבית. אז החבר שלי ואני הסכמנו להיפגש בשש בכל בוקר. כשירד גשם כמעט נשארתי במיטה, אבל ידעתי שהוא מחכה. אף אחד מאיתנו לא רוצה להיות זה שמבטל. הבטחה למישהו אחר חזקה יותר מהבטחה לעצמי.",
-      [["agree", "verb", "להסכים", "We agreed to meet.", "להסכים"], ["promise", "noun", "אמירה שתעשה משהו", "He kept his promise.", "הבטחה"]],
+      [["agree", "verb", "להגיד כן להצעה", "We agreed to meet.", "להסכים"], ["promise", "noun", "אמירה שתעשה משהו", "He kept his promise.", "הבטחה"]],
       [["Why does he run with a friend?", "למה הוא רץ עם חבר?", ["He cannot run alone", "His friend is fast", "It is safer", "It is cheaper"], ["הוא לא יכול לרוץ לבד", "החבר מהיר", "זה בטוח יותר", "זה זול יותר"], "כתוב 'I could never run alone'."], ["What is stronger than a promise to oneself?", "מה חזק יותר מהבטחה לעצמך?", ["A promise to someone else", "A bigger prize", "A rule", "A watch"], ["הבטחה למישהו אחר", "פרס גדול יותר", "כלל", "שעון"], "כתוב 'A promise to someone else is stronger'."]],
     ),
     R(
       "The Healthy Breakfast (ארוחת בוקר בריאה)",
       "For a long time I skipped breakfast because I never felt hungry in the morning. By ten, I was tired and bad-tempered. A friend suggested a simple breakfast of eggs and fruit. At first I forced myself to eat, but soon I began to look forward to it. Now my mornings are calmer, and I do not need three cups of coffee.",
-      "הרבה זמן דילגתי על ארוחת בוקר כי אף פעם לא הרגשתי רעב בבוקר. עד עשר הייתי עייף ועצבני. חבר הציע ארוחת בוקר פשוטה של ביצים ופירות. בהתחלה אילצתי את עצמי לאכול, אבל עד מהרה התחלתי לצפות לה. עכשיו הבקרים שלי רגועים יותר ואני לא צריך שלוש כוסות קפה.",
+      "הרבה זמן דילגתי על ארוחת בוקר כי אף פעם לא הרגשתי רעב בבוקר. בעשר כבר הייתי עייף ועצבני. חבר הציע ארוחת בוקר פשוטה של ביצים ופירות. בהתחלה אילצתי את עצמי לאכול, אבל עד מהרה התחלתי לצפות לה. עכשיו הבקרים שלי רגועים יותר ואני לא צריך שלוש כוסות קפה.",
       [["skip", "verb", "לא לעשות משהו", "I skip lunch sometimes.", "לדלג"], ["calm", "adjective", "שקט ולא לחוץ", "She is calm today.", "רגוע"]],
       [["Why did he skip breakfast?", "למה הוא דילג על ארוחת בוקר?", ["He did not feel hungry", "He had no time", "He had no money", "He disliked eggs"], ["הוא לא הרגיש רעב", "לא היה לו זמן", "לא היה לו כסף", "הוא לא אהב ביצים"], "כתוב 'I never felt hungry in the morning'."], ["What does he eat now?", "מה הוא אוכל עכשיו?", ["Eggs and fruit", "Cake", "Only coffee", "Cereal"], ["ביצים ופירות", "עוגה", "רק קפה", "דגנים"], "כתוב 'a simple breakfast of eggs and fruit'."]],
     ),
     R(
       "A Hospital Visit (ביקור בבית חולים)",
-      "I went to the hospital to visit my uncle after his operation. The corridors smelled of soap, and the nurses walked quickly but kindly. My uncle was pale, yet he joked with me about the food. I brought him a book, and he said he would rather have a cheese sandwich. We shared one that I hid in my coat.",
-      "הלכתי לבית החולים לבקר את הדוד שלי אחרי הניתוח. המסדרונות הריחו מסבון, והאחיות הלכו מהר אבל באדיבות. הדוד שלי היה חיוור, אבל הוא התבדח איתי על האוכל. הבאתי לו ספר, והוא אמר שהיה מעדיף כריך גבינה. חלקנו אחד שהסתרתי במעיל.",
+      "I went to the hospital to visit my uncle after his operation. The corridors smelled of soap, and the nurses were busy but kind. My uncle was pale, yet he joked with me about the food. I brought him a book, and he said he would rather have a cheese sandwich. We shared one that I hid in my coat.",
+      "הלכתי לבית החולים לבקר את הדוד שלי אחרי הניתוח. במסדרונות היה ריח של סבון, והאחיות היו עסוקות אבל אדיבות. הדוד שלי היה חיוור, אבל הוא התבדח איתי על האוכל. הבאתי לו ספר, והוא אמר שהיה מעדיף כריך גבינה. חלקנו אחד שהסתרתי במעיל.",
       [["operation", "noun", "טיפול רפואי עם חיתוך", "He had an operation.", "ניתוח"], ["pale", "adjective", "בלי צבע בפנים", "She looks pale.", "חיוור"]],
       [["Why did the writer visit the hospital?", "למה הכותב ביקר בבית החולים?", ["To see his uncle", "To work", "To get a check-up", "To see a friend"], ["לראות את הדוד שלו", "לעבוד", "לעבור בדיקה", "לראות חבר"], "כתוב 'to visit my uncle after his operation'."], ["What did the uncle want instead of a book?", "מה הדוד רצה במקום ספר?", ["A cheese sandwich", "A newspaper", "A drink", "Fruit"], ["כריך גבינה", "עיתון", "משקה", "פירות"], "כתוב 'he would rather have a cheese sandwich'."]],
     ),
@@ -135,9 +135,9 @@ export const MORE_READINGS19 = {
       [["How does the garden tomato taste?", "איך טעם העגבנייה מהגינה?", ["Like a different fruit", "Bad", "The same as the store", "Sour"], ["כמו פרי אחר", "רע", "כמו בחנות", "חמוץ"], "כתוב 'tastes like a different fruit'."], ["What does the daughter ask for now?", "מה הבת מבקשת עכשיו?", ["To pick beans", "To eat candy", "To cook", "To go to the store"], ["לקטוף שעועית", "לאכול מתוקים", "לבשל", "ללכת לחנות"], "כתוב 'asks to pick the beans with me'."]],
     ),
     R(
-      "Quitting Coffee (מפסיקים קפה)",
+      "Quitting Coffee (מפסיקים לשתות קפה)",
       "I decided to stop drinking coffee for a month, mainly to see if I could. The first three days gave me a terrible headache. Then I slowly felt calmer, and I slept deeper. I missed the smell and the warm cup, so I switched to herbal tea. After the month, I returned to coffee, but only one cup a day, and I enjoy it much more.",
-      "החלטתי להפסיק לשתות קפה חודש, בעיקר כדי לראות אם אני יכול. שלושת הימים הראשונים נתנו לי כאב ראש נורא. אחר כך הרגשתי רגוע יותר והשינה שלי הייתה עמוקה יותר. התגעגעתי לריח ולכוס החמה, אז עברתי לתה צמחים. אחרי החודש חזרתי לקפה, אבל רק כוס אחת ביום, ואני נהנה ממנו הרבה יותר.",
+      "החלטתי להפסיק לשתות קפה חודש, בעיקר כדי לראות אם אני יכול. שלושת הימים הראשונים נתנו לי כאב ראש נורא. אחר כך, לאט לאט, הרגשתי רגוע יותר והשינה שלי הייתה עמוקה יותר. התגעגעתי לריח ולכוס החמה, אז עברתי לתה צמחים. אחרי החודש חזרתי לקפה, אבל רק כוס אחת ביום, ואני נהנה ממנו הרבה יותר.",
       [["herbal", "adjective", "עשוי מצמחים", "I drink herbal tea.", "של צמחים"], ["switch", "verb", "לעבור לדבר אחר", "She switched to tea.", "לעבור"]],
       [["What did he miss?", "למה הוא התגעגע?", ["The smell and the warm cup", "The taste of sugar", "The noise", "His friends"], ["לריח ולכוס החמה", "לטעם הסוכר", "לרעש", "לחברים"], "כתוב 'missed the smell and the warm cup'."], ["How much coffee does he drink now?", "כמה קפה הוא שותה עכשיו?", ["One cup a day", "Five cups", "None", "Two cups"], ["כוס אחת ביום", "חמש כוסות", "בכלל לא", "שתי כוסות"], "כתוב 'only one cup a day'."]],
     ),
@@ -171,15 +171,15 @@ export const MORE_READINGS19 = {
     ),
     R(
       "The Gym Membership (מנוי לחדר כושר)",
-      "In January I bought a gym membership, and I went four times. Then my enthusiasm disappeared, and the money kept leaving my account every month. After a year I canceled and joined a local football club that plays outside on Saturdays. I now exercise more than ever, because it is a game, and I do not want to disappoint the team.",
+      "In January I bought a gym membership, and I went four times. Then my enthusiasm disappeared, and the money kept leaving my account every month. After a year I canceled and joined a local soccer club that plays outside on Saturdays. I now exercise more than ever, because it is a game, and I do not want to disappoint the team.",
       "בינואר קניתי מנוי לחדר כושר, והלכתי ארבע פעמים. אחר כך ההתלהבות נעלמה, והכסף המשיך לצאת מהחשבון כל חודש. אחרי שנה ביטלתי והצטרפתי למועדון כדורגל מקומי שמשחק בחוץ בשבתות. עכשיו אני מתאמן יותר מאי פעם, כי זה משחק ואני לא רוצה לאכזב את הקבוצה.",
       [["enthusiasm", "noun", "התלהבות חזקה", "She works with enthusiasm.", "התלהבות"], ["disappoint", "verb", "לאכזב", "Do not disappoint me.", "לאכזב"]],
-      [["How many times did he go to the gym?", "כמה פעמים הוא הלך לחדר הכושר?", ["Four", "Forty", "Once", "Every day"], ["ארבע", "ארבעים", "פעם", "כל יום"], "כתוב 'I went four times'."], ["Why does he exercise more now?", "למה הוא מתאמן יותר עכשיו?", ["He does not want to disappoint the team", "It is cheaper", "It is closer", "He has more time"], ["הוא לא רוצה לאכזב את הקבוצה", "זה זול יותר", "זה קרוב יותר", "יש לו יותר זמן"], "כתוב 'I do not want to disappoint the team'."]],
+      [["How many times did he go to the gym?", "כמה פעמים הוא הלך לחדר הכושר?", ["Four", "Forty", "Once", "Every day"], ["ארבע", "ארבעים", "פעם אחת", "כל יום"], "כתוב 'I went four times'."], ["Why does he exercise more now?", "למה הוא מתאמן יותר עכשיו?", ["He does not want to disappoint the team", "It is cheaper", "It is closer", "He has more time"], ["הוא לא רוצה לאכזב את הקבוצה", "זה זול יותר", "זה קרוב יותר", "יש לו יותר זמן"], "כתוב 'I do not want to disappoint the team'."]],
     ),
     R(
       "Learning to Sleep Without a Phone (לישון בלי טלפון)",
-      "My phone used to sleep next to my pillow. I checked it at night and again before I opened my eyes. Last month I bought a cheap alarm clock and left the phone in the kitchen. The first night I felt strangely alone. By the fifth night I realized that no message had been important enough to wake up for.",
-      "הטלפון שלי נהג לישון ליד הכרית. בדקתי אותו בלילה ושוב לפני שפקחתי עיניים. בחודש שעבר קניתי שעון מעורר זול והשארתי את הטלפון במטבח. בלילה הראשון הרגשתי לבד באופן מוזר. עד הלילה החמישי הבנתי שאף הודעה לא הייתה חשובה מספיק כדי להתעורר בגללה.",
+      "My phone used to sleep next to my pillow. I checked it at night and again before I got out of bed. Last month I bought a cheap alarm clock and left the phone in the kitchen. The first night I felt strangely alone. By the fifth night I realized that no message had been important enough to wake up for.",
+      "הטלפון שלי נהג לישון ליד הכרית. בדקתי אותו בלילה ושוב לפני שקמתי מהמיטה. בחודש שעבר קניתי שעון מעורר זול והשארתי את הטלפון במטבח. בלילה הראשון הרגשתי לבד באופן מוזר. בלילה החמישי כבר הבנתי שאף הודעה לא הייתה חשובה מספיק כדי להתעורר בגללה.",
       [["pillow", "noun", "כרית לראש", "Put the pillow on the bed.", "כרית"], ["alarm clock", "noun", "שעון שמעיר אותך", "I set the alarm clock.", "שעון מעורר"]],
       [["Where did he leave the phone?", "איפה הוא השאיר את הטלפון?", ["In the kitchen", "Under the pillow", "In the car", "At work"], ["במטבח", "מתחת לכרית", "במכונית", "בעבודה"], "כתוב 'left the phone in the kitchen'."], ["What did he realize?", "מה הוא הבין?", ["No message was important enough", "He needed a new phone", "He slept too much", "He was lazy"], ["אף הודעה לא הייתה חשובה מספיק", "הוא צריך טלפון חדש", "הוא ישן יותר מדי", "הוא עצלן"], "כתוב 'no message had been important enough'."]],
     ),
@@ -193,7 +193,7 @@ export const MORE_READINGS19 = {
     R(
       "A Doctor in the Family (רופאה במשפחה)",
       "When my sister became a doctor, we thought that our problems were over. Soon we learned that everyone in the family now asks her about every cough and every pain. At dinners she looks at us tiredly and says, \u201cI am off duty.\u201d But she never refuses to listen, and we know she is the first person we will call if something is really wrong.",
-      "כשאחותי הפכה לרופאה, חשבנו שהבעיות שלנו נגמרו. עד מהרה למדנו שכל המשפחה שואלת אותה על כל שיעול וכל כאב. בארוחות היא מסתכלת עלינו בעייפות ואומרת, \u201cאני לא בתפקיד.\u201d אבל היא אף פעם לא מסרבת להקשיב, ואנחנו יודעים שהיא האדם הראשון שנתקשר אליו אם משהו באמת לא בסדר.",
+      "כשאחותי הפכה לרופאה, חשבנו שהבעיות שלנו נגמרו. עד מהרה למדנו שעכשיו כל המשפחה שואלת אותה על כל שיעול וכל כאב. בארוחות היא מסתכלת עלינו בעייפות ואומרת, \u201cאני לא בתפקיד.\u201d אבל היא אף פעם לא מסרבת להקשיב, ואנחנו יודעים שהיא האדם הראשון שנתקשר אליו אם משהו באמת לא בסדר.",
       [["cough", "noun", "קול שיוצא מהגרון כשחולים", "I have a bad cough.", "שיעול"], ["duty", "noun", "זמן עבודה", "She is on duty tonight.", "תפקיד"]],
       [["What does the family ask the sister?", "מה המשפחה שואלת את האחות?", ["About every cough and pain", "For money", "About the weather", "To cook"], ["על כל שיעול וכאב", "כסף", "על מזג האוויר", "לבשל"], "כתוב 'about every cough and every pain'."], ["What does she say at dinner?", "מה היא אומרת בארוחה?", ["I am off duty", "I am hungry", "I am sleepy", "I am late"], ["אני לא בתפקיד", "אני רעבה", "אני ישנונית", "אני מאחרת"], "כתוב 'I am off duty'."]],
     ),
@@ -201,15 +201,15 @@ export const MORE_READINGS19 = {
       "Water Is Enough (מים מספיקים)",
       "I used to buy juice and soft drinks every week, until I counted how much money I was spending. I switched to water with lemon, and at first it felt boring. After a month, I did not even want sweet drinks. My teeth are cleaner, my wallet is fuller and I feel lighter. It is a quiet change, but I notice it every day.",
       "נהגתי לקנות מיצים ומשקאות קלים כל שבוע, עד שספרתי כמה כסף אני מוציא. עברתי למים עם לימון, ובהתחלה זה הרגיש משעמם. אחרי חודש אפילו לא רציתי משקאות מתוקים. השיניים שלי נקיות יותר, הארנק מלא יותר ואני מרגיש קל יותר. זה שינוי שקט, אבל אני מרגיש אותו כל יום.",
-      [["lemon", "noun", "פרי חמוץ צהוב", "Add lemon to the water.", "לימון"], ["wallet", "noun", "ארנק", "My wallet is full.", "ארנק"]],
+      [["lemon", "noun", "פרי חמוץ צהוב", "Add lemon to the water.", "לימון"], ["wallet", "noun", "תיק קטן לכסף ולכרטיסים", "My wallet is full.", "ארנק"]],
       [["What made him change his drinks?", "מה גרם לו לשנות את המשקאות?", ["He counted how much he spent", "A doctor said so", "His wife asked", "He moved"], ["הוא ספר כמה הוא מוציא", "רופא אמר", "אשתו ביקשה", "הוא עבר דירה"], "כתוב 'until I counted how much money I was spending'."], ["What does he drink now?", "מה הוא שותה עכשיו?", ["Water with lemon", "Juice", "Tea", "Milk"], ["מים עם לימון", "מיץ", "תה", "חלב"], "כתוב 'water with lemon'."]],
     ),
     R(
-      "The Football Fan (אוהד הכדורגל)",
-      "My uncle goes to every home game of his local team, even when they lose. He sits in the same seat, wears the same scarf and sings the same songs. He once told me that he does not go for the football but for the people around him. After thirty years, they are like a second family, and they bring soup when he is sick.",
-      "הדוד שלי הולך לכל משחק בית של הקבוצה המקומית שלו, גם כשהיא מפסידה. הוא יושב באותו מושב, עונד אותו צעיף ושר אותם שירים. פעם הוא אמר לי שהוא לא הולך בשביל הכדורגל אלא בשביל האנשים שסביבו. אחרי שלושים שנה הם כמו משפחה שנייה, והם מביאים מרק כשהוא חולה.",
+      "The Soccer Fan (אוהד הכדורגל)",
+      "My uncle goes to every home game of his local team, even when they lose. He sits in the same seat, wears the same scarf and sings the same songs. He once told me that he does not go for the soccer but for the people around him. After thirty years, they are like a second family, and they bring soup when he is sick.",
+      "הדוד שלי הולך לכל משחק בית של הקבוצה המקומית שלו, גם כשהיא מפסידה. הוא יושב באותו מושב, לובש אותו צעיף ושר אותם שירים. פעם הוא אמר לי שהוא לא הולך בשביל הכדורגל אלא בשביל האנשים שסביבו. אחרי שלושים שנה הם כמו משפחה שנייה, והם מביאים מרק כשהוא חולה.",
       [["scarf", "noun", "בד ארוך סביב הצוואר", "She wears a warm scarf.", "צעיף"], ["seat", "noun", "מקום לשבת בו", "Please take a seat.", "מושב"]],
-      [["Why does the uncle go to the games?", "למה הדוד הולך למשחקים?", ["For the people around him", "For the football only", "For the food", "For the prize"], ["בשביל האנשים סביבו", "רק בשביל הכדורגל", "בשביל האוכל", "בשביל הפרס"], "כתוב 'for the people around him'."], ["What do the fans bring when he is sick?", "מה האוהדים מביאים כשהוא חולה?", ["Soup", "Flowers", "A scarf", "A ticket"], ["מרק", "פרחים", "צעיף", "כרטיס"], "כתוב 'they bring soup when he is sick'."]],
+      [["Why does the uncle go to the games?", "למה הדוד הולך למשחקים?", ["For the people around him", "For the soccer only", "For the food", "For the prize"], ["בשביל האנשים סביבו", "רק בשביל הכדורגל", "בשביל האוכל", "בשביל הפרס"], "כתוב 'for the people around him'."], ["What do the fans bring when he is sick?", "מה האוהדים מביאים כשהוא חולה?", ["Soup", "Flowers", "A scarf", "A ticket"], ["מרק", "פרחים", "צעיף", "כרטיס"], "כתוב 'they bring soup when he is sick'."]],
     ),
     R(
       "Counting Steps (סופרים צעדים)",
@@ -240,12 +240,12 @@ export const MORE_LISTENINGS19 = {
     L(
       "I have been feeling dizzy for two days, especially when I stand up quickly. The doctor asked me if I drink enough water and if I eat regularly. She took my blood pressure and said that it was a little low. She told me to rest and to come back if it continues.",
       "אני מרגיש סחרחורת כבר יומיים, במיוחד כשאני קם מהר. הרופאה שאלה אם אני שותה מספיק מים ואם אני אוכל בקביעות. היא מדדה לי לחץ דם ואמרה שהוא קצת נמוך. היא אמרה לי לנוח ולחזור אם זה ממשיך.",
-      [["What is the problem?", "מהי הבעיה?", ["He feels dizzy", "He has a cough", "He broke his leg", "He cannot sleep"], ["הוא מרגיש סחרחורת", "יש לו שיעול", "הוא שבר רגל", "הוא לא יכול לישון"], "נאמר 'I have been feeling dizzy'."], ["What did the doctor say about his blood pressure?", "מה הרופאה אמרה על לחץ הדם שלו?", ["It was a little low", "It was very high", "It was normal", "She did not check it"], ["הוא קצת נמוך", "הוא גבוה מאוד", "הוא רגיל", "היא לא בדקה"], "נאמר 'it was a little low'."]],
+      [["What is the problem?", "מהי הבעיה?", ["He feels dizzy", "He has a cough", "He broke his leg", "He cannot sleep"], ["הוא מרגיש סחרחורת", "יש לו שיעול", "הוא שבר רגל", "הוא לא יכול לישון"], "נאמר 'I have been feeling dizzy'."], ["What did the doctor say about his blood pressure?", "מה הרופאה אמרה על לחץ הדם שלו?", ["It was a little low", "It was very high", "It was normal", "She did not check it"], ["הוא קצת נמוך", "הוא גבוה מאוד", "הוא תקין", "היא לא בדקה"], "נאמר 'it was a little low'."]],
     ),
     L(
-      "Our team plays on Saturday mornings at the park near the river. Training is on Wednesday evenings, and everybody is welcome, even beginners. You only need comfortable shoes and a bottle of water. We usually go for a pizza after the game.",
+      "Our team plays on Saturday mornings at the park near the river. Practice is on Wednesday evenings, and everybody is welcome, even beginners. You only need comfortable shoes and a bottle of water. We usually go out for pizza after the game.",
       "הקבוצה שלנו משחקת בשבת בבוקר בפארק ליד הנהר. האימון בערבי רביעי, וכולם מוזמנים, אפילו מתחילים. אתם צריכים רק נעליים נוחות ובקבוק מים. בדרך כלל אנחנו הולכים לפיצה אחרי המשחק.",
-      [["When is the training?", "מתי האימון?", ["On Wednesday evenings", "On Saturday mornings", "On Sundays", "Every day"], ["בערבי רביעי", "בשבת בבוקר", "בימי ראשון", "כל יום"], "נאמר 'Training is on Wednesday evenings'."], ["What do you need?", "מה צריך?", ["Comfortable shoes and water", "A uniform", "A ball only", "Money"], ["נעליים נוחות ומים", "מדים", "רק כדור", "כסף"], "נאמר 'comfortable shoes and a bottle of water'."]],
+      [["When is practice?", "מתי האימון?", ["On Wednesday evenings", "On Saturday mornings", "On Sundays", "Every day"], ["בערבי רביעי", "בשבת בבוקר", "בימי ראשון", "כל יום"], "נאמר 'Practice is on Wednesday evenings'."], ["What do you need?", "מה צריך?", ["Comfortable shoes and water", "A uniform", "A ball only", "Money"], ["נעליים נוחות ומים", "מדים", "רק כדור", "כסף"], "נאמר 'comfortable shoes and a bottle of water'."]],
     ),
     L(
       "To make this salad, you need two tomatoes, one cucumber, some olive oil and a little lemon. Cut everything into small pieces and mix it in a bowl. Add salt only at the end, because salt makes the vegetables release water. Serve it immediately.",
@@ -263,7 +263,7 @@ export const MORE_LISTENINGS19 = {
       [["How often should you take the medicine?", "באיזו תדירות לוקחים את התרופה?", ["Twice a day", "Once a week", "Every hour", "Once a month"], ["פעמיים ביום", "פעם בשבוע", "כל שעה", "פעם בחודש"], "נאמר 'twice a day'."], ["What should you do if you get a rash?", "מה צריך לעשות אם מקבלים פריחה?", ["Stop and call the doctor", "Take more", "Wait a week", "Ignore it"], ["להפסיק ולהתקשר לרופא", "לקחת יותר", "לחכות שבוע", "להתעלם"], "נאמר 'stop and call me immediately'."]],
     ),
     L(
-      "Last Sunday my wife and I tried rock climbing for the first time. The instructor attached a rope to my belt and told me not to look down. For the first meters I was shaking, but then I started to enjoy it. At the top, the view was worth every minute of fear.",
+      "Last Sunday my wife and I tried rock climbing for the first time. The instructor attached a rope to my belt and told me not to look down. For the first few meters I was shaking, but then I started to enjoy it. At the top, the view was worth every minute of fear.",
       "ביום ראשון האחרון אשתי ואני ניסינו טיפוס סלעים לראשונה. המדריך חיבר חבל לחגורה שלי ואמר לי לא להסתכל למטה. במטרים הראשונים רעדתי, אבל אז התחלתי ליהנות. בפסגה הנוף היה שווה כל דקה של פחד.",
       [["What did the instructor say?", "מה המדריך אמר?", ["Do not look down", "Run fast", "Close your eyes", "Be quiet"], ["לא להסתכל למטה", "לרוץ מהר", "לעצום עיניים", "לשתוק"], "נאמר 'not to look down'."], ["How did the view seem?", "איך הנוף נראה?", ["Worth the fear", "Boring", "Dark", "Small"], ["שווה את הפחד", "משעמם", "חשוך", "קטן"], "נאמר 'worth every minute of fear'."]],
     ),
@@ -288,8 +288,8 @@ export const MORE_LISTENINGS19 = {
       [["How far did he run?", "כמה רחוק הוא רץ?", ["Six kilometers", "Ten kilometers", "One kilometer", "Twenty kilometers"], ["שישה קילומטרים", "עשרה קילומטרים", "קילומטר", "עשרים קילומטרים"], "נאמר 'after six, my legs said no'."], ["What did his friend say about progress?", "מה החבר אמר על התקדמות?", ["It is not a straight line", "It is fast", "It is easy", "It is useless"], ["היא לא קו ישר", "היא מהירה", "היא קלה", "היא חסרת תועלת"], "נאמר 'progress is not a straight line'."]],
     ),
     L(
-      "At the restaurant I asked for a dish without nuts because I am allergic. The waiter checked with the kitchen and came back to say that the sauce had nuts in it. He suggested a different dish, and the chef prepared it separately. I felt safe and well looked after.",
-      "במסעדה ביקשתי מנה בלי אגוזים כי אני אלרגי. המלצר בדק עם המטבח וחזר להגיד שברוטב יש אגוזים. הוא הציע מנה אחרת, והטבח הכין אותה בנפרד. הרגשתי בטוח ומטופל היטב.",
+      "At the restaurant I asked for a dish without nuts because I am allergic. The waiter checked with the kitchen and came back to say that the sauce had nuts in it. He suggested a different dish, and the chef prepared it separately. I felt safe and well taken care of.",
+      "במסעדה ביקשתי מנה בלי אגוזים כי אני אלרגי. המלצר בדק עם המטבח וחזר להגיד שברוטב יש אגוזים. הוא הציע מנה אחרת, והטבח הכין אותה בנפרד. הרגשתי בטוח והרגשתי שדואגים לי.",
       [["Why did he ask for no nuts?", "למה הוא ביקש בלי אגוזים?", ["He is allergic", "He dislikes them", "They are expensive", "He is on a diet"], ["הוא אלרגי", "הוא לא אוהב אותם", "הם יקרים", "הוא בדיאטה"], "נאמר 'I am allergic'."], ["What was in the sauce?", "מה היה ברוטב?", ["Nuts", "Milk", "Eggs", "Fish"], ["אגוזים", "חלב", "ביצים", "דג"], "נאמר 'the sauce had nuts in it'."]],
     ),
     L(
@@ -298,8 +298,8 @@ export const MORE_LISTENINGS19 = {
       [["How much sleep do children need?", "כמה שינה ילדים צריכים?", ["At least nine hours", "Three hours", "Five hours", "Twelve hours"], ["לפחות תשע שעות", "שלוש שעות", "חמש שעות", "שתים עשרה שעות"], "נאמר 'at least nine hours'."], ["What is the main reason for less sleep?", "מהי הסיבה העיקרית לפחות שינה?", ["The screen", "Homework", "Noise", "Food"], ["המסך", "שיעורי הבית", "רעש", "אוכל"], "נאמר 'The main reason is the screen'."]],
     ),
     L(
-      "The old bakery on our street makes the best bread in town. They bake at night and sell at six in the morning, and by eight, nothing is left. If you want the dark bread with seeds, you must come before seven. Otherwise, you will have to wait for tomorrow.",
-      "המאפייה הישנה ברחוב שלנו מכינה את הלחם הכי טוב בעיר. הם אופים בלילה ומוכרים בשש בבוקר, ועד שמונה לא נשאר כלום. אם אתם רוצים את הלחם הכהה עם הגרגרים, אתם חייבים לבוא לפני שבע. אחרת תצטרכו לחכות למחר.",
+      "The old bakery on our street makes the best bread in town. They bake at night and sell at six in the morning, and by eight, nothing is left. If you want the dark bread with seeds, you must come before seven. Otherwise, you will have to wait until tomorrow.",
+      "המאפייה הישנה ברחוב שלנו מכינה את הלחם הכי טוב בעיר. הם אופים בלילה ומוכרים בשש בבוקר, ועד שמונה לא נשאר כלום. אם אתם רוצים את הלחם הכהה עם הגרעינים, אתם חייבים לבוא לפני שבע. אחרת תצטרכו לחכות עד מחר.",
       [["When do they sell the bread?", "מתי הם מוכרים את הלחם?", ["At six in the morning", "At noon", "In the evening", "At midnight"], ["בשש בבוקר", "בצהריים", "בערב", "בחצות"], "נאמר 'sell at six in the morning'."], ["When should you come for the dark bread?", "מתי לבוא ללחם הכהה?", ["Before seven", "After eight", "At noon", "At night"], ["לפני שבע", "אחרי שמונה", "בצהריים", "בלילה"], "נאמר 'before seven'."]],
     ),
     L(
@@ -324,27 +324,27 @@ export const MORE_LISTENINGS19 = {
     ),
     L(
       "When I broke my glasses, I could not read the menu, my phone or even the clock. I walked into a wall once. The optician worked fast and made me new ones in an hour. I walked out and looked at the trees. Every leaf was clear. I had forgotten how much I was missing.",
-      "כששברתי את המשקפיים, לא יכולתי לקרוא תפריט, טלפון או אפילו שעון. פעם אחת הלכתי לתוך קיר. האופטיקאי עבד מהר והכין לי חדשים בשעה. יצאתי והסתכלתי על העצים. כל עלה היה ברור. שכחתי כמה אני מחמיץ.",
+      "כששברתי את המשקפיים, לא יכולתי לקרוא תפריט, טלפון או אפילו שעון. פעם אחת נתקעתי בקיר. האופטיקאי עבד מהר והכין לי חדשים בשעה. יצאתי והסתכלתי על העצים. כל עלה היה ברור. שכחתי כמה אני מחמיץ.",
       [["How fast did the optician work?", "כמה מהר האופטיקאי עבד?", ["In an hour", "In a week", "In a day", "In a minute"], ["בשעה", "בשבוע", "ביום", "בדקה"], "נאמר 'made me new ones in an hour'."], ["What did he see after getting new glasses?", "מה הוא ראה אחרי שקיבל משקפיים חדשים?", ["Every leaf was clear", "Nothing", "Colors", "People"], ["כל עלה היה ברור", "כלום", "צבעים", "אנשים"], "נאמר 'Every leaf was clear'."]],
     ),
     L(
-      "In our family, we have a tradition for the first day of summer: we eat watermelon in the garden with our hands and spit the seeds. Nobody cares about the mess. The children laugh, and my father tells the same old story about a watermelon he once dropped.",
+      "In our family, we have a tradition for the first day of summer: we eat watermelon in the garden with our hands and spit out the seeds. Nobody cares about the mess. The children laugh, and my father tells the same old story about a watermelon he once dropped.",
       "במשפחה שלנו יש מסורת ליום הראשון של הקיץ: אנחנו אוכלים אבטיח בגינה ביד ויורקים את הגרעינים. אף אחד לא מתייחס לבלגן. הילדים צוחקים, ואבא שלי מספר את אותו סיפור ישן על אבטיח שפעם הפיל.",
       [["What do they eat on the first day of summer?", "מה הם אוכלים ביום הראשון של הקיץ?", ["Watermelon", "Ice cream", "Pizza", "Fish"], ["אבטיח", "גלידה", "פיצה", "דג"], "נאמר 'we eat watermelon in the garden'."], ["What does the father do?", "מה האבא עושה?", ["Tells the same old story", "Cooks", "Sleeps", "Sings"], ["מספר את אותו סיפור ישן", "מבשל", "ישן", "שר"], "נאמר 'tells the same old story'."]],
     ),
     L(
       "I was nervous before my first big speech at work. My hands were wet, and my voice was shaking. So I took three deep breaths and looked at one friendly face in the audience. After a minute, I forgot that anyone else was there. My speech lasted ten minutes, and it went well.",
-      "הייתי לחוץ לפני הנאום הגדול הראשון שלי בעבודה. הידיים שלי היו רטובות והקול רעד. אז נשמתי שלוש נשימות עמוקות והסתכלתי על פנים ידידותיות אחת בקהל. אחרי דקה שכחתי שיש עוד מישהו. הנאום נמשך עשר דקות, והוא עבר טוב.",
+      "הייתי לחוץ לפני הנאום הגדול הראשון שלי בעבודה. הידיים שלי היו רטובות והקול רעד. אז נשמתי שלוש נשימות עמוקות והסתכלתי על פרצוף ידידותי אחד בקהל. אחרי דקה שכחתי שיש עוד מישהו. הנאום נמשך עשר דקות, והוא עבר טוב.",
       [["What did he do to calm down?", "מה הוא עשה כדי להירגע?", ["Took deep breaths", "Drank coffee", "Walked away", "Called a friend"], ["נשם עמוק", "שתה קפה", "הלך משם", "התקשר לחבר"], "נאמר 'took three deep breaths'."], ["How long was the speech?", "כמה זמן נמשך הנאום?", ["Ten minutes", "One minute", "One hour", "Thirty minutes"], ["עשר דקות", "דקה", "שעה", "שלושים דקות"], "נאמר 'ten minutes'."]],
     ),
     L(
       "There is a small park near my office with a few old trees. At lunch I take my sandwich there and sit under one of them for twenty minutes without my phone. It is not a long break, but it helps me think. When I return to my desk, my problems look smaller.",
-      "יש פארק קטן ליד המשרד שלי עם כמה עצים ישנים. בצהריים אני לוקח את הכריך שלי לשם ויושב מתחת לאחד מהם עשרים דקות בלי הטלפון. זו לא הפסקה ארוכה, אבל היא עוזרת לי לחשוב. כשאני חוזר לשולחן, הבעיות שלי נראות קטנות יותר.",
+      "יש פארק קטן ליד המשרד שלי עם כמה עצים עתיקים. בצהריים אני לוקח את הכריך שלי לשם ויושב מתחת לאחד מהם עשרים דקות בלי הטלפון. זו לא הפסקה ארוכה, אבל היא עוזרת לי לחשוב. כשאני חוזר לשולחן, הבעיות שלי נראות קטנות יותר.",
       [["How long does he sit under the tree?", "כמה זמן הוא יושב מתחת לעץ?", ["Twenty minutes", "Two hours", "Five minutes", "All afternoon"], ["עשרים דקות", "שעתיים", "חמש דקות", "כל אחר הצהריים"], "נאמר 'for twenty minutes'."], ["What happens when he returns to his desk?", "מה קורה כשהוא חוזר לשולחן?", ["His problems look smaller", "He feels tired", "He sleeps", "He is angry"], ["הבעיות נראות קטנות יותר", "הוא מרגיש עייף", "הוא ישן", "הוא כועס"], "נאמר 'my problems look smaller'."]],
     ),
     L(
       "I always thought that I hated running, but then I realized that I hated running fast. When I slowed down and began to talk to myself, or listen to music, it became enjoyable. Now I run slowly for an hour, and I come back feeling happy. Speed was never the point.",
-      "תמיד חשבתי ששנאתי לרוץ, אבל אז הבנתי ששנאתי לרוץ מהר. כשהאטתי והתחלתי לדבר לעצמי או להקשיב למוזיקה, זה הפך למהנה. עכשיו אני רץ לאט שעה, וחוזר שמח. המהירות מעולם לא הייתה העניין.",
+      "תמיד חשבתי שאני שונא לרוץ, אבל אז הבנתי שאני שונא לרוץ מהר. כשהאטתי והתחלתי לדבר לעצמי או להקשיב למוזיקה, זה הפך למהנה. עכשיו אני רץ לאט שעה, וחוזר שמח. המהירות מעולם לא הייתה העניין.",
       [["What did he really hate?", "מה הוא באמת שנא?", ["Running fast", "Running at all", "Music", "Walking"], ["לרוץ מהר", "לרוץ בכלל", "מוזיקה", "ללכת"], "נאמר 'I hated running fast'."], ["How long does he run now?", "כמה זמן הוא רץ עכשיו?", ["An hour", "Five minutes", "Ten hours", "Two minutes"], ["שעה", "חמש דקות", "עשר שעות", "שתי דקות"], "נאמר 'run slowly for an hour'."]],
     ),
     L(
@@ -353,9 +353,9 @@ export const MORE_LISTENINGS19 = {
       [["What does the doctor tell them to eat?", "מה הרופא אומר להם לאכול?", ["A rainbow of colors", "Only fruit", "Only meat", "Less food"], ["קשת של צבעים", "רק פירות", "רק בשר", "פחות אוכל"], "נאמר 'eat a rainbow'."], ["What do the children do?", "מה הילדים עושים?", ["Compete to build a colorful plate", "Refuse", "Cook", "Draw"], ["מתחרים מי יבנה צלחת צבעונית", "מסרבים", "מבשלים", "מציירים"], "נאמר 'compete to build the most colorful plate'."]],
     ),
     L(
-      "I had a terrible stomach ache last night after I ate too fast. I promised myself to chew slowly and enjoy my food. Today at lunch I counted twenty chews for every piece. It was boring, but I finished the meal feeling light, and I realized how seldom I taste my food.",
+      "I had a terrible stomach ache last night after I ate too fast. I promised myself to chew slowly and enjoy my food. Today at lunch I counted twenty chews for every bite. It was boring, but I finished the meal feeling light, and I realized how seldom I taste my food.",
       "היה לי כאב בטן נורא אתמול בלילה אחרי שאכלתי מהר מדי. הבטחתי לעצמי ללעוס לאט וליהנות מהאוכל. היום בצהריים ספרתי עשרים לעיסות לכל ביס. זה היה משעמם, אבל סיימתי את הארוחה בתחושת קלות, והבנתי כמה לעיתים רחוקות אני טועם את האוכל שלי.",
-      [["What caused the stomach ache?", "מה גרם לכאב הבטן?", ["Eating too fast", "Eating too little", "A cold drink", "A bad cake"], ["לאכול מהר מדי", "לאכול מעט מדי", "משקה קר", "עוגה רעה"], "נאמר 'after I ate too fast'."], ["How many chews did he count?", "כמה לעיסות הוא ספר?", ["Twenty for each piece", "Two", "Fifty", "One"], ["עשרים לכל ביס", "שתיים", "חמישים", "אחת"], "נאמר 'twenty chews for every piece'."]],
+      [["What caused the stomach ache?", "מה גרם לכאב הבטן?", ["Eating too fast", "Eating too little", "A cold drink", "A bad cake"], ["לאכול מהר מדי", "לאכול מעט מדי", "משקה קר", "עוגה רעה"], "נאמר 'after I ate too fast'."], ["How many chews did he count?", "כמה לעיסות הוא ספר?", ["Twenty for each bite", "Two", "Fifty", "One"], ["עשרים לכל ביס", "שתיים", "חמישים", "אחת"], "נאמר 'twenty chews for every bite'."]],
     ),
     L(
       "My wife and I joined a dance class for beginners. We both have two left feet, and the teacher says that we are the funniest couple she has ever taught. We step on each other's toes, and we laugh all the time. It is the best hour of our week.",
@@ -369,18 +369,18 @@ export const MORE_LISTENINGS19 = {
     ),
     L(
       "I tried a new sport on my vacation: surfing. I fell about fifty times. Salt water filled my nose, and my arms felt like jelly. But on the last day, I stood on the board for five seconds, and it was the best five seconds of the trip.",
-      "ניסיתי ספורט חדש בחופשה: גלישה. נפלתי בערך חמישים פעמים. מים מלוחים מילאו לי את האף, והידיים הרגישו כמו ג׳לי. אבל ביום האחרון עמדתי על הלוח חמש שניות, וזה היה חמש השניות הכי טובות בטיול.",
+      "ניסיתי ספורט חדש בחופשה: גלישה. נפלתי בערך חמישים פעמים. מים מלוחים מילאו לי את האף, והידיים הרגישו כמו ג׳לי. אבל ביום האחרון עמדתי על הלוח חמש שניות, ואלה היו חמש השניות הכי טובות בטיול.",
       [["Which sport did he try?", "איזה ספורט הוא ניסה?", ["Surfing", "Skiing", "Golf", "Tennis"], ["גלישה", "סקי", "גולף", "טניס"], "נאמר 'surfing'."], ["How long did he stand on the board?", "כמה זמן הוא עמד על הלוח?", ["Five seconds", "Five minutes", "An hour", "One second"], ["חמש שניות", "חמש דקות", "שעה", "שנייה"], "נאמר 'stood on the board for five seconds'."]],
     ),
     L(
       "Our school started a program in which the students grow their own vegetables and cook lunch once a week. At first the cooks complained about the noise, but now they help the children. Everyone eats their own cabbage with pride, and nobody throws away their food.",
       "בית הספר שלנו התחיל תוכנית שבה התלמידים מגדלים ירקות משלהם ומבשלים ארוחת צהריים פעם בשבוע. בהתחלה הטבחים התלוננו על הרעש, אבל עכשיו הם עוזרים לילדים. כולם אוכלים את הכרוב שלהם בגאווה, ואף אחד לא זורק אוכל.",
-      [["What do the students do in the program?", "מה התלמידים עושים בתוכנית?", ["Grow vegetables and cook lunch", "Play sports", "Paint", "Read"], ["מגדלים ירקות ומבשלים צהריים", "משחקים ספורט", "מציירים", "קוראים"], "נאמר 'grow their own vegetables and cook lunch'."], ["What does nobody do?", "מה אף אחד לא עושה?", ["Throw away food", "Talk", "Cook", "Eat"], ["לזרוק אוכל", "לדבר", "לבשל", "לאכול"], "נאמר 'nobody throws away their food'."]],
+      [["What do the students do in the program?", "מה התלמידים עושים בתוכנית?", ["Grow vegetables and cook lunch", "Play sports", "Paint", "Read"], ["מגדלים ירקות ומבשלים צהריים", "עושים ספורט", "מציירים", "קוראים"], "נאמר 'grow their own vegetables and cook lunch'."], ["What does nobody do?", "מה אף אחד לא עושה?", ["Throw away food", "Talk", "Cook", "Eat"], ["לזרוק אוכל", "לדבר", "לבשל", "לאכול"], "נאמר 'nobody throws away their food'."]],
     ),
     L(
-      "My neighbor is a nurse who works nights. When I return from work, she is just going to bed, and when she wakes up, I am going to bed. We leave notes on the door, and sometimes a cake. It is a strange friendship, but a very warm one.",
-      "השכנה שלי היא אחות שעובדת בלילות. כשאני חוזר מהעבודה, היא בדיוק הולכת לישון, וכשהיא מתעוררת, אני הולך לישון. אנחנו משאירים פתקים על הדלת, ולפעמים עוגה. זו ידידות מוזרה, אבל חמה מאוד.",
-      [["What does the neighbor do?", "מה השכנה עושה?", ["She is a night nurse", "She is a cook", "She is a teacher", "She is a driver"], ["אחות לילה", "טבחית", "מורה", "נהגת"], "נאמר 'a nurse who works nights'."], ["How do they communicate?", "איך הם מתקשרים?", ["With notes on the door", "By phone", "By email", "They do not"], ["בפתקים על הדלת", "בטלפון", "במייל", "הם לא"], "נאמר 'leave notes on the door'."]],
+      "My neighbor is a nurse who works nights. When I return from work, she is just leaving for the hospital, and when she comes home, I am already on my way to work. We leave notes on the door, and sometimes a cake. It is a strange friendship, but a very warm one.",
+      "השכנה שלי היא אחות שעובדת בלילות. כשאני חוזר מהעבודה, היא בדיוק יוצאת לבית החולים, וכשהיא חוזרת הביתה, אני כבר בדרך לעבודה. אנחנו משאירים פתקים על הדלת, ולפעמים עוגה. זו ידידות מוזרה, אבל חמה מאוד.",
+      [["What does the neighbor do?", "מה השכנה עושה?", ["She is a night nurse", "She is a cook", "She is a teacher", "She is a driver"], ["אחות לילה", "טבחית", "מורה", "נהגת"], "נאמר 'a nurse who works nights'."], ["How do they communicate?", "איך הם מתקשרים?", ["With notes on the door", "By phone", "By email", "They do not"], ["בפתקים על הדלת", "בטלפון", "במייל", "הם לא מתקשרים"], "נאמר 'leave notes on the door'."]],
     ),
   ],
 };

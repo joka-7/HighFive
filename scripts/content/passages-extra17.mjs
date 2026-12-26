@@ -36,9 +36,9 @@ export const MORE_READINGS17 = {
     ),
     R(
       "Shopping With a List (קניות עם רשימה)",
-      "I never go to the supermarket without a list. Last year I went without one and came home with chocolate, three kinds of cheese and no bread. A list helps me remember what I really need, and it also saves money. I write it on my phone during the week, whenever I notice that something is finished.",
+      "I never go to the supermarket without a list. Last year I went without one and came home with chocolate, three kinds of cheese and no bread. A list helps me remember what I really need, and it also saves money. I write it on my phone during the week, whenever I notice that something has run out.",
       "אני אף פעם לא הולך לסופרמרקט בלי רשימה. בשנה שעברה הלכתי בלי אחת וחזרתי הביתה עם שוקולד, שלושה סוגי גבינה וללא לחם. רשימה עוזרת לי לזכור מה אני באמת צריך, והיא גם חוסכת כסף. אני כותב אותה בטלפון במהלך השבוע, בכל פעם שאני שם לב שמשהו נגמר.",
-      [["list", "noun", "דברים כתובים בשורות", "I wrote a list of things to buy.", "רשימה"], ["notice", "verb", "לראות ולשים לב", "I notice that the milk is finished.", "לשים לב"]],
+      [["list", "noun", "דברים כתובים בשורות", "I wrote a list of things to buy.", "רשימה"], ["notice", "verb", "לראות ולשים לב", "I notice that the milk has run out.", "לשים לב"]],
       [["What happened when the writer went without a list?", "מה קרה כשהכותב הלך בלי רשימה?", ["He forgot to buy bread", "He bought too much bread", "He lost his money", "He did not go in"], ["הוא שכח לקנות לחם", "הוא קנה יותר מדי לחם", "הוא איבד את הכסף", "הוא לא נכנס"], "כתוב 'came home with chocolate... and no bread'."], ["Where does the writer keep his list?", "איפה הכותב שומר את הרשימה?", ["On his phone", "On the fridge", "In his bag", "In a book"], ["בטלפון שלו", "על המקרר", "בתיק שלו", "בספר"], "כתוב 'I write it on my phone'."]],
     ),
     R(
@@ -53,7 +53,7 @@ export const MORE_READINGS17 = {
       "Last winter I started making bread at home. The first loaf was as hard as a rock, and my husband laughed when he tried to cut it. But I did not give up. I read about the right amount of water and learned to wait patiently while the dough rises. Now our whole house smells wonderful on Saturday mornings.",
       "בחורף שעבר התחלתי לאפות לחם בבית. הכיכר הראשונה הייתה קשה כמו סלע, והבעל שלי צחק כשניסה לחתוך אותה. אבל לא ויתרתי. קראתי על הכמות הנכונה של מים ולמדתי לחכות בסבלנות בזמן שהבצק תופח. עכשיו כל הבית שלנו מריח נפלא בשבת בבוקר.",
       [["loaf", "noun", "לחם שלם אחד", "She baked a loaf of bread.", "כיכר"], ["dough", "noun", "תערובת של קמח ומים לפני האפייה", "The dough rises slowly.", "בצק"]],
-      [["What was wrong with the first loaf?", "מה היה לא בסדר בכיכר הראשונה?", ["It was very hard", "It was too small", "It was burned black", "It was raw inside"], ["היא הייתה קשה מאוד", "היא הייתה קטנה מדי", "היא נשרפה", "היא הייתה לא אפויה"], "כתוב 'as hard as a rock'."], ["When does the house smell wonderful?", "מתי הבית מריח נפלא?", ["On Saturday mornings", "Every evening", "In summer", "On Sunday nights"], ["בשבת בבוקר", "כל ערב", "בקיץ", "במוצאי שבת"], "כתוב 'on Saturday mornings'."]],
+      [["What was wrong with the first loaf?", "מה היה לא בסדר בכיכר הראשונה?", ["It was very hard", "It was too small", "It was burned black", "It was raw inside"], ["היא הייתה קשה מאוד", "היא הייתה קטנה מדי", "היא נשרפה", "היא הייתה לא אפויה"], "כתוב 'as hard as a rock'."], ["When does the house smell wonderful?", "מתי הבית מריח נפלא?", ["On Saturday mornings", "Every evening", "In summer", "On Saturday nights"], ["בשבת בבוקר", "כל ערב", "בקיץ", "במוצאי שבת"], "כתוב 'on Saturday mornings'."]],
     ),
     R(
       "A New Job (עבודה חדשה)",
@@ -78,10 +78,10 @@ export const MORE_READINGS17 = {
     ),
     R(
       "Lost Keys (מפתחות שאבדו)",
-      "I spent twenty minutes looking for my keys this morning. I checked my bag, my coat and every table in the house. In the end I found them in the refrigerator, next to the milk. I must have put them there while I was thinking about something else. Since then I keep a small bowl near the door, and the keys always go in it.",
-      "ביליתי עשרים דקות בחיפוש אחר המפתחות שלי הבוקר. בדקתי בתיק, במעיל ועל כל שולחן בבית. בסוף מצאתי אותם במקרר, ליד החלב. כנראה שמתי אותם שם בזמן שחשבתי על משהו אחר. מאז אני שומר קערה קטנה ליד הדלת, והמפתחות תמיד הולכים אליה.",
+      "I spent twenty minutes looking for my keys one morning last month. I checked my bag, my coat and every table in the house. In the end I found them in the refrigerator, next to the milk. I must have put them there while I was thinking about something else. Since then I have kept a small bowl near the door, and the keys always go in it.",
+      "ביליתי עשרים דקות בחיפוש אחר המפתחות שלי בוקר אחד בחודש שעבר. בדקתי בתיק, במעיל ועל כל שולחן בבית. בסוף מצאתי אותם במקרר, ליד החלב. כנראה שמתי אותם שם בזמן שחשבתי על משהו אחר. מאז אני מחזיק קערה קטנה ליד הדלת, ואני תמיד שם בה את המפתחות.",
       [["refrigerator", "noun", "מכשיר שמחזיק אוכל קר", "The milk is in the refrigerator.", "מקרר"], ["bowl", "noun", "כלי עגול לאוכל", "Put the keys in the bowl.", "קערה"]],
-      [["Where did the writer find the keys?", "איפה הכותב מצא את המפתחות?", ["In the refrigerator", "In his coat", "In his bag", "On a table"], ["במקרר", "במעיל שלו", "בתיק שלו", "על שולחן"], "כתוב 'found them in the refrigerator'."], ["What does the writer do now?", "מה הכותב עושה עכשיו?", ["Keeps a bowl near the door", "Carries two keys", "Leaves the door open", "Buys a new lock"], ["שומר קערה ליד הדלת", "נושא שני מפתחות", "משאיר את הדלת פתוחה", "קונה מנעול חדש"], "כתוב 'I keep a small bowl near the door'."]],
+      [["Where did the writer find the keys?", "איפה הכותב מצא את המפתחות?", ["In the refrigerator", "In his coat", "In his bag", "On a table"], ["במקרר", "במעיל שלו", "בתיק שלו", "על שולחן"], "כתוב 'found them in the refrigerator'."], ["What does the writer do now?", "מה הכותב עושה עכשיו?", ["Keeps a bowl near the door", "Carries two keys", "Leaves the door open", "Buys a new lock"], ["מחזיק קערה ליד הדלת", "נושא שני מפתחות", "משאיר את הדלת פתוחה", "קונה מנעול חדש"], "כתוב 'I have kept a small bowl near the door'."]],
     ),
     R(
       "Cooking With Grandma (מבשלים עם סבתא)",
@@ -107,9 +107,9 @@ export const MORE_READINGS17 = {
     R(
       "The Lunch Break (הפסקת הצהריים)",
       "For years I ate lunch at my desk while answering emails. I thought it saved time. Then a colleague invited me to a nearby park, and I started going every day. Twenty minutes of walking and fresh air changed my afternoons completely. I feel less tired, and I make fewer mistakes. A proper break turns out to be part of good work, not an enemy of it.",
-      "במשך שנים אכלתי ארוחת צהריים ליד השולחן בזמן שעניתי למיילים. חשבתי שזה חוסך זמן. ואז עמית הזמין אותי לפארק הקרוב, והתחלתי ללכת כל יום. עשרים דקות של הליכה ואוויר צח שינו את אחר הצהריים שלי לגמרי. אני פחות עייף ועושה פחות טעויות. הפסקה אמיתית היא חלק מעבודה טובה, לא אויבת שלה.",
+      "במשך שנים אכלתי ארוחת צהריים ליד השולחן בזמן שעניתי למיילים. חשבתי שזה חוסך זמן. ואז עמית הזמין אותי לפארק הקרוב, והתחלתי ללכת כל יום. עשרים דקות של הליכה ואוויר צח שינו את אחר הצהריים שלי לגמרי. אני פחות עייף ועושה פחות טעויות. מתברר שהפסקה אמיתית היא חלק מעבודה טובה, לא אויבת שלה.",
       [["desk", "noun", "שולחן עבודה", "I eat lunch at my desk.", "שולחן עבודה"], ["mistake", "noun", "דבר שנעשה לא נכון", "I made a mistake.", "טעות"]],
-      [["What did the writer used to do at lunch?", "מה הכותב נהג לעשות בצהריים?", ["Answer emails at his desk", "Go to the park", "Sleep", "Talk with friends"], ["לענות למיילים ליד השולחן", "ללכת לפארק", "לישון", "לדבר עם חברים"], "כתוב 'ate lunch at my desk while answering emails'."], ["What changed after the walks?", "מה השתנה אחרי ההליכות?", ["He makes fewer mistakes", "He works longer", "He eats less", "He talks more"], ["הוא עושה פחות טעויות", "הוא עובד יותר זמן", "הוא אוכל פחות", "הוא מדבר יותר"], "כתוב 'I make fewer mistakes'."]],
+      [["What did the writer use to do at lunch?", "מה הכותב נהג לעשות בצהריים?", ["Answer emails at his desk", "Go to the park", "Sleep", "Talk with friends"], ["לענות למיילים ליד השולחן", "ללכת לפארק", "לישון", "לדבר עם חברים"], "כתוב 'ate lunch at my desk while answering emails'."], ["What changed after the walks?", "מה השתנה אחרי ההליכות?", ["He makes fewer mistakes", "He works longer", "He eats less", "He talks more"], ["הוא עושה פחות טעויות", "הוא עובד יותר זמן", "הוא אוכל פחות", "הוא מדבר יותר"], "כתוב 'I make fewer mistakes'."]],
     ),
     R(
       "Moving Day (יום המעבר)",
@@ -128,16 +128,16 @@ export const MORE_READINGS17 = {
     R(
       "The Train Delay (איחור הרכבת)",
       "Our train was forty minutes late, and the platform was full of people looking at the board. Some complained, and others just sat and read. A woman next to me shared her coffee with a stranger who had forgotten his wallet. By the time the train arrived, half of the people on the platform were talking to each other. A small problem had made us all a bit friendlier.",
-      "הרכבת שלנו איחרה בארבעים דקות, והרציף היה מלא באנשים שהסתכלו בלוח. חלקם התלוננו, ואחרים פשוט ישבו וקראו. אישה לידי חילקה את הקפה שלה עם זר ששכח את הארנק שלו. כשהרכבת הגיעה, חצי מהאנשים ברציף דיברו זה עם זה. בעיה קטנה גרמה לכולנו להיות קצת יותר ידידותיים.",
+      "הרכבת שלנו איחרה בארבעים דקות, והרציף היה מלא באנשים שהסתכלו בלוח. חלקם התלוננו, ואחרים פשוט ישבו וקראו. אישה לידי התחלקה בקפה שלה עם זר ששכח את הארנק שלו. כשהרכבת הגיעה, חצי מהאנשים ברציף דיברו זה עם זה. בעיה קטנה גרמה לכולנו להיות קצת יותר ידידותיים.",
       [["platform", "noun", "המקום שבו עומדים לפני הרכבת", "We waited on the platform.", "רציף"], ["stranger", "noun", "אדם שאתה לא מכיר", "A stranger helped me.", "זר"]],
-      [["How late was the train?", "כמה איחרה הרכבת?", ["Forty minutes", "Four minutes", "Four hours", "Ten minutes"], ["ארבעים דקות", "ארבע דקות", "ארבע שעות", "עשר דקות"], "כתוב 'forty minutes late'."], ["What did the woman do?", "מה האישה עשתה?", ["Shared her coffee", "Called a taxi", "Complained loudly", "Left the platform"], ["חילקה את הקפה שלה", "הזמינה מונית", "התלוננה בקול", "עזבה את הרציף"], "כתוב 'shared her coffee with a stranger'."]],
+      [["How late was the train?", "כמה איחרה הרכבת?", ["Forty minutes", "Four minutes", "Four hours", "Ten minutes"], ["ארבעים דקות", "ארבע דקות", "ארבע שעות", "עשר דקות"], "כתוב 'forty minutes late'."], ["What did the woman do?", "מה האישה עשתה?", ["Shared her coffee", "Called a taxi", "Complained loudly", "Left the platform"], ["התחלקה בקפה שלה", "הזמינה מונית", "התלוננה בקול", "עזבה את הרציף"], "כתוב 'shared her coffee with a stranger'."]],
     ),
     R(
       "Learning to Swim (לומדים לשחות)",
-      "I never learned to swim as a child, and for years I told people I just did not like the water. The truth was that I was afraid. At forty I finally joined a class with six other adults. The first lesson, we only stood in the shallow end and blew bubbles. It felt silly, but it worked. Now I can swim two lengths of the pool without stopping.",
-      "אף פעם לא למדתי לשחות כילד, ובמשך שנים אמרתי לאנשים שפשוט לא אהבתי את המים. האמת הייתה שפחדתי. בגיל ארבעים סוף סוף הצטרפתי לקורס עם שישה מבוגרים אחרים. בשיעור הראשון רק עמדנו בחלק הרדוד ונשפנו בועות. זה הרגיש מטופש, אבל זה עבד. עכשיו אני יכול לשחות שני אורכים של הבריכה בלי לעצור.",
+      "I never learned to swim as a child, and for years I told people I just did not like the water. The truth was that I was afraid. At forty I finally joined a class with six other adults. In the first lesson, we only stood in the shallow end and blew bubbles. It felt silly, but it worked. Now I can swim two lengths of the pool without stopping.",
+      "אף פעם לא למדתי לשחות כילד, ובמשך שנים אמרתי לאנשים שאני פשוט לא אוהב את המים. האמת הייתה שפחדתי. בגיל ארבעים סוף סוף הצטרפתי לקורס עם שישה מבוגרים אחרים. בשיעור הראשון רק עמדנו בחלק הרדוד ונשפנו בועות. זה הרגיש מטופש, אבל זה עבד. עכשיו אני יכול לשחות שני אורכים של הבריכה בלי לעצור.",
       [["shallow", "adjective", "לא עמוק", "The water is shallow here.", "רדוד"], ["bubble", "noun", "כדור קטן של אוויר במים", "He blew bubbles in the water.", "בועה"]],
-      [["Why did the writer say he did not like water?", "למה הכותב אמר שהוא לא אוהב מים?", ["He was really afraid", "He was allergic", "He lived far from the sea", "He was always cold"], ["הוא באמת פחד", "הוא היה אלרגי", "הוא גר רחוק מהים", "הוא תמיד קר"], "כתוב 'The truth was that I was afraid'."], ["What did the class do in the first lesson?", "מה הקבוצה עשתה בשיעור הראשון?", ["Blew bubbles in the shallow end", "Swam two lengths", "Jumped from a board", "Watched a video"], ["נשפה בועות בחלק הרדוד", "שחתה שני אורכים", "קפצה ממקפצה", "צפתה בסרטון"], "כתוב 'stood in the shallow end and blew bubbles'."]],
+      [["Why did the writer say he did not like water?", "למה הכותב אמר שהוא לא אוהב מים?", ["He was really afraid", "He was allergic", "He lived far from the sea", "He was always cold"], ["הוא באמת פחד", "הוא היה אלרגי", "הוא גר רחוק מהים", "תמיד היה לו קר"], "כתוב 'The truth was that I was afraid'."], ["What did the class do in the first lesson?", "מה הקבוצה עשתה בשיעור הראשון?", ["Blew bubbles in the shallow end", "Swam two lengths", "Jumped from a board", "Watched a video"], ["נשפה בועות בחלק הרדוד", "שחתה שני אורכים", "קפצה ממקפצה", "צפתה בסרטון"], "כתוב 'stood in the shallow end and blew bubbles'."]],
     ),
     R(
       "The Birthday Surprise (הפתעה ליום הולדת)",
@@ -155,7 +155,7 @@ export const MORE_READINGS17 = {
     ),
     R(
       "The Corner Cafe (בית הקפה בפינה)",
-      "There is a small cafe on the corner of our street that has been open for thirty years. The owner knows every customer by name and remembers how each of them likes their coffee. When a big chain opened nearby, people said he would close. Instead, more people came, because they wanted a place where someone knew them. Sometimes a good service is worth more than a low price.",
+      "There is a small cafe on the corner of our street that has been open for thirty years. The owner knows every customer by name and remembers how each of them likes their coffee. When a big chain opened nearby, people said he would close. Instead, more people came, because they wanted a place where someone knew them. Sometimes good service is worth more than a low price.",
       "יש בית קפה קטן בפינת הרחוב שלנו שפתוח כבר שלושים שנה. הבעלים מכיר כל לקוח בשמו וזוכר איך כל אחד אוהב את הקפה שלו. כשרשת גדולה נפתחה בקרבת מקום, אנשים אמרו שהוא ייסגר. במקום זה באו עוד אנשים, כי הם רצו מקום שבו מישהו מכיר אותם. לפעמים שירות טוב שווה יותר ממחיר נמוך.",
       [["owner", "noun", "מי שהמקום שייך לו", "The owner works every day.", "בעלים"], ["customer", "noun", "מי שקונה בחנות", "Every customer gets a smile.", "לקוח"]],
       [["How long has the cafe been open?", "כמה זמן בית הקפה פתוח?", ["Thirty years", "Three years", "Ten years", "One year"], ["שלושים שנה", "שלוש שנים", "עשר שנים", "שנה אחת"], "כתוב 'open for thirty years'."], ["Why did more people come after the chain opened?", "למה באו עוד אנשים אחרי שהרשת נפתחה?", ["They wanted a place where someone knew them", "The coffee was cheaper", "The cafe was bigger", "There was music"], ["הם רצו מקום שבו מכירים אותם", "הקפה היה זול יותר", "בית הקפה היה גדול יותר", "הייתה מוזיקה"], "כתוב 'a place where someone knew them'."]],
@@ -177,8 +177,8 @@ export const MORE_READINGS17 = {
     R(
       "A Long Phone Call (שיחת טלפון ארוכה)",
       "Yesterday my best friend called me from abroad, and we talked for three hours. We had not spoken for months, so there was a lot to say. We laughed about old school stories, and she told me about her new life in a different country. When I looked at the clock, it was after midnight. I was tired the next day, but it was worth it.",
-      "אתמול החברה הכי טובה שלי התקשרה אליי מחו״ל, ודיברנו שלוש שעות. לא דיברנו חודשים, אז היה הרבה מה להגיד. צחקנו על סיפורים ישנים מבית הספר, והיא סיפרה לי על החיים החדשים שלה במדינה אחרת. כשהסתכלתי בשעון, כבר עברה חצות. למחרת הייתי עייף, אבל זה היה שווה את זה.",
-      [["abroad", "adverb", "במדינה אחרת", "She lives abroad.", "בחו״ל"], ["worth", "adjective", "מספיק טוב בשביל המאמץ", "The trip was worth it.", "ששווה"]],
+      "אתמול החברה הכי טובה שלי התקשרה אליי מחו״ל, ודיברנו שלוש שעות. לא דיברנו חודשים, אז היה הרבה מה להגיד. צחקנו על סיפורים ישנים מבית הספר, והיא סיפרה לי על החיים החדשים שלה במדינה אחרת. כשהסתכלתי בשעון, כבר עברה חצות. למחרת הייתי עייפה, אבל זה היה שווה את זה.",
+      [["abroad", "adverb", "במדינה אחרת", "She lives abroad.", "בחו״ל"], ["worth", "adjective", "מספיק טוב בשביל המאמץ", "The trip was worth it.", "שווה"]],
       [["How long was the call?", "כמה זמן נמשכה השיחה?", ["Three hours", "Three minutes", "One hour", "All day"], ["שלוש שעות", "שלוש דקות", "שעה אחת", "כל היום"], "כתוב 'we talked for three hours'."], ["Why was there so much to say?", "למה היה כל כך הרבה מה להגיד?", ["They had not spoken for months", "They were angry", "They were new friends", "They had a problem"], ["הן לא דיברו חודשים", "הן היו כועסות", "הן היו חברות חדשות", "הייתה להן בעיה"], "כתוב 'We had not spoken for months'."]],
     ),
     R(
@@ -200,7 +200,7 @@ export const MORE_READINGS17 = {
       "On my first day in the city, I took the wrong bus and ended up in a part of town I did not know. I was afraid at first, but I decided to walk and look around. I found a small bakery, a quiet park and a street full of old houses. When I finally got home, I was two hours late. I still think it was the best mistake of my life.",
       "ביום הראשון שלי בעיר לקחתי את האוטובוס הלא נכון ומצאתי את עצמי באזור שלא הכרתי. בהתחלה פחדתי, אבל החלטתי ללכת ולהסתכל סביב. מצאתי מאפייה קטנה, פארק שקט ורחוב מלא בתים ישנים. כשסוף סוף הגעתי הביתה, איחרתי בשעתיים. אני עדיין חושב שזו הייתה הטעות הכי טובה בחיי.",
       [["bakery", "noun", "חנות שמוכרת לחם ועוגות", "The bakery smells wonderful.", "מאפייה"], ["end up", "phrasal verb", "להגיע למקום בלי תכנון", "We ended up in a small town.", "למצוא את עצמך"]],
-      [["What did the writer do when he got lost?", "מה הכותב עשה כשהלך לאיבוד?", ["Walked and looked around", "Called a taxi", "Went back at once", "Waited at the stop"], ["הלך והסתכל סביב", "הזמין מונית", "חזר מיד", "חיכה בתחנה"], "כתוב 'I decided to walk and look around'."], ["How does he feel about the mistake now?", "איך הוא מרגיש לגבי הטעות עכשיו?", ["It was the best mistake of his life", "It was a terrible day", "He was angry", "He never talks about it"], ["זו הייתה הטעות הכי טובה בחייו", "זה היה יום נורא", "הוא כועס", "הוא אף פעם לא מדבר על זה"], "כתוב 'the best mistake of my life'."]],
+      [["What did the writer do when he got lost?", "מה הכותב עשה כשהלך לאיבוד?", ["Walked and looked around", "Called a taxi", "Went back at once", "Waited at the stop"], ["הלך והסתכל סביב", "הזמין מונית", "חזר מיד", "חיכה בתחנה"], "כתוב 'I decided to walk and look around'."], ["How does he feel about the mistake now?", "איך הוא מרגיש לגבי הטעות עכשיו?", ["It was the best mistake of his life", "It was a terrible day", "He is angry", "He never talks about it"], ["זו הייתה הטעות הכי טובה בחייו", "זה היה יום נורא", "הוא כועס", "הוא אף פעם לא מדבר על זה"], "כתוב 'the best mistake of my life'."]],
     ),
     R(
       "A Good Neighbor (שכן טוב)",
@@ -237,7 +237,7 @@ export const MORE_LISTENINGS17 = {
   B1: [
     L(
       "Good evening, passengers. The train to the airport has been delayed by about fifteen minutes because of a problem on the line. We are sorry for the trouble. Please stay on the platform, and listen for the next announcement.",
-      "ערב טוב, נוסעים. הרכבת לשדה התעופה מתעכבת בכחמש עשרה דקות בגלל בעיה בקו. אנחנו מצטערים על הטרחה. אנא הישארו ברציף והקשיבו להודעה הבאה.",
+      "ערב טוב, נוסעים. הרכבת לשדה התעופה מתעכבת בכחמש עשרה דקות בגלל בעיה בקו. אנחנו מצטערים על אי-הנוחות. אנא הישארו ברציף והקשיבו להודעה הבאה.",
       [["How long is the delay?", "כמה זמן העיכוב?", ["About fifteen minutes", "About one hour", "Five minutes", "All night"], ["בערך חמש עשרה דקות", "בערך שעה", "חמש דקות", "כל הלילה"], "נאמר 'about fifteen minutes'."], ["What should passengers do?", "מה הנוסעים צריכים לעשות?", ["Stay on the platform", "Go home", "Take a taxi", "Call the airport"], ["להישאר ברציף", "ללכת הביתה", "לקחת מונית", "להתקשר לשדה התעופה"], "נאמר 'Please stay on the platform'."]],
     ),
     L(
@@ -296,8 +296,8 @@ export const MORE_LISTENINGS17 = {
       [["How many people are coming?", "כמה אנשים באים?", ["Four", "Two", "Six", "Eight"], ["ארבעה", "שניים", "שישה", "שמונה"], "נאמר 'a table for four people'."], ["Where do they want to sit?", "איפה הם רוצים לשבת?", ["Outside", "Near the door", "In the kitchen", "Upstairs"], ["בחוץ", "ליד הדלת", "במטבח", "למעלה"], "נאמר 'sit outside if possible'."]],
     ),
     L(
-      "Attention, students. The school trip tomorrow is moved to Thursday because of the weather forecast. Please bring a lunch, a bottle of water and a warm jacket. The bus leaves at eight o'clock, and we will not wait for anyone.",
-      "תשומת לב, תלמידים. הטיול של בית הספר מחר מועבר ליום חמישי בגלל תחזית מזג האוויר. בבקשה הביאו ארוחת צהריים, בקבוק מים וז׳קט חם. האוטובוס יוצא בשמונה, ולא נחכה לאף אחד.",
+      "Attention, students. Tomorrow's school trip has been moved to Thursday because of the weather forecast. Please bring a lunch, a bottle of water and a warm jacket. The bus leaves at eight o'clock, and we will not wait for anyone.",
+      "תשומת לב, תלמידים. הטיול של בית הספר שתוכנן למחר הועבר ליום חמישי בגלל תחזית מזג האוויר. בבקשה הביאו ארוחת צהריים, בקבוק מים וז׳קט חם. האוטובוס יוצא בשמונה, ולא נחכה לאף אחד.",
       [["Why is the trip moved?", "למה הטיול מועבר?", ["The weather forecast", "A strike", "A holiday", "A broken bus"], ["תחזית מזג האוויר", "שביתה", "חג", "אוטובוס שבור"], "נאמר 'because of the weather forecast'."], ["What time does the bus leave?", "באיזו שעה האוטובוס יוצא?", ["At eight o'clock", "At noon", "At nine", "At seven"], ["בשמונה", "בצהריים", "בתשע", "בשבע"], "נאמר 'The bus leaves at eight o'clock'."]],
     ),
     L(
@@ -313,7 +313,7 @@ export const MORE_LISTENINGS17 = {
     L(
       "When I was a child, my grandfather used to take me fishing every summer. We would get up before the sun, sit by the lake and wait for hours. We rarely caught anything, but I loved those mornings. He told me stories, and I listened.",
       "כשהייתי ילד, סבא שלי היה לוקח אותי לדוג כל קיץ. היינו קמים לפני השמש, יושבים ליד האגם ומחכים שעות. כמעט אף פעם לא תפסנו כלום, אבל אהבתי את הבקרים האלה. הוא סיפר לי סיפורים, ואני הקשבתי.",
-      [["What did they do in the summer?", "מה הם עשו בקיץ?", ["Went fishing", "Went swimming", "Played soccer", "Stayed home"], ["הלכו לדוג", "הלכו לשחות", "שיחקו כדורגל", "נשארו בבית"], "נאמר 'take me fishing every summer'."], ["Why did the writer love those mornings?", "למה הכותב אהב את הבקרים האלה?", ["His grandfather told him stories", "They caught many fish", "It was warm", "He slept late"], ["סבא סיפר לו סיפורים", "הם תפסו הרבה דגים", "היה חם", "הוא ישן עד מאוחר"], "נאמר 'He told me stories, and I listened'."]],
+      [["What did they do in the summer?", "מה הם עשו בקיץ?", ["Went fishing", "Went swimming", "Played soccer", "Stayed home"], ["הלכו לדוג", "הלכו לשחות", "שיחקו כדורגל", "נשארו בבית"], "נאמר 'take me fishing every summer'."], ["Why did the speaker love those mornings?", "למה הדובר אהב את הבקרים האלה?", ["His grandfather told him stories", "They caught many fish", "It was warm", "He slept late"], ["סבא סיפר לו סיפורים", "הם תפסו הרבה דגים", "היה חם", "הוא ישן עד מאוחר"], "נאמר 'He told me stories, and I listened'."]],
     ),
     L(
       "Dear customers, we are sorry to tell you that the elevator in the shopping center is out of order. Please use the stairs, or the escalator near the east entrance. If you need help with a stroller, ask any of our workers.",
@@ -336,9 +336,9 @@ export const MORE_LISTENINGS17 = {
       [["When does the pool open?", "מתי הבריכה נפתחת?", ["Next Monday", "Tomorrow", "Next year", "Today"], ["ביום שני הבא", "מחר", "בשנה הבאה", "היום"], "נאמר 'opens next Monday'."], ["How much is a monthly ticket?", "כמה עולה כרטיס חודשי?", ["Forty dollars", "Four dollars", "Free", "A hundred dollars"], ["ארבעים דולר", "ארבעה דולר", "חינם", "מאה דולר"], "נאמר 'costs forty dollars'."]],
     ),
     L(
-      "I went to the market to buy fruit, but I forgot my wallet at home. The seller saw my face and said, \u201cTake what you need, and pay me tomorrow.\u201d I could not believe it. The next day I came back with the money and a bag of cookies for him.",
+      "I went to the market to buy fruit, but I left my wallet at home. The seller saw my face and said, \u201cTake what you need, and pay me tomorrow.\u201d I could not believe it. The next day I came back with the money and a bag of cookies for him.",
       "הלכתי לשוק לקנות פירות, אבל שכחתי את הארנק בבית. המוכר ראה את הפנים שלי ואמר, \u201cקח מה שאתה צריך ותשלם לי מחר.\u201d לא האמנתי. למחרת חזרתי עם הכסף ושקית עוגיות בשבילו.",
-      [["What did the writer forget?", "מה הכותב שכח?", ["His wallet", "His phone", "His keys", "His bag"], ["את הארנק", "את הטלפון", "את המפתחות", "את התיק"], "נאמר 'I forgot my wallet at home'."], ["What did he bring the next day?", "מה הוא הביא למחרת?", ["Money and cookies", "Only money", "Fruit", "A letter"], ["כסף ועוגיות", "רק כסף", "פירות", "מכתב"], "נאמר 'the money and a bag of cookies'."]],
+      [["What did the speaker leave at home?", "מה הדובר השאיר בבית?", ["His wallet", "His phone", "His keys", "His bag"], ["את הארנק", "את הטלפון", "את המפתחות", "את התיק"], "נאמר 'I left my wallet at home'."], ["What did he bring the next day?", "מה הוא הביא למחרת?", ["Money and cookies", "Only money", "Fruit", "A letter"], ["כסף ועוגיות", "רק כסף", "פירות", "מכתב"], "נאמר 'the money and a bag of cookies'."]],
     ),
     L(
       "To get to the post office, go straight until you see a big red building. Turn left after the bank, and walk for about two hundred meters. The post office is next to the pharmacy, across from the small park. You cannot miss it.",
@@ -352,12 +352,12 @@ export const MORE_LISTENINGS17 = {
     ),
     L(
       "I am sorry I could not come to the meeting this morning. My car would not start, and I had to wait for a mechanic. He said that the battery was old and changed it in ten minutes. I will be at the office after lunch.",
-      "אני מצטער שלא יכולתי לבוא לפגישה הבוקר. המכונית שלי לא התניעה והייתי צריך לחכות למכונאי. הוא אמר שהסוללה ישנה והחליף אותה בעשר דקות. אהיה במשרד אחרי ארוחת הצהריים.",
+      "אני מצטער שלא יכולתי לבוא לפגישה הבוקר. המכונית שלי לא התניעה והייתי צריך לחכות למכונאי. הוא אמר שהמצבר ישן והחליף אותו בעשר דקות. אהיה במשרד אחרי ארוחת הצהריים.",
       [["Why did he miss the meeting?", "למה הוא פספס את הפגישה?", ["His car would not start", "He was sick", "He forgot", "He was on vacation"], ["המכונית לא התניעה", "הוא היה חולה", "הוא שכח", "הוא היה בחופשה"], "נאמר 'My car would not start'."], ["When will he arrive?", "מתי הוא יגיע?", ["After lunch", "Tomorrow", "Before noon", "Tonight"], ["אחרי ארוחת הצהריים", "מחר", "לפני הצהריים", "הערב"], "נאמר 'after lunch'."]],
     ),
     L(
       "Last night I watched a movie about a man who lost his memory. At the beginning it was slow, and I almost fell asleep. But in the second half, everything changed, and the ending surprised me completely. I would recommend it to anyone who enjoys a good mystery.",
-      "אמש צפיתי בסרט על איש שאיבד את זכרונו. בהתחלה הוא היה איטי, וכמעט נרדמתי. אבל בחצי השני הכול השתנה, והסוף הפתיע אותי לגמרי. הייתי ממליץ עליו לכל מי שאוהב מסתורין טוב.",
+      "אמש צפיתי בסרט על איש שאיבד את זיכרונו. בהתחלה הוא היה איטי, וכמעט נרדמתי. אבל בחצי השני הכול השתנה, והסוף הפתיע אותי לגמרי. הייתי ממליץ עליו לכל מי שאוהב תעלומה טובה.",
       [["How was the beginning?", "איך הייתה ההתחלה?", ["Slow", "Funny", "Scary", "Very fast"], ["איטית", "מצחיקה", "מפחידה", "מהירה מאוד"], "נאמר 'At the beginning it was slow'."], ["Who would he recommend it to?", "למי הוא ימליץ?", ["People who enjoy mystery", "Young children", "Nobody", "Sleepy people"], ["אנשים שאוהבים מסתורין", "ילדים קטנים", "אף אחד", "אנשים ישנוניים"], "נאמר 'anyone who enjoys a good mystery'."]],
     ),
     L(
@@ -372,8 +372,8 @@ export const MORE_LISTENINGS17 = {
     ),
     L(
       "At first I thought my new roommate was shy because he almost never spoke. But after two weeks I found out that he just likes to think before he answers. Now we talk every evening in the kitchen, and I have learned that quiet people often have the best stories.",
-      "בהתחלה חשבתי שהשותף החדש שלי ביישן כי הוא כמעט אף פעם לא דיבר. אבל אחרי שבועיים גיליתי שהוא פשוט אוהב לחשוב לפני שהוא עונה. עכשיו אנחנו מדברים כל ערב במטבח, ולמדתי שלאנשים שקטים יש לפעמים את הסיפורים הכי טובים.",
-      [["What did the writer think at first?", "מה הכותב חשב בהתחלה?", ["The roommate was shy", "The roommate was angry", "The roommate was rich", "The roommate was lazy"], ["השותף ביישן", "השותף כועס", "השותף עשיר", "השותף עצלן"], "נאמר 'I thought my new roommate was shy'."], ["Where do they talk now?", "איפה הם מדברים עכשיו?", ["In the kitchen", "In the garden", "At work", "In the car"], ["במטבח", "בגינה", "בעבודה", "במכונית"], "נאמר 'in the kitchen'."]],
+      "בהתחלה חשבתי שהשותף החדש שלי ביישן כי הוא כמעט אף פעם לא דיבר. אבל אחרי שבועיים גיליתי שהוא פשוט אוהב לחשוב לפני שהוא עונה. עכשיו אנחנו מדברים כל ערב במטבח, ולמדתי שלאנשים שקטים יש לעיתים קרובות את הסיפורים הכי טובים.",
+      [["What did the speaker think at first?", "מה הדובר חשב בהתחלה?", ["The roommate was shy", "The roommate was angry", "The roommate was rich", "The roommate was lazy"], ["השותף ביישן", "השותף כועס", "השותף עשיר", "השותף עצלן"], "נאמר 'I thought my new roommate was shy'."], ["Where do they talk now?", "איפה הם מדברים עכשיו?", ["In the kitchen", "In the garden", "At work", "In the car"], ["במטבח", "בגינה", "בעבודה", "במכונית"], "נאמר 'in the kitchen'."]],
     ),
   ],
 };

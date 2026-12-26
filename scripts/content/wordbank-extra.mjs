@@ -48,7 +48,7 @@ export const MORE_WORDS = {
   A2: [
     { word: "arrive", partOfSpeech: "verb", definition: "להגיע ליעד", example: "We arrived at noon.", translation: "להגיע" },
     { word: "airport", partOfSpeech: "noun", definition: "מקום שבו ממריאים מטוסים", example: "The airport is far.", translation: "שדה תעופה" },
-    { word: "holiday", partOfSpeech: "noun", definition: "ימי חופש מהעבודה או מהלימודים", example: "Tomorrow is a holiday, so we have no work.", translation: "חופשה" },
+    { word: "holiday", partOfSpeech: "noun", definition: "יום מיוחד שחוגגים בו, ולרוב לא עובדים", example: "Tomorrow is a holiday, so we have no work.", translation: "חג" },
     { word: "restaurant", partOfSpeech: "noun", definition: "מקום שבו אוכלים בתשלום", example: "Let's go to a restaurant.", translation: "מסעדה" },
     { word: "menu", partOfSpeech: "noun", definition: "רשימת המאכלים במסעדה", example: "Can I see the menu?", translation: "תפריט" },
     { word: "order", partOfSpeech: "verb", definition: "לבקש אוכל או מוצר", example: "I'd like to order a pizza.", translation: "להזמין" },
@@ -64,7 +64,7 @@ export const MORE_WORDS = {
     { word: "hobby", partOfSpeech: "noun", definition: "פעילות שעושים להנאה", example: "My hobby is painting.", translation: "תחביב" },
     { word: "healthy", partOfSpeech: "adjective", definition: "בריא; טוב לבריאות", example: "Eat healthy food.", translation: "בריא" },
     { word: "dangerous", partOfSpeech: "adjective", definition: "מסוכן; עלול לגרום נזק", example: "Fast driving is dangerous.", translation: "מסוכן" },
-    { word: "safe", partOfSpeech: "adjective", definition: "בטוח; ללא סכנה", example: "The children are safe.", translation: "בטוח" },
+    { word: "safe", partOfSpeech: "adjective", definition: "בטוח; ללא סכנה", example: "Keep your money in a safe place.", translation: "בטוח" },
     { word: "careful", partOfSpeech: "adjective", definition: "זהיר; שם לב לסכנות", example: "Be careful on the stairs.", translation: "זהיר" },
     { word: "polite", partOfSpeech: "adjective", definition: "מנומס; מתנהג יפה", example: "She is always polite.", translation: "מנומס" },
     { word: "friendly", partOfSpeech: "adjective", definition: "ידידותי; נחמד לאחרים", example: "The staff is very friendly.", translation: "ידידותי" },

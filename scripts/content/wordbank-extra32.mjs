@@ -3,13 +3,13 @@
 
 export const MORE_WORDS32 = {
   C2: [
-    { word: "altruism", partOfSpeech: "noun", definition: "דאגה לאחרים בלי אינטרס", example: "Her altruism inspired many.", exampleHe: "האלטרואיזם שלה עורר השראה.", translation: "אלטרואיזם" },
+    { word: "altruism", partOfSpeech: "noun", definition: "דאגה לאחרים בלי אינטרס", example: "Her altruism inspired many.", exampleHe: "האלטרואיזם שלה עורר השראה ברבים.", translation: "אלטרואיזם" },
     { word: "animosity", partOfSpeech: "noun", definition: "עוינות חזקה", example: "There was animosity between the families.", exampleHe: "הייתה עוינות בין המשפחות.", translation: "עוינות" },
     { word: "ardor", partOfSpeech: "noun", definition: "להט ורגש עז", example: "She worked with great ardor.", exampleHe: "היא עבדה בלהט רב.", translation: "להיטות" },
     { word: "artifice", partOfSpeech: "noun", definition: "תחבולה ועורמה", example: "The plan relied on artifice.", exampleHe: "התוכנית נשענה על תחבולה.", translation: "תחבולה" },
     { word: "aversion", partOfSpeech: "noun", definition: "סלידה חזקה", example: "He has an aversion to heights.", exampleHe: "יש לו סלידה מגבהים.", translation: "סלידה" },
     { word: "benevolence", partOfSpeech: "noun", definition: "רצון טוב ונדיבות", example: "The king was known for his benevolence.", exampleHe: "המלך היה ידוע ברצונו הטוב.", translation: "רצון טוב" },
-    { word: "bigotry", partOfSpeech: "noun", definition: "שנאה וחוסר סובלנות למי ששונה", example: "They fought against bigotry.", exampleHe: "הם נלחמו בקנאות.", translation: "קנאות" },
+    { word: "bigotry", partOfSpeech: "noun", definition: "שנאה וחוסר סובלנות למי ששונה", example: "They fought against bigotry.", exampleHe: "הם נלחמו נגד הקנאות.", translation: "קנאות" },
     { word: "bravado", partOfSpeech: "noun", definition: "אומץ מזויף שנועד להרשים", example: "His bravado hid his fear.", exampleHe: "גבורתו המזויפת הסתירה את פחדו.", translation: "אומץ מופגן" },
     { word: "candor", partOfSpeech: "noun", definition: "כנות ופתיחות", example: "She spoke with refreshing candor.", exampleHe: "היא דיברה בכנות מרעננת.", translation: "גילוי לב" },
     { word: "caprice", partOfSpeech: "noun", definition: "שינוי פתאומי וחסר סיבה", example: "He acted on a caprice.", exampleHe: "הוא פעל מתוך גחמה.", translation: "גחמה" },
@@ -37,7 +37,7 @@ export const MORE_WORDS32 = {
     { word: "nonchalance", partOfSpeech: "noun", definition: "אדישות רגועה", example: "She shrugged with nonchalance.", exampleHe: "היא משכה בכתפיה באדישות.", translation: "אדישות רגועה" },
     { word: "oblivion", partOfSpeech: "noun", definition: "מצב שבו משהו נשכח לגמרי", example: "The poem faded into oblivion.", exampleHe: "השיר שקע בתהום הנשייה.", translation: "שכחה/תהום הנשייה" },
     { word: "obscurity", partOfSpeech: "noun", definition: "מצב שבו כמעט איש לא מכיר אותך", example: "He died in obscurity.", exampleHe: "הוא מת באלמוניות.", translation: "אלמוניות" },
-    { word: "paragon", partOfSpeech: "noun", definition: "דוגמה מושלמת", example: "She was a paragon of virtue.", exampleHe: "היא הייתה מופת של מעלה.", translation: "מופת" },
+    { word: "paragon", partOfSpeech: "noun", definition: "דוגמה מושלמת", example: "She was a paragon of virtue.", exampleHe: "היא הייתה מופת של מידות טובות.", translation: "מופת" },
     { word: "paucity", partOfSpeech: "noun", definition: "מיעוט ומחסור", example: "There is a paucity of data.", exampleHe: "יש מחסור בנתונים.", translation: "מחסור" },
     { word: "plethora", partOfSpeech: "noun", definition: "כמות גדולה מדי", example: "There is a plethora of choices.", exampleHe: "יש שפע של אפשרויות.", translation: "שפע" },
     { word: "polemic", partOfSpeech: "noun", definition: "ויכוח חריף בכתב", example: "His book is a polemic against waste.", exampleHe: "ספרו הוא פולמוס נגד בזבוז.", translation: "פולמוס" },
@@ -78,7 +78,7 @@ export const MORE_WORDS32 = {
     { word: "leitmotif", partOfSpeech: "noun", definition: "נושא חוזר", example: "Loss is the leitmotif of the novel.", exampleHe: "אובדן הוא הנושא החוזר ברומן.", translation: "מוטיב מרכזי" },
     { word: "maelstrom", partOfSpeech: "noun", definition: "מערבולת או כאוס", example: "He was lost in a maelstrom of emotions.", exampleHe: "הוא אבד במערבולת רגשות.", translation: "מערבולת" },
     { word: "modicum", partOfSpeech: "noun", definition: "כמות קטנה", example: "He had a modicum of talent.", exampleHe: "היה לו שמץ של כישרון.", translation: "שמץ" },
-    { word: "oeuvre", partOfSpeech: "noun", definition: "כל יצירותיו של אמן", example: "Her oeuvre includes ten novels.", exampleHe: "יצירתה כוללת עשרה רומנים.", translation: "יצירה" },
+    { word: "oeuvre", partOfSpeech: "noun", definition: "כל יצירותיו של אמן", example: "Her oeuvre includes ten novels.", exampleHe: "מכלול היצירה שלה כולל עשרה רומנים.", translation: "מכלול היצירה" },
     { word: "parlance", partOfSpeech: "noun", definition: "סגנון דיבור של קבוצה", example: "In legal parlance, it is a tort.", exampleHe: "בלשון משפטית, זו עוולה.", translation: "לשון" },
     { word: "pecuniary", partOfSpeech: "adjective", definition: "בעניין כסף", example: "He had no pecuniary interest.", exampleHe: "לא היה לו עניין כספי.", translation: "כספי" },
     { word: "pinnacle", partOfSpeech: "noun", definition: "השיא", example: "She reached the pinnacle of her career.", exampleHe: "היא הגיעה לשיא הקריירה שלה.", translation: "פסגה" },

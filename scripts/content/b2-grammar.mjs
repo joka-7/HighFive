@@ -89,8 +89,8 @@ export const B2_GRAMMAR = [
     "Present perfect continuous: duration (משך זמן)",
     "הווה מושלם ממושך (have/has been + ing) מדגיש משך או פעולה שנמשכת עד עכשיו: I have been working here for ten years. הוא גם מסביר מצב נוכחי: Your eyes are red. Have you been crying?",
     [
-      gap("I ___ here for ten years.", ["have been working", "worked", "am working", "had worked"], 0, "משך עד עכשיו עם for: הווה מושלם ממושך."),
-      gap("She is tired because she ___ all day.", ["has been studying", "studied", "studies", "had studied"], 0, "הפעולה הארוכה מסבירה את העייפות עכשיו."),
+      gap("I ___ here for ten years, and I still love it.", ["have been working", "work", "am working", "had worked"], 0, "משך עד עכשיו עם for: הווה מושלם ממושך."),
+      gap("She is tired because she ___ all day.", ["has been studying", "study", "studying", "had studied"], 0, "הפעולה הארוכה מסבירה את העייפות עכשיו."),
       gap("How long ___ you been waiting?", ["have", "did", "are", "do"], 0, "How long have you been waiting?"),
     ],
   ),
@@ -99,7 +99,7 @@ export const B2_GRAMMAR = [
     "עבר מושלם (had + צורה שלישית) מתאר פעולה שהתרחשה לפני פעולה אחרת בעבר: When I arrived, the train had left. הפעולה המאוחרת בעבר פשוט, והמוקדמת בעבר מושלם.",
     [
       gap("When we got to the station, the platform was empty because the train ___.", ["had left", "leaves", "has left", "is leaving"], 0, "הרכבת עזבה לפני שהגענו: עבר מושלם."),
-      gap("He told me that he ___ the report already.", ["had finished", "finishes", "has finished", "finishing"], 0, "הדיווח בעבר, והסיום קודם: had finished."),
+      gap("He told me that he ___ the report already.", ["had finished", "finishes", "finish", "finishing"], 0, "הדיווח בעבר, והסיום קודם: had finished."),
       gap("After she ___ dinner, she went for a walk.", ["had eaten", "eats", "has eaten", "eating"], 0, "after + פעולה מוקדמת: had eaten."),
     ],
   ),
@@ -117,7 +117,7 @@ export const B2_GRAMMAR = [
     "סיכום: הווה מושלם לחיבור לעכשיו, הווה מושלם ממושך למשך ולפעולה שנמשכת, עבר מושלם לפעולה שקדמה לעבר אחר. שאלו את עצמכם: האם מדובר בעכשיו או בעבר?",
     [
       pick("Which sentence describes an action before another past action?", "איזה משפט מתאר פעולה שקדמה לפעולה אחרת בעבר?", ["She had left before I called.", "She has left before I called.", "She leaves before I called.", "She is leaving before I called."], 0, "had left מתאר מה שקרה קודם."),
-      gap("I ___ for two hours and I am still not finished.", ["have been working", "had worked", "worked", "work"], 0, "הפעולה נמשכת עד עכשיו."),
+      gap("I ___ for two hours and I am still not finished.", ["have been working", "had worked", "am working", "work"], 0, "הפעולה נמשכת עד עכשיו."),
       gap("She ___ never ___ snow before she moved north.", ["had / seen", "has / seen", "was / seeing", "have / saw"], 0, "לפני המעבר בעבר: had never seen."),
     ],
   ),
@@ -129,7 +129,7 @@ export const B2_GRAMMAR = [
     [
       gap("If you heat water to 100 degrees, it ___.", ["boils", "will boiled", "would boil", "boiling"], 0, "עובדה כללית: הווה פשוט."),
       gap("If it rains tomorrow, we ___ at home.", ["will stay", "stayed", "would stay", "stay to"], 0, "אפשרות אמיתית בעתיד: will."),
-      gap("If she ___ the test, she will get the job.", ["passes", "will pass", "passed", "would pass"], 0, "אחרי if בעתיד משתמשים בהווה פשוט."),
+      gap("If she ___ the test tomorrow, she will get the job.", ["passes", "will pass", "passed", "would pass"], 0, "אחרי if בעתיד משתמשים בהווה פשוט."),
     ],
   ),
   lesson(
@@ -146,7 +146,7 @@ export const B2_GRAMMAR = [
     "תנאי שלישי מתאר מצב דמיוני בעבר, משהו שלא קרה: If I had known, I would have come. בחלק של if עבר מושלם, ובחלק השני would have + צורה שלישית. הוא מבטא חרטה או ביקורת.",
     [
       gap("If I ___ about the party, I would have come.", ["had known", "knew", "would know", "have known"], 0, "אחרי if על העבר: עבר מושלם."),
-      gap("If it hadn't rained, we ___ to the beach.", ["would have gone", "would go", "went", "will go"], 0, "תוצאה דמיונית בעבר: would have gone."),
+      gap("If it hadn't rained yesterday, we ___ to the beach that afternoon.", ["would have gone", "would go", "went", "will go"], 0, "תוצאה דמיונית בעבר: would have gone."),
       gap("She ___ the job if she had applied.", ["would have taken", "would take", "will take", "takes"], 0, "המבנה: would have + צורה שלישית."),
     ],
   ),
@@ -172,7 +172,7 @@ export const B2_GRAMMAR = [
   // --- Week 3: mixed conditionals --------------------------------------------
   lesson(
     "Past condition, present result (תנאי עבר, תוצאה בהווה)",
-    "תנאי מעורב מחבר עבר להווה: If I had studied harder, I would have a better job now. בחלק של if עבר מושלם, ובחלק השני would + פועל (בלי have), כי התוצאה בהווה.",
+    "תנאי מעורב מחבר עבר להווה: If I had studied harder, I would have a better job now. בחלק של if עבר מושלם, ובחלק השני would + פועל בצורת הבסיס (לא would have + צורה שלישית), כי התוצאה בהווה. בדוגמה have הוא הפועל עצמו.",
     [
       gap("If I had studied harder, I ___ a better job now.", ["would have", "would have had", "will have", "had"], 0, "התוצאה בהווה: would + פועל."),
       gap("If she had taken the medicine, she ___ better now.", ["would feel", "would have felt", "will feel", "felt"], 0, "now מצביע על הווה."),
@@ -203,7 +203,7 @@ export const B2_GRAMMAR = [
     [
       gap("If you ___ see him, please give him this letter.", ["should", "would", "did", "have"], 0, "should מדגיש שזה לא סביר."),
       gap("If the plan ___ to fail, we would try again.", ["were", "was being", "is", "would be"], 0, "If ... were to + פועל."),
-      gap("If anyone ___ ask, say that I am busy.", ["should", "shall", "has", "does"], 0, "If anyone should ask: אם מישהו יבקש."),
+      gap("If anyone ___ ask, say that I am busy.", ["should", "shall", "has", "is"], 0, "If anyone should ask: אם מישהו יבקש."),
     ],
   ),
   lesson(
@@ -228,9 +228,9 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Suppose and supposing (נניח ש)",
-    "suppose ו-supposing פותחים שאלה דמיונית: Suppose you won a million dollars, what would you do? אחריהם אפשר להשתמש בעבר פשוט (דמיון) או בעבר מושלם (עבר שלא קרה).",
+    "suppose ו-supposing פותחים שאלה דמיונית: Suppose you won a million dollars, what would you do? אחריהם אפשר להשתמש בעבר פשוט (דמיון) או בעבר מושלם (עבר שלא קרה). לאפשרות אמיתית משתמשים בהווה פשוט: Supposing it rains tomorrow, what will we do?",
     [
-      gap("Suppose you ___ a million dollars, what would you do?", ["won", "win", "will win", "would win"], 0, "דמיון בהווה: עבר פשוט."),
+      gap("Suppose you ___ a million dollars, what would you do?", ["won", "winning", "will win", "would win"], 0, "דמיון בהווה: עבר פשוט."),
       gap("Supposing it ___ tomorrow, what shall we do?", ["rains", "rained", "would rain", "had rained"], 0, "אפשרות אמיתית: הווה פשוט."),
       gap("Suppose you had missed the flight, what ___ you have done?", ["would", "will", "did", "do"], 0, "דמיון בעבר: would have done."),
     ],
@@ -255,7 +255,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "But for and if it weren't for (אלמלא)",
-    "but for ו-if it weren't for (אלמלא) מציינים סיבה שבגללה משהו אפשרי: But for your help, I would have failed. If it weren't for the rain, we would go out. אחריהם בא שם עצם.",
+    "but for ו-if it weren't for (אלמלא) מציינים את הדבר שבלעדיו התוצאה הייתה אחרת: But for your help, I would have failed. If it weren't for the rain, we would go out. אחריהם בא שם עצם.",
     [
       gap("___ your help, I would have failed.", ["But for", "Unless", "In case", "Even"], 0, "אלמלא עזרתך: But for."),
       gap("If it ___ for the rain, we would go out.", ["weren't", "isn't", "hadn't", "won't be"], 0, "If it weren't for = אלמלא."),
@@ -313,10 +313,10 @@ export const B2_GRAMMAR = [
   // --- Week 6: future forms ---------------------------------------------------
   lesson(
     "Will, going to and the present continuous (will, going to והווה ממושך)",
-    "will להחלטה ברגע הדיבור או לניבוי: I'll help you. going to לתוכנית או לדבר שרואים שיקרה: Look at the clouds! It is going to rain. הווה ממושך לסידור קבוע: I'm meeting my lawyer at five.",
+    "will להחלטה ברגע הדיבור או לניבוי: I'll help you. going to לתוכנית או לדבר שרואים שיקרה: Look at the clouds! It is going to rain. הווה ממושך לסידור שכבר נקבע: I'm meeting my lawyer at five.",
     [
       gap("Look at those clouds! It ___ rain.", ["is going to", "will to", "is going", "does"], 0, "רואים סימנים עכשיו: going to."),
-      gap("I ___ my lawyer at five tomorrow. It's arranged.", ["am meeting", "will meeting", "meet to", "have met"], 0, "סידור קבוע: הווה ממושך."),
+      gap("I ___ my lawyer at five tomorrow. It's arranged.", ["am meeting", "will meeting", "meet to", "have met"], 0, "סידור שכבר נקבע: הווה ממושך."),
       gap("The phone is ringing. I ___ answer it.", ["will", "am going", "am to", "would to"], 0, "החלטה ברגע הדיבור: will."),
     ],
   ),
@@ -364,7 +364,7 @@ export const B2_GRAMMAR = [
     [
       gap("I ___ home when I saw an accident.", ["was walking", "walked", "had walked", "am walking"], 0, "רקע ארוך: עבר ממושך."),
       gap("While we were eating, the lights ___ out.", ["went", "were going", "had gone", "go"], 0, "אירוע קצר: עבר פשוט."),
-      gap("It ___ when we left the house.", ["was raining", "rained", "has rained", "rains"], 0, "תיאור הרקע: עבר ממושך."),
+      gap("It ___ when we left the house.", ["was raining", "is raining", "has rained", "rains"], 0, "תיאור הרקע: עבר ממושך."),
     ],
   ),
   lesson(
@@ -409,7 +409,7 @@ export const B2_GRAMMAR = [
     "Passive: present and past (סביל בהווה ובעבר)",
     "סביל בנוי מ-be + צורה שלישית. בהווה: The room is cleaned every day. בעבר: The window was broken last night. משתמשים בסביל כשהפעולה חשובה יותר מהעושה.",
     [
-      gap("The rooms ___ cleaned every morning.", ["are", "is", "were being", "have"], 0, "רבים בהווה: are cleaned."),
+      gap("The rooms ___ cleaned every morning.", ["are", "is", "be", "have"], 0, "רבים בהווה: are cleaned."),
       gap("The window ___ broken last night.", ["was", "were", "is", "has"], 0, "יחיד בעבר: was broken."),
       gap("Where ___ these shoes made?", ["are", "do", "does", "have"], 0, "שאלה בסביל: Where are ... made?"),
     ],
@@ -418,9 +418,9 @@ export const B2_GRAMMAR = [
     "Passive: perfect tenses (סביל בזמנים מושלמים)",
     "בהווה מושלם: has/have been + צורה שלישית (The report has been finished). בעבר מושלם: had been + צורה שלישית (The letter had been sent before I arrived).",
     [
-      gap("The report ___ finished, so we can start.", ["has been", "have been", "was being", "is"], 0, "has been finished."),
+      gap("The report ___ finished, so we can start.", ["has been", "have been", "was being", "were"], 0, "has been finished."),
       gap("The tickets ___ already been sold when we arrived.", ["had", "have", "were", "are"], 0, "had already been sold."),
-      gap("Many houses ___ built in this area recently.", ["have been", "has been", "were being", "are been"], 0, "have been built."),
+      gap("Many houses ___ built in this area recently.", ["have been", "has been", "is being", "are been"], 0, "have been built."),
     ],
   ),
   lesson(
@@ -541,7 +541,7 @@ export const B2_GRAMMAR = [
     [
       gap("The cake ___ made yesterday.", ["was", "is", "has", "will be"], 0, "yesterday: was made."),
       gap("The road ___ repaired at the moment.", ["is being", "was", "will be", "has"], 0, "at the moment: is being repaired."),
-      gap("The answer ___ not be found easily.", ["can", "does", "is", "has"], 0, "can not be found."),
+      gap("The answer ___ be found easily.", ["can't", "doesn't", "isn't", "hasn't"], 0, "can't be found."),
     ],
   ),
 
@@ -550,26 +550,26 @@ export const B2_GRAMMAR = [
     "Said that: one step back (said that)",
     "בדיבור עקיף מחזירים את הזמן צעד אחורה: “I am tired” → She said (that) she was tired. הווה פשוט הופך לעבר פשוט, והווה ממושך לעבר ממושך. אפשר להשמיט that.",
     [
-      gap("“I am hungry.” → She said she ___ hungry.", ["was", "is", "has been", "will be"], 0, "הווה → עבר: was."),
-      gap("“We live here.” → They said they ___ there.", ["lived", "live", "have lived", "would live"], 0, "הווה פשוט → עבר פשוט."),
-      gap("“I am working.” → He said he ___ working.", ["was", "is", "had", "were"], 0, "am working → was working."),
+      gap("“I am hungry.” → She said she ___ hungry.", ["was", "are", "has been", "will be"], 0, "הווה → עבר: was."),
+      gap("“We live here.” → They said they ___ there.", ["lived", "living", "have lived", "would live"], 0, "הווה פשוט → עבר פשוט."),
+      gap("“I am working.” → He said he ___ working.", ["was", "are", "had", "were"], 0, "am working → was working."),
     ],
   ),
   lesson(
     "Tense changes in reported speech (שינויי זמן)",
     "עבר פשוט והווה מושלם הופכים לעבר מושלם: “I lost it” → He said he had lost it. will → would, can → could, must → had to, may → might: “I can help” → She said she could help.",
     [
-      gap("“I lost my wallet.” → He said he ___ his wallet.", ["had lost", "was losing", "has lost", "loses"], 0, "עבר פשוט → עבר מושלם."),
-      gap("“I will call you.” → She said she ___ call me.", ["would", "will", "can", "did"], 0, "will → would."),
-      gap("“I must go.” → He said he ___ go.", ["had to", "must to", "has to", "is to"], 0, "must → had to."),
+      gap("“I lost my wallet.” → He said he ___ his wallet.", ["had lost", "was losing", "have lost", "loses"], 0, "עבר פשוט → עבר מושלם."),
+      gap("“I will call you.” → She said she ___ call me.", ["would", "does", "can", "did"], 0, "will → would."),
+      gap("“I must go.” → He said he ___ go.", ["had to", "must to", "have to", "is to"], 0, "must → had to."),
     ],
   ),
   lesson(
     "Time and place words (מילות זמן ומקום)",
     "מילות זמן ומקום משתנות כשהזמן והמקום משתנים: today → that day, tomorrow → the next day, yesterday → the day before, now → then, here → there, this → that.",
     [
-      gap("“I will see you tomorrow.” → He said he would see me ___.", ["the next day", "tomorrow", "yesterday", "now"], 0, "tomorrow → the next day."),
-      gap("“I was here yesterday.” → She said she had been there ___.", ["the day before", "yesterday", "tomorrow", "today"], 0, "yesterday → the day before."),
+      gap("“I will see you tomorrow.” → He said he would see me ___.", ["the next day", "the day before", "yesterday", "now"], 0, "tomorrow → the next day."),
+      gap("“I was here yesterday.” → She said she had been there ___.", ["the day before", "the next day", "tomorrow", "today"], 0, "yesterday → the day before."),
       gap("“I am tired now.” → He said he was tired ___.", ["then", "now", "here", "soon"], 0, "now → then."),
     ],
   ),
@@ -577,7 +577,7 @@ export const B2_GRAMMAR = [
     "When the tense stays the same (מתי הזמן לא משתנה)",
     "אם הדברים עדיין נכונים, או שהדיווח מיידי, אפשר להשאיר את הזמן: She said that the earth goes around the sun. The teacher says that the test is on Friday. אחרי say בהווה לא משנים זמן.",
     [
-      gap("The teacher says that the test ___ on Friday.", ["is", "was", "had been", "would be"], 0, "say בהווה: ללא שינוי."),
+      gap("“The test is on Friday.” → The teacher says that the test ___ on Friday.", ["is", "was", "had been", "would be"], 0, "say בהווה: ללא שינוי."),
       pick("Which sentence is correct for a fact that is always true?", "איזה משפט נכון לעובדה שתמיד נכונה?", ["He said that water boils at 100 degrees.", "He said that water had boiled at 100 degrees.", "He said that water would boil at 100 degrees.", "He said that water boiling at 100 degrees."], 0, "עובדה כללית נשארת בהווה."),
       gap("“The meeting starts at nine.” → She said the meeting ___ at nine.", ["starts", "started to", "had to start", "start"], 0, "אפשר להשאיר את ההווה כשזה עדיין נכון."),
     ],
@@ -598,8 +598,8 @@ export const B2_GRAMMAR = [
     "שאלות כן/לא מדווחות עם if או whether, בלי סדר שאלה: “Are you tired?” → He asked if I was tired. “Can you swim?” → She asked whether I could swim.",
     [
       gap("“Are you ready?” → He asked ___ I was ready.", ["if", "that", "what", "do"], 0, "שאלת כן/לא: if."),
-      gap("“Do you like tea?” → She asked me whether I ___ tea.", ["liked", "like", "do like", "did like"], 0, "עבר פשוט, בלי did."),
-      gap("“Can you help me?” → He asked if I ___ help him.", ["could", "can", "would to", "did"], 0, "can → could."),
+      gap("“Do you like tea?” → She asked me whether I ___ tea.", ["liked", "liking", "do like", "did like"], 0, "עבר פשוט, בלי did."),
+      gap("“Can you help me?” → He asked if I ___ help him.", ["could", "can to", "would to", "did"], 0, "can → could."),
     ],
   ),
   lesson(
@@ -608,7 +608,7 @@ export const B2_GRAMMAR = [
     [
       gap("“Where do you live?” → She asked where I ___.", ["lived", "did live", "do live", "live to"], 0, "בלי did, והזמן צעד אחורה."),
       gap("“What time does the train leave?” → He asked what time the train ___.", ["left", "did leave", "does leave", "leaves it"], 0, "סדר משפט רגיל."),
-      gap("“Why are you late?” → They asked why I ___ late.", ["was", "am", "were I", "was I"], 0, "why I was late."),
+      gap("“Why are you late?” → They asked why I ___ late.", ["was", "is", "were I", "was I"], 0, "why I was late."),
     ],
   ),
   lesson(
@@ -617,7 +617,7 @@ export const B2_GRAMMAR = [
     [
       gap("“Sit down!” → She told him ___ down.", ["to sit", "sit", "sitting", "that sit"], 0, "told + מושא + to."),
       gap("“Please open the window.” → He asked me ___ the window.", ["to open", "open", "opening", "I open"], 0, "asked + מושא + to."),
-      gap("“Don't run!” → She told the children ___ run.", ["not to", "don't", "no to", "to not"], 0, "not to."),
+      gap("“Don't run!” → She told the children ___ run.", ["not to", "don't", "no to", "not"], 0, "not to."),
     ],
   ),
   lesson(
@@ -633,7 +633,7 @@ export const B2_GRAMMAR = [
     "Review: reported speech (חזרה)",
     "חזרה: משפטים צעד אחורה; שאלות עם if/whether או מילת שאלה בסדר רגיל; פקודות עם to. today/tomorrow/here משתנות בהתאם.",
     [
-      gap("“I have finished.” → She said she ___ finished.", ["had", "has", "have", "was"], 0, "הווה מושלם → עבר מושלם."),
+      gap("“I have finished.” → She said she ___ finished.", ["had", "having", "have", "has had"], 0, "הווה מושלם → עבר מושלם."),
       gap("“Where is the station?” → He asked where the station ___.", ["was", "is it", "was it", "did"], 0, "סדר רגיל, צעד אחורה."),
       gap("“Stop!” → The officer told us ___.", ["to stop", "stop", "stopping", "that stop"], 0, "told + to."),
     ],
@@ -804,7 +804,7 @@ export const B2_GRAMMAR = [
     "can ו-may נותנים או מבקשים רשות (You can park here. May I come in?). be allowed to: מותר לפי כלל (Students are allowed to use phones). בעבר: was/were allowed to (לא could לפעם אחת).",
     [
       gap("Students ___ allowed to use phones in the library.", ["are not", "does not", "can not to", "have not"], 0, "are not allowed to."),
-      gap("___ I come in?", ["May", "Do", "Am", "Must"], 0, "May I come in?"),
+      gap("___ I come in, please?", ["May", "Have", "Am", "Will to"], 0, "May I come in?"),
       gap("When I was a child, I ___ allowed to stay up late on Fridays.", ["was", "could", "were", "had"], 0, "was allowed to."),
     ],
   ),
@@ -822,7 +822,7 @@ export const B2_GRAMMAR = [
     "should ו-ought to נותנים עצה (You should rest. You ought to see a doctor). had better חזק יותר, עם אזהרה (You had better leave now, or you will miss the train). שלילה: shouldn't, ought not to.",
     [
       gap("You look tired. You ___ rest.", ["should", "must to", "would to", "do"], 0, "עצה: should."),
-      gap("You ___ to see a doctor about that cough.", ["ought", "should to", "had", "would"], 0, "ought to."),
+      gap("You ___ to see a doctor about that cough.", ["ought", "should to", "should", "would"], 0, "ought to."),
       gap("You ___ better hurry, or you will miss the train.", ["had", "would", "should to", "have"], 0, "had better."),
     ],
   ),
@@ -852,7 +852,7 @@ export const B2_GRAMMAR = [
     [
       gap("I ___ have gone to the party, but I was tired.", ["could", "must", "should to", "can"], 0, "אפשרות שלא מימשתי."),
       gap("She ___ have helped you if you had asked.", ["would", "will", "can", "must"], 0, "would have helped."),
-      gap("We ___ have won the match, but we missed a goal.", ["could", "can", "mustn't", "need"], 0, "could have won."),
+      gap("We ___ have won the match, but we missed a penalty.", ["could", "can", "mustn't", "need"], 0, "could have won."),
     ],
   ),
   lesson(
@@ -866,9 +866,9 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Offers and suggestions: shall, will, would (הצעות)",
-    "Shall I / Shall we מציעים או מציעים הצעה: Shall I carry your bag? Shall we go? I'll מבטיח או מציע: I'll help you. Would you like + to / שם עצם: Would you like some tea?",
+    "Shall I / Shall we משמשים להצעת עזרה או להעלאת רעיון: Shall I carry your bag? Shall we go? I'll מבטיח או מציע: I'll help you. Would you like + to / שם עצם: Would you like some tea?",
     [
-      gap("___ I carry your bag?", ["Shall", "Will to", "Did", "Would to"], 0, "הצעה: Shall I?"),
+      gap("___ I carry your bag?", ["Shall", "Will to", "Am", "Would to"], 0, "הצעה: Shall I?"),
       gap("It's hot. I ___ open the window.", ["will", "shall to", "am", "do"], 0, "החלטה והצעה: I'll."),
       gap("Would you ___ some tea?", ["like", "likes", "liking", "to like"], 0, "Would you like?"),
     ],
@@ -942,7 +942,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "To-infinitive clauses (משפטי to)",
-    "אחרי first, last, only ושמות סידור אפשר להשתמש ב-to + פועל: She was the first woman to fly across the ocean. He is the only one to know the answer. I need something to eat.",
+    "אחרי first, last, only ומספרים סודרים (second, third) אפשר להשתמש ב-to + פועל: She was the first woman to fly across the ocean. He is the only one to know the answer. I need something to eat.",
     [
       gap("She was the first woman ___ the ocean.", ["to cross", "crossing", "crossed", "who to cross"], 0, "the first ... to cross."),
       gap("He was the last person ___ the room.", ["to leave", "leaving", "left to", "who leaves to"], 0, "the last ... to leave."),
@@ -951,7 +951,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Full or reduced? (מלא או מקוצר)",
-    "משפט מקוצר מתאים בכתיבה, והמלא ברור יותר בדיבור. אפשר לקצר רק כשהכינוי הוא הנושא: The people who live here = The people living here. אי אפשר לקצר: The man who I saw.",
+    "משפט מקוצר מתאים בכתיבה, והמלא ברור יותר בדיבור. אפשר לקצר רק כשהכינוי הוא הנושא: The people who live here = The people living here. אי אפשר לקצר ל-ing או ל-ed: The man who I saw (אבל אפשר להשמיט את who: The man I saw).",
     [
       pick("Which is a correct short form of 'The man who is waiting outside'?", "מהי צורה מקוצרת נכונה של 'The man who is waiting outside'?", ["The man waiting outside", "The man waited outside", "The man waits outside", "The man to wait outside"], 0, "who is waiting → waiting."),
       gap("The room ___ for the meeting is on the second floor. (which was booked)", ["booked", "booking", "books", "to book"], 0, "booked."),
@@ -1076,8 +1076,8 @@ export const B2_GRAMMAR = [
     "Stop, try, regret and go on (stop, try, regret, go on)",
     "stop doing: להפסיק; stop to do: לעצור כדי לעשות. try to do: לנסות; try doing: להתנסות. regret doing: להצטער על מה שעשינו; regret to say: להצטער להודיע.",
     [
-      gap("We stopped ___ a rest.", ["to have", "having", "have", "had"], 0, "עצרנו כדי לנוח."),
-      gap("If you can't sleep, try ___ warm milk.", ["drinking", "to drink", "drink", "drank"], 0, "להתנסות: try + ing."),
+      gap("We were tired, so we stopped ___ a rest.", ["to have", "having", "have", "had"], 0, "עצרנו כדי לנוח."),
+      gap("If you can't sleep, try ___ warm milk.", ["drinking", "to drinking", "drink", "drank"], 0, "להתנסות: try + ing."),
       gap("He stopped ___ because he was tired.", ["walking", "to walk", "walk", "walked"], 0, "הפסיק ללכת."),
     ],
   ),
@@ -1123,9 +1123,9 @@ export const B2_GRAMMAR = [
     "Have someone do something (לבקש ממישהו לעשות)",
     "have + אדם + פועל בלי to: I had the mechanic check my car. get + אדם + to: I got the mechanic to check my car. שניהם אומרים שהצלחנו לגרום למישהו לעשות.",
     [
-      gap("I had the mechanic ___ my car.", ["check", "to check", "checking", "checked"], 0, "have + אדם + פועל."),
+      gap("I had the mechanic ___ my car.", ["check", "to check", "checks", "checked"], 0, "have + אדם + פועל."),
       gap("She got her brother ___ the dishes.", ["to wash", "wash", "washing", "washes"], 0, "get + אדם + to."),
-      gap("He had his assistant ___ the letters.", ["send", "to send", "sending", "sent to"], 0, "had + אדם + send."),
+      gap("He had his assistant ___ the letters.", ["send", "to send", "sends", "sent to"], 0, "had + אדם + send."),
     ],
   ),
   lesson(
@@ -1139,7 +1139,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Too and enough + to (too ו-enough)",
-    "too + תואר + to: The soup is too hot to eat. תואר + enough + to: He is old enough to drive. אפשר גם with for: The box is too heavy for me to lift.",
+    "too + תואר + to: The soup is too hot to eat. תואר + enough + to: He is old enough to drive. אפשר גם עם for: The box is too heavy for me to lift.",
     [
       gap("The soup is ___ hot to eat.", ["too", "enough", "so", "very"], 0, "too ... to."),
       gap("He is old ___ to drive.", ["enough", "too", "so", "much"], 0, "תואר + enough."),
@@ -1177,7 +1177,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Not knowing and being (שלילה ו-being)",
-    "שלילה: not + ing: Not knowing the way, we asked a stranger. סביל: being + צורה שלישית או רק צורה שלישית: Being tired, I stayed home. Tired after the trip, she slept.",
+    "שלילה: not + ing: Not knowing the way, we asked a stranger. סביל: being + צורה שלישית או רק צורה שלישית: Being told the news, she cried. Told the news, she cried. עם תואר: Being tired, I stayed home.",
     [
       gap("___ the way, we asked a stranger.", ["Not knowing", "Knowing not", "Don't know", "Not to know"], 0, "Not knowing."),
       gap("___ tired after the trip, she slept for ten hours.", ["Being", "Be", "To be", "Been"], 0, "Being tired."),
@@ -1398,14 +1398,14 @@ export const B2_GRAMMAR = [
     [
       gap("He drives very ___.", ["carefully", "careful", "care", "careless"], 0, "תואר פועל: carefully."),
       gap("She sings ___.", ["well", "good", "goodly", "better to"], 0, "good → well."),
-      gap("He works ___. He is always tired.", ["hard", "hardly", "hardest", "harder"], 0, "hard = קשה."),
+      gap("He works very ___. He is always tired.", ["hard", "hardly", "hardest", "harder"], 0, "hard = קשה."),
     ],
   ),
   lesson(
     "Position of adverbs (מיקום)",
     "תוארי תדירות לפני הפועל הראשי ואחרי be: She often goes to the beach. He is always late. תואר אופן בסוף: He reads the book quickly. תואר זמן בסוף או בתחילה: I went there yesterday.",
     [
-      pick("Which sentence is correct? (often)", "איזה משפט נכון? (often)", ["She often goes to the beach.", "She goes often to the beach.", "Often she to the beach goes.", "She goes to often the beach."], 0, "often לפני הפועל."),
+      pick("Which sentence is correct? (often)", "איזה משפט נכון? (often)", ["She often goes to the beach.", "She goes to the often beach.", "Often she to the beach goes.", "She goes to often the beach."], 0, "often לפני הפועל."),
       pick("Which sentence is correct? (always)", "איזה משפט נכון? (always)", ["He is always late.", "He always is late.", "He is late always.", "Always he late is."], 0, "always אחרי be."),
       pick("Which sentence is correct? (quickly)", "איזה משפט נכון? (quickly)", ["He reads the book quickly.", "He reads quickly the book.", "Quickly he the book reads.", "He quickly the book reads."], 0, "תואר אופן בסוף."),
     ],
@@ -1441,7 +1441,7 @@ export const B2_GRAMMAR = [
   // --- Week 30: emphasis with cleft sentences --------------------------------
   lesson(
     "It was ... that/who (it was ... that)",
-    "משפט הפרדה מדגיש חלק אחד במשפט: My brother broke the window → It was my brother who broke the window. We met yesterday → It was yesterday that we met. שימו לב: that/who אחרי המילה המודגשת.",
+    "המבנה הזה מדגיש חלק אחד במשפט: My brother broke the window → It was my brother who broke the window. We met yesterday → It was yesterday that we met. שימו לב: that/who אחרי המילה המודגשת.",
     [
       gap("It was my brother ___ broke the window.", ["who", "which", "where", "whose"], 0, "אדם: who."),
       gap("It was yesterday ___ we met.", ["that", "who", "where", "whose"], 0, "זמן: that."),
@@ -1603,7 +1603,7 @@ export const B2_GRAMMAR = [
     "so that / in order that + משפט (עם can/could/will/would): She spoke slowly so that everyone could understand. We left early in order that we would not be late. אחרי to בא פועל; אחרי so that בא נושא.",
     [
       gap("She spoke slowly so ___ everyone could understand.", ["that", "to", "for", "as"], 0, "so that."),
-      gap("He wrote it down so that he ___ forget.", ["wouldn't", "doesn't", "won't to", "isn't"], 0, "so that he wouldn't."),
+      gap("He wrote it down so that he ___ forget.", ["wouldn't", "hasn't", "won't to", "isn't"], 0, "so that he wouldn't."),
       gap("We left early in order ___ we would not be late.", ["that", "to", "for", "of"], 0, "in order that + משפט."),
     ],
   ),
@@ -1641,24 +1641,24 @@ export const B2_GRAMMAR = [
     "meanwhile = בינתיים, afterwards = אחר כך, later = אחר כך, eventually = בסופו של דבר: We waited for hours. Eventually, the bus came. אלה מחברים משפטים.",
     [
       gap("We waited for hours. ___, the bus came.", ["Eventually", "Meanwhile", "Despite", "Unless"], 0, "בסוף: eventually."),
-      gap("I cooked dinner. ___, he washed the dishes.", ["Meanwhile", "Eventually", "Although", "Because"], 0, "בו בזמן: meanwhile."),
-      gap("We had lunch and ___ went for a walk.", ["afterwards", "therefore", "whereas", "despite"], 0, "afterwards = אחר כך."),
+      gap("I was cooking dinner. ___, he was washing the dishes.", ["Meanwhile", "Eventually", "Although", "Because"], 0, "בו בזמן: meanwhile."),
+      gap("We had lunch and ___ went for a walk.", ["afterwards", "because", "whereas", "despite"], 0, "afterwards = אחר כך."),
     ],
   ),
   lesson(
     "Adding ideas (תוספת)",
-    "מוסיפים רעיון עם also, in addition, moreover, furthermore ו-besides: The hotel is cheap. Moreover, it is near the beach. as well as + שם עצם או ing: She sings as well as plays the piano.",
+    "מוסיפים רעיון עם also, in addition, moreover, furthermore ו-besides: The hotel is cheap. Moreover, it is near the beach. as well as + שם עצם או ing: As well as singing, she plays the piano.",
     [
       gap("The hotel is cheap. ___, it is near the beach.", ["Moreover", "However", "Therefore", "Although"], 0, "תוספת: moreover."),
       gap("She sings, and she plays the piano ___.", ["as well", "so", "because", "although"], 0, "as well = גם."),
-      gap("In ___, the room has a nice view.", ["addition", "conclusion", "case", "short"], 0, "In addition."),
+      gap("The room is large and quiet. In ___, it has a nice view.", ["addition", "additional", "adding", "add"], 0, "In addition."),
     ],
   ),
   lesson(
     "Sequencing and concluding (סדר וסיכום)",
     "מסדרים טקסט עם First, Secondly, Next, Finally, In conclusion, To sum up. הם עוזרים לקורא: First, mix the eggs. Next, add the milk. Finally, bake it. In conclusion, the plan is good.",
     [
-      gap("First, mix the eggs. ___, add the milk.", ["Next", "Finally", "In conclusion", "However"], 0, "אחר כך: Next."),
+      gap("First, mix the eggs. ___, add the milk. Then bake the cake.", ["Next", "Because", "In conclusion", "However"], 0, "אחר כך: Next."),
       pick("Which words end a text?", "אילו מילים מסיימות טקסט?", ["In conclusion", "First of all", "For example", "On the other hand"], 0, "In conclusion = לסיכום."),
       gap("That was my last point. ___, I would like to thank everyone.", ["Finally", "For example", "Secondly", "However"], 0, "Finally."),
     ],
@@ -1688,7 +1688,7 @@ export const B2_GRAMMAR = [
     "בפעלים כמו look after, get over, run into ו-take after אין להפריד: She looks after her grandmother. I got over the flu. I ran into an old friend. המושא תמיד אחרי החלק האחרון.",
     [
       gap("She ___ after her grandmother.", ["looks", "looks her", "looks it", "looking"], 0, "look after her grandmother."),
-      gap("I ran ___ an old friend yesterday.", ["into", "over", "away", "off"], 0, "run into = לפגוש במקרה."),
+      gap("I ran ___ an old friend yesterday.", ["into", "up", "away", "off"], 0, "run into = לפגוש במקרה."),
       pick("Which sentence is correct?", "איזה משפט נכון?", ["I look after my dog.", "I look my dog after.", "I look after it my dog.", "I after look my dog."], 0, "look after my dog."),
     ],
   ),
@@ -1723,7 +1723,7 @@ export const B2_GRAMMAR = [
   // --- Week 36: phrasal verbs 2 -----------------------------------------------
   lesson(
     "Phrasal verbs with out (פעלים עם out)",
-    "find out = לגלות, work out = לפתור או להתאמן, carry out = לבצע, point out = להצביע, run out = להיגמר, sort out = לסדר. I want to find out the answer. We carried out the plan.",
+    "find out = לגלות, work out = לפתור או להתאמן, carry out = לבצע, point out = לציין, run out = להיגמר, sort out = לסדר. I want to find out the answer. We carried out the plan.",
     [
       gap("I want to find ___ the answer.", ["out", "up", "off", "on"], 0, "find out."),
       gap("The police carried ___ a search.", ["out", "off", "up", "in"], 0, "carry out."),
@@ -1744,7 +1744,7 @@ export const B2_GRAMMAR = [
     "give in = להיכנע, take in = להבין או לקלוט, put away = לסדר, get away = לברוח, throw away = לזרוק, run away = לברוח. Put your toys away. The thief got away.",
     [
       gap("Please put your toys ___.", ["away", "in", "on", "up"], 0, "put away."),
-      gap("The thief ran ___ before the police arrived.", ["away", "on", "in", "up"], 0, "run away."),
+      gap("The police arrived too late. The thief had already run ___.", ["away", "on", "in", "up"], 0, "run away."),
       gap("He finally gave ___ and told the truth.", ["in", "out", "off", "away to"], 0, "give in = נכנע."),
     ],
   ),
@@ -1773,7 +1773,7 @@ export const B2_GRAMMAR = [
     "תארים רבים באים עם מילת יחס קבועה: afraid of, good at, keen on, responsible for, interested in, famous for, similar to. She is responsible for the budget.",
     [
       gap("She is afraid ___ dogs.", ["of", "at", "in", "to"], 0, "afraid of."),
-      gap("He is good ___ math.", ["at", "of", "in", "for"], 0, "good at."),
+      gap("He is good ___ playing chess.", ["at", "of", "in", "for"], 0, "good at."),
       gap("She is responsible ___ the budget.", ["for", "of", "to", "at"], 0, "responsible for."),
     ],
   ),
@@ -1792,7 +1792,7 @@ export const B2_GRAMMAR = [
     [
       gap("There was an increase ___ prices.", ["in", "of", "to", "on"], 0, "increase in."),
       gap("What is the answer ___ this question?", ["to", "of", "for", "at"], 0, "answer to."),
-      gap("She has a picture ___ her family.", ["of", "to", "for", "at"], 0, "picture of."),
+      gap("This is a picture ___ my family at the beach.", ["of", "to", "for", "at"], 0, "picture of."),
     ],
   ),
   lesson(
@@ -1835,7 +1835,7 @@ export const B2_GRAMMAR = [
   ),
   lesson(
     "Adjective endings (סיומות לתארים)",
-    "אפשר ליצור תואר משם עצם: care → careful (עם) או careless (בלי), danger → dangerous, create → creative, nation → national, comfort → comfortable. careful = מלא ב-care, careless = בלי care.",
+    "אפשר ליצור תואר משם עצם או מפועל: care → careful (עם) או careless (בלי), danger → dangerous, create → creative (מפועל), nation → national, comfort → comfortable. careful = מלא ב-care, careless = בלי care.",
     [
       gap("Be ___ with the knife. It's sharp. (care)", ["careful", "careless", "caring", "carefully"], 0, "careful = זהיר."),
       gap("It is a ___ road with many accidents. (danger)", ["dangerous", "danger", "dangerously", "dangers"], 0, "dangerous."),
@@ -1856,7 +1856,7 @@ export const B2_GRAMMAR = [
     "חזרה: תחיליות הופכות משמעות (unhappy, disagree, impossible), וסיומות משנות סוג מילה (agreement, careful, widen). שאלו איזה סוג מילה חסר במשפט: שם עצם, תואר, פועל או תואר פועל.",
     [
       gap("She is a ___ person. She always helps. (help)", ["helpful", "help", "helping", "helpfully"], 0, "helpful."),
-      gap("It was a ___ . I thought she was angry, but she was not.", ["misunderstanding", "understanding", "understand", "understood"], 0, "mis + understand."),
+      gap("That ___ was my fault. I thought she was angry, but she was not.", ["misunderstanding", "understanding", "understand", "understood"], 0, "mis + understand."),
       gap("The room was ___ and nobody could sleep. (noise)", ["noisy", "noise", "noises", "the noise"], 0, "noisy."),
     ],
   ),
@@ -1914,7 +1914,7 @@ export const B2_GRAMMAR = [
     "כשאין צורך, משמיטים מילים חוזרות: She opened the door and (she) walked in. He can sing but (he) can't dance. I'd like to go, but I can't (go).",
     [
       pick("Which sentence leaves out words correctly?", "איזה משפט משמיט מילים נכון?", ["She opened the door and walked in.", "She opened the door and walked in she.", "She and opened the door walked in.", "She opened and the door walked in."], 0, "משמיטים את הנושא החוזר."),
-      gap("He can sing but ___ dance.", ["can't", "doesn't", "isn't", "hasn't"], 0, "can't (dance) משמיט את הפועל."),
+      gap("He can sing but ___ dance.", ["can't", "don't", "isn't", "hasn't"], 0, "can't + פועל: can't dance. הנושא he מושמט אחרי but."),
       gap("I want to go, but I ___.", ["can't", "am", "isn't", "haven't"], 0, "I can't (go)."),
     ],
   ),
@@ -1940,7 +1940,7 @@ export const B2_GRAMMAR = [
     "Avoiding repetition with to (to בלי פועל)",
     "אחרי want, would like, try, ask ועוד אפשר להשמיט את הפועל השני ולהשאיר to: Do you want to come? I would love to. I didn't call him, but I wanted to.",
     [
-      gap("Do you want to come? I would love ___.", ["to", "it", "so", "that"], 0, "I would love to."),
+      gap("Do you want to come? I would love ___.", ["to", "to it", "so", "for"], 0, "I would love to."),
       gap("I didn't call him, but I wanted ___.", ["to", "it", "so", "that"], 0, "wanted to."),
       gap("She didn't go, but she was asked ___.", ["to", "it", "so", "that"], 0, "was asked to."),
     ],
@@ -1958,7 +1958,7 @@ export const B2_GRAMMAR = [
   // --- Week 41: final review ---------------------------------------------------
   lesson(
     "Final review: tenses (חזרה: זמנים)",
-    "בחרו לפי הזמן: עכשיו (hasn't finished), קודם לעבר (had left), עתיד מושלם (will have finished). חיפשו מילות רמז: yesterday, for, by the time, already.",
+    "בחרו לפי הזמן: עכשיו (hasn't finished), קודם לעבר (had left), עתיד מושלם (will have finished). חפשו מילות רמז: yesterday, for, by the time, already.",
     [
       gap("When I arrived, the film ___ already started.", ["had", "has", "have", "was"], 0, "had already started."),
       gap("By next year, I ___ here for ten years.", ["will have lived", "will live", "lived", "have lived"], 0, "עתיד מושלם."),
@@ -1970,7 +1970,7 @@ export const B2_GRAMMAR = [
     "חזרה: must/can't be (הסקה), should have (חרטה), needn't have (מיותר), had better (עצה), be able to (יכולת). התאימו את המודל לכוונה.",
     [
       gap("She isn't answering. She ___ be sleeping.", ["might", "should to", "has", "does"], 0, "אולי: might."),
-      gap("It was a mistake. We ___ have gone there.", ["shouldn't", "mustn't", "can't", "needn't"], 0, "shouldn't have."),
+      gap("It was a mistake. We ___ have gone there.", ["shouldn't", "mustn't", "can't", "don't"], 0, "shouldn't have."),
       gap("You ___ better leave now, or you will be late.", ["had", "would", "have", "should to"], 0, "had better."),
     ],
   ),
@@ -1979,7 +1979,7 @@ export const B2_GRAMMAR = [
     "חזרה: סביל = be + צורה שלישית. דיבור עקיף = צעד אחורה בזמן, ושאלה בסדר רגיל. He said he had finished. She asked where I lived. The cake was made by my sister.",
     [
       gap("The window ___ broken last night.", ["was", "is", "has", "did"], 0, "was broken."),
-      gap("“I am tired.” → He said he ___ tired.", ["was", "is", "has been", "will be"], 0, "was tired."),
+      gap("“I am tired.” → He said he ___ tired.", ["was", "are", "has been", "will be"], 0, "was tired."),
       gap("“Where do you live?” → She asked where I ___.", ["lived", "do live", "did live", "live it"], 0, "where I lived."),
     ],
   ),

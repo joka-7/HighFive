@@ -4,12 +4,46 @@ How the learning content is built, ordered and checked.
 
 **How to change content:** edit the source in `scripts/content/` (word banks in
 `banks.mjs` and `wordbank-extra*.mjs`, grammar lessons in `*-grammar.mjs`, passages in
-`passages*.mjs`), then run `npm run content`, `npm run content:check` and `npm test`, and
-commit the source together with the regenerated `src/data/offline/` files.
+`passages*.mjs`), then run `npm run content:draft`, have the changed items read (below), run
+`npm run content:check` and `npm test`, and commit the source together with the question
+lists, the approved lists and the regenerated `src/data/offline/` files.
+
+**Quiz questions are a fixed list.** `scripts/content/questions/<level>.json` holds every daily
+quiz question about a word and every practice lesson after the written syllabus. `npm run
+content` only spreads them over the days and fails when one is missing. `npm run content:draft`
+writes the questions a new or edited word card is missing, replaces those that no longer
+agree with the cards or break an option rule, and leaves all others as they are
+(`scripts/question-bank.mjs`). To improve one question, edit its line in the list.
+
+**Nothing ships unread.** `scripts/content/approved/<level>.txt` holds a fingerprint of every
+word card, lesson and lesson, quiz or level test question that was read in its current wording
+(`scripts/content-approval.mjs`). Changing any text a learner sees changes the fingerprint, so
+`npm run content:check` fails until the item is read again:
+
+1. `npm run -s content:unread -- B1 > unread.txt` lists the unread items of a level.
+2. Someone other than the author reads them. What is wrong gets fixed in the source, and is
+   then unread again.
+3. `npm run content:approve -- B1 read.txt` marks the items listed in `read.txt` as read.
+
+The list shows that a wording was read, not that it is perfect. Reading, listening and
+speaking passages are not covered by it.
+
+```mermaid
+flowchart LR
+  cards[Word cards and lessons] --> draft[content:draft]
+  draft --> list[questions/level.json]
+  list --> offline[src/data/offline]
+  offline --> unread[content:unread]
+  unread --> reader{A reader who is not the author}
+  reader -->|wrong| cards
+  reader -->|right| approved[approved/level.txt]
+  approved --> check[content:check in CI]
+  offline --> check
+```
 
 **What the check does.** `npm run content:check` (`scripts/check-content.mjs`, run by
 `.github/workflows/docs.yml`) reads the generated content, prints every broken rule and
-exits 1 when there is one. It can't judge meaning: whether a Hebrew translation is
+every unread item, and exits 1 when there is one. It can't judge meaning: whether a Hebrew translation is
 right, or whether two answers to a written question are both correct, needs a reader.
 
 **Will the app show a new passage?** The check does not say. The app only shows a
@@ -79,7 +113,10 @@ definition, example and translation, and its example uses it (`incompleteWords`,
 `exampleHasWord`). The check also fails when a cloze answer does not fit its blank's number
 (`clozeMisfits`), when a Hebrew-labelled distractor shares a comma- or slash-separated
 meaning with the answer (`overlappingDistractors`), when the answer is the only option
-with a capital letter (`capitalGiveaways`), when a day, month or acronym such as
+with a capital letter (`capitalGiveaways`) or the only one that fits the "a" or "an" before
+the blank (`articleGiveaways`), when the sentence shows the answer (`shownAnswers`), when a
+wrong option is a synonym of the answer (`synonymDistractors`, with the groups in
+`scripts/content/synonyms.mjs`; add one whenever a reader finds two right answers), when a day, month or acronym such as
 `OK`, `CD` or `DVD` is written in the wrong case (`capitalizationIssues`), when a British
 spelling appears (`britishSpellings`; all content is American English), and when a word's
 example is not a full sentence (`fragmentExamples`).

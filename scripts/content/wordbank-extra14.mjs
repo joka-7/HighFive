@@ -163,7 +163,7 @@ export const MORE_WORDS14 = {
     { word: "stove", partOfSpeech: "noun", definition: "כיריים", example: "The soup is on the stove.", exampleHe: "המרק על הכיריים.", translation: "כיריים" },
     { word: "stranger", partOfSpeech: "noun", definition: "זר, אדם שלא מכירים", example: "Don't talk to strangers.", exampleHe: "אל תדבר עם זרים.", translation: "זר" },
     { word: "strength", partOfSpeech: "noun", definition: "כוח, חוזק", example: "You need strength to lift this box.", exampleHe: "צריך כוח כדי להרים את הקופסה הזאת.", translation: "כוח" },
-    { word: "string", partOfSpeech: "noun", definition: "חוט, או מיתר", example: "Tie the box with a string.", exampleHe: "קשרי את הקופסה בחוט.", translation: "חוט, מיתר" },
+    { word: "string", partOfSpeech: "noun", definition: "חוט, או מיתר", example: "Tie the box with string.", exampleHe: "קשרי את הקופסה בחוט.", translation: "חוט, מיתר" },
     { word: "strongly", partOfSpeech: "adverb", definition: "בחוזקה, בתוקף", example: "I strongly agree with you.", exampleHe: "אני מסכים איתך לגמרי.", translation: "בחוזקה" },
     { word: "stuff", partOfSpeech: "noun", definition: "דברים, חפצים (בדיבור)", example: "Put your stuff in your room.", exampleHe: "שימי את הדברים שלך בחדר שלך.", translation: "דברים" },
     { word: "style", partOfSpeech: "noun", definition: "סגנון", example: "I like your style!", exampleHe: "אני אוהב את הסגנון שלך!", translation: "סגנון" },

@@ -54,7 +54,7 @@ export const MORE_WORDS8 = {
     { word: "traffic", partOfSpeech: "noun", definition: "תנועת כלי רכב בכביש", example: "There is heavy traffic today.", translation: "תנועה/פקק" },
     { word: "schedule", partOfSpeech: "noun", definition: "לוח זמנים", example: "I have a busy schedule.", translation: "לוח זמנים" },
     { word: "appointment", partOfSpeech: "noun", definition: "פגישה קבועה מראש", example: "I have a doctor's appointment.", translation: "תור/פגישה" },
-    { word: "reservation", partOfSpeech: "noun", definition: "שמירת מקום מראש", example: "I have a table reservation.", translation: "הזמנת מקום" },
+    { word: "reservation", partOfSpeech: "noun", definition: "שמירת מקום מראש", example: "I have a reservation for two.", translation: "הזמנת מקום" },
     { word: "receipt", partOfSpeech: "noun", definition: "אישור תשלום בכתב", example: "Keep the receipt.", translation: "קבלה" },
     { word: "discount", partOfSpeech: "noun", definition: "הפחתה במחיר", example: "The shop gives a 20% discount today.", translation: "הנחה" },
     { word: "refund", partOfSpeech: "noun", definition: "החזר של כסף ששולם", example: "I got a refund.", translation: "החזר כספי" },

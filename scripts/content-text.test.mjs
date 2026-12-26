@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyInflection, blankWordInText, canInflect, opensSentence, wordFormInText } from "./content-text.mjs";
+import { applyInflection, blankWordInText, canInflect, fitsArticle, opensSentence, takesAn, wordFormInText } from "./content-text.mjs";
 
 describe("content-text", () => {
   describe("wordFormInText", () => {
@@ -43,6 +43,31 @@ describe("opensSentence", () => {
     { sentence: "I ___ here.", expected: false },
   ])("returns $expected for $sentence", ({ sentence, expected }) => {
     expect(opensSentence(sentence)).toBe(expected);
+  });
+});
+
+describe("takesAn", () => {
+  it.each([
+    ["apple", true],
+    ["hour", true],
+    ["unimportant", true],
+    ["uniform", false],
+    ["user", false],
+    ["European", false],
+    ["house", false],
+  ])("%s: %s", (word, expected) => {
+    expect(takesAn(word)).toBe(expected);
+  });
+});
+
+describe("fitsArticle", () => {
+  it.each([
+    { sentence: "I eat an ___ every day.", option: "egg", expected: true },
+    { sentence: "I eat an ___ every day.", option: "sandwich", expected: false },
+    { sentence: "I have a ___.", option: "egg", expected: false },
+    { sentence: "I like ___.", option: "egg", expected: true },
+  ])("$option in $sentence: $expected", ({ sentence, option, expected }) => {
+    expect(fitsArticle(sentence, option)).toBe(expected);
   });
 });
 

@@ -37,7 +37,8 @@ jobs:
     name: Content rules pass
     runs-on: ubuntu-latest
     steps:
-      # Fails when the shipped content breaks a rule in scripts/content-rules.mjs.
+      # Fails when the shipped content breaks a rule in scripts/content-rules.mjs, or holds
+      # a word, lesson or question whose current wording is not in scripts/content/approved/.
       # The check uses only Node and files in the repo: no npm install needed.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:

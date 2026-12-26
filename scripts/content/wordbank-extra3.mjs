@@ -65,7 +65,7 @@ export const MORE_WORDS3 = {
     { word: "ignore", partOfSpeech: "verb", definition: "להתעלם בכוונה", example: "Don't ignore the warning.", translation: "להתעלם" },
     { word: "imagine", partOfSpeech: "verb", definition: "לדמיין במחשבה", example: "Imagine a quiet beach.", translation: "לדמיין" },
     { word: "include", partOfSpeech: "verb", definition: "לכלול בתוך מכלול", example: "The price includes breakfast.", translation: "לכלול" },
-    { word: "influence", partOfSpeech: "verb", definition: "להשפיע על", example: "Friends influence our choices.", translation: "להשפיע/השפעה" },
+    { word: "influence", partOfSpeech: "verb", definition: "להשפיע על", example: "Friends influence our choices.", translation: "להשפיע" },
     { word: "measure", partOfSpeech: "verb", definition: "למדוד גודל או כמות", example: "Measure the room.", translation: "למדוד" },
     { word: "mention", partOfSpeech: "verb", definition: "להזכיר בקצרה", example: "She mentioned your name.", translation: "להזכיר" },
     { word: "notice", partOfSpeech: "verb", definition: "להבחין במשהו", example: "I didn't notice the sign.", translation: "להבחין" },
