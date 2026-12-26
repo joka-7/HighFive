@@ -447,7 +447,7 @@ export const MORE_LISTENINGS9 = {
     ),
     L(
       "The library now lends tools as well as books. You can borrow a drill for three days at no cost, which makes sense when you consider how rarely most people use one. Membership numbers have grown ever since.",
-      "הספרייה משאילה עכשיו גם כלי עבודה ולא רק ספרים. אפשר לשאול מקדחה לשלושה ימים בחינם, וזה הגיוני כשחושבים באיזו תדירות נמוכה רוב האנשים משתמשים בה. מספר המנויים גדל מאז.",
+      "הספרייה משאילה עכשיו גם כלי עבודה ולא רק ספרים. אפשר לשאול מקדחה לשלושה ימים בחינם, וזה הגיוני כשחושבים כמה מעט רוב האנשים משתמשים בה. מספר המנויים גדל מאז.",
       [
         q("What can you borrow now?", "מה אפשר לשאול עכשיו?", ["Only books", "Tools as well as books", "Furniture", "Cars"], ["רק ספרים", "גם כלי עבודה וגם ספרים", "רהיטים", "מכוניות"], 1, "נאמר 'lends tools as well as books'."),
         q("What happened to membership?", "מה קרה למספר המנויים?", ["It fell", "It has grown", "It stayed flat", "It is unknown"], ["הוא ירד", "הוא גדל", "הוא נשאר יציב", "לא ידוע"], 1, "נאמר 'Membership numbers have grown'."),

@@ -17,7 +17,7 @@ const L = (transcript, transcriptHe, questions) => ({ transcript, transcriptHe, 
 export const MORE_READINGS29 = {
   B2: [
     R(
-      "The Clock Maker (השען)",
+      "The Clockmaker (השען)",
       "In a small shop, an old man repairs watches that other people have thrown away. He says that every watch has a character, and that he can tell its age by the sound of its tick. Customers often bring him a broken watch that belonged to a parent, not to tell the time, but to hear it tick again.",
       "בחנות קטנה איש זקן מתקן שעונים שאחרים זרקו. הוא אומר שלכל שעון יש אופי, ושהוא יכול לדעת את גילו לפי צליל הטיק שלו. לקוחות מביאים לו לעיתים קרובות שעון שבור שהיה שייך להורה, לא כדי לדעת מה השעה אלא כדי לשמוע אותו מתקתק שוב.",
       [["tick", "noun", "הצליל של שעון", "I heard the tick of the clock.", "תקתוק"], ["character", "noun", "האישיות של דבר או אדם", "The house has character.", "אופי"]],

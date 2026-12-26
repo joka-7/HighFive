@@ -275,7 +275,7 @@ export const MORE_LISTENINGS21 = {
     ),
     L(
       "Honeybees can do something amazing: they tell each other where the flowers are by dancing. The direction of the dance shows where to fly, and the speed shows how far. Scientists studied this for decades before they understood it, and now they use it to learn how other animals communicate.",
-      "דבורי דבש יכולות לעשות משהו מדהים: הן מספרות זו לזו איפה הפרחים בריקוד. כיוון הריקוד מראה לאן לעוף, והמהירות מראה כמה רחוק. מדענים חקרו את זה עשרות שנים לפני שהבינו, ועכשיו הם משתמשים בזה כדי ללמוד איך חיות אחרות מתקשרות.",
+      "דבורי דבש יכולות לעשות משהו מדהים: הן מספרות זו לזו בעזרת ריקוד איפה הפרחים. כיוון הריקוד מראה לאן לעוף, והמהירות מראה כמה רחוק. מדענים חקרו את זה עשרות שנים לפני שהבינו, ועכשיו הם משתמשים בזה כדי ללמוד איך חיות אחרות מתקשרות.",
       [["How do bees tell where flowers are?", "איך דבורים מספרות איפה הפרחים?", ["By dancing", "By singing", "By flying away", "By touching"], ["בריקוד", "בשירה", "בכך שהן עפות משם", "בנגיעה"], "נאמר 'by dancing'."], ["What does the speed show?", "מה המהירות מראה?", ["How far the flowers are", "How many flowers", "What color", "What time"], ["כמה רחוקים הפרחים", "כמה פרחים", "איזה צבע", "מה השעה"], "נאמר 'the speed shows how far'."]],
     ),
     L(

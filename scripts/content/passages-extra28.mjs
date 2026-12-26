@@ -187,7 +187,7 @@ export const MORE_READINGS28 = {
     R(
       "A Quiet Morning at the Market (בוקר שקט בשוק)",
       "Before the crowds arrive, the market belongs to the sellers. They arrange tomatoes in careful pyramids, wash the floor and share the first coffee of the day. One old seller says that this hour is his favorite, because he can hear the city waking up. By nine, the noise begins, and the quiet is forgotten.",
-      "לפני שההמונים מגיעים השוק שייך למוכרים. הם מסדרים עגבניות בפירמידות מסודרות בקפידה, שוטפים את הרצפה וחולקים את הקפה הראשון של היום. מוכר זקן אחד אומר שהשעה הזאת האהובה עליו, כי הוא יכול לשמוע את העיר מתעוררת. בתשע כבר מתחיל הרעש, והשקט נשכח.",
+      "לפני שההמונים מגיעים השוק שייך למוכרים. הם מסדרים עגבניות בפירמידות מסודרות בקפידה, שוטפים את הרצפה וחולקים את הקפה הראשון של היום. מוכר זקן אחד אומר שהשעה הזאת היא האהובה עליו, כי הוא יכול לשמוע את העיר מתעוררת. בתשע כבר מתחיל הרעש, והשקט נשכח.",
       [["seller", "noun", "מי שמוכר", "The seller shouted prices.", "מוכר"], ["pyramid", "noun", "צורה עם בסיס רחב וקצה צר", "He built a pyramid of boxes.", "פירמידה"]],
       [["How do they arrange tomatoes?", "איך הם מסדרים עגבניות?", ["In pyramids", "In bags", "In rows only", "In boxes"], ["בפירמידות", "בשקיות", "בשורות בלבד", "בקופסאות"], "כתוב 'careful pyramids'."], ["Why does the old seller like this hour?", "למה המוכר הזקן אוהב את השעה הזאת?", ["He hears the city wake up", "It is cheap", "It is warm", "It is busy"], ["הוא שומע את העיר מתעוררת", "זה זול", "חם", "עמוס"], "כתוב 'hear the city waking up'."]],
     ),

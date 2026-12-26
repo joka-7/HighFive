@@ -610,7 +610,7 @@ export const MORE_READINGS12 = {
         g("afraid", "adjective", "מפחד", "She is afraid.", "מפחד"),
       ],
       [
-        q("What is the snake like?", "איך הנחש?", ["Big and green", "Small and red", "Big and black", "Small and brown"], ["גדול וירוק", "קטן ואדום", "גדול ושחור", "קטן וחום"], 0, "כתוב 'a big green snake'."),
+        q("What is the snake like?", "איך נראה הנחש?", ["Big and green", "Small and red", "Big and black", "Small and brown"], ["גדול וירוק", "קטן ואדום", "גדול ושחור", "קטן וחום"], 0, "כתוב 'a big green snake'."),
         q("Why does the man say, \"Do not be afraid\"?", "למה האיש אומר: \"אל תפחדו\"?", ["The snake is sleeping", "The snake is old", "The snake is small", "The snake is a toy"], ["הנחש ישן", "הנחש זקן", "הנחש קטן", "הנחש הוא צעצוע"], 0, "כתוב 'it is sleeping'."),
       ],
     ),

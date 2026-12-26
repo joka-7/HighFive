@@ -187,7 +187,7 @@ export const MORE_READINGS18 = {
     ),
     R(
       "Packing Light (אורזים קל)",
-      "For years I took a huge suitcase on every trip. I carried clothes I never wore and shoes I did not need. Last year a friend challenged me to travel with only one small bag. It was hard, but it worked. I washed my clothes in the sink, moved faster through airports and never waited at the luggage belt. Now I cannot imagine traveling in any other way.",
+      "For years I took a huge suitcase on every trip. I carried clothes I never wore and shoes I did not need. Last year a friend challenged me to travel with only one small bag. It was hard, but it worked. I washed my clothes in the sink, moved faster through airports and never waited at the baggage carousel. Now I cannot imagine traveling in any other way.",
       "במשך שנים לקחתי מזוודה ענקית בכל נסיעה. נשאתי בגדים שלא לבשתי ונעליים שלא הייתי צריך. בשנה שעברה חבר אתגר אותי לנסוע עם תיק קטן אחד בלבד. זה היה קשה, אבל זה עבד. כיבסתי בגדים בכיור, התקדמתי מהר יותר בשדות תעופה ואף פעם לא חיכיתי ליד המסוע. עכשיו אני לא יכול לדמיין לנסוע בדרך אחרת.",
       [["suitcase", "noun", "תיק גדול לנסיעות", "My suitcase is heavy.", "מזוודה"], ["challenge", "verb", "להציע למישהו משימה קשה", "He challenged me to run.", "לאתגר"]],
       [["What was the friend's challenge?", "מהו האתגר של החבר?", ["Travel with one small bag", "Travel alone", "Travel for a month", "Travel on foot"], ["לנסוע עם תיק קטן אחד", "לנסוע לבד", "לנסוע חודש", "ללכת ברגל"], "כתוב 'only one small bag'."], ["How did the writer wash his clothes?", "איך הכותב כיבס את הבגדים?", ["In the sink", "In a machine", "At a store", "In the sea"], ["בכיור", "במכונה", "בחנות", "בים"], "כתוב 'washed my clothes in the sink'."]],

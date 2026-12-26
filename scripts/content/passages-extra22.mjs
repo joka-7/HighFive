@@ -141,7 +141,7 @@ export const MORE_READINGS22 = {
     R(
       "The Painter's Gift (המתנה של הציירת)",
       "A friend of mine paints beautiful pictures, but she never shows them. For my wedding, she gave me a picture of the place where we met. I was speechless. It was not perfect, but it contained something that no photo can: the warmth of an afternoon, seen through the eyes of a person who loves us. It hangs above our bed.",
-      "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. היא לא הייתה מושלמת, אבל היה בה משהו שאף צילום לא יכול להכיל: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
+      "חברה שלי מציירת תמונות יפות, אבל היא אף פעם לא מראה אותן. לחתונה שלי היא נתנה לי תמונה של המקום שבו נפגשנו. נותרתי ללא מילים. התמונה לא הייתה מושלמת, אבל היה בה משהו שאף צילום לא יכול להכיל: החום של אחר צהריים, כפי שרואה אותו אדם שאוהב אותנו. היא תלויה מעל המיטה שלנו.",
       [["speechless", "adjective", "לא יכול להגיד כלום", "I was speechless.", "ללא מילים"], ["warmth", "noun", "תחושה נעימה", "The warmth of the sun.", "חום"]],
       [["What did the friend give for the wedding?", "מה החברה נתנה לחתונה?", ["A painting of their meeting place", "Money", "A book", "A cake"], ["ציור של מקום הפגישה", "כסף", "ספר", "עוגה"], "כתוב 'a picture of the place where we met'."], ["Where does it hang?", "איפה זה תלוי?", ["Above their bed", "In the kitchen", "At work", "In the hall"], ["מעל המיטה שלהם", "במטבח", "בעבודה", "במסדרון"], "כתוב 'above our bed'."]],
     ),
@@ -269,7 +269,7 @@ export const MORE_LISTENINGS22 = {
     ),
     L(
       "My neighbor invited us for dinner, and we brought a cake. When we arrived, she told us that she did not eat sugar. We were embarrassed, but her husband took a big piece and said that he would eat for two. We laughed, and the evening became one of the nicest in years.",
-      "השכנה שלי הזמינה אותנו לארוחת ערב, והבאנו עוגה. כשהגענו, היא אמרה לנו שהיא לא אוכלת סוכר. היינו נבוכים, אבל בעלה לקח חתיכה גדולה ואמר שיאכל בשביל שניים. צחקנו, והערב הפך לאחד הנעימים בשנים.",
+      "השכנה שלי הזמינה אותנו לארוחת ערב, והבאנו עוגה. כשהגענו, היא אמרה לנו שהיא לא אוכלת סוכר. היינו נבוכים, אבל בעלה לקח חתיכה גדולה ואמר שיאכל בשביל שניים. צחקנו, והערב הפך לאחד הנעימים זה שנים.",
       [["What did they bring?", "מה הם הביאו?", ["A cake", "Flowers", "Wine", "Bread"], ["עוגה", "פרחים", "יין", "לחם"], "נאמר 'we brought a cake'."], ["What did the husband do?", "מה הבעל עשה?", ["Took a big piece", "Left", "Refused", "Cried"], ["לקח חתיכה גדולה", "עזב", "סירב", "בכה"], "נאמר 'took a big piece'."]],
     ),
     L(

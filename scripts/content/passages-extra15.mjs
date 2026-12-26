@@ -412,7 +412,7 @@ export const MORE_READINGS15 = {
     R(
       "Table Tennis with Dad (טניס שולחן עם אבא)",
       "My father and I have a small table tennis table in the garage. Every evening after dinner we play five games. He used to beat me easily, but now I win about half of them. He says I am getting too good, and he pretends to be angry.",
-      "לאבא שלי ולי יש שולחן פינג פונג קטן במוסך. בכל ערב אחרי ארוחת הערב אנחנו משחקים חמישה משחקים. פעם הוא ניצח אותי בקלות, אבל עכשיו אני מנצח בערך בחצי מהם. הוא אומר שאני נהיה טוב מדי, ומעמיד פנים שהוא כועס.",
+      "לאבא שלי ולי יש שולחן פינג פונג קטן במוסך. בכל ערב אחרי ארוחת הערב אנחנו משחקים חמישה משחקים. פעם הוא היה מנצח אותי בקלות, אבל עכשיו אני מנצח בערך בחצי מהם. הוא אומר שאני נהיה טוב מדי, ומעמיד פנים שהוא כועס.",
       [
         g("garage", "noun", "מקום לחנות בו מכונית", "We have a table in the garage.", "מוסך"),
         g("beat", "verb", "לנצח", "He used to beat me.", "לנצח"),
