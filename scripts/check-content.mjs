@@ -1,7 +1,7 @@
 // Checks what learners actually get (src/data/offline/*.json, written by
 // scripts/generate-content.mjs) against the content rules in content-rules.mjs,
 // with the CEFR reference lists in scripts/content/cefr/, and lists every word,
-// lesson or question nobody read in its current wording (content-approval.mjs).
+// lesson, question or passage nobody read in its current wording (content-approval.mjs).
 // Prints every problem and exits 1 when there is one:
 //
 //   npm run content:check

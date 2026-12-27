@@ -44,6 +44,38 @@ describe("content-approval", () => {
     });
   });
 
+  describe("approvableItems for passages", () => {
+    const glossary = [{ word: "bread", partOfSpeech: "noun", translation: "לחם", definition: "מאכל", example: "Fresh bread." }];
+    const reading = { title: "Lunch (צהריים)", text: "I eat bread.", textHe: "אני אוכל לחם.", glossary, questions: [question] };
+    const listening = { transcript: "I eat bread.", transcriptHe: "אני אוכל לחם.", questions: [question] };
+    const speaking = { prompts: [{ text: "I eat bread.", translation: "אני אוכל לחם." }] };
+    const none = { vocabulary: [], lessons: [], quizzes: [] };
+    const item = (kind, passage) => approvableItems(none, undefined, { readings: [], listenings: [], speaking: [], [kind]: [passage] })[0];
+
+    it.each([
+      { kind: "readings", passage: reading, where: "reading" },
+      { kind: "listenings", passage: listening, where: "listening" },
+      { kind: "speaking", passage: speaking, where: "speaking" },
+    ])("lists each of the $kind as one item", ({ kind, passage, where }) => {
+      expect(item(kind, passage)).toMatchObject({ where, text: expect.stringContaining("אני אוכל לחם.") });
+    });
+
+    it.each([
+      { name: "a reading's title", kind: "readings", passage: reading, change: { title: "Dinner (ערב)" } },
+      { name: "a reading's text", kind: "readings", passage: reading, change: { text: "I ate bread." } },
+      { name: "a reading's translation", kind: "readings", passage: reading, change: { textHe: "אכלתי לחם." } },
+      { name: "a glossary definition", kind: "readings", passage: reading, change: { glossary: [{ ...glossary[0], definition: "אוכל" }] } },
+      { name: "a reading's question", kind: "readings", passage: reading, change: { questions: [{ ...question, correctIndex: 1 }] } },
+      { name: "a transcript", kind: "listenings", passage: listening, change: { transcript: "I ate bread." } },
+      { name: "a transcript's translation", kind: "listenings", passage: listening, change: { transcriptHe: "אכלתי לחם." } },
+      { name: "a listening's question", kind: "listenings", passage: listening, change: { questions: [{ ...question, explanation: "bread" }] } },
+      { name: "a speaking sentence", kind: "speaking", passage: speaking, change: { prompts: [{ text: "I ate bread.", translation: "אני אוכל לחם." }] } },
+      { name: "a speaking translation", kind: "speaking", passage: speaking, change: { prompts: [{ text: "I eat bread.", translation: "אכלתי לחם." }] } },
+    ])("gives a new id when $name changes", ({ kind, passage, change }) => {
+      expect(item(kind, { ...passage, ...change }).id).not.toBe(item(kind, passage).id);
+    });
+  });
+
   describe("unreadItems", () => {
     it("lists only the items that are not approved", () => {
       const items = approvableItems(days());
