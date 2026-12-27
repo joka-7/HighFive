@@ -16,7 +16,8 @@ agree with the cards or break an option rule, and leaves all others as they are
 (`scripts/question-bank.mjs`). To improve one question, edit its line in the list.
 
 **Nothing ships unread.** `scripts/content/approved/<level>.txt` holds a fingerprint of every
-word card, lesson and lesson, quiz or level test question that was read in its current wording
+word card, lesson, lesson, quiz or level test question, and written passage (reading, listening
+or speaking, with its questions) that was read in its current wording
 (`scripts/content-approval.mjs`). Changing any text a learner sees changes the fingerprint, so
 `npm run content:check` fails until the item is read again:
 
@@ -25,12 +26,13 @@ word card, lesson and lesson, quiz or level test question that was read in its c
    then unread again.
 3. `npm run content:approve -- B1 read.txt` marks the items listed in `read.txt` as read.
 
-The list shows that a wording was read, not that it is perfect. Reading, listening and
-speaking passages are not covered by it.
+The list shows that a wording was read, not that it is perfect. It does not cover the
+readings and listenings the generator assembles from the day's word examples (the app falls
+back to them); the word cards they are built from are covered.
 
 ```mermaid
 flowchart LR
-  cards[Word cards and lessons] --> draft[content:draft]
+  cards[Word cards, lessons and passages] --> draft[content:draft]
   draft --> list[questions/level.json]
   list --> offline[src/data/offline]
   offline --> unread[content:unread]

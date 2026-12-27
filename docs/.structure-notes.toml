@@ -18,7 +18,7 @@
 "scripts" = "Content generation (`npm run content` rebuilds src/data/offline/*.json), the content rules and the Android icon generator"
 "scripts/check-content.mjs" = "`npm run content:check`: checks the shipped content against the content rules, lists unread wordings and prints every problem"
 "scripts/approve-content.mjs" = "`npm run content:unread` / `content:approve`: lists the unread items of a level and marks items as read"
-"scripts/content-approval.mjs" = "Fingerprints of the shipped words, lessons and questions, and which of them were read"
+"scripts/content-approval.mjs" = "Fingerprints of the shipped words, lessons, questions and passages, and which of them were read"
 "scripts/content/approved" = "Per level: the fingerprints of the wordings that were read"
 "scripts/content/synonyms.mjs" = "Groups of words too close in meaning to be options of one question"
 "scripts/content/questions" = "Per level: the fixed list of generated quiz questions and practice lessons"

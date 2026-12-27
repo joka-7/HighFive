@@ -14,10 +14,15 @@ export const approvedPath = (level) => join(ROOT, "scripts", "content", "approve
 
 export const readApproved = (level) => new Set(parseIds(readFileSync(approvedPath(level), "utf8")));
 
-/** Every word, lesson and quiz question the app ships at `level`. */
+/** Every word, lesson, question and written passage the app ships at `level`. */
 export function shippedItems(level) {
   const quarters = [1, 2, 3, 4].map((q) => readJson(`${level.toLowerCase()}.q${q}.json`));
   const all = (kind) => quarters.flatMap((quarter) => quarter[kind]);
   const levelTest = readJson("level-test.json")[level];
-  return approvableItems({ vocabulary: all("vocabulary"), lessons: all("lessons"), quizzes: all("quizzes") }, levelTest);
+  const curated = (kind) => readJson(`${level.toLowerCase()}.${kind}.curated.json`);
+  return approvableItems(
+    { vocabulary: all("vocabulary"), lessons: all("lessons"), quizzes: all("quizzes") },
+    levelTest,
+    { readings: curated("reading"), listenings: curated("listening"), speaking: curated("speaking") },
+  );
 }

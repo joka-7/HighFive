@@ -294,7 +294,7 @@ HighFive/
 │   ├── check-curated.test.mjs
 │   ├── content-align.mjs
 │   ├── content-align.test.mjs
-│   ├── content-approval.mjs                      # Fingerprints of the shipped words, lessons and questions, and which of them…
+│   ├── content-approval.mjs                      # Fingerprints of the shipped words, lessons, questions and passages, and which…
 │   ├── content-approval.test.mjs
 │   ├── content-order.mjs
 │   ├── content-order.test.mjs

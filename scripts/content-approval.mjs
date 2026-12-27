@@ -1,4 +1,4 @@
-// Which wordings of the shipped words, lessons and quiz questions were read.
+// Which wordings of the shipped words, lessons, questions and passages were read.
 //
 // scripts/content/approved/{level}.txt holds one fingerprint a line. An item's
 // fingerprint covers all the text a learner sees, so editing one word makes the
@@ -31,13 +31,39 @@ function wordItem(w) {
 
 const lessonItem = (l) => ({ id: fingerprint("lesson", l.title, l.explanation), where: "lesson", text: `${l.title}\n  ${l.explanation}` });
 
-/** Every distinct item of a level's `days` ({ vocabulary, lessons, quizzes }) and level test: { id, where, text }. */
-export function approvableItems({ vocabulary, lessons, quizzes }, levelTest) {
+/** A passage with its questions is one item: a question can only be judged next to its text. */
+function passageItem(where, shown, questions) {
+  const asked = questions.map((q) => questionItem(q, where));
+  return {
+    id: fingerprint(where, ...shown, ...asked.map((q) => q.id)),
+    where,
+    text: [...shown, ...asked.map((q) => q.text)].join("\n  "),
+  };
+}
+
+const glossaryLine = (g) => `${g.word} (${g.partOfSpeech}) = ${g.translation} | ${g.definition} | ${g.example}`;
+
+const readingItem = (r) => passageItem("reading", [r.title, r.text, r.textHe, ...r.glossary.map(glossaryLine)], r.questions);
+
+const listeningItem = (l) => passageItem("listening", [l.transcript, l.transcriptHe], l.questions);
+
+const speakingItem = (s) => passageItem("speaking", s.prompts.map((p) => `${p.text} = ${p.translation}`), []);
+
+const NO_PASSAGES = { readings: [], listenings: [], speaking: [] };
+
+/**
+ * Every distinct item of a level's `days` ({ vocabulary, lessons, quizzes }), level test
+ * and written passages ({ readings, listenings, speaking }): { id, where, text }.
+ */
+export function approvableItems({ vocabulary, lessons, quizzes }, levelTest, passages = NO_PASSAGES) {
   const items = [
     ...vocabulary.flatMap((day) => day.words.map(wordItem)),
     ...lessons.flatMap((l) => [lessonItem(l), ...l.questions.map((q) => questionItem(q, "lesson question"))]),
     ...quizzes.flatMap((z) => z.questions.map((q) => questionItem(q, "quiz question"))),
     ...(levelTest?.questions ?? []).map((q) => questionItem(q, "level test question")),
+    ...passages.readings.map(readingItem),
+    ...passages.listenings.map(listeningItem),
+    ...passages.speaking.map(speakingItem),
   ];
   return [...new Map(items.map((item) => [item.id, item])).values()];
 }

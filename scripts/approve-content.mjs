@@ -1,4 +1,4 @@
-// Lists and marks the words, lessons and quiz questions nobody read in their
+// Lists and marks the words, lessons, questions and passages nobody read in their
 // current wording (scripts/content-approval.mjs):
 //
 //   npm run content:unread -- B1            prints the unread items of a level
