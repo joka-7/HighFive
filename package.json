@@ -33,8 +33,8 @@
     "@sentry/browser": "^10.74.0",
     "firebase": "^12.19.0",
     "firebase-admin": "^14.4.0",
-    "modeldispatcher-browser-agent": "^0.6.7",
-    "modeldispatcher-react-ui": "^0.6.7",
+    "modeldispatcher-browser-agent": "^0.8.0",
+    "modeldispatcher-react-ui": "^0.8.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
