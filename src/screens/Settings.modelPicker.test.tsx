@@ -24,20 +24,20 @@ beforeEach(() => {
 describe("Settings screen — ModelPicker path (dispatcherFeatures.ui: true)", () => {
   it("renders the shared ModelPicker empty state in Hebrew, matching the app's RTL-only UI", () => {
     renderSettings();
-    expect(screen.getByText(/עדיין לא נוספו ספקים/)).toBeInTheDocument();
+    expect(screen.getByText(/כדי להפעיל את ה-AI צריך מפתח/)).toBeInTheDocument();
   });
 
-  it("adding a provider through ModelPicker persists via saveConfig", async () => {
+  it("adding a key through ModelPicker persists via saveConfig", async () => {
     const user = userEvent.setup();
     renderSettings();
 
-    const select = screen.getByLabelText("בחירת ספק להוספה");
-    await user.selectOptions(select, "groq");
-    await user.click(screen.getByRole("button", { name: "+ הוספת ספק" }));
+    await user.selectOptions(screen.getByLabelText(/בוחרים שירות/), "groq");
+    await user.type(screen.getByLabelText(/מדביקים/), "fake-groq-key-for-tests");
+    await user.click(screen.getByRole("button", { name: "הוספה" }));
 
     const cfg = loadAIConfig();
     expect(cfg.providers).toEqual([
-      { provider: "groq", model: expect.any(String), apiKeys: [] },
+      { provider: "groq", model: expect.any(String), apiKeys: ["fake-groq-key-for-tests"] },
     ]);
   });
 });
